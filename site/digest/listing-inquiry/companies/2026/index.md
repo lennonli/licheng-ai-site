@@ -4,7 +4,7 @@
 
 <p class="section-lead">2026 年内完成 A 股上市及新三板挂牌的公司，逐家回溯其审核期间全部问询与回复，提炼需律师发表意见的法律问题：问询要点、回复与核查要点、中介核查程序与执业提示。覆盖上市/挂牌日 2026-01-01 起。</p>
 
-<p class="source-link">共 289 家 ｜ 数据来源：上交所、深交所、北交所、全国股转系统公开披露的问询回复与法律意见书</p>
+<p class="source-link">共 294 家 ｜ 数据来源：上交所、深交所、北交所、全国股转系统公开披露的问询回复与法律意见书</p>
 
 ## 科创板（19 家）
 
@@ -1180,6 +1180,23 @@
   </a>
 </div>
 
+## 新三板挂牌并公开转让（3 家）
+
+<div class="index-card-list">
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E5%8D%8E%E9%AB%98%E7%A7%91%E6%8A%80">
+    <span class="index-card-title">宁波华高信息科技股份有限公司（875330·新三板挂牌并公开转让）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板挂牌并公开转让 · 2026-11-24 上市/挂牌 · 详述法律问题 5 项</span>
+  </a>
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E8%88%AA%E4%B8%AD%E5%A4%A9%E5%90%AF">
+    <span class="index-card-title">航中天启（重庆）微电子股份有限公司（875201·新三板挂牌并公开转让）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板挂牌并公开转让 · 2026-11-24 上市/挂牌 · 详述法律问题 3 项</span>
+  </a>
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E5%8D%8E%E5%BA%84%E7%A7%91%E6%8A%80">
+    <span class="index-card-title">广东华庄科技股份有限公司（875048·新三板挂牌并公开转让）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板挂牌并公开转让 · 2026-11-26 上市/挂牌 · 详述法律问题 5 项</span>
+  </a>
+</div>
+
 ## 新三板基础层公开转让（6 家）
 
 <div class="index-card-list">
@@ -1209,6 +1226,15 @@
   </a>
 </div>
 
+## 新三板挂牌并公开转让，原同步定向发行已终止（1 家）
+
+<div class="index-card-list">
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E5%AE%9D%E4%BC%98%E9%99%85">
+    <span class="index-card-title">苏州宝优际科技股份有限公司（875046·新三板挂牌并公开转让，原同步定向发行已终止）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板挂牌并公开转让，原同步定向发行已终止 · 2026-11-27 上市/挂牌 · 详述法律问题 5 项</span>
+  </a>
+</div>
+
 ## 新三板基础层公开转让并定向发行（1 家）
 
 <div class="index-card-list">
@@ -1224,5 +1250,14 @@
   <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E8%B4%9D%E6%99%AE%E5%8C%BB%E7%96%97">
     <span class="index-card-title">贝普医疗科技股份有限公司（875228·新三板创新层）挂牌审核问询法律问题回溯</span>
     <span class="index-card-desc">新三板创新层 · 2026-09-09 上市/挂牌 · 详述法律问题 6 项</span>
+  </a>
+</div>
+
+## 新三板挂牌并公开转让同时进入创新层（1 家）
+
+<div class="index-card-list">
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E8%BF%85%E8%8A%AF%E5%BE%AE">
+    <span class="index-card-title">迅芯微电子（苏州）股份有限公司（875211·新三板挂牌并公开转让同时进入创新层）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板挂牌并公开转让同时进入创新层 · 2026-11-26 上市/挂牌 · 详述法律问题 3 项</span>
   </a>
 </div>
