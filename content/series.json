@@ -1,5 +1,20 @@
 [
   {
+    "id": "lp-incentive-exit",
+    "title": "有限合伙员工股权激励退出实务",
+    "description": "以2022～2026年全国法院生效裁判与A股审核问询案例为样本的八篇系列：回购选择权的文义解释风险、自然人挂名GP的连带责任、账面净资产定价错配、违法解除劳动关系传导、工商变更僵局、回购主体悬空、管辖冲突与个税核定，以及收官的六步风控重构指引。",
+    "slugs": [
+      "lp-exit-01-call-option-as-rigid-redemption",
+      "lp-exit-02-nominee-gp-liability-and-control",
+      "lp-exit-03-net-asset-pricing-mismatch",
+      "lp-exit-04-unlawful-termination-piercing",
+      "lp-exit-05-removal-barriers-and-registration-fix",
+      "lp-exit-06-repurchaser-vacancy-and-fund-mixing",
+      "lp-exit-07-jurisdiction-conflict-and-tax-assessment",
+      "lp-exit-08-six-step-rebuild-guidance"
+    ]
+  },
+  {
     "id": "ai-basics",
     "title": "AI入门：从大模型到智能体",
     "description": "面向非技术读者的30篇AI通识课：从AI与大模型、训练原理、模型参数与思维强度、上下文窗口、幻觉、Token与上下文、提示词，到Agent、Harness、工具调用、MCP、知识库、Subagent、Multi-Agent、Skill、记忆、Embedding、RAG、微调、API与开源/本地/云端模型，最终篇把整个AI世界重新拼成一张图。",

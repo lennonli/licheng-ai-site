@@ -107,7 +107,8 @@ if (!seriesIndexFile || !aiBasicsSeriesFile || !aiInfraSeriesFile || !aiPractice
     if (!seriesIndexHtml.includes(required)) fail(`Series index is missing ${required}`)
   }
   const seriesCardCount = (seriesIndexHtml.match(/class="index-card"/g) || []).length
-  if (seriesCardCount !== 6) fail(`Series index expected 6 series cards, found ${seriesCardCount}`)
+  const expectedSeriesCount = JSON.parse(readFileSync('content/series.json', 'utf8')).length
+  if (seriesCardCount !== expectedSeriesCount) fail(`Series index expected ${expectedSeriesCount} series cards, found ${seriesCardCount}`)
   const seriesTocExpectations = [
     [aiBasicsSeriesFile, 30, 'AI basics series'],
     [aiInfraSeriesFile, 10, 'AI infra series'],

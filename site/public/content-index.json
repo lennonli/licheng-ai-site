@@ -1,224 +1,62 @@
 [
   {
-    "href": "/agents/法律业务通用指令",
-    "title": "法律业务通用指令",
-    "summary": "沉淀法律工作全局规则，包括默认客户立场、保密要求、法律依据核验、反编造红线、Word 格式、律所署名和交付方式。",
-    "section": "智能体指令"
-  },
-  {
-    "href": "/tutorials/尽调报告事实确认函制作教程",
-    "title": "尽调报告之后｜把需要公司确认的事实，做成一份签章确认函",
-    "summary": "法律尽调报告写完以后，还有一件容易被跳过、但很关键的事：；报告里的大量事实，来源于公司提供的资料和公司的说明。",
+    "href": "/tutorials/lp-exit-03-net-asset-pricing-mismatch",
+    "title": "有限合伙型员工股权激励退出实务系列（三）：按账面净资产退股与外部融资资本公积的定价错配",
+    "summary": "编者按：前两篇先后讨论了离职回购条款的文义解释风险与自然人高管挂名担任普通合伙人的主体配置风险。即便企业妥善解决了由谁担任普通合伙人以及何时启动回购的问题，若在回购定价条款上忽视企业会计准则的核算逻辑，仍可能引发巨额现金外流。本篇为系列……",
     "section": "AI 教程"
   },
   {
-    "href": "/agents/新三板挂牌章程及制度复核与交叉核验提示词",
-    "title": "新三板挂牌公司章程及制度复核与交叉核验提示词（复用版）",
-    "summary": "沉淀自某新三板挂牌项目全套定稿工作（2026-10，锦天城-李成）。与《章程与制度体系深度审查提示词》为姊妹篇：深度审查篇管\"逐条挑错\"，本篇管\"法规基线→案例对照→修改执行→全套交叉核验\"的四阶段闭环，适用于挂牌申报阶段章程（草案）（……",
-    "section": "智能体指令"
-  },
-  {
-    "href": "/tutorials/ipo-complaint-special-verification-guide",
-    "title": "举报专项核查意见通用教程（发行人律师）",
-    "summary": "适用场景：交易所因举报向发行人下发《专项核查通知》，要求保荐机构、发行人律师核查并发表明确意见。本教程写给执行这项工作的 AI，也可以给人看。按阶段使用，不必一次读完。；署名：Word 修订人、批注回复人、文档最后修改人统一用用户指定的……",
+    "href": "/tutorials/lp-exit-07-jurisdiction-conflict-and-tax-assessment",
+    "title": "有限合伙型员工股权激励退出实务系列（七）：跨文本争议管辖冲突与平价回购份额的个人所得税核定问题",
+    "summary": "编者按：前六篇依次分析了回购选择权文义解释、自然人高管挂名GP、账面净资产定价错配、违法解除劳动关系传导、工商变更登记僵局以及签约付款主体混同等六类风险。本篇为风险实证分析的收官篇（系列第七篇），聚焦争议解决程序衔接与完税过户环节中最易……",
     "section": "AI 教程"
   },
   {
-    "href": "/tutorials/ai-infra-01-subscribe-top-model",
-    "title": "AI基建的第一步：花钱订阅一个顶级的大模型大脑",
-    "summary": "AI基建第一步：先花钱，订阅一个第一梯队的大模型。；不是提示词、MCP、知识库、Agent，更不是买服务器。后面搭多少东西，真正负责\"思考\"的始终是模型。",
+    "href": "/tutorials/lp-exit-01-call-option-as-rigid-redemption",
+    "title": "有限合伙型员工股权激励退出实务系列（一）：回购选择权何以被认定为刚性兑付义务",
+    "summary": "编者按：有限合伙企业是境内非上市公司及拟上市企业搭建员工持股平台的主流形式，通常由创始人或指定主体担任普通合伙人兼执行事务合伙人，核心管理人员与技术骨干担任有限合伙人，在满足股东人数穿透核查要求的同时实现分利不分权。2024～2026年……",
     "section": "AI 教程"
   },
   {
-    "href": "/tutorials/ai-infra-02-choose-mature-agent",
-    "title": "AI基建的第二步：为大模型配一个好用的智能体",
-    "summary": "大模型是大脑。想让 AI 真正干活，还得给它配上手脚，也就是智能体（Agent）。；不知道选哪个，就选用的人多、生态成熟、长期有人维护的。",
+    "href": "/tutorials/lp-exit-02-nominee-gp-liability-and-control",
+    "title": "有限合伙型员工股权激励退出实务系列（二）：非实控人高管担任自然人 GP 的连带责任与控制权风险",
+    "summary": "编者按：系列第一篇结合生效判例分析了回购条款因文义表述瑕疵而由买方选择权演变为刚性兑付义务的司法认定逻辑。明确权利义务范围之后，还需审视持股平台的执行主体架构。本篇为系列第二篇，聚焦非实际控制人高管挂名担任自然人普通合伙人（GP）的常见……",
     "section": "AI 教程"
   },
   {
-    "href": "/tutorials/ai-infra-03-apple-over-windows",
-    "title": "AI基建的第三步：不是广告，但 Apple 电脑真的比 Windows 好用",
-    "summary": "第三步，说电脑。结论有点主观，但越折腾越确定：；准备长期把 AI 当生产力工具，尤其要用 Agent、MCP、GitHub、Python、Docker、Tailscale、本地脚本，我优先选 Mac。",
+    "href": "/tutorials/lp-exit-04-unlawful-termination-piercing",
+    "title": "有限合伙型员工股权激励退出实务系列（四）：违法解除劳动关系对商事低价回购规则的传导效应",
+    "summary": "编者按：前三篇围绕回购选择权的文义解释、普通合伙人的主体配置以及净资产退股的会计核算展开了讨论。自本篇起，系列研究进入衍生诉讼程序与交叉法律关系层面。本篇为系列第四篇，聚焦企业在人员优化或辞退高管过程中常忽视的跨法域联动风险，即劳动法层……",
     "section": "AI 教程"
   },
   {
-    "href": "/tutorials/ai-infra-04-lawyer-mcp",
-    "title": "AI基建的第四步：给智能体配好 MCP，律师尤其不能只靠模型“凭记忆回答”",
-    "summary": "第四步，律师尤其不能省：给智能体配好必要的 MCP。；普通聊天，模型知道多少只是体验问题；法律工作里，引错一条法律、把失效规定当现行、编出一个不存在的案例，就是事故。所以别只问\"根据中国法律分析一下这个问题\"，要它先去：",
+    "href": "/tutorials/lp-exit-05-removal-barriers-and-registration-fix",
+    "title": "有限合伙型员工股权激励退出实务系列（五）：退伙除名适用障碍与离职合伙人拒不配合变更的解决路径",
+    "summary": "编者按：系列第四篇探讨了违法解除劳动关系对商事低价回购规则的传导效应及《合伙企业法》第四十八条当然退伙资格条款的隔离功能。在司法或实体层面确认退伙或受让权利之后，企业在实际落地环节往往还面临最后一道行政程序关卡，即市场主体变更登记。本篇……",
     "section": "AI 教程"
   },
   {
-    "href": "/tutorials/ai-infra-05-github-in-practice",
-    "title": "AI基建的第五步：注册一个 GitHub 账号，并真正把它用起来",
-    "summary": "第五步：注册一个 GitHub 账号，然后真正用起来。；别被名字吓住。我以前也以为它是程序员写代码的地方。现在我的看法是：",
+    "href": "/tutorials/lp-exit-06-repurchaser-vacancy-and-fund-mixing",
+    "title": "有限合伙型员工股权激励退出实务系列（六）：回购义务主体悬空与离职补偿金混同支付的衍生诉讼风险",
+    "summary": "编者按：系列第五篇探讨了离职合伙人拒绝签字或实名认证时的工商变更解决路径。除变更登记环节外，多主体参与下的签约主体错位与回购资金支付科目混同，同样是员工持股平台退出纠纷中极易引发连环诉讼与上市合规障碍的风险点。本篇为系列第六篇，结合北京……",
     "section": "AI 教程"
   },
   {
-    "href": "/tutorials/ai-infra-06-remote-work-env",
-    "title": "AI基建的第六步：搭一个远程工作环境，让AI可以一直干活",
-    "summary": "第六步：给自己搭一个随时能远程访问的 AI 工作环境。；以前是人坐在电脑前，电脑才干活。Agent 时代不一样：",
+    "href": "/tutorials/lp-exit-08-six-step-rebuild-guidance",
+    "title": "有限合伙型员工股权激励退出实务系列（八）：公司视角下有限合伙员工持股平台退出机制的六步重构指引",
+    "summary": "编者按：前七篇结合2022～2026年下半年全国法院审结的代表性生效裁判文书与近期A股审核问询案例，逐一分析了有限合伙型员工股权激励退出中的七类核心风险，包括回购选择权异化为刚性兑付义务、非实控人高管挂名自然人GP的连带清偿与夺章风险、……",
     "section": "AI 教程"
   },
   {
-    "href": "/tutorials/ai-infra-07-vps",
-    "title": "AI基建的第七步：进阶到 VPS——没有一台长期在线的 Mac mini，也可以给 AI 准备一台“永不关机的电脑”",
-    "summary": "VPS不是AI基建的必需品。 绝大多数人一台 MacBook 或 Mac mini 够用，别为了“显得专业”去折腾服务器。但确实需要一台长期联网、随时可访问、24小时运行的机器，VPS 是很有价值的补充。；我理想的配置是家里或办公室放一……",
+    "href": "/tutorials/agent-permissions-guardrails",
+    "title": "AI优先｜不要让AI自动化失控：给Agent设计权限、审批和兜底机制",
+    "summary": "真正成熟的AI工作系统，不应该每件事都等人来启动。；很多重复、稳定的任务，应该逐渐变成：",
     "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/ai-infra-08-local-model",
-    "title": "AI基建的第八步（进阶）：要不要部署本地大模型？",
-    "summary": "日常写作、合同审查、法律研究，直接用 ChatGPT、Claude 等顶级云端模型，效果一般更好，也更省事。；本地模型吸引我的不是“更强”，而是：有些资料可以不离开自己的电脑。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/ai-infra-09-backup",
-    "title": "AI基建的第九步：做好备份，别让你的AI工作系统一夜归零",
-    "summary": "AI 工作系统搭到这一步，要备份的已经不只是工作文件了。；以前电脑坏了，担心的是 Word、PDF、照片。现在可能丢的，还有 Skill、Prompt、MCP 配置、知识库、脚本、Agent 配置、GitHub 项目、VPS 数据库，以……",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/ai-infra-10-let-it-run",
-    "title": "AI基建的第十步：别再继续搭了，让它自己跑起来",
-    "summary": "基建搭好了，下一步不是再装新东西，是开始自动化——重复工作让系统自己跑：；每天检查有没有新的 IPO 问询和回复；",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/agent-practice-52-inline-comments-context-update",
-    "title": "AI实战52｜大文档更新别只在聊天框里说：直接把提示词批注到文档里",
-    "summary": "律师经常遇到一种特别适合Agent，但又特别容易翻车的任务：；这类任务如果只是把整个文件扔给AI，然后在聊天框里说一句：",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/agents/董监高股东调查表复核提示词",
-    "title": "董监高股东调查表复核提示词（附 check_survey.py 脚本全文）",
-    "summary": "适用场景：IPO/新三板申报项目中《自然人股东、董事、监事、高级管理人员及核心技术人员调查表》（一人一份 docx）的批量复核。当用户要求复核、核对、批量核查调查表，或提到报告期改口、留空未填、身份证/学历/工作经历核查、单位全称核查、……",
-    "section": "智能体指令"
-  },
-  {
-    "href": "/skills/ipo-kb",
-    "title": "证券业务法律问询案例和证券法规检索skill",
-    "summary": "证券业务审核问询案例 12 库（IPO/再融资/并购重组四年度，2,585 家）＋投行法规库＋补充法律意见书库，共 14 个知识库；MCP 语义检索优先、本地克隆直查兜底，全库网页在线阅读。",
-    "section": "法律业务 Skill"
-  },
-  {
-    "href": "/tutorials/ai-notes-06-claude-without-official-account",
-    "title": "AI札记06｜想用Claude，不一定非要Claude官方账号",
-    "summary": "中国境内想用Claude，官方账号并不是一条特别稳定的路。；截至目前，中国大陆仍然不在Anthropic公布的Claude.ai和商业API支持地区名单里。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/ai-basics-04-params-thinking-context",
-    "title": "AI入门04｜看懂大模型的参数、思维强度和上下文窗口",
-    "summary": "面对各种大模型，我们经常会看到这些词：7B、70B、Thinking、High、100万上下文、Flash、Pro。；它们到底是什么意思？是不是数字越大，模型就越聪明？",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/pe-investment-review-00-global-instruction",
-    "title": "私募基金投资业务协议审阅全局指令",
-    "summary": "本篇为系列总纲：适用于私募基金投资交易文件 AI 审阅的全部场景。先以本指令确立审阅模式、最低必查项、合规底线与输出标准，再配合系列内三篇场景提示词使用；单篇场景提示词与本指令冲突的，以本项目明确指示为准。；V2｜2026-09-12｜……",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/agents/私募基金投资业务协议审阅全局指令",
-    "title": "私募基金投资业务协议审阅全局指令",
-    "summary": "私募基金投资交易文件 AI 审阅总纲（V2）：四种审阅模式与兜底规则、十二项最低必查项、合规底线、风险分级与数量校准、复核过滤规则和 Word 审查表输出规范，与三篇场景提示词配套使用。",
-    "section": "智能体指令"
-  },
-  {
-    "href": "/tutorials/pe-investment-review-01-existing-holder",
-    "title": "私募基金投资文件审核提示词①：老股东不参与本轮投资的协议审阅",
-    "summary": "本篇提示词用于私募基金作为既有老股东、本轮融资不参与新增投资的场景：以前一轮已签署交易文件为基准，逐项比对本轮新投资人模板是否造成既有权益减损，最终只输出真正值得提出的减损事项，避免站在新投资人立场重新审阅整份协议。；适用场景：本轮融资……",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/pe-investment-review-02-new-investor",
-    "title": "私募基金投资文件审核提示词②：新股东投资文件审核",
-    "summary": "本篇提示词用于投资机构作为新股东、以己方模板为基础谈判的场景：以投资方原始模板与既有保护机制为审阅基准，重点识别对方修改是否削弱、删除、限制或架空投资方原有权利，区分正常谈判调整与实质减损，避免全面重新设计协议带来的低价值意见。；适用场……",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/pe-investment-review-03-distill-rulebase",
-    "title": "私募基金投资文件审核提示词③：蒸馏机构内部投资文件形成审阅规则库",
-    "summary": "本篇提示词用于从投资机构历史投资协议、股东协议、增资协议等模板中反向蒸馏《机构标准条款及审阅规则库》：归纳机构交易立场、标准权利、可接受边界与核心红线，标记多版本并存与待确认事项，供 AI 后续审阅协议时判断实质符合、等效表达或实质偏离……",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/agents/私募基金新股东投资文件审核提示词",
-    "title": "私募基金新股东投资文件审核提示词",
-    "summary": "投资机构作为新股东、以己方模板为基础谈判时的投资文件审核提示词：只审对方修改是否削弱或架空投资方权利，区分正常谈判调整与实质减损。",
-    "section": "智能体指令"
-  },
-  {
-    "href": "/agents/私募基金老股东不参与投资审核提示词",
-    "title": "私募基金老股东不参与投资审核提示词",
-    "summary": "私募基金作为既有老股东、本轮融资不参与新增投资时的交易文件审阅提示词：以前一轮已签署文件为唯一基准识别既有权益减损，禁止站在新投资人立场重新审阅。",
-    "section": "智能体指令"
-  },
-  {
-    "href": "/agents/蒸馏投资机构内部投资文件提示词",
-    "title": "蒸馏投资机构内部投资文件提示词",
-    "summary": "从投资机构历史投资协议、股东协议等模板反向蒸馏《机构标准条款及审阅规则库》，供 AI 后续按机构口径判断待审协议符合、等效或偏离。",
-    "section": "智能体指令"
-  },
-  {
-    "href": "/skills/contract-review",
-    "title": "合同审查",
-    "summary": "用于合同、协议、订单、承诺函的审查与函件起草，按核心、中等、低风险分级逐条审查并给出可直接替换的修改文本。",
-    "section": "法律业务 Skill"
-  },
-  {
-    "href": "/tutorials/agent-practice-51-client-data-security",
-    "title": "AI实战51｜客户资料能不能交给Agent？先把保密、脱敏和数据出境这几关过了",
-    "summary": "律师用AI以后，有一个问题迟早都会遇到：；客户资料到底能不能直接交给Agent？",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/并购重组案例知识库制作教程",
-    "title": "并购重组审核问询案例知识库制作教程",
-    "summary": "按步骤执行即可从零构建一个年度的并购重组（重组委审核+证监会注册）案例知识库，并同步上线至网站和 MCP。全程约 4-5 个工作日。；本教程以 2026 年度（17 家）为范例，其他年度替换年份与数据源路径即可。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/ai-notes-05-ai-scales-human-labor",
-    "title": "AI札记05｜AI其实是在大规模复制人力",
-    "summary": "AI带来的变化，不只是“让一个人做得更快”。；它开始让一部分脑力劳动可以被大规模复制。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/ai-notes-01-agent-project-navigation",
-    "title": "AI札记01｜别指望一个Agent一次做完一个大项目",
-    "summary": "复杂项目，不应该幻想靠一个Agent、一条提示词，一次性从头做到尾。；刚开始用AI的时候，很容易有这种期待：",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/ai-notes-02-agent-first-workday",
-    "title": "AI札记02｜早上打开电脑第一件事，不再是打开Office，而是打开AI智能体",
-    "summary": "我发现自己的工作习惯正在发生一个很明显的变化。；以前早上打开电脑，第一件事通常是打开：",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/ai-notes-03-office-software-as-mcp",
-    "title": "AI札记03｜未来的办公软件，可能都会变成Agent背后的MCP",
-    "summary": "早上打开电脑第一件事，可能不再是打开Office，而是打开AI智能体。；以后我们今天熟悉的大量办公软件，可能都会慢慢退到Agent后面。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/ai-notes-04-ai-file-search",
-    "title": "AI札记04｜我连Finder都越来越少用了：找文件这件事，也开始交给AI",
-    "summary": "我最近发现一个很具体、但也很能说明问题的变化：；以前在Mac上工作，找文件几乎是每天最频繁的动作之一。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/agents/为什么这些规则要写进全局指令",
-    "title": "为什么这些规则要写进全局指令",
-    "summary": "本文先列出通用指令的条款原文，再说明这一条为什么写在全局指令里，而不是放在项目指令里、或者每次对话时口头交代。；对应版本：V3。文中客户信息一律以【】占位。",
-    "section": "智能体指令"
   },
   {
     "href": "/tutorials/agent-practice-01-delegate-complete-work",
     "title": "AI实战01｜别再一句一句问AI：把一项完整工作直接交给Agent",
-    "summary": "很多人已经天天用AI，但使用方式仍然是：；最后还要自己复制到Word、整理格式、保存文件。",
+    "summary": "很多人已经天天用AI，但使用方式仍然是：；最后还要自己复制到Word、整理格式，再保存文件。",
     "section": "AI 教程"
   },
   {
@@ -260,7 +98,7 @@
   {
     "href": "/tutorials/agent-practice-08-email-to-project-pack",
     "title": "AI实战08｜邮件和附件太乱？让Agent先整理成一个项目资料包",
-    "summary": "真实项目里的材料，很少一开始就是整齐的。；到底有哪些材料、哪个是最新版、还缺什么，已经要花不少时间。",
+    "summary": "真实项目里的材料，很少一开始就是整齐的。；到底有哪些材料、哪个是最新版，以及还缺什么，已经要花不少时间。",
     "section": "AI 教程"
   },
   {
@@ -272,7 +110,7 @@
   {
     "href": "/tutorials/agent-practice-10-public-info-to-excel",
     "title": "AI实战10｜别再手工复制网页：让Agent把公开信息直接整理成Excel",
-    "summary": "批量网络采集最重要的一步不是搜索，而是：；然后让Agent逐家公司按照同一套字段搜集。",
+    "summary": "真正浪费时间的是重复搜索 + 复制粘贴。；批量网络采集最重要的一步，是先把最终表格的列定义好。",
     "section": "AI 教程"
   },
   {
@@ -344,13 +182,13 @@
   {
     "href": "/tutorials/agent-practice-22-mcp-case-research",
     "title": "AI实战22｜客户给了案情和底稿，让Agent通过法律数据库MCP直接做类案检索报告",
-    "summary": "律师做案件研究时，经常会遇到这样的任务：；手里也有起诉状、答辩状、合同、证据材料或者前期分析底稿；",
+    "summary": "律师做案件研究时，经常会遇到这样的任务：；手里也有起诉状、答辩状，合同、证据材料或者前期分析底稿；",
     "section": "AI 教程"
   },
   {
     "href": "/tutorials/agent-practice-23-securities-case-search",
     "title": "AI实战23｜IPO遇到特殊法律问题？让Agent去证券数据库里找审核案例",
-    "summary": "做IPO、挂牌、再融资等证券业务时，经常会碰到一些不能只看法条的问题。；公司有几处厂房没有取得房产证，其中部分属于违章建筑。",
+    "summary": "做IPO、挂牌或再融资等证券业务时，经常会碰到一些不能只看法条的问题。；公司有几处厂房没有取得房产证，其中部分属于违章建筑。",
     "section": "AI 教程"
   },
   {
@@ -392,13 +230,13 @@
   {
     "href": "/tutorials/agent-practice-30-cross-document-consistency",
     "title": "AI实战30｜多家中介文件别各写各的：让Agent做一次跨文件一致性核对",
-    "summary": "IPO、再融资、新三板等证券项目里，一个项目最终会形成很多不同文件。；律师出具的法律意见书、律师工作报告；",
+    "summary": "IPO、再融资和新三板等证券项目里，一个项目最终会形成很多不同文件。；律师出具的法律意见书、律师工作报告；",
     "section": "AI 教程"
   },
   {
     "href": "/tutorials/agent-practice-31-period-update-dd-list",
     "title": "AI实战31｜报告期要更新了，先让Agent生成一份补充尽调清单",
-    "summary": "IPO、再融资、北交所、新三板等项目推进过程中，经常会遇到报告期更新。；“请补充提供最近三个月的最新资料。”",
+    "summary": "IPO、再融资，还有北交所和新三板等项目推进过程中，经常会遇到报告期更新。；“请补充提供最近三个月的最新资料。”",
     "section": "AI 教程"
   },
   {
@@ -458,7 +296,7 @@
   {
     "href": "/tutorials/agent-practice-41-trial-outline",
     "title": "AI实战41｜开庭前，让Agent把整个案件整理成一份庭审提纲",
-    "summary": "案件进入开庭阶段以后，律师通常还需要准备一份非常重要的内部文件：；真正坐到法庭上以后，我下一步要说什么、法官可能问什么、对方可能攻击什么、相关证据在哪里。",
+    "summary": "案件进入开庭阶段以后，律师通常还需要准备一份非常重要的内部文件：；真正坐到法庭上以后，我下一步要说什么、法官可能问什么，对方可能攻击什么，相关证据在哪里。",
     "section": "AI 教程"
   },
   {
@@ -476,13 +314,13 @@
   {
     "href": "/tutorials/agent-practice-44-appeal-drafting",
     "title": "AI实战44｜决定上诉后，让Agent围绕“能改变结果的点”起草上诉状",
-    "summary": "买方以货物存在质量问题为由拒付剩余货款；；现在其中一方认为一审在质量问题、损失认定、货款责任或者违约责任方面存在错误，准备提起上诉。",
+    "summary": "买方以货物存在质量问题为由拒付剩余货款；；现在其中一方认为一审在质量问题、损失认定，货款责任或者违约责任方面存在错误，准备提起上诉。",
     "section": "AI 教程"
   },
   {
     "href": "/tutorials/agent-practice-45-templates-to-new-docs",
     "title": "AI实战45｜标准化法律文书别每次重写：把旧模板交给Agent，直接生成新案件文件",
-    "summary": "律师工作里有一类文件非常适合交给Agent。；不同案件之间主要变化的是当事人、案号、事实、金额、请求和依据。",
+    "summary": "律师工作里有一类文件非常适合交给Agent。；不同案件之间主要变化的是当事人、案号，事实、金额，请求和依据。",
     "section": "AI 教程"
   },
   {
@@ -512,7 +350,19 @@
   {
     "href": "/tutorials/agent-practice-50-daily-morning-brief",
     "title": "AI实战50｜每天早上，让Agent自动生成一份“律师工作晨报”",
-    "summary": "持续监控诉讼、处罚、监管和项目变化。；让Agent自动把当天最重要的信息集中整理好。",
+    "summary": "持续监控诉讼与处罚，跟踪监管和项目变化。；让Agent自动把当天最重要的信息集中整理好。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/agent-practice-51-client-data-security",
+    "title": "AI实战51｜客户资料能不能交给Agent？先把保密、脱敏和数据出境这几关过了",
+    "summary": "律师用AI以后，有一个问题迟早都会遇到：；客户资料到底能不能直接交给Agent？",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/agent-practice-52-inline-comments-context-update",
+    "title": "AI实战52｜大文档更新别只在聊天框里说：直接把提示词批注到文档里",
+    "summary": "律师经常遇到一种特别适合Agent，但又特别容易翻车的任务：；这类任务如果只是把整个文件扔给AI，然后在聊天框里说一句：",
     "section": "AI 教程"
   },
   {
@@ -522,39 +372,21 @@
     "section": "AI 教程"
   },
   {
-    "href": "/tutorials/ai-build-second-website-prompt",
-    "title": "让 AI 直接帮我搭建第二个网站",
-    "summary": "请你作为网站项目负责人，按照我现有网站 ai.licheng.uk 的基本方式，直接帮我搭建一个全新网站。；我不会写代码，也不希望自己安装软件、修改配置文件或敲命令。除非必须登录、授权或输入密码，其他工作请你直接完成。",
+    "href": "/tutorials/ai-acceptance-criteria",
+    "title": "AI优先｜给AI设验收标准：不要只说“做完”，要定义什么叫“做好”",
+    "summary": "很多AI任务最后效果不好，不一定是模型能力不够。；任务虽然交出去了，但没有提前定义“做到什么程度才算完成”。",
     "section": "AI 教程"
   },
   {
-    "href": "/skills/company-preliminary-analysis",
-    "title": "委托前公司初步分析报告",
-    "summary": "用于在委托建立前为潜在客户出具公司基本情况及法律问题初步分析报告，覆盖竞聘 IPO/挂牌/港股法律顾问、常法客户摸底和股权激励等专项业务前置三类场景。",
-    "section": "法律业务 Skill"
-  },
-  {
-    "href": "/tutorials/gzh-template-with-ai",
-    "title": "用AI做一个自己的公众号排版模板：四步搞定，附全部提示词",
-    "summary": "我现在的公众号文章排版，基本不花时间。；不是我买了什么排版工具，而是我让AI给我做了一个专属排版模板：文章写完，转成Markdown丢进去，出来一个网页，点一下「复制」，粘贴进公众号编辑器，标题、配色、卡片、金句、二维码全部就位。",
+    "href": "/tutorials/ai-agent-cultivation",
+    "title": "AI优先｜养好一个AI智能体：经常用、持续用，让它越来越懂你",
+    "summary": "我现在越来越觉得，AI智能体不是“用一次算一次”的工具。；如果只是偶尔打开，问完一个问题就走，那它和搜索引擎、普通聊天机器人差别并不大。",
     "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/wechat-api-draft",
-    "title": "用微信API自动写公众号草稿：从凭证到入库，附完整代码",
-    "summary": "上一篇讲了怎么用AI做排版模板，文章排好之后，还有最后一步：粘贴进公众号后台。；一篇还好，如果你也像我一样，一次写一个系列（我最近一口气写了25篇），一篇篇粘贴、传封面、填摘要，就是纯粹的体力活。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/skills/wechat-gzh-format",
-    "title": "公众号文章排版",
-    "summary": "用于将文章内容排版为微信公众号 HTML 模板（法律AI工作站风格），并同步生成 120 字内文章摘要和 2.35:1 封面图，全内联样式一键复制粘贴进公众号编辑器。",
-    "section": "法律业务 Skill"
   },
   {
     "href": "/tutorials/ai-basics-01-what-is-ai",
     "title": "AI入门01｜我们今天说的AI，到底是什么？",
-    "summary": "人工智能，Artificial Intelligence，简称AI，其实是一个非常大的概念。；它并不是从ChatGPT出现以后才有。搜索推荐、语音识别、人脸识别、自动驾驶，都属于人工智能的不同应用。",
+    "summary": "人工智能，Artificial Intelligence，简称AI，其实是一个非常大的概念。；它并不是从ChatGPT出现以后才有。搜索推荐、语音识别，人脸识别和自动驾驶，都属于人工智能的不同应用。",
     "section": "AI 教程"
   },
   {
@@ -567,6 +399,12 @@
     "href": "/tutorials/ai-basics-03-how-llm-learns-to-speak",
     "title": "AI入门03｜大模型到底是怎么“学会”说话的？",
     "summary": "很多人第一次和大模型聊天，会有一种很强烈的感觉：；对于入门来说，可以从一个最核心的机制理解：",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-basics-04-params-thinking-context",
+    "title": "AI入门04｜看懂大模型的参数、思维强度和上下文窗口",
+    "summary": "面对各种大模型，我们经常会看到这些词：7B、70B、Thinking、High、100万上下文、Flash、Pro。；它们到底是什么意思？是不是数字越大，模型就越聪明？",
     "section": "AI 教程"
   },
   {
@@ -608,13 +446,13 @@
   {
     "href": "/tutorials/ai-basics-11-reasoning-and-speed",
     "title": "AI入门11｜为什么有的AI回答很快，有的却要“想很久”？",
-    "summary": "同样是AI，有的几秒钟就回答，有的会显示“思考中”，还有的推理模式明显更慢。；改一句话、翻译、提取几个字段，这类任务比较直接。",
+    "summary": "同样是AI，有的几秒钟就回答，有的会显示“思考中”，还有的推理模式明显更慢。；改一句话、翻译，或者提取几个字段，这类任务比较直接。",
     "section": "AI 教程"
   },
   {
     "href": "/tutorials/ai-basics-12-multimodal-ai",
     "title": "AI入门12｜什么是多模态AI？为什么它不只会读文字了",
-    "summary": "今天越来越多AI已经不只是处理文字。；图片、截图、PDF、语音、视频、表格。",
+    "summary": "今天越来越多AI已经不只是处理文字。；图片、截图和PDF，语音、视频，还有表格。",
     "section": "AI 教程"
   },
   {
@@ -632,18 +470,18 @@
   {
     "href": "/tutorials/ai-basics-15-harness",
     "title": "AI入门15｜Harness是什么？为什么同一个模型放在不同Agent里，效果会差很多？",
-    "summary": "同一个模型，放进不同Agent里，表现可能完全不同。；这个词目前并不是所有厂商都使用完全相同的严格定义，但在Agent语境里，可以先理解成：",
+    "summary": "同一个模型，放进不同Agent里，表现可能完全不同。；这个词目前还没有各厂商统一的严格定义，但在Agent语境里，可以先理解成：",
     "section": "AI 教程"
   },
   {
     "href": "/tutorials/ai-basics-16-what-agent-can-do",
     "title": "AI入门16｜Agent到底能做什么？从聊天到真正执行任务",
-    "summary": "前面已经讲了模型、Agent和Harness。；如果一项工作包含读取资料、分析、调用工具、生成结果等多个步骤，就很适合考虑Agent。",
+    "summary": "前面已经讲了模型、Agent和Harness。；如果一项工作包含读取资料、分析，以及调用工具、生成结果等多个步骤，就很适合考虑Agent。",
     "section": "AI 教程"
   },
   {
     "href": "/tutorials/ai-basics-17-tool-calling",
-    "title": "AI入门17｜什么是工具调用？为什么AI现在可以自己搜索、读文件、查数据库？",
+    "title": "AI入门17｜什么是工具调用？为什么AI现在可以自己搜索、读文件和查数据库？",
     "summary": "Agent之所以比普通聊天AI更像一个工作人员，一个关键原因是：；模型负责判断要做什么，工具负责真正去做。",
     "section": "AI 教程"
   },
@@ -656,13 +494,13 @@
   {
     "href": "/tutorials/ai-basics-19-ai-knowledge-base",
     "title": "AI入门19｜什么是AI知识库？把一堆文件丢进去并不等于知识库",
-    "summary": "你可以上传合同、制度、案例、法规、会议纪要和公司资料，然后让AI基于这些内容回答。；知识库是一套让AI能够在需要时找到正确资料的信息系统。",
+    "summary": "你可以上传合同、制度和案例，也能上传法规、会议纪要和公司资料，然后让AI基于这些内容回答。；知识库是一套信息系统，让AI能够在需要时找到正确资料。",
     "section": "AI 教程"
   },
   {
     "href": "/tutorials/ai-basics-20-kb-search-context-memory",
-    "title": "AI入门20｜知识库、搜索、上下文和记忆，到底有什么区别？",
-    "summary": "知识库、搜索、上下文和记忆，都和“给AI提供信息”有关，所以非常容易混淆。；搜索负责找外部信息，知识库负责查长期资料，上下文负责当前使用，记忆负责长期保留重要信息。",
+    "title": "AI入门20｜知识库、搜索，上下文和记忆，到底有什么区别？",
+    "summary": "知识库、搜索，上下文和记忆，都和“给AI提供信息”有关，所以非常容易混淆。；搜索负责找外部信息，知识库负责查长期资料，上下文负责当前使用，记忆负责长期保留重要信息。",
     "section": "AI 教程"
   },
   {
@@ -674,7 +512,7 @@
   {
     "href": "/tutorials/ai-basics-22-multi-agent",
     "title": "AI入门22｜什么是Multi-Agent？为什么要让多个Agent一起工作？",
-    "summary": "Multi-Agent是多个相对独立Agent之间进行分工、协作、交接或互相检查。；复杂工作不一定需要一个Agent从头做到尾。",
+    "summary": "Multi-Agent是多个相对独立Agent之间进行分工、协作，交接或互相检查。；复杂工作不一定需要一个Agent从头做到尾。",
     "section": "AI 教程"
   },
   {
@@ -685,7 +523,7 @@
   },
   {
     "href": "/tutorials/ai-basics-24-ai-memory",
-    "title": "AI入门24｜什么是AI记忆？它和聊天记录、上下文、知识库有什么区别？",
+    "title": "AI入门24｜什么是AI记忆？它和聊天记录、上下文和知识库有什么区别？",
     "summary": "现在越来越多 AI 产品开始提供一个功能：；它可以让 AI 在新的对话里仍然知道一些过去的信息。",
     "section": "AI 教程"
   },
@@ -726,51 +564,87 @@
     "section": "AI 教程"
   },
   {
-    "href": "/tutorials/ai-priority-series-intro",
-    "title": "AI优先｜开篇：建立自己的AI工作系统",
-    "summary": "过去一段时间，我花了很多时间研究AI，也用了很多不同的模型、Agent、MCP、Skill、知识库和自动化工具。；真正重要的，不是知道多少AI工具，而是有没有建立一套适合自己的AI工作系统。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/define-output-before-work",
-    "title": "AI优先｜先定义输出，再让AI开始工作",
-    "summary": "我现在越来越喜欢一个很简单的AI工作习惯：；先别急着告诉AI怎么做，先把最终要交付什么想清楚。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/agent-permissions-guardrails",
-    "title": "AI优先｜不要让AI自动化失控：给Agent设计权限、审批和兜底机制",
-    "summary": "真正成熟的AI工作系统，不应该每件事都等人来启动。；很多重复、稳定的任务，应该逐渐变成：",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/ai-acceptance-criteria",
-    "title": "AI优先｜给AI设验收标准：不要只说“做完”，要定义什么叫“做好”",
-    "summary": "很多AI任务最后效果不好，不一定是模型能力不够。；任务虽然交出去了，但没有提前定义“做到什么程度才算完成”。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/ai-agent-cultivation",
-    "title": "AI优先｜养好一个AI智能体：经常用、持续用，让它越来越懂你",
-    "summary": "我现在越来越觉得，AI智能体不是“用一次算一次”的工具。；如果只是偶尔打开，问完一个问题就走，那它和搜索引擎、普通聊天机器人差别并不大。",
-    "section": "AI 教程"
-  },
-  {
     "href": "/tutorials/ai-first-workflow",
     "title": "AI优先｜做任何工作前，先问一句：这个事能用AI完成吗？",
-    "summary": "每接到一件事情，不是马上动手，而是先问一句：这个事能不能用AI完成？；不是“AI万能”，而是“AI优先”。",
+    "summary": "每接到一件事情，不要马上动手，先问一句：这个事能不能用AI完成？；坚持“AI优先”，不等于“AI万能”。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-infra-01-subscribe-top-model",
+    "title": "AI基建的第一步：花钱订阅一个顶级的大模型大脑",
+    "summary": "AI基建第一步：先花钱，订阅一个第一梯队的大模型。；重点不在提示词或知识库，也不在接入 MCP 与 Agent，更不是买服务器。后面搭多少东西，真正负责\"思考\"的始终是模型。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-infra-02-choose-mature-agent",
+    "title": "AI基建的第二步：为大模型配一个好用的智能体",
+    "summary": "大模型是大脑。想让 AI 真正干活，还得给它配上手脚，也就是智能体（Agent）。；不知道选哪个，就选用的人多、生态成熟，长期有人维护的。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-infra-03-apple-over-windows",
+    "title": "AI基建的第三步：不是广告，但 Apple 电脑真的比 Windows 好用",
+    "summary": "第三步，说电脑。结论有点主观，但越折腾越确定：；准备长期把 AI 当生产力工具，尤其要用 Agent、MCP 和 GitHub，跑 Python、Docker，配合 Tailscale 与本地脚本，我优先选 Mac。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-infra-04-lawyer-mcp",
+    "title": "AI基建的第四步：给智能体配好 MCP，律师尤其不能只靠模型“凭记忆回答”",
+    "summary": "第四步，律师尤其不能省：给智能体配好必要的 MCP。；普通聊天，模型知道多少只是体验问题；法律工作里，引错一条法律、把失效规定当现行，甚至编出一个不存在的案例，就是事故。所以别只问\"根据中国法律分析一下这个问题\"，要它先去：",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-infra-05-github-in-practice",
+    "title": "AI基建的第五步：注册一个 GitHub 账号，并真正把它用起来",
+    "summary": "第五步：注册一个 GitHub 账号，然后真正用起来。；别被名字吓住。我以前也以为它是程序员写代码的地方。现在我的看法是：",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-infra-06-remote-work-env",
+    "title": "AI基建的第六步：搭一个远程工作环境，让AI可以一直干活",
+    "summary": "第六步：给自己搭一个随时能远程访问的 AI 工作环境。；以前是人坐在电脑前，电脑才干活。Agent 时代不一样：",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-infra-07-vps",
+    "title": "AI基建的第七步：进阶到 VPS——没有一台长期在线的 Mac mini，也可以给 AI 准备一台“永不关机的电脑”",
+    "summary": "VPS不是AI基建的必需品。 绝大多数人一台 MacBook 或 Mac mini 够用，别为了“显得专业”去折腾服务器。但确实需要一台长期联网且随时可访问、24小时运行的机器，VPS 是很有价值的补充。；我理想的配置是家里或办公室放一……",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-infra-08-local-model",
+    "title": "AI基建的第八步（进阶）：要不要部署本地大模型？",
+    "summary": "日常写作、合同审查和法律研究，直接用 ChatGPT、Claude 等顶级云端模型，效果一般更好，也更省事。；本地模型真正吸引我的，是有些资料可以不离开自己的电脑。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-infra-09-backup",
+    "title": "AI基建的第九步：做好备份，别让你的AI工作系统一夜归零",
+    "summary": "AI 工作系统搭到这一步，要备份的已经不只是工作文件了。；以前电脑坏了，担心的是 Word、PDF 和照片。现在可能丢的，还有 Skill、Prompt 与 MCP 配置，以及知识库、脚本和 Agent 配置，还有 GitHub 项目、……",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-infra-10-let-it-run",
+    "title": "AI基建的第十步：别再继续搭了，让它自己跑起来",
+    "summary": "基建搭好了，下一步不是再装新东西，是开始自动化——重复工作让系统自己跑：；每天检查有没有新的 IPO 问询和回复；",
     "section": "AI 教程"
   },
   {
     "href": "/tutorials/ai-knowledge-base-quality",
     "title": "AI优先｜AI知识库不是越大越好：先解决质量、时效和可追溯性",
-    "summary": "一说到AI知识库，很多人的第一反应是：；把网上找到的文章、案例、报告一起塞进去。",
+    "summary": "一说到AI知识库，很多人的第一反应是：；把网上找到的文章、案例和报告一起塞进去。",
     "section": "AI 教程"
   },
   {
     "href": "/tutorials/ai-memory-digital-asset",
     "title": "AI优先｜不要频繁换Agent：你的AI记忆本身就是数字资产",
     "summary": "今天一个新模型，明天一个新Agent，后天又有一个更强的产品。；哪个新，就换哪个；哪个排行榜高，就用哪个。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-priority-series-intro",
+    "title": "AI优先｜开篇：建立自己的AI工作系统",
+    "summary": "过去一段时间，我花了很多时间研究AI，也用了很多不同的模型和Agent，用过MCP、Skill，还有知识库和自动化工具。；真正重要的，是建立一套适合自己的AI工作系统，而不仅是知道多少AI工具。",
     "section": "AI 教程"
   },
   {
@@ -794,7 +668,7 @@
   {
     "href": "/tutorials/ai-traceability-requirements",
     "title": "AI优先｜不要只让AI给结论：重要工作必须可追溯",
-    "summary": "但在法律、财务、尽调、投资这类专业工作里，只有结论还不够。；所以我现在做重要任务时，会直接把“可追溯”写进任务要求里。",
+    "summary": "但在法律、财务，尽调与投资这类专业工作里，只有结论还不够。；所以我现在做重要任务时，会直接把“可追溯”写进任务要求里。",
     "section": "AI 教程"
   },
   {
@@ -816,15 +690,87 @@
     "section": "AI 教程"
   },
   {
+    "href": "/tutorials/civil-litigation-closing-archive",
+    "title": "结案归档与知识沉淀",
+    "summary": "民事诉讼 AI 实战系列·第九篇｜2026-08-27；适用阶段：收到生效法律文书后至案件关闭",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/civil-litigation-closing-argument",
+    "title": "代理词撰写",
+    "summary": "民事诉讼 AI 实战系列·第六篇｜2026-08-27；适用阶段：庭前搭框架，庭审后定稿提交",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/civil-litigation-enforcement",
+    "title": "强制执行与财产线索",
+    "summary": "民事诉讼 AI 实战系列·第八篇｜2026-08-27；适用阶段：法律文书生效、履行期届满后",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/civil-litigation-evidence-organization",
+    "title": "证据整理与证据目录",
+    "summary": "民事诉讼 AI 实战系列·第二篇｜2026-08-27；本篇默认你已读过《诉讼 AI 工作总则》——能力边界、保密分级，本地 OCR 工具链、反编造纪律和模板复用四步法都在那里，本篇不再重复。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/civil-litigation-moot-court",
+    "title": "庭前对抗演练与庭审提纲",
+    "summary": "民事诉讼 AI 实战系列·第五篇｜2026-08-27；本篇默认你已读过《诉讼 AI 工作总则》——能力边界、反编造纪律和期限盯守三条规则都在那里，本篇不再重复。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/civil-litigation-pleadings-drafting",
+    "title": "起诉状、答辩状与上诉状起草",
+    "summary": "民事诉讼 AI 实战系列·第三篇｜2026-08-27；本篇默认你已读过《诉讼 AI 工作总则》——能力边界与反编造纪律，模板复用四步法和期限速查表都在那里，本篇不再重复。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/civil-litigation-post-trial-review",
+    "title": "庭后复盘与裁判文书深读",
+    "summary": "民事诉讼 AI 实战系列·第七篇｜2026-08-27；适用阶段：庭审结束当日至收到判决书后的上诉期内",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/civil-litigation-pretrial-assessment",
+    "title": "诉前评估与诉讼策略",
+    "summary": "民事诉讼 AI 实战系列·第一篇｜2026-08-27；适用阶段：接受委托后至决定起诉（或确定应诉方案）前",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/civil-litigation-principles",
+    "title": "诉讼 AI 工作总则",
+    "summary": "民事诉讼 AI 实战系列·总则｜2026-08-27；本篇是全系列的共用底座。能力边界、保密分级与反编造纪律，以及模板复用方法、期限盯守，交付验收与法律依据速查表都写在这里，后面九篇不再重复。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/civil-litigation-series-overview",
+    "title": "民事诉讼 AI 实战系列",
+    "summary": "版本：2026-08-27｜作者：李成律师；面向中国大陆民事诉讼实务，讲的是\"把 AI 用在诉讼案件的哪一步、怎么用，以及怎么验收\"。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/civil-litigation-trial-evidence",
+    "title": "庭审举证与质证",
+    "summary": "民事诉讼 AI 实战系列·第四篇｜2026-08-27；本篇默认你已读过《诉讼 AI 工作总则》——能力边界、反编造纪律和期限盯守都在那里，本篇不再重复。",
+    "section": "AI 教程"
+  },
+  {
     "href": "/tutorials/context-isolation-guide",
     "title": "AI优先｜不要把所有信息都塞给AI：学会上下文隔离",
-    "summary": "用了AI一段时间以后，我越来越觉得，一个很容易被低估的问题是：；上下文太多，也会降低AI的工作质量。",
+    "summary": "用了AI一段时间以后，我越来越觉得，一个很容易被低估的问题是，；上下文太多，也会降低AI的工作质量。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/define-output-before-work",
+    "title": "AI优先｜先定义输出，再让AI开始工作",
+    "summary": "我现在越来越喜欢一个很简单的AI工作习惯：；先别急着告诉AI怎么做，先把最终要交付什么想清楚。",
     "section": "AI 教程"
   },
   {
     "href": "/tutorials/delegate-complete-tasks-to-agent",
     "title": "AI优先｜不要陪AI工作：学会把完整任务一次性交出去",
-    "summary": "很多人用了AI以后，工作方式其实没有真正改变。；问AI一句、看一下结果、再补一句、再等一下、再改一句。",
+    "summary": "很多人用了AI以后，工作方式其实没有真正改变。；问AI一句、看一下结果，再补一句，再等一下、再改一句。",
     "section": "AI 教程"
   },
   {
@@ -836,7 +782,7 @@
   {
     "href": "/tutorials/human-final-judgment",
     "title": "AI优先｜不要让AI替你做最终判断：把执行交给AI，把责任留给人",
-    "summary": "我现在越来越倾向于把工作分成两部分：；这不是保守，而是专业工作本来就有不同层级。",
+    "summary": "我现在越来越倾向于把工作分成两部分：；真正需要保留给人的，是那些会影响最终责任的判断。",
     "section": "AI 教程"
   },
   {
@@ -852,8 +798,32 @@
     "section": "AI 教程"
   },
   {
+    "href": "/tutorials/pe-investment-review-00-global-instruction",
+    "title": "私募基金投资业务协议审阅全局指令",
+    "summary": "本篇为系列总纲：适用于私募基金投资交易文件 AI 审阅的全部场景。先以本指令确立审阅模式与最低必查项，合规底线与输出标准，再配合系列内三篇场景提示词使用；单篇场景提示词与本指令冲突的，以本项目明确指示为准。；V2｜2026-09-12｜……",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/pe-investment-review-01-existing-holder",
+    "title": "私募基金投资文件审核提示词①：老股东不参与本轮投资的协议审阅",
+    "summary": "本篇提示词用于私募基金作为既有老股东、本轮融资不参与新增投资的场景：以前一轮已签署交易文件为基准，逐项比对本轮新投资人模板是否造成既有权益减损，最终只输出真正值得提出的减损事项，避免站在新投资人立场重新审阅整份协议。；适用场景：本轮融资……",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/pe-investment-review-02-new-investor",
+    "title": "私募基金投资文件审核提示词②：新股东投资文件审核",
+    "summary": "本篇提示词用于投资机构作为新股东、以己方模板为基础谈判的场景：以投资方原始模板与既有保护机制为审阅基准，重点识别对方修改是否削弱、删除，或是限制与架空投资方原有权利，区分正常谈判调整与实质减损，避免全面重新设计协议带来的低价值意见。；适……",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/pe-investment-review-03-distill-rulebase",
+    "title": "私募基金投资文件审核提示词③：蒸馏机构内部投资文件形成审阅规则库",
+    "summary": "本篇提示词用于从投资机构历史投资协议与股东协议，或是增资协议等模板中反向蒸馏《机构标准条款及审阅规则库》：归纳机构交易立场与标准权利，可接受边界及核心红线，标记多版本并存与待确认事项，供 AI 后续审阅协议时判断实质符合、等效表达或实质……",
+    "section": "AI 教程"
+  },
+  {
     "href": "/tutorials/prompt-layers-division",
-    "title": "AI优先｜提示词、全局指令、项目指令、Skill，到底怎么分工？",
+    "title": "AI优先｜提示词、全局指令，项目指令和Skill，到底怎么分工？",
     "summary": "用了AI一段时间以后，很多人会慢慢积累出一堆东西：；这到底应该每次写在提示词里，还是放到全局指令？",
     "section": "AI 教程"
   },
@@ -882,6 +852,156 @@
     "section": "AI 教程"
   },
   {
+    "href": "/tutorials/home-device-remote-control",
+    "title": "自建家庭设备远程控制网页：电视、空调与打印机部署教程",
+    "summary": "版本：V2（2026-11-07；补充大文件上传的反向代理配置）；适用场景：一台常开 Linux VPS，通过私有网络连接家中 Android 电视、支持 Midea V3 局域网协议的空调，以及 HP Smart Tank 660–6……",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/agents/法律业务通用指令",
+    "title": "法律业务通用指令",
+    "summary": "沉淀法律工作全局规则，包括默认客户立场、保密要求、法律依据核验、反编造红线、Word 格式、律所署名和交付方式。",
+    "section": "智能体指令"
+  },
+  {
+    "href": "/tutorials/尽调报告事实确认函制作教程",
+    "title": "尽调报告之后｜把需要公司确认的事实，做成一份签章确认函",
+    "summary": "法律尽调报告写完以后，还有一件容易被跳过、但很关键的事：；报告里的大量事实，来源于公司提供的资料和公司的说明。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/agents/新三板挂牌章程及制度复核与交叉核验提示词",
+    "title": "新三板挂牌公司章程及制度复核与交叉核验提示词（复用版）",
+    "summary": "沉淀自某新三板挂牌项目全套定稿工作（2026-10，锦天城-李成）。与《章程与制度体系深度审查提示词》为姊妹篇：深度审查篇管\"逐条挑错\"，本篇管\"法规基线→案例对照→修改执行→全套交叉核验\"的四阶段闭环，适用于挂牌申报阶段章程（草案）（……",
+    "section": "智能体指令"
+  },
+  {
+    "href": "/tutorials/ipo-complaint-special-verification-guide",
+    "title": "举报专项核查意见通用教程（发行人律师）",
+    "summary": "适用场景：交易所因举报向发行人下发《专项核查通知》，要求保荐机构、发行人律师核查并发表明确意见。本教程写给执行这项工作的 AI，也可以给人看。按阶段使用，不必一次读完。；署名：Word 修订人、批注回复人、文档最后修改人统一用用户指定的……",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/agents/董监高股东调查表复核提示词",
+    "title": "董监高股东调查表复核提示词（附 check_survey.py 脚本全文）",
+    "summary": "适用场景：IPO/新三板申报项目中《自然人股东、董事、监事、高级管理人员及核心技术人员调查表》（一人一份 docx）的批量复核。当用户要求复核、核对、批量核查调查表，或提到报告期改口、留空未填、身份证/学历/工作经历核查、单位全称核查、……",
+    "section": "智能体指令"
+  },
+  {
+    "href": "/skills/ipo-kb",
+    "title": "证券业务法律问询案例和证券法规检索skill",
+    "summary": "证券业务审核问询案例 12 库（IPO/再融资/并购重组四年度，2,585 家）＋投行法规库＋补充法律意见书库，共 14 个知识库；MCP 语义检索优先、本地克隆直查兜底，全库网页在线阅读。",
+    "section": "法律业务 Skill"
+  },
+  {
+    "href": "/tutorials/ai-notes-06-claude-without-official-account",
+    "title": "AI札记06｜想用Claude，不一定非要Claude官方账号",
+    "summary": "中国境内想用Claude，官方账号并不是一条特别稳定的路。；截至目前，中国大陆仍然不在Anthropic公布的Claude.ai和商业API支持地区名单里。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/agents/私募基金投资业务协议审阅全局指令",
+    "title": "私募基金投资业务协议审阅全局指令",
+    "summary": "私募基金投资交易文件 AI 审阅总纲（V2）：四种审阅模式与兜底规则、十二项最低必查项、合规底线、风险分级与数量校准、复核过滤规则和 Word 审查表输出规范，与三篇场景提示词配套使用。",
+    "section": "智能体指令"
+  },
+  {
+    "href": "/agents/私募基金新股东投资文件审核提示词",
+    "title": "私募基金新股东投资文件审核提示词",
+    "summary": "投资机构作为新股东、以己方模板为基础谈判时的投资文件审核提示词：只审对方修改是否削弱或架空投资方权利，区分正常谈判调整与实质减损。",
+    "section": "智能体指令"
+  },
+  {
+    "href": "/agents/私募基金老股东不参与投资审核提示词",
+    "title": "私募基金老股东不参与投资审核提示词",
+    "summary": "私募基金作为既有老股东、本轮融资不参与新增投资时的交易文件审阅提示词：以前一轮已签署文件为唯一基准识别既有权益减损，禁止站在新投资人立场重新审阅。",
+    "section": "智能体指令"
+  },
+  {
+    "href": "/agents/蒸馏投资机构内部投资文件提示词",
+    "title": "蒸馏投资机构内部投资文件提示词",
+    "summary": "从投资机构历史投资协议、股东协议等模板反向蒸馏《机构标准条款及审阅规则库》，供 AI 后续按机构口径判断待审协议符合、等效或偏离。",
+    "section": "智能体指令"
+  },
+  {
+    "href": "/skills/contract-review",
+    "title": "合同审查",
+    "summary": "用于合同、协议、订单、承诺函的审查与函件起草，按核心、中等、低风险分级逐条审查并给出可直接替换的修改文本。",
+    "section": "法律业务 Skill"
+  },
+  {
+    "href": "/tutorials/并购重组案例知识库制作教程",
+    "title": "并购重组审核问询案例知识库制作教程",
+    "summary": "按步骤执行即可从零构建一个年度的并购重组（重组委审核+证监会注册）案例知识库，并同步上线至网站和 MCP。全程约 4-5 个工作日。；本教程以 2026 年度（17 家）为范例，其他年度替换年份与数据源路径即可。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-notes-05-ai-scales-human-labor",
+    "title": "AI札记05｜AI其实是在大规模复制人力",
+    "summary": "AI带来的变化，不只是“让一个人做得更快”。；它开始让一部分脑力劳动可以被大规模复制。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-notes-01-agent-project-navigation",
+    "title": "AI札记01｜别指望一个Agent一次做完一个大项目",
+    "summary": "复杂项目，不应该幻想靠一个Agent、一条提示词，一次性从头做到尾。；刚开始用AI的时候，很容易有这种期待：",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-notes-02-agent-first-workday",
+    "title": "AI札记02｜早上打开电脑第一件事，不再是打开Office，而是打开AI智能体",
+    "summary": "我发现自己的工作习惯正在发生一个很明显的变化。；以前早上打开电脑，第一件事通常是打开：",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-notes-03-office-software-as-mcp",
+    "title": "AI札记03｜未来的办公软件，可能都会变成Agent背后的MCP",
+    "summary": "早上打开电脑第一件事，可能不再是打开Office，而是打开AI智能体。；以后我们今天熟悉的大量办公软件，可能都会慢慢退到Agent后面。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/ai-notes-04-ai-file-search",
+    "title": "AI札记04｜我连Finder都越来越少用了：找文件这件事，也开始交给AI",
+    "summary": "我最近发现一个很具体、但也很能说明问题的变化：；以前在Mac上工作，找文件几乎是每天最频繁的动作之一。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/agents/为什么这些规则要写进全局指令",
+    "title": "为什么这些规则要写进全局指令",
+    "summary": "本文先列出通用指令的条款原文，再说明这一条为什么写在全局指令里，而不是放在项目指令里、或者每次对话时口头交代。；对应版本：V3。文中客户信息一律以【】占位。",
+    "section": "智能体指令"
+  },
+  {
+    "href": "/tutorials/ai-build-second-website-prompt",
+    "title": "让 AI 直接帮我搭建第二个网站",
+    "summary": "请你作为网站项目负责人，按照我现有网站 ai.licheng.uk 的基本方式，直接帮我搭建一个全新网站。；我不会写代码，也不希望自己安装软件、修改配置文件或敲命令。除非必须登录、授权或输入密码，其他工作请你直接完成。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/skills/company-preliminary-analysis",
+    "title": "委托前公司初步分析报告",
+    "summary": "用于在委托建立前为潜在客户出具公司基本情况及法律问题初步分析报告，覆盖竞聘 IPO/挂牌/港股法律顾问、常法客户摸底和股权激励等专项业务前置三类场景。",
+    "section": "法律业务 Skill"
+  },
+  {
+    "href": "/tutorials/gzh-template-with-ai",
+    "title": "用AI做一个自己的公众号排版模板：四步搞定，附全部提示词",
+    "summary": "我现在的公众号文章排版，基本不花时间。；不是我买了什么排版工具，而是我让AI给我做了一个专属排版模板：文章写完，转成Markdown丢进去，出来一个网页，点一下「复制」，粘贴进公众号编辑器，标题、配色、卡片、金句、二维码全部就位。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/tutorials/wechat-api-draft",
+    "title": "用微信API自动写公众号草稿：从凭证到入库，附完整代码",
+    "summary": "上一篇讲了怎么用AI做排版模板，文章排好之后，还有最后一步：粘贴进公众号后台。；一篇还好，如果你也像我一样，一次写一个系列（我最近一口气写了25篇），一篇篇粘贴、传封面、填摘要，就是纯粹的体力活。",
+    "section": "AI 教程"
+  },
+  {
+    "href": "/skills/wechat-gzh-format",
+    "title": "公众号文章排版",
+    "summary": "用于将文章内容排版为微信公众号 HTML 模板（法律AI工作站风格），并同步生成 120 字内文章摘要和 2.35:1 封面图，全内联样式一键复制粘贴进公众号编辑器。",
+    "section": "法律业务 Skill"
+  },
+  {
     "href": "/tutorials/opencode-rescue-agent-guide",
     "title": "别只装一个 AI Agent：我为什么把 OpenCode 当作“救援工具”",
     "summary": "善用 OpenCode：给自己准备一个备用 AI Agent；现在越来越多的工作开始交给 AI Agent 处理：改代码、查配置、修环境、操作服务器、整理文件，甚至直接在电脑终端执行命令。",
@@ -894,75 +1014,9 @@
     "section": "AI 教程"
   },
   {
-    "href": "/tutorials/civil-litigation-evidence-organization",
-    "title": "证据整理与证据目录",
-    "summary": "民事诉讼 AI 实战系列·第二篇｜2026-08-27；本篇默认你已读过《诉讼 AI 工作总则》——能力边界、保密分级、本地 OCR 工具链、反编造纪律、模板复用四步法都在那里，本篇不再重复。",
-    "section": "AI 教程"
-  },
-  {
     "href": "/tutorials/mac-proxy-troubleshooting",
     "title": "任务：排查并修复这台 Mac 的代理分流配置",
     "summary": "复用说明：本文为跨机器复用的排查提示词模板。原始工作稿中的服务器公网 IP、tailnet IP、节点密码等真实凭证已脱敏为占位符，使用时自行替换；节点添加步骤由本人在客户端界面手动完成。；目标状态：国内网站直连、国外网站走 hyste……",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/civil-litigation-closing-archive",
-    "title": "结案归档与知识沉淀",
-    "summary": "民事诉讼 AI 实战系列·第九篇｜2026-08-27；适用阶段：收到生效法律文书后至案件关闭",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/civil-litigation-closing-argument",
-    "title": "代理词撰写",
-    "summary": "民事诉讼 AI 实战系列·第六篇｜2026-08-27；适用阶段：庭前搭框架，庭审后定稿提交",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/civil-litigation-enforcement",
-    "title": "强制执行与财产线索",
-    "summary": "民事诉讼 AI 实战系列·第八篇｜2026-08-27；适用阶段：法律文书生效、履行期届满后",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/civil-litigation-moot-court",
-    "title": "庭前对抗演练与庭审提纲",
-    "summary": "民事诉讼 AI 实战系列·第五篇｜2026-08-27；本篇默认你已读过《诉讼 AI 工作总则》——能力边界、反编造纪律、期限盯守三条规则都在那里，本篇不再重复。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/civil-litigation-pleadings-drafting",
-    "title": "起诉状、答辩状与上诉状起草",
-    "summary": "民事诉讼 AI 实战系列·第三篇｜2026-08-27；本篇默认你已读过《诉讼 AI 工作总则》——能力边界、反编造纪律、模板复用四步法、期限速查表都在那里，本篇不再重复。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/civil-litigation-post-trial-review",
-    "title": "庭后复盘与裁判文书深读",
-    "summary": "民事诉讼 AI 实战系列·第七篇｜2026-08-27；适用阶段：庭审结束当日至收到判决书后的上诉期内",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/civil-litigation-pretrial-assessment",
-    "title": "诉前评估与诉讼策略",
-    "summary": "民事诉讼 AI 实战系列·第一篇｜2026-08-27；适用阶段：接受委托后至决定起诉（或确定应诉方案）前",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/civil-litigation-principles",
-    "title": "诉讼 AI 工作总则",
-    "summary": "民事诉讼 AI 实战系列·总则｜2026-08-27；本篇是全系列的共用底座。能力边界、保密分级、反编造纪律、模板复用方法、期限盯守、交付验收、法律依据速查表都写在这里，后面九篇不再重复。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/civil-litigation-series-overview",
-    "title": "民事诉讼 AI 实战系列",
-    "summary": "版本：2026-08-27｜作者：李成律师；面向中国大陆民事诉讼实务，讲的是\"把 AI 用在诉讼案件的哪一步、怎么用、怎么验收\"。",
-    "section": "AI 教程"
-  },
-  {
-    "href": "/tutorials/civil-litigation-trial-evidence",
-    "title": "庭审举证与质证",
-    "summary": "民事诉讼 AI 实战系列·第四篇｜2026-08-27；本篇默认你已读过《诉讼 AI 工作总则》——能力边界、反编造纪律、期限盯守都在那里，本篇不再重复。",
     "section": "AI 教程"
   },
   {
@@ -1243,14 +1297,14 @@
   },
   {
     "href": "/skills/cnipa-trademark-evidence-archive",
-    "title": "CNIPA 商标证据归档",
-    "summary": "用于从 CNIPA 商标网上检索系统归档商标详情页和商标流程页，适合商标核查、知识产权尽调和证据留存。",
+    "title": "cnipa trademark evidence archive",
+    "summary": "Create local evidence folders for Chinese trademark records from the CNIPA 商标网上检索系统, with separate PDFs for the tradem……",
     "section": "法律业务 Skill"
   },
   {
     "href": "/skills/cnipa-patent-evidence-archive",
-    "title": "CNIPA 专利证据归档",
-    "summary": "用于从 CNIPA 中国及多国专利审查信息查询系统导出专利申请信息、费用信息、发文信息、质押和许可备案等页面证据，并按申请人和专利号整理成本地底稿。",
+    "title": "cnipa patent evidence archive",
+    "summary": "Create a clean local evidence folder for Chinese patent/application records from the CNIPA \"中国及多国专利审查信息查询\" detail page……",
     "section": "法律业务 Skill"
   }
 ]

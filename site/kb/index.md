@@ -6,7 +6,7 @@
 
 <nav aria-label="案例库年度"><a href="/kb/" aria-current="page">2026 年</a> · <a href="/kb2025/">2025 年</a> · <a href="/kb2024/">2024 年</a> · <a href="/kb2023/">2023 年</a></nav>
 
-<p class="source-link">来源仓库：lennonli/ipo-inquiry-kb（共 277 份案例）｜<a href="/kb/2026年度总结">📊 2026 年度总结报告</a></p>
+<p class="source-link">来源仓库：lennonli/ipo-inquiry-kb（共 297 份案例）｜<a href="/kb/2026年度总结">📊 2026 年度总结报告</a></p>
 
 [安装知识库技能与 MCP 使用教程](/kbskill/)
 
@@ -14,9 +14,21 @@
 
 <div class="case-directory">
 
-## 北交所（62）
+## 北交所（66）
 
 <div class="index-card-list">
+  <a class="index-card" href="/kb/920067-华晟">
+    <span class="index-card-title">青岛华晟智能装备股份有限公司（920067）</span>
+    <span class="index-card-desc">及同日北京市康达律师事务所｜上市 2026-11-23｜业务合规 / 公司治理与内控 / 关联交易与关联方 / 同业竞争 / 承诺事项 / 技术类</span>
+  </a>
+  <a class="index-card" href="/kb/920309-菊乐股份">
+    <span class="index-card-title">四川菊乐食品股份有限公司（920309）</span>
+    <span class="index-card-desc">北京市金杜律师事务所｜上市 2026-11-17｜业务合规 / 关联交易与关联方 / 历史沿革与股权变动 / 劳动与社会保障 / 土地房产与租赁 / 环保合规</span>
+  </a>
+  <a class="index-card" href="/kb/920085-森峰激光">
+    <span class="index-card-title">济南森峰激光科技股份有限公司（920085）</span>
+    <span class="index-card-desc">北京植德律师事务所｜上市 2026-11-06｜知识产权 / 境外架构与外汇 / 公司治理与内控 / 实控人认定 / 股权代持 / 对赌与特殊权利条款</span>
+  </a>
   <a class="index-card" href="/kb/920306-天元重工">
     <span class="index-card-title">德阳天元重工股份有限公司（920306）</span>
     <span class="index-card-desc">北京市中伦律师事务所｜上市 2026-10-29｜业务合规 / 劳动与社会保障 / 对赌与特殊权利条款 / 股权代持 / 关联交易与关联方 / 行政处罚</span>
@@ -36,6 +48,10 @@
   <a class="index-card" href="/kb/920157-宇特光电">
     <span class="index-card-title">江苏宇特光电科技股份有限公司（920157）</span>
     <span class="index-card-desc">江苏世纪同仁律师事务所｜上市 2026-10-09｜信息披露 / 关联交易与关联方 / 公司治理与内控 / 承诺事项 / 环保合规 / 知识产权</span>
+  </a>
+  <a class="index-card" href="/kb/920298-腾信精密">
+    <span class="index-card-title">东莞市腾信精密制造股份有限公司（920298）</span>
+    <span class="index-card-desc">北京德恒律师事务所｜上市 2026-09-16｜信息披露 / 公司治理与内控 / 关联交易与关联方 / 募集资金运用 / 发行方案调整程序 / 土地房产与租赁</span>
   </a>
   <a class="index-card" href="/kb/920268-百迈科">
     <span class="index-card-title">海南百迈科医疗科技股份有限公司（920268）</span>
@@ -267,9 +283,13 @@
   </a>
 </div>
 
-## 科创板（18）
+## 科创板（19）
 
 <div class="index-card-list">
+  <a class="index-card" href="/kb/688827-钶锐锶">
+    <span class="index-card-title">广东钶锐锶数控技术股份有限公司（688827）</span>
+    <span class="index-card-desc">广东华商律师事务所｜上市 2026-11-10｜历史沿革与股权变动 / 同业竞争 / 股权代持 / 对赌与特殊权利条款 / 实控人认定 / 控制权稳定性</span>
+  </a>
   <a class="index-card" href="/kb/688837-信诺维">
     <span class="index-card-title">苏州信诺维医药科技股份有限公司（688837）</span>
     <span class="index-card-desc">北京市中伦律师事务所｜上市 2026-09-15｜对赌与特殊权利条款 / 公司治理与内控 / 关联交易与关联方 / 劳动与社会保障 / 历史沿革与股权变动 / 同业竞争</span>
@@ -486,9 +506,13 @@
   </a>
 </div>
 
-## 深市主板（10）
+## 深市主板（11）
 
 <div class="index-card-list">
+  <a class="index-card" href="/kb/001381-皇冠新材">
+    <span class="index-card-title">皇冠新材料科技股份有限公司（001381）</span>
+    <span class="index-card-desc">上海市锦天城律师事务所｜上市 2026-11-03｜业务合规 / 公司治理与内控 / 历史沿革与股权变动 / 土地房产与租赁 / 募集资金运用 / 实控人认定</span>
+  </a>
   <a class="index-card" href="/kb/001246-力勤资源">
     <span class="index-card-title">宁波力勤资源科技股份有限公司（001246）</span>
     <span class="index-card-desc">浙江天册律师事务所｜上市 2026-09-30｜境外架构与外汇 / 税务合规 / 关联交易与关联方 / 同业竞争 / 环保合规 / 行政处罚</span>
@@ -531,9 +555,65 @@
   </a>
 </div>
 
-## 新三板（154）
+## 新三板（168）
 
 <div class="index-card-list">
+  <a class="index-card" href="/kb/875263-亮点光电">
+    <span class="index-card-title">江苏亮点光电科技股份有限公司（875263）</span>
+    <span class="index-card-desc">北京市万商天勤律师事务所｜挂牌 2026-11-19｜人员资产混同 / 关联交易与关联方 / 历史沿革与股权变动 / 同一控制下收购合法性 / 回购争议 / 回购履约能力</span>
+  </a>
+  <a class="index-card" href="/kb/875252-维发股份">
+    <span class="index-card-title">厦门维发股份有限公司（875252）</span>
+    <span class="index-card-desc">北京市金杜律师事务所｜挂牌 2026-11-18｜互联网平台属性界定 / 体外店铺与个人卡含10体外账户规范 / 供应商实缴 / 关联交易与关联方 / 劳动与社会保障 / 参保异常排查</span>
+  </a>
+  <a class="index-card" href="/kb/875288-华维科技">
+    <span class="index-card-title">上海华维可控农业科技集团股份有限公司（875288）</span>
+    <span class="index-card-desc">北京市中伦律师事务所｜挂牌 2026-11-18｜中介机构变更 / 信息披露 / 减资程序瑕疵 / 前次申报披露一致性 / 劳动与社会保障 / 历史沿革与股权变动</span>
+  </a>
+  <a class="index-card" href="/kb/875299-笃正新能">
+    <span class="index-card-title">厦门笃正新能源股份有限公司（875299）</span>
+    <span class="index-card-desc">北京市金杜律师事务所｜挂牌 2026-11-17｜刷单刷好评排查 / 北交所辅导备案专项核查要求适用性 / 区域性股权市场展示企业披露准确性 / 历史沿革与股权变动 / 回购履约能力 / 土地房产与租赁</span>
+  </a>
+  <a class="index-card" href="/kb/874925-兴盛德">
+    <span class="index-card-title">陕西兴盛德药业股份有限公司（874925）</span>
+    <span class="index-card-desc">北京市康达（深圳）律师事务所｜挂牌 2026-11-16｜《监督管理办法》《挂牌规则》及 1 号指引全面对照 / 业务合规 / 体外账排查 / 信息披露 / 公司治理与内控 / 关联交易与关联方</span>
+  </a>
+  <a class="index-card" href="/kb/875308-中达电机">
+    <span class="index-card-title">中达电机股份有限公司（875308）</span>
+    <span class="index-card-desc">江苏世纪同仁律师事务所｜挂牌 2026-11-16｜《挂牌审核指引 1 号》1-11 符合性 / 历史沿革与股权变动 / 双重恢复条款挂牌失败恢复+挂牌后 2028 年末未 IPO 恢复 / 同业竞争 / 回购履约能力 / 国资监管</span>
+  </a>
+  <a class="index-card" href="/kb/875138-凯贤科技">
+    <span class="index-card-title">上海凯贤科技股份有限公司（875138）</span>
+    <span class="index-card-desc">北京德恒（杭州）律师事务所｜挂牌 2026-11-06｜上市公司子公司挂牌决策披露 / 信息披露 / 入股价格公允性 / 北交所辅导备案专项核查 / 同业竞争 / 外商投资合规</span>
+  </a>
+  <a class="index-card" href="/kb/875289-银锐智能">
+    <span class="index-card-title">安徽银锐智能科技股份有限公司（875289）</span>
+    <span class="index-card-desc">上海市通力律师事务所｜挂牌 2026-11-05｜一揽子交易 / 二次申报未披露资金占用 / 信息披露 / 公司治理与内控 / 关联交易与关联方 / 历史沿革与股权变动</span>
+  </a>
+  <a class="index-card" href="/kb/875328-博砚电子">
+    <span class="index-card-title">江苏博砚电子科技股份有限公司（875328）</span>
+    <span class="index-card-desc">北京市天元律师事务所｜挂牌 2026-11-04｜200 人穿透 / 内部监督机构设置 / 劳动与社会保障 / 历史沿革与股权变动 / 回购恢复条款 / 大额负债与欠税</span>
+  </a>
+  <a class="index-card" href="/kb/875282-博创智能">
+    <span class="index-card-title">博创智能装备股份有限公司（875282）</span>
+    <span class="index-card-desc">北京市金杜律师事务所｜挂牌 2026-11-03｜中介机构变化 / 二次申报终止原因 / 信披差异 / 北交所辅导备案专项核查 / 回购履约能力 / 回购权终止补充协议</span>
+  </a>
+  <a class="index-card" href="/kb/875325-宏冠科技">
+    <span class="index-card-title">浙江宏冠科技股份有限公司（875325）</span>
+    <span class="index-card-desc">浙江天册律师事务所｜挂牌 2026-11-03｜《挂牌规则》第十六条 / 不正当竞争反诉 / 亲属任职回避 / 关联交易与关联方 / 刷单刷评 / 劳动与社会保障</span>
+  </a>
+  <a class="index-card" href="/kb/875032-埃尔派">
+    <span class="index-card-title">山东埃尔派粉体科技股份有限公司（875032）</span>
+    <span class="index-card-desc">北京海润天睿律师事务所｜挂牌 2026-09-17｜会计 / 关联交易与关联方 / 劳动与社会保障 / 历史沿革与股权变动 / 审议程序 / 对赌与特殊权利条款</span>
+  </a>
+  <a class="index-card" href="/kb/875185-甘露藏药">
+    <span class="index-card-title">西藏甘露藏药股份有限公司（875185）</span>
+    <span class="index-card-desc">北京大成律师事务所｜挂牌 2026-09-17｜信息披露 / 关联交易与关联方 / 历史沿革与股权变动 / 同业竞争 / 土地房产与租赁 / 对赌与特殊权利条款</span>
+  </a>
+  <a class="index-card" href="/kb/875231-海德莱特">
+    <span class="index-card-title">江苏海德莱特智能科技股份有限公司（875231）</span>
+    <span class="index-card-desc">广东信达律师事务所｜挂牌 2026-09-16｜035.47 万元损益定性 / 任职资格 / 会计师核查 / 公司控制 / 公司治理与内控 / 关联交易与关联方</span>
+  </a>
   <a class="index-card" href="/kb/875236-汇联股份">
     <span class="index-card-title">江苏汇联活动地板股份有限公司（875236）</span>
     <span class="index-card-desc">德恒上海律师事务所｜挂牌 2026-09-11｜信息披露 / 关联交易与关联方 / 内部制度 / 减资程序 / 前次 IPO 撤回 / 国资监管</span>
