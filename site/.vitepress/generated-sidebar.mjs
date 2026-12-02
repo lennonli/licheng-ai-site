@@ -2271,72 +2271,126 @@ export const generatedSidebar = {
       "link": "/agents/"
     }
   ],
-  "/skills/cnipa-patent-evidence-archive": [
+  "/skills/bazi-analysis": [
     {
       "text": "返回栏目列表",
       "link": "/skills/"
     },
     {
-      "text": "cnipa patent evidence archive",
-      "link": "/skills/cnipa-patent-evidence-archive"
+      "text": "八字排盘与命书生成",
+      "link": "/skills/bazi-analysis"
     },
     {
       "text": "本页目录",
       "items": [
         {
-          "text": "目标",
-          "link": "/skills/cnipa-patent-evidence-archive#goal"
+          "text": "铁律",
+          "link": "/skills/bazi-analysis#铁律"
         },
         {
-          "text": "输入信息",
-          "link": "/skills/cnipa-patent-evidence-archive#inputs"
+          "text": "运行环境",
+          "link": "/skills/bazi-analysis#运行环境"
         },
         {
-          "text": "工作流程",
-          "link": "/skills/cnipa-patent-evidence-archive#workflow"
+          "text": "工作流",
+          "link": "/skills/bazi-analysis#工作流",
+          "items": [
+            {
+              "text": "第 1 步：收齐输入",
+              "link": "/skills/bazi-analysis#第-1-步-收齐输入"
+            },
+            {
+              "text": "第 2 步：排盘",
+              "link": "/skills/bazi-analysis#第-2-步-排盘"
+            },
+            {
+              "text": "第 3 步：先处理 warnings",
+              "link": "/skills/bazi-analysis#第-3-步-先处理-warnings"
+            },
+            {
+              "text": "第 4 步：读方法论，做判断",
+              "link": "/skills/bazi-analysis#第-4-步-读方法论-做判断"
+            },
+            {
+              "text": "第 5 步：写解读，渲染 HTML",
+              "link": "/skills/bazi-analysis#第-5-步-写解读-渲染-html"
+            },
+            {
+              "text": "第 6 步：交付",
+              "link": "/skills/bazi-analysis#第-6-步-交付"
+            }
+          ]
         },
         {
-          "text": "实务注意事项",
-          "link": "/skills/cnipa-patent-evidence-archive#practical-notes"
+          "text": "白话版（报告最前面的那一页）",
+          "link": "/skills/bazi-analysis#白话版-报告最前面的那一页"
+        },
+        {
+          "text": "每段解读之后的「怎么办」",
+          "link": "/skills/bazi-analysis#每段解读之后的「怎么办」"
+        },
+        {
+          "text": "断语的质量标准",
+          "link": "/skills/bazi-analysis#断语的质量标准"
+        },
+        {
+          "text": "底线",
+          "link": "/skills/bazi-analysis#底线"
+        },
+        {
+          "text": "时辰不详的三柱盘",
+          "link": "/skills/bazi-analysis#时辰不详的三柱盘"
+        },
+        {
+          "text": "合婚与多人合盘",
+          "link": "/skills/bazi-analysis#合婚与多人合盘"
+        },
+        {
+          "text": "常见输入的处理",
+          "link": "/skills/bazi-analysis#常见输入的处理"
+        },
+        {
+          "text": "修订记录",
+          "link": "/skills/bazi-analysis#修订记录"
         }
       ]
     }
   ],
-  "/skills/cnipa-trademark-evidence-archive": [
+  "/skills/cnipa-evidence-archive": [
     {
       "text": "返回栏目列表",
       "link": "/skills/"
     },
     {
-      "text": "cnipa trademark evidence archive",
-      "link": "/skills/cnipa-trademark-evidence-archive"
+      "text": "CNIPA 知识产权证据归档",
+      "link": "/skills/cnipa-evidence-archive"
     },
     {
       "text": "本页目录",
       "items": [
         {
-          "text": "目标",
-          "link": "/skills/cnipa-trademark-evidence-archive#goal"
+          "text": "一、证据红线（每次运行适用，不可删减）",
+          "link": "/skills/cnipa-evidence-archive#一、证据红线-每次运行适用-不可删减"
         },
         {
-          "text": "输入信息",
-          "link": "/skills/cnipa-trademark-evidence-archive#inputs"
+          "text": "二、模式路由（先判定，再动手）",
+          "link": "/skills/cnipa-evidence-archive#二、模式路由-先判定-再动手"
         },
         {
-          "text": "工作流程",
-          "link": "/skills/cnipa-trademark-evidence-archive#workflow"
+          "text": "三、归档布局与命名（共用规范）",
+          "link": "/skills/cnipa-evidence-archive#三、归档布局与命名-共用规范"
         },
         {
-          "text": "Chrome 自动化路径",
-          "link": "/skills/cnipa-trademark-evidence-archive#scripted-chrome-path"
+          "text": "四、验证清单（导出后逐份执行，不验证=未完成）",
+          "link": "/skills/cnipa-evidence-archive#四、验证清单-导出后逐份执行-不验证-未完成"
         },
         {
-          "text": "实务注意事项",
-          "link": "/skills/cnipa-trademark-evidence-archive#practical-notes"
+          "text": "五、批量纪律",
+          "link": "/skills/cnipa-evidence-archive#五、批量纪律"
         },
         {
-          "text": "失败运行经验",
-          "link": "/skills/cnipa-trademark-evidence-archive#lessons-from-failed-runs"
+          "text": "六、脚本用法（A 模式）",
+          "link": "/skills/cnipa-evidence-archive#六、脚本用法-a-模式"
         }
       ]
     }
@@ -2358,8 +2412,22 @@ export const generatedSidebar = {
           "link": "/skills/company-preliminary-analysis#第〇步-场景路由-先判断-再动手"
         },
         {
-          "text": "第一步：信息采集",
-          "link": "/skills/company-preliminary-analysis#第一步-信息采集"
+          "text": "第一步：信息采集与尽调主体圈定",
+          "link": "/skills/company-preliminary-analysis#第一步-信息采集与尽调主体圈定",
+          "items": [
+            {
+              "text": "1.1 资料包解析",
+              "link": "/skills/company-preliminary-analysis#_1-1-资料包解析"
+            },
+            {
+              "text": "1.2 尽调主体圈定（强制，先于一切风险排查）",
+              "link": "/skills/company-preliminary-analysis#_1-2-尽调主体圈定-强制-先于一切风险排查"
+            },
+            {
+              "text": "1.3 在线检索（无资料包或需补充时）",
+              "link": "/skills/company-preliminary-analysis#_1-3-在线检索-无资料包或需补充时"
+            }
+          ]
         },
         {
           "text": "第二步：法规与案例核验（反编造红线）",
@@ -2401,24 +2469,28 @@ export const generatedSidebar = {
           "link": "/skills/contract-review#一、合同审查工作流",
           "items": [
             {
-              "text": "（一）先概述协议主要内容",
-              "link": "/skills/contract-review#一-先概述协议主要内容"
+              "text": "（一）先逐份判断文件是否必要、对谁有利",
+              "link": "/skills/contract-review#一-先逐份判断文件是否必要、对谁有利"
             },
             {
-              "text": "（二）再按风险等级进行审查",
-              "link": "/skills/contract-review#二-再按风险等级进行审查"
+              "text": "（二）先概述协议主要内容",
+              "link": "/skills/contract-review#二-先概述协议主要内容"
             },
             {
-              "text": "（三）补充缺失条款及完善建议",
-              "link": "/skills/contract-review#三-补充缺失条款及完善建议"
+              "text": "（三）再按风险等级进行审查",
+              "link": "/skills/contract-review#三-再按风险等级进行审查"
             },
             {
-              "text": "（四）同步进行文字、逻辑、格式及序号校对",
-              "link": "/skills/contract-review#四-同步进行文字、逻辑、格式及序号校对"
+              "text": "（四）补充缺失条款及完善建议",
+              "link": "/skills/contract-review#四-补充缺失条款及完善建议"
             },
             {
-              "text": "（五）最后提供给客户的简短汇报",
-              "link": "/skills/contract-review#五-最后提供给客户的简短汇报"
+              "text": "（五）同步进行文字、逻辑、格式及序号校对",
+              "link": "/skills/contract-review#五-同步进行文字、逻辑、格式及序号校对"
+            },
+            {
+              "text": "（六）最后提供给客户的简短汇报",
+              "link": "/skills/contract-review#六-最后提供给客户的简短汇报"
             }
           ]
         },
@@ -2472,12 +2544,8 @@ export const generatedSidebar = {
           "link": "/skills/ipo-kb#三、跨库检索建议"
         },
         {
-          "text": "四、输出要求",
-          "link": "/skills/ipo-kb#四、输出要求"
-        },
-        {
-          "text": "五、维护",
-          "link": "/skills/ipo-kb#五、维护"
+          "text": "四、输出要求与对标提炼基准",
+          "link": "/skills/ipo-kb#四、输出要求与对标提炼基准"
         }
       ]
     }
@@ -2525,6 +2593,65 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/skills/survey-form-review": [
+    {
+      "text": "返回栏目列表",
+      "link": "/skills/"
+    },
+    {
+      "text": "董监高股东调查表复核",
+      "link": "/skills/survey-form-review"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "第〇步：确认口径",
+          "link": "/skills/survey-form-review#第〇步-确认口径"
+        },
+        {
+          "text": "第一步：本地规则校验（脚本）",
+          "link": "/skills/survey-form-review#第一步-本地规则校验-脚本"
+        },
+        {
+          "text": "第二步：MCP公开信息核查",
+          "link": "/skills/survey-form-review#第二步-mcp公开信息核查",
+          "items": [
+            {
+              "text": "2.1 单位名称全称",
+              "link": "/skills/survey-form-review#_2-1-单位名称全称"
+            },
+            {
+              "text": "2.2 本人对外任职投资双向差异",
+              "link": "/skills/survey-form-review#_2-2-本人对外任职投资双向差异"
+            },
+            {
+              "text": "2.3 控制企业穿透",
+              "link": "/skills/survey-form-review#_2-3-控制企业穿透"
+            },
+            {
+              "text": "2.4 入股情况勾稽",
+              "link": "/skills/survey-form-review#_2-4-入股情况勾稽"
+            }
+          ]
+        },
+        {
+          "text": "第三步：汇总输出",
+          "link": "/skills/survey-form-review#第三步-汇总输出",
+          "items": [
+            {
+              "text": "判定口径速查",
+              "link": "/skills/survey-form-review#判定口径速查"
+            }
+          ]
+        },
+        {
+          "text": "常见坑",
+          "link": "/skills/survey-form-review#常见坑"
+        }
+      ]
+    }
+  ],
   "/skills/wechat-gzh-format": [
     {
       "text": "返回栏目列表",
@@ -2556,6 +2683,10 @@ export const generatedSidebar = {
         {
           "text": "公众号硬约束（违反会丢样式）",
           "link": "/skills/wechat-gzh-format#公众号硬约束-违反会丢样式"
+        },
+        {
+          "text": "导流合规红线（2026-11-18 起，违反会被限流/处罚）",
+          "link": "/skills/wechat-gzh-format#导流合规红线-2026-11-18-起-违反会被限流-处罚"
         }
       ]
     }
