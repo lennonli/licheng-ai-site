@@ -119,26 +119,24 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '培训课程表', link: '/training/' },
-      { text: '法律尽调报告专项', link: '/legal-dd-report/' },
       { text: '最新文章', link: '/latest/' },
-      { text: '系列文章', link: '/series/' },
-      { text: '日报文章', items: [
+      { text: '指令与技能', items: [
+        { text: 'AGENTS 指令', link: '/agents/' },
+        { text: '法律业务技能', link: '/skills/' },
+        { text: 'AI 工具教程', link: '/tutorials/' },
+        { text: '系列文章', link: '/series/' }
+      ] },
+      { text: '案例与日报', items: [
+        { text: '资本市场案例库', link: '/cases/' },
+        { text: '控制权变更案例库', link: '/ctl-deals/' },
         { text: 'IPO 法律问询摘要', link: '/digest/ipo-inquiry/' },
         { text: '上市挂牌问询法律回溯', link: '/digest/listing-inquiry/' },
         { text: '并购重组法律问询摘要', link: '/digest/ma-inquiry/' }
       ] },
-      { text: '指令与技能', items: [
-        { text: 'AGENTS 指令', link: '/agents/' },
-        { text: '法律业务技能', link: '/skills/' },
-        { text: 'AI 工具教程', link: '/tutorials/' }
-      ] },
-      { text: '案例库', items: [
-        { text: '资本市场案例库', link: '/cases/' },
-        { text: '控制权变更案例库', link: '/ctl-deals/' }
-      ] },
-      { text: 'FDE', items: [
+      { text: '专题与 FDE', items: [
         { text: 'FDE 总览', link: '/fde/' },
-        { text: 'AI驱动的定制化合同审查系统', link: '/fde/contract-review/', target: '_self' }
+        { text: 'AI驱动的定制化合同审查系统', link: '/fde/contract-review/', target: '_self' },
+        { text: '法律尽调报告专项', link: '/legal-dd-report/' }
       ] },
       { text: '实用工具', items: [
         { text: '工具总览', link: '/tools/' },

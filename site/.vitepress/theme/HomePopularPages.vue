@@ -1,25 +1,27 @@
 <template>
   <section class="home-popular" aria-labelledby="home-popular-title">
-    <div class="home-popular-heading">
-      <div>
-        <p class="home-section-kicker">Most visited</p>
-        <h2 id="home-popular-title">点击最多的文章</h2>
+    <div class="home-popular-inner">
+      <div class="home-popular-heading">
+        <div>
+          <p class="home-section-kicker">Most visited</p>
+          <h2 id="home-popular-title">点击最多的文章</h2>
+        </div>
+        <span class="home-popular-period">近 30 天（可查询期间） · 每日更新</span>
       </div>
-      <span class="home-popular-period">近 30 天（可查询期间） · 每日更新</span>
-    </div>
 
-    <div v-if="loading" class="home-popular-state">正在读取访问数据……</div>
-    <div v-else-if="items.length" class="home-popular-list">
-      <a v-for="(item, index) in items" :key="item.href" class="home-popular-item" :href="item.href">
-        <span class="home-popular-rank">0{{ index + 1 }}</span>
-        <span class="home-popular-copy">
-          <strong>{{ item.title }}</strong>
-          <small>{{ item.section }} · {{ item.visits }} 次访问</small>
-        </span>
-        <span class="home-popular-arrow" aria-hidden="true">↗</span>
-      </a>
+      <div v-if="loading" class="home-popular-state">正在读取访问数据……</div>
+      <div v-else-if="items.length" class="home-popular-list">
+        <a v-for="(item, index) in items" :key="item.href" class="home-popular-item" :href="item.href">
+          <span class="home-popular-rank">0{{ index + 1 }}</span>
+          <span class="home-popular-copy">
+            <strong>{{ item.title }}</strong>
+            <small>{{ item.section }} · {{ item.visits }} 次访问</small>
+          </span>
+          <span class="home-popular-arrow" aria-hidden="true">›</span>
+        </a>
+      </div>
+      <p v-else class="home-popular-state">访问数据正在积累，热门文章将在有有效数据后显示。</p>
     </div>
-    <p v-else class="home-popular-state">访问数据正在积累，热门文章将在有有效数据后显示。</p>
   </section>
 </template>
 

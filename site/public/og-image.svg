@@ -1,69 +1,62 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="李成律师法律AI工作站">
   <defs>
-    <linearGradient id="page" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F4F7EF"/>
-      <stop offset="1" stop-color="#EAF2E2"/>
-    </linearGradient>
-    <linearGradient id="mark" x1="104" y1="120" x2="386" y2="424" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#B9F59A"/>
-      <stop offset="1" stop-color="#9FE870"/>
+    <linearGradient id="plate" x1="0" y1="0" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2c2c2e"/>
+      <stop offset="100%" stop-color="#141416"/>
     </linearGradient>
     <style>
-      .logo {
-        fill: #14231B;
-        font-family: "Avenir Next", "Inter", "PingFang SC", Arial, sans-serif;
-        font-weight: 850;
-        letter-spacing: -8px;
+      .eyebrow {
+        fill: #6e6e73;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: 2.5px;
       }
       .title {
-        fill: #14231B;
-        font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
-        font-size: 58px;
-        font-weight: 850;
+        fill: #1d1d1f;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", sans-serif;
+        font-size: 62px;
+        font-weight: 600;
+        letter-spacing: -1px;
       }
       .intro {
-        fill: #59645C;
-        font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
-        font-size: 27px;
-      }
-      .eyebrow {
-        fill: #163B2B;
-        font-family: "Avenir Next", "Inter", sans-serif;
-        font-size: 18px;
-        font-weight: 820;
-        letter-spacing: 2px;
+        fill: #6e6e73;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+        font-size: 26px;
+        font-weight: 400;
       }
       .pill {
-        fill: #14231B;
-        font-family: "Avenir Next", "Inter", sans-serif;
-        font-size: 19px;
-        font-weight: 800;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+        font-size: 18px;
+        font-weight: 500;
+      }
+      .mark {
+        fill: #f5f5f7;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", Arial, sans-serif;
+        font-size: 86px;
+        font-weight: 600;
+        letter-spacing: -3px;
       }
     </style>
   </defs>
-  <rect width="1200" height="630" fill="url(#page)"/>
-  <circle cx="1020" cy="104" r="116" fill="#9FE870" opacity="0.26"/>
-  <circle cx="104" cy="562" r="140" fill="#7FD4CE" opacity="0.18"/>
-  <rect x="62" y="68" width="1076" height="494" rx="46" fill="#FFFFFF" fill-opacity="0.72" stroke="#14231B" stroke-opacity="0.10" stroke-width="2"/>
-  <g transform="translate(118 146)">
-    <rect x="0" y="0" width="284" height="284" rx="78" fill="url(#mark)"/>
-    <circle cx="218" cy="74" r="19" fill="#14231B" opacity="0.12"/>
-    <text x="52" y="156" class="logo" font-size="112">LC</text>
-    <text x="90" y="232" class="logo" font-size="62" letter-spacing="-3">AI</text>
+  <rect width="1200" height="630" fill="#f5f5f7"/>
+  <rect x="64" y="64" width="1072" height="502" rx="28" fill="#ffffff"/>
+  <g transform="translate(120 198)">
+    <rect width="220" height="220" rx="54" fill="url(#plate)"/>
+    <text x="110" y="132" text-anchor="middle" class="mark">LC</text>
+    <circle cx="172" cy="52" r="12" fill="#0071e3"/>
   </g>
-  <g transform="translate(486 176)">
-    <rect x="0" y="-34" width="248" height="42" rx="21" fill="#9FE870"/>
-    <text x="20" y="-7" class="eyebrow">LC-AI WORKSPACE</text>
-    <text x="0" y="82" class="title">李成律师法律AI工作站</text>
-    <text x="0" y="148" class="intro">智能体指令、法律业务技能与 AI 工具教程</text>
-    <text x="0" y="204" class="intro">面向中国法律服务场景的可复用知识库</text>
-    <g transform="translate(0 266)">
-      <rect x="0" y="0" width="118" height="40" rx="20" fill="#9FE870"/>
-      <text x="22" y="27" class="pill">Agents</text>
-      <rect x="136" y="0" width="102" height="40" rx="20" fill="#DFF7D0"/>
-      <text x="158" y="27" class="pill">Skills</text>
-      <rect x="256" y="0" width="142" height="40" rx="20" fill="#F2B84B" fill-opacity="0.46"/>
-      <text x="278" y="27" class="pill">Tutorials</text>
+  <g transform="translate(404 196)">
+    <text x="0" y="10" class="eyebrow">AI.LICHENG.UK · LEGAL AI WORKSPACE</text>
+    <text x="0" y="94" class="title">李成律师法律AI工作站</text>
+    <text x="0" y="156" class="intro">智能体指令、法律业务技能与资本市场审核案例库</text>
+    <g transform="translate(0 206)">
+      <rect x="0" y="0" width="136" height="44" rx="22" fill="#0071e3"/>
+      <text x="68" y="29" text-anchor="middle" class="pill" fill="#ffffff">指令与技能</text>
+      <rect x="152" y="0" width="136" height="44" rx="22" fill="#f5f5f7"/>
+      <text x="220" y="29" text-anchor="middle" class="pill" fill="#1d1d1f">案例知识库</text>
+      <rect x="304" y="0" width="136" height="44" rx="22" fill="#f5f5f7"/>
+      <text x="372" y="29" text-anchor="middle" class="pill" fill="#1d1d1f">教程与 FDE</text>
     </g>
   </g>
 </svg>

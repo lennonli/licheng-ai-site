@@ -55,11 +55,10 @@ onBeforeUnmount(() => clearTimeout(resetTimer))
 
 <style scoped>
 .install-prompt-box {
-  margin: 16px 0 24px;
-  padding: 14px 16px;
+  margin: 18px 0 26px;
+  padding: 18px 20px;
   border: 1px solid var(--vp-c-divider);
-  border-left: 4px solid var(--vp-c-brand-1);
-  border-radius: 12px;
+  border-radius: 16px;
   background: var(--vp-c-bg-soft);
 }
 
@@ -69,7 +68,7 @@ onBeforeUnmount(() => clearTimeout(resetTimer))
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .install-prompt-title {
@@ -79,28 +78,32 @@ onBeforeUnmount(() => clearTimeout(resetTimer))
 }
 
 .install-prompt-btn {
-  border: 1px solid var(--vp-c-brand-1);
-  border-radius: 999px;
-  background: var(--vp-c-brand-soft);
-  color: var(--vp-c-brand-1);
+  border: none;
+  border-radius: 9999px;
+  background: #0071e3;
+  color: #ffffff;
   font-size: 13px;
-  font-weight: 600;
-  padding: 4px 14px;
+  font-weight: 500;
+  padding: 6px 16px;
   cursor: pointer;
   white-space: nowrap;
+  transition: background-color 150ms ease, transform 120ms ease;
 }
 
 .install-prompt-btn:hover {
-  background: var(--vp-c-brand-1);
-  color: #fff;
+  background: #0077ed;
+}
+
+.install-prompt-btn:active {
+  transform: scale(0.97);
 }
 
 .install-prompt-code {
   margin: 0;
-  padding: 12px 14px;
-  border-radius: 8px;
+  padding: 14px 16px;
+  border-radius: 12px;
   background: var(--vp-c-bg);
-  border: 1px dashed var(--vp-c-divider);
+  border: 1px solid var(--vp-c-divider);
   font-size: 13px;
   line-height: 1.7;
   color: var(--vp-c-text-2);

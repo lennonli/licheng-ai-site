@@ -19,7 +19,13 @@ export default {
       const data = useData()
       provide(dataSymbol, {
         ...data,
-        theme: computed(() => ({ ...data.theme.value, sidebar: data.frontmatter.value.pageSidebar || [] }))
+        theme: computed(() => {
+          const rawSidebar = data.frontmatter.value.pageSidebar || []
+          const hasUsefulSidebar =
+            Array.isArray(rawSidebar) &&
+            (rawSidebar.length > 1 || rawSidebar.some((item: { items?: unknown[] }) => Array.isArray(item?.items) && item.items.length > 0))
+          return { ...data.theme.value, sidebar: hasUsefulSidebar ? rawSidebar : [] }
+        })
       })
       return () => h(DefaultTheme.Layout, null, {
         'doc-before': () => data.frontmatter.value.reading ? h('nav', { class: 'reading-context', 'aria-label': '系列阅读位置' }, [

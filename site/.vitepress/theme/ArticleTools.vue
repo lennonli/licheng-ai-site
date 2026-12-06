@@ -194,7 +194,7 @@ async function ensureQrCode() {
       width: 352,
       margin: 2,
       errorCorrectionLevel: 'M',
-      color: { dark: '#14231b', light: '#ffffff' }
+      color: { dark: '#1d1d1f', light: '#ffffff' }
     })
   } catch {
     qrCodeLabel.value = '二维码生成失败，请使用复制链接。'
