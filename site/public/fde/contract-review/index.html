@@ -17,32 +17,91 @@
 <meta name="twitter:title" content="AI驱动的定制化合同审查系统 | 李成律师法律AI工作站">
 <meta name="twitter:image" content="https://ai.licheng.uk/og-image.jpg">
 <style>
+  /* ============================================================
+     Apple Design System + Apple Liquid Glass (iOS 26 / macOS 26 Tahoe)
+     Aligned with ai.licheng.uk DESIGN.md & Anti-Slop Visual Discipline
+     ============================================================ */
   :root {
-    --bg: #f4f7ef;
-    --bg-warm: #e9f3dd;
+    --bg: #f5f5f7;
     --surface: #ffffff;
-    --surface-tint: #f7fbf2;
-    --green: #0e6f3f;
-    --green-deep: #0c351e;
-    --lime: #9fe870;
-    --lime-soft: #cdf4b0;
-    --ink: #132319;
-    --body: #2f3932;
-    --muted: #55685b;
-    --border: rgba(14, 111, 63, 0.14);
-    --border-strong: rgba(14, 111, 63, 0.26);
-    --shadow-sm: 0 4px 14px rgba(14, 111, 63, 0.06);
-    --shadow-md: 0 14px 36px rgba(14, 111, 63, 0.09);
-    --shadow-lg: 0 24px 56px rgba(12, 53, 30, 0.14);
-    --err: #b42318;
-    --err-bg: #fef3f2;
-    --warn: #9a5b00;
-    --warn-bg: #fffaeb;
-    --mono: 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
-    --sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+    --surface-subtle: #fbfbfd;
+    --surface-recessed: #ededf0;
+    --ink: #1d1d1f;
+    --body: #333336;
+    --muted: #6e6e73;
+    --subtle: #86868b;
+    --blue: #0071e3;
+    --blue-link: #0066cc;
+    --blue-hover: #0077ed;
+    --blue-soft: rgba(0, 113, 227, 0.10);
+    --line: rgba(0, 0, 0, 0.08);
+    --line-strong: rgba(0, 0, 0, 0.14);
+
+    /* Semantic risk palette (Apple HIG) */
+    --err: #d70015;
+    --err-soft: rgba(255, 59, 48, 0.10);
+    --err-bg: #fff5f5;
+    --warn: #b25000;
+    --warn-soft: rgba(255, 149, 0, 0.13);
+    --warn-bg: #fffaf0;
+    --ok: #127038;
+    --ok-soft: rgba(52, 199, 89, 0.14);
+    --ok-bg: #f2fbf5;
+
+    /* Liquid Glass Light Tokens */
+    --lg-bg: rgba(255, 255, 255, 0.62);
+    --lg-bg-hover: rgba(255, 255, 255, 0.84);
+    --lg-bg-sheet: rgba(255, 255, 255, 0.82);
+    --lg-within: rgba(0, 0, 0, 0.055);
+    --lg-within-hover: rgba(0, 0, 0, 0.095);
+    --lg-shadow: 0 14px 38px rgba(0, 0, 0, 0.09), 0 2px 8px rgba(0, 0, 0, 0.045);
+    --lg-shadow-sheet: 0 32px 88px rgba(0, 0, 0, 0.24), 0 6px 20px rgba(0, 0, 0, 0.08);
+    --card-shadow: 0 2px 12px rgba(0, 0, 0, 0.035);
+    --spring: cubic-bezier(0.32, 0.72, 0, 1);
+
+    --display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    --sans: "SF Pro Text", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    --mono: "SF Mono", SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, monospace;
+  }
+
+  html.dark {
+    --bg: #000000;
+    --surface: #161618;
+    --surface-subtle: #1c1c1e;
+    --surface-recessed: #111113;
+    --ink: #f5f5f7;
+    --body: #d2d2d7;
+    --muted: #a1a1a6;
+    --subtle: #86868b;
+    --blue: #2997ff;
+    --blue-link: #47a8ff;
+    --blue-hover: #47a8ff;
+    --blue-soft: rgba(41, 151, 255, 0.16);
+    --line: rgba(255, 255, 255, 0.11);
+    --line-strong: rgba(255, 255, 255, 0.20);
+
+    --err: #ff6961;
+    --err-soft: rgba(255, 69, 58, 0.18);
+    --err-bg: rgba(255, 69, 58, 0.10);
+    --warn: #ffb340;
+    --warn-soft: rgba(255, 159, 10, 0.18);
+    --warn-bg: rgba(255, 159, 10, 0.10);
+    --ok: #30d158;
+    --ok-soft: rgba(48, 209, 88, 0.18);
+    --ok-bg: rgba(48, 209, 88, 0.10);
+
+    --lg-bg: rgba(32, 32, 36, 0.62);
+    --lg-bg-hover: rgba(54, 54, 60, 0.72);
+    --lg-bg-sheet: rgba(26, 26, 30, 0.84);
+    --lg-within: rgba(255, 255, 255, 0.10);
+    --lg-within-hover: rgba(255, 255, 255, 0.17);
+    --lg-shadow: 0 18px 46px rgba(0, 0, 0, 0.52), 0 2px 10px rgba(0, 0, 0, 0.30);
+    --lg-shadow-sheet: 0 36px 96px rgba(0, 0, 0, 0.68), 0 6px 24px rgba(0, 0, 0, 0.36);
+    --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
   }
 
   * { box-sizing: border-box; }
+
   html, body {
     margin: 0;
     padding: 0;
@@ -53,6 +112,72 @@
     color: var(--body);
     font-family: var(--sans);
     -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 260ms ease, color 260ms ease;
+  }
+
+  /* ===== Shared Liquid Glass Primitives ===== */
+  [data-lg] {
+    position: relative;
+    isolation: isolate;
+  }
+
+  [data-lg]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 3;
+    background-image: var(--lc-lg-rim, none);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+
+  [data-lg]:not([data-lc-rim-ready])::before {
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.45),
+      inset 0 -0.5px 0.5px rgba(255, 255, 255, 0.14),
+      inset 0 0 0 0.5px var(--line-strong);
+  }
+
+  [data-lg-interactive]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 2;
+    background: radial-gradient(
+      circle 200px at var(--lg-x, 50%) var(--lg-y, 50%),
+      rgba(255, 255, 255, 0.22),
+      rgba(255, 255, 255, 0.04) 50%,
+      transparent 75%
+    );
+    opacity: 0;
+    transition: opacity 200ms ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    [data-lg-interactive]:hover::after { opacity: 1; }
+  }
+
+  /* ===== Top Progress Hairline ===== */
+  .progress-track {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: rgba(128, 128, 134, 0.14);
+    z-index: 100;
+  }
+
+  .progress-fill {
+    height: 100%;
+    width: 10%;
+    background: linear-gradient(90deg, #0071e3 0%, #38bdf8 100%);
+    transition: width 320ms var(--spring);
   }
 
   /* ===== Fullscreen Viewport + 1600x900 Proportional Stage ===== */
@@ -64,12 +189,15 @@
     justify-content: center;
     background: var(--bg);
     overflow: hidden;
+    transition: background-color 160ms ease;
   }
+
+  /* Slide 01 Keynote Obsidian Stage */
   .viewport.is-cover {
     background:
-      radial-gradient(900px 520px at 86% 16%, rgba(159, 232, 112, 0.34), transparent 72%),
-      radial-gradient(720px 440px at 8% 10%, rgba(196, 242, 160, 0.42), transparent 70%),
-      linear-gradient(168deg, #e5f3d3 0%, #eef6e5 48%, #f4f7ef 100%);
+      radial-gradient(ellipse 68% 66% at 76% 52%, rgba(41, 151, 255, 0.17) 0%, rgba(56, 189, 248, 0.05) 45%, transparent 74%),
+      radial-gradient(ellipse 46% 50% at 18% 88%, rgba(0, 113, 227, 0.12) 0%, transparent 68%),
+      #000000;
   }
 
   .stage {
@@ -80,38 +208,23 @@
     transform-origin: center center;
   }
 
-  /* ===== Top Progress Bar (Full Viewport Width) ===== */
-  .progress-track {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 5px;
-    background: rgba(14, 111, 63, 0.10);
-    z-index: 100;
-  }
-  .progress-fill {
-    height: 100%;
-    width: 10%;
-    background: linear-gradient(90deg, var(--green) 0%, var(--lime) 100%);
-    transition: width 0.28s ease;
-  }
-
   /* ===== Slides Inside 1600x900 Stage ===== */
   .slide {
     position: absolute;
     inset: 0;
     width: 1600px;
     height: 900px;
-    padding: 46px 68px 66px;
+    padding: 50px 72px 86px;
     display: flex;
     flex-direction: column;
     opacity: 0;
     pointer-events: none;
-    transform: translateX(48px);
-    transition: opacity 0.26s ease, transform 0.30s cubic-bezier(0.22, 1, 0.36, 1);
+    transform: translateX(36px);
+    transition: opacity 260ms ease, transform 320ms var(--spring);
   }
-  .slide.prev { transform: translateX(-48px); }
+
+  .slide.prev { transform: translateX(-36px); }
+
   .slide.active {
     opacity: 1;
     pointer-events: auto;
@@ -119,545 +232,1071 @@
     z-index: 5;
   }
 
-  /* Top bar inside slide */
-  .slide-topbar {
+  /* Slide Header (Consistent Lock Across All Content Slides) */
+  .s-head {
+    flex-shrink: 0;
+    margin-bottom: 28px;
+  }
+
+  .s-meta-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 22px;
-    flex-shrink: 0;
-  }
-  .brand-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    background: rgba(255, 255, 255, 0.88);
-    border: 1px solid var(--border);
-    padding: 6px 16px;
-    border-radius: 999px;
-  }
-  .brand-dot {
-    width: 9px;
-    height: 9px;
-    border-radius: 50%;
-    background: var(--green);
-    box-shadow: 0 0 0 3px rgba(159, 232, 112, 0.55);
-  }
-  .brand-pill span {
-    font-family: var(--mono);
+    margin-bottom: 10px;
     font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 1.4px;
-    color: var(--ink);
-  }
-  .chap-pill {
-    font-family: var(--mono);
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 1.6px;
-    color: var(--green);
-    background: rgba(255, 255, 255, 0.88);
-    border: 1px solid var(--border);
-    padding: 6px 16px;
-    border-radius: 999px;
+    color: var(--subtle);
+    font-weight: 500;
   }
 
-  /* Slide Header */
-  .s-head {
-    flex-shrink: 0;
-    margin-bottom: 22px;
+  .s-meta-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: -0.005em;
   }
-  .s-kicker {
+
+  .s-meta-brand img {
+    width: 18px;
+    height: 18px;
+    border-radius: 5px;
+    display: block;
+  }
+
+  .s-meta-num {
     font-family: var(--mono);
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    color: var(--green);
-    text-transform: uppercase;
-    margin-bottom: 6px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    font-variant-numeric: tabular-nums;
   }
+
   .s-title {
-    margin: 0 0 8px;
-    font-size: 40px;
-    line-height: 1.22;
-    color: var(--ink);
-    letter-spacing: -0.2px;
-  }
-  .s-sub {
     margin: 0;
+    font-family: var(--display);
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+  }
+
+  .s-sub {
+    margin: 10px 0 0;
     font-size: 18px;
+    font-weight: 400;
     color: var(--muted);
     line-height: 1.55;
   }
 
-  /* Slide Content Body fills remaining vertical height cleanly! */
   .s-body {
     flex: 1;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: center;
     min-height: 0;
-    gap: 20px;
+    gap: 24px;
   }
 
-  /* ===== Slide 1 · Cover ===== */
+  /* ============================================================
+     SLIDE 01 · Apple Keynote Obsidian Cover + Liquid Glass Console
+     ============================================================ */
+  .slide[data-cover="1"] {
+    color: #f5f5f7;
+    padding: 58px 76px 92px;
+  }
+
   .cover-wrap {
     flex: 1;
     display: grid;
-    grid-template-columns: 1.06fr 0.94fr;
-    gap: 52px;
+    grid-template-columns: 1.04fr 0.96fr;
+    gap: 56px;
     align-items: center;
   }
-  .pill-lime {
+
+  .cover-brand {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    background: var(--lime);
-    color: var(--green-deep);
-    padding: 8px 18px;
-    border-radius: 999px;
-    font-family: var(--mono);
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 1.6px;
+    gap: 10px;
+    margin-bottom: 24px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #a1a1a6;
+    letter-spacing: 0.01em;
   }
+
+  .cover-brand img {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    box-shadow: 0 0 0 0.75px rgba(255, 255, 255, 0.24);
+  }
+
   .cover-h1 {
     margin: 0 0 14px;
-    font-size: 52px;
-    line-height: 1.16;
-    color: var(--ink);
-    letter-spacing: -0.5px;
+    font-family: var(--display);
+    font-size: 54px;
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    color: #ffffff;
   }
+
   .cover-h2 {
     margin: 0 0 24px;
-    font-size: 32px;
-    line-height: 1.32;
-    font-weight: 800;
-    color: var(--green);
+    font-family: var(--display);
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.018em;
+    color: #a1a1a6;
   }
+
   .cover-h2 .hl {
-    background: linear-gradient(transparent 60%, rgba(159, 232, 112, 0.70) 60%);
-    padding: 0 6px;
+    color: #2997ff;
   }
+
   .cover-lead {
-    margin: 0 0 30px;
-    font-size: 20px;
+    margin: 0 0 32px;
+    font-size: 19px;
     line-height: 1.72;
-    color: #3a4c40;
+    color: #d2d2d7;
+    max-width: 680px;
   }
+
   .cover-chips {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
-    margin-bottom: 32px;
+    margin-bottom: 36px;
   }
+
   .cover-chip {
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    padding: 10px 20px;
-    font-size: 15.5px;
-    font-weight: 700;
-    color: var(--ink);
-    box-shadow: var(--shadow-sm);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 9999px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #f5f5f7;
+    background: rgba(255, 255, 255, 0.075);
+    -webkit-backdrop-filter: blur(14px) saturate(180%);
+    backdrop-filter: blur(14px) saturate(180%);
+    overflow: hidden;
   }
-  .cover-chip b { color: var(--green); font-family: var(--mono); margin-right: 7px; }
+
+  .cover-chip b {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #2997ff;
+  }
+
   .cover-meta {
-    padding-top: 20px;
-    border-top: 1px solid rgba(14, 111, 63, 0.18);
-    font-size: 16px;
-    color: var(--muted);
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 15px;
+    color: #86868b;
     display: flex;
     flex-wrap: wrap;
     gap: 10px 28px;
   }
-  .cover-meta strong { color: var(--ink); }
 
-  /* Right Console Card on Cover */
+  .cover-meta strong {
+    color: #f5f5f7;
+    font-weight: 500;
+  }
+
+  /* Cover Right: Obsidian Liquid Glass Pre-check Console */
   .console-card {
-    background: var(--surface);
-    border: 1px solid rgba(14, 111, 63, 0.16);
-    border-radius: 24px;
-    box-shadow: var(--shadow-lg);
+    border-radius: 26px;
+    background-color: rgba(28, 28, 32, 0.64);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.10) 0%,
+      rgba(255, 255, 255, 0.02) 52%,
+      rgba(255, 255, 255, 0.04) 100%
+    );
+    -webkit-backdrop-filter: blur(22px) saturate(190%) brightness(1.06);
+    backdrop-filter: blur(22px) saturate(190%) brightness(1.06);
+    box-shadow:
+      0 28px 72px rgba(0, 0, 0, 0.56),
+      0 4px 16px rgba(0, 0, 0, 0.34);
     overflow: hidden;
   }
+
   .console-bar {
-    background: var(--green-deep);
-    color: #d9f3c7;
-    padding: 14px 22px;
+    padding: 16px 24px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-family: var(--mono);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
     font-size: 13px;
+    font-weight: 500;
+    color: #a1a1a6;
   }
-  .console-dots { display: flex; gap: 7px; }
-  .console-dots span { width: 10px; height: 10px; border-radius: 50%; background: rgba(159, 232, 112, 0.45); }
-  .console-dots span:first-child { background: #9fe870; }
-  .console-body { padding: 24px; }
+
+  .console-dots {
+    display: flex;
+    gap: 8px;
+  }
+
+  .console-dots span {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+  }
+  .console-dots span:nth-child(1) { background: #ff5f57; }
+  .console-dots span:nth-child(2) { background: #febc2e; }
+  .console-dots span:nth-child(3) { background: #28c840; }
+
+  .console-body {
+    padding: 22px 24px 24px;
+    position: relative;
+    z-index: 4;
+  }
+
   .console-file {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: var(--surface-tint);
-    border: 1px solid var(--border);
-    border-radius: 12px;
     padding: 12px 16px;
     margin-bottom: 16px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.09);
     font-size: 15px;
+    color: #f5f5f7;
   }
+
   .console-time {
     font-family: var(--mono);
-    font-size: 13px;
-    color: var(--green);
-    background: #e5f6dc;
-    padding: 3px 11px;
-    border-radius: 999px;
-    font-weight: 700;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #30d158;
+    background: rgba(48, 209, 88, 0.16);
+    padding: 4px 11px;
+    border-radius: 9999px;
   }
-  .alert-stack { display: flex; flex-direction: column; gap: 13px; }
-  .alert-row {
-    border-radius: 13px;
-    padding: 14px 16px;
-    font-size: 15px;
-    line-height: 1.58;
-  }
-  .alert-row.err { background: var(--err-bg); border-left: 4px solid var(--err); }
-  .alert-row.warn { background: var(--warn-bg); border-left: 4px solid #d97706; }
-  .alert-row.ok { background: #edf9e7; border-left: 4px solid var(--green); }
-  .alert-head {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-weight: 700;
-    color: var(--ink);
-    margin-bottom: 3px;
-    font-size: 15.5px;
-  }
-  .code-tag {
-    font-family: var(--mono);
-    font-size: 12px;
-    padding: 2px 8px;
-    border-radius: 6px;
-    font-weight: 800;
-  }
-  .code-err { background: rgba(180, 35, 24, 0.13); color: var(--err); }
-  .code-warn { background: rgba(217, 119, 6, 0.15); color: var(--warn); }
-  .code-ok { background: rgba(14, 111, 63, 0.13); color: var(--green); }
 
-  /* ===== Grids & Cards (Stretch Full Canvas) ===== */
-  .grid-2 { flex: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-  .grid-3 { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .console-card .alert-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+
+  .console-card .alert-row {
+    border-radius: 15px;
+    padding: 14px 16px;
+    font-size: 14.5px;
+    line-height: 1.56;
+    color: #d2d2d7;
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .console-card .alert-head {
+    color: #ffffff;
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  .console-card .code-err { background: rgba(255, 69, 58, 0.22); color: #ff7b73; }
+  .console-card .code-warn { background: rgba(255, 159, 10, 0.22); color: #ffb84d; }
+  .console-card .code-ok { background: rgba(48, 209, 88, 0.20); color: #4cd964; }
+
+  /* ============================================================
+     Shared Cards, Grids & Semantic Alerts (Clean Apple Surfaces)
+     ============================================================ */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+  }
 
   .card {
     background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 26px 28px;
-    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 30px 32px;
+    box-shadow: var(--card-shadow);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 18px;
   }
-  .card.featured {
-    background: linear-gradient(180deg, #ffffff 0%, #eef9e6 100%);
-    border: 2.5px solid var(--green);
-    box-shadow: var(--shadow-md);
+
+  .card h3 {
+    margin: 0 0 12px;
+    font-family: var(--display);
+    font-size: 22.5px;
+    font-weight: 600;
+    line-height: 1.34;
+    letter-spacing: -0.015em;
+    color: var(--ink);
   }
-  .badge-sm {
+
+  .card p {
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.72;
+    color: var(--body);
+  }
+
+  .num-idx {
     display: inline-block;
-    align-self: flex-start;
     font-family: var(--mono);
-    font-size: 13px;
-    font-weight: 800;
-    padding: 5px 12px;
-    border-radius: 9px;
-    background: var(--bg-warm);
-    color: var(--green);
-    margin-bottom: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--blue-link);
+    margin-right: 10px;
+    vertical-align: 1px;
+    font-variant-numeric: tabular-nums;
   }
-  .card.featured .badge-sm { background: var(--lime); color: var(--green-deep); }
-  .card h3 { margin: 0 0 10px; font-size: 22px; color: var(--ink); line-height: 1.34; }
-  .card p { margin: 0; font-size: 16.5px; color: var(--body); line-height: 1.7; }
+
   .card-foot {
-    margin-top: 16px;
-    padding-top: 13px;
-    border-top: 1px dashed rgba(14, 111, 63, 0.22);
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
     font-size: 15.5px;
-    color: var(--green);
-    font-weight: 700;
+    line-height: 1.56;
+    font-weight: 500;
+    color: var(--blue-link);
+  }
+
+  /* ============================================================
+     SLIDE 03 · Asymmetric 3-Way Comparison (Muted Legacy + Dark Glass Hero)
+     ============================================================ */
+  .compare-grid {
+    display: grid;
+    grid-template-columns: 0.96fr 0.96fr 1.12fr;
+    gap: 22px;
+    align-items: stretch;
+  }
+
+  .compare-col {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 30px 30px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .compare-col.muted-col {
+    background: var(--surface-subtle);
+  }
+
+  .compare-col h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .col-sub {
+    margin: -6px 0 6px;
+    font-size: 15.5px;
+    font-weight: 500;
+    color: var(--muted);
   }
 
   .check-list {
     list-style: none;
     padding: 0;
-    margin: 12px 0 0;
+    margin: 4px 0 0;
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 15px;
     font-size: 16.5px;
   }
-  .check-list li { position: relative; padding-left: 22px; line-height: 1.62; }
-  .check-list li::before { content: "•"; position: absolute; left: 2px; color: #95a79b; font-weight: 900; }
-  .card.featured .check-list li::before { content: "✓"; color: var(--green); left: 0; }
 
-  .lime-bar {
-    flex-shrink: 0;
-    background: linear-gradient(135deg, #9fe870 0%, #c4f2a0 100%);
-    border-radius: 16px;
-    padding: 20px 28px;
-    text-align: center;
+  .check-list li {
+    position: relative;
+    padding-left: 22px;
+    line-height: 1.62;
+    color: var(--body);
+  }
+
+  .check-list li::before {
+    content: "·";
+    position: absolute;
+    left: 4px;
+    top: -1px;
     font-size: 20px;
-    font-weight: 800;
-    color: var(--green-deep);
-    letter-spacing: 0.3px;
+    color: var(--subtle);
+    font-weight: 700;
   }
 
-  /* ===== Slide 4: KPI + Triage ===== */
-  .kpi-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 26px 24px;
-    box-shadow: var(--shadow-sm);
+  .check-list strong {
+    color: var(--ink);
+    font-weight: 600;
   }
-  .kpi-num { font-family: var(--mono); font-size: 44px; font-weight: 800; color: var(--green); line-height: 1.1; }
-  .kpi-lbl { margin-top: 10px; font-size: 19px; font-weight: 700; color: var(--ink); }
-  .kpi-desc { margin-top: 8px; font-size: 15px; color: var(--muted); line-height: 1.6; }
+
+  /* Featured 3rd Column: Apple Pro Obsidian Liquid Glass */
+  .compare-col.featured {
+    background:
+      radial-gradient(ellipse 85% 60% at 80% 100%, rgba(41, 151, 255, 0.24) 0%, transparent 70%),
+      radial-gradient(ellipse 60% 45% at 15% 0%, rgba(56, 189, 248, 0.14) 0%, transparent 65%),
+      #111114;
+    border: none;
+    color: #f5f5f7;
+    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.22);
+    overflow: hidden;
+  }
+
+  .compare-col.featured > * {
+    position: relative;
+    z-index: 4;
+  }
+
+  .compare-col.featured h3 { color: #ffffff; }
+  .compare-col.featured .col-sub { color: #2997ff; }
+  .compare-col.featured .check-list li { color: #d2d2d7; }
+  .compare-col.featured .check-list strong { color: #ffffff; }
+  .compare-col.featured .check-list li::before {
+    content: "✓";
+    left: 0;
+    top: 0;
+    font-size: 15px;
+    color: #2997ff;
+  }
+
+  .takeaway-strip {
+    padding: 18px 28px;
+    border-radius: 18px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    text-align: center;
+    font-family: var(--display);
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+
+  /* ============================================================
+     SLIDE 04 · Open Big-Number Metrics + 3-Tier Triage (No Box-on-Box)
+     ============================================================ */
+  .kpi-ribbon {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 28px 12px;
+    box-shadow: var(--card-shadow);
+  }
+
+  .kpi-cell {
+    padding: 4px 26px;
+    border-right: 1px solid var(--line);
+  }
+
+  .kpi-cell:last-child { border-right: none; }
+
+  .kpi-num {
+    font-family: var(--display);
+    font-size: 46px;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    line-height: 1.08;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .kpi-cell:last-child .kpi-num { color: var(--blue); }
+
+  .kpi-lbl {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .kpi-desc {
+    margin-top: 6px;
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.58;
+  }
 
   .triage-strip {
-    flex: 1;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
   }
+
   .triage-box {
     background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 26px 26px;
-    border-top: 5px solid var(--green);
-    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 26px 28px;
+    box-shadow: var(--card-shadow);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 16px;
-  }
-  .triage-box.t2 { border-top-color: #d97706; }
-  .triage-box.t3 { border-top-color: var(--err); }
-  .triage-box h4 { margin: 0 0 12px; font-size: 22px; color: var(--ink); }
-  .triage-box p { margin: 0 0 10px; font-size: 16.5px; color: var(--body); line-height: 1.72; }
-  .triage-box p:last-child { margin-bottom: 0; }
-  .triage-act {
-    padding: 16px 18px;
-    border-radius: 14px;
-    background: #eef6e8;
-    font-size: 16px;
-    line-height: 1.68;
-    color: var(--green-deep);
-  }
-  .triage-box.t2 .triage-act { background: #fef7e8; color: #7a4508; }
-  .triage-box.t3 .triage-act { background: #fdf0ef; color: #7a1c15; }
-  .alert-stack.stretch { gap: 16px; height: 100%; }
-  .alert-stack.stretch .alert-row {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 18px 22px;
-    font-size: 16px;
-    line-height: 1.65;
+    gap: 18px;
   }
 
-  /* ===== Interactive Demo Slides (Slides 5, 6, 7) ===== */
+  .tier-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+
+  .tier-pill.t1 { background: var(--blue-soft); color: var(--blue-link); }
+  .tier-pill.t2 { background: var(--warn-soft); color: var(--warn); }
+  .tier-pill.t3 { background: var(--err-soft); color: var(--err); }
+
+  .triage-box h4 {
+    margin: 0 0 12px;
+    font-family: var(--display);
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .triage-box p {
+    margin: 0 0 10px;
+    font-size: 16.5px;
+    color: var(--body);
+    line-height: 1.68;
+  }
+
+  .triage-box p:last-child { margin-bottom: 0; }
+
+  .triage-act {
+    padding: 15px 18px;
+    border-radius: 14px;
+    background: var(--bg);
+    font-size: 15.5px;
+    line-height: 1.62;
+    color: var(--ink);
+  }
+
+  /* ============================================================
+     SLIDES 05, 06, 07 · Interactive Document Redline Demos
+     ============================================================ */
   .demo-split {
-    flex: 1;
     display: grid;
     grid-template-columns: 1.04fr 0.96fr;
     gap: 24px;
     align-items: stretch;
-    min-height: 0;
   }
+
   .doc-stage {
-    background: #fcfdf9;
-    border: 1px solid rgba(14, 111, 63, 0.16);
-    border-radius: 20px;
-    padding: 26px 28px;
-    box-shadow: var(--shadow-sm);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 28px 32px;
+    box-shadow: var(--card-shadow);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 20px;
   }
+
   .doc-head {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
+    gap: 14px;
     margin-bottom: 18px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid rgba(14, 111, 63, 0.12);
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--line);
   }
-  .doc-title { font-size: 18px; font-weight: 700; color: var(--ink); }
+
+  .doc-title {
+    font-family: var(--display);
+    font-size: 18.5px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  /* Apple Liquid Glass Segmented Switch */
   .mode-switch {
     display: inline-flex;
-    background: var(--bg-warm);
+    align-items: center;
+    background: var(--lg-within);
     padding: 4px;
-    border-radius: 999px;
-    gap: 3px;
+    border-radius: 9999px;
+    gap: 2px;
+    flex-shrink: 0;
   }
+
   .mode-btn {
     border: 0;
     background: transparent;
     padding: 6px 15px;
-    border-radius: 999px;
-    font-size: 14px;
-    font-weight: 700;
+    border-radius: 9999px;
+    font-family: var(--sans);
+    font-size: 13.5px;
+    font-weight: 500;
     color: var(--muted);
     cursor: pointer;
+    transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
   }
-  .mode-btn.active { background: #ffffff; color: var(--green); box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
-  .clause-view { display: none; font-size: 17.5px; line-height: 1.85; color: #243028; }
+
+  .mode-btn.active {
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+  }
+
+  .clause-view {
+    display: none;
+    font-size: 18px;
+    line-height: 1.86;
+    color: var(--ink);
+  }
+
   .clause-view.active { display: block; }
+
   .clause-view del {
-    background: #fee4e2;
-    color: #b42318;
+    background: var(--err-soft);
+    color: var(--err);
     text-decoration: line-through;
-    padding: 2px 5px;
-    border-radius: 5px;
+    padding: 1px 6px;
+    border-radius: 6px;
   }
+
   .clause-view ins {
-    background: #dcf7ce;
-    color: #0e5832;
+    background: var(--ok-soft);
+    color: var(--ok);
     text-decoration: none;
     font-weight: 600;
-    padding: 2px 5px;
-    border-radius: 5px;
+    padding: 1px 6px;
+    border-radius: 6px;
   }
+
   .clause-tip {
-    margin-top: 16px;
-    padding: 14px 18px;
-    background: #ecf5e4;
-    border-radius: 12px;
-    font-size: 15px;
-    color: var(--green-deep);
-    line-height: 1.65;
+    padding: 16px 20px;
+    background: var(--bg);
+    border-radius: 15px;
+    font-size: 15.5px;
+    color: var(--body);
+    line-height: 1.66;
   }
+
+  .clause-tip strong { color: var(--ink); }
 
   .right-col {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 14px;
+    gap: 16px;
   }
+
+  .alert-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .alert-stack.stretch {
+    gap: 14px;
+    height: 100%;
+    justify-content: space-between;
+  }
+
+  /* Clean Apple Semantic Cards (ZERO side-tab border-left stripes!) */
+  .alert-row {
+    border-radius: 18px;
+    padding: 18px 22px;
+    font-size: 16px;
+    line-height: 1.62;
+    color: var(--body);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    box-shadow: var(--card-shadow);
+  }
+
+  .alert-stack.stretch .alert-row {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .alert-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 6px;
+    font-size: 16.5px;
+  }
+
+  .code-tag {
+    display: inline-flex;
+    align-items: center;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 3px 9px;
+    border-radius: 9999px;
+    flex-shrink: 0;
+  }
+
+  .code-err { background: var(--err-soft); color: var(--err); }
+  .code-warn { background: var(--warn-soft); color: var(--warn); }
+  .code-ok { background: var(--ok-soft); color: var(--ok); }
+
   .ladder-card {
     flex: 1;
     background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 20px 22px;
-    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 22px 26px;
+    box-shadow: var(--card-shadow);
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: center;
   }
+
   .ladder-hdr {
-    font-family: var(--mono);
     font-size: 13px;
-    font-weight: 800;
-    color: var(--green);
-    letter-spacing: 1px;
-    margin-bottom: 10px;
+    font-weight: 600;
+    color: var(--blue-link);
+    letter-spacing: 0.02em;
+    margin-bottom: 12px;
   }
+
   .ladder-row {
     display: grid;
-    grid-template-columns: 94px 1fr;
-    gap: 12px;
-    font-size: 15.5px;
-    padding: 10px 0;
-    border-bottom: 1px dashed rgba(14, 111, 63, 0.16);
+    grid-template-columns: 88px 1fr;
+    gap: 14px;
+    font-size: 16px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--line);
     line-height: 1.6;
+    color: var(--body);
   }
-  .ladder-row:last-child { border-bottom: 0; padding-bottom: 0; }
-  .ladder-k { font-weight: 800; color: var(--ink); }
 
-  /* Slide 7 Sub-tabs */
-  .sub-tabs { display: flex; gap: 12px; flex-shrink: 0; }
+  .ladder-row:last-child { border-bottom: 0; padding-bottom: 0; }
+  .ladder-k { font-weight: 600; color: var(--ink); }
+
+  /* Slide 7 Sub-tabs (Liquid Glass Segmented Pill Bar) */
+  .sub-tabs {
+    display: inline-flex;
+    align-self: flex-start;
+    gap: 6px;
+    padding: 5px;
+    border-radius: 9999px;
+    background: var(--lg-bg);
+    -webkit-backdrop-filter: blur(14px) saturate(185%);
+    backdrop-filter: blur(14px) saturate(185%);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.055);
+    overflow: hidden;
+  }
+
   .sub-tab {
-    background: #ffffff;
-    border: 1.5px solid var(--border);
-    border-radius: 999px;
+    position: relative;
+    z-index: 4;
+    border: 0;
+    background: transparent;
+    border-radius: 9999px;
     padding: 9px 22px;
-    font-size: 15.5px;
-    font-weight: 700;
+    font-family: var(--sans);
+    font-size: 15px;
+    font-weight: 500;
     color: var(--muted);
     cursor: pointer;
+    transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
   }
-  .sub-tab.active { background: var(--green); color: #ffffff; border-color: var(--green); }
-  .sub-pane { display: none; flex: 1; min-height: 0; }
-  .sub-pane.active { display: grid; grid-template-columns: 1.04fr 0.96fr; gap: 24px; }
 
-  /* ===== Slide 9: Dark Security Band ===== */
-  .dark-band {
-    flex: 1;
-    background: var(--green-deep);
-    color: #e6f5dc;
-    border-radius: 22px;
-    padding: 28px 30px;
-    box-shadow: var(--shadow-md);
+  .sub-tab:hover { color: var(--ink); }
+
+  .sub-tab.active {
+    background: linear-gradient(180deg, rgba(22, 134, 255, 0.96) 0%, rgba(0, 113, 227, 0.96) 100%);
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.44),
+      0 4px 14px rgba(0, 113, 227, 0.28);
+  }
+
+  .sub-pane { display: none; }
+  .sub-pane.active {
+    display: grid;
+    grid-template-columns: 1.04fr 0.96fr;
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  /* ============================================================
+     SLIDE 09 · Open 4-Step Governance Process + Obsidian Liquid Glass Assurance
+     ============================================================ */
+  .process-track {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    position: relative;
+    padding: 8px 4px 4px;
+  }
+
+  .process-step {
+    position: relative;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    gap: 10px;
   }
-  .dark-band h3 {
-    margin: 0 0 18px;
+
+  .process-step-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .process-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     font-family: var(--mono);
-    font-size: 15px;
-    letter-spacing: 1.4px;
-    color: var(--lime);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blue-link);
+    background: var(--blue-soft);
+    flex-shrink: 0;
   }
-  .dark-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-  .dark-item {
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(159, 232, 112, 0.25);
-    border-radius: 16px;
-    padding: 22px 22px;
+
+  .process-line {
+    flex: 1;
+    height: 1px;
+    background: var(--line-strong);
+  }
+
+  .process-step:last-child .process-line { display: none; }
+
+  .process-step h3 {
+    margin: 4px 0 0;
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .process-step p {
+    margin: 0;
     font-size: 16px;
     line-height: 1.68;
-    color: #d2eac8;
+    color: var(--muted);
   }
-  .dark-item strong { color: #ffffff; display: block; margin-bottom: 8px; font-size: 19px; }
 
-  /* ===== Slide 10: Closing Card ===== */
-  .closing-box {
-    flex-shrink: 0;
-    background: linear-gradient(135deg, #0e6f3f 0%, #0c4427 100%);
+  .dark-band {
+    border-radius: 26px;
+    padding: 30px 34px 32px;
+    background:
+      radial-gradient(ellipse 72% 72% at 50% 105%, rgba(41, 151, 255, 0.22) 0%, rgba(56, 189, 248, 0.06) 44%, transparent 74%),
+      #0a0a0c;
+    color: #f5f5f7;
+    box-shadow: 0 22px 54px rgba(0, 0, 0, 0.18);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .dark-band h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
     color: #ffffff;
-    border-radius: 24px;
-    padding: 34px 40px;
+  }
+
+  .dark-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .dark-item {
+    border-radius: 20px;
+    padding: 24px 24px 22px;
+    background-color: rgba(255, 255, 255, 0.065);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.10) 0%,
+      rgba(255, 255, 255, 0.02) 56%,
+      rgba(255, 255, 255, 0.04) 100%
+    );
+    -webkit-backdrop-filter: blur(14px) saturate(185%);
+    backdrop-filter: blur(14px) saturate(185%);
+    font-size: 16.5px;
+    line-height: 1.68;
+    color: #d2d2d7;
+    overflow: hidden;
+  }
+
+  .dark-item > * {
+    position: relative;
+    z-index: 4;
+  }
+
+  .dark-item strong {
+    display: block;
+    margin-bottom: 10px;
+    font-family: var(--display);
+    font-size: 19.5px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  /* ============================================================
+     SLIDE 10 · 3-Week Roadmap + Apple Keynote Obsidian Closing Card
+     ============================================================ */
+  .roadmap-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .roadmap-tag {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    background: var(--blue-soft);
+    color: var(--blue-link);
+    margin-bottom: 12px;
+  }
+
+  .closing-box {
+    border-radius: 28px;
+    padding: 36px 44px;
+    background:
+      radial-gradient(ellipse 68% 82% at 86% 100%, rgba(41, 151, 255, 0.26) 0%, rgba(56, 189, 248, 0.08) 44%, transparent 74%),
+      radial-gradient(ellipse 46% 58% at 12% 0%, rgba(0, 113, 227, 0.16) 0%, transparent 66%),
+      #0a0a0c;
+    color: #ffffff;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 32px;
-    box-shadow: var(--shadow-lg);
+    gap: 40px;
+    box-shadow: 0 26px 64px rgba(0, 0, 0, 0.22);
+    overflow: hidden;
   }
-  .closing-box h2 { margin: 10px 0 10px; font-size: 30px; line-height: 1.32; }
-  .closing-box p { margin: 0; font-size: 17px; color: #d7f1cb; max-width: 760px; line-height: 1.65; }
-  .closing-right { display: flex; flex-direction: column; gap: 10px; min-width: 340px; }
-  .step-chip {
-    background: rgba(255, 255, 255, 0.11);
-    border: 1px solid rgba(159, 232, 112, 0.36);
-    border-radius: 13px;
-    padding: 12px 18px;
-    font-size: 15.5px;
-    font-weight: 700;
-  }
-  .step-chip b { color: var(--lime); font-family: var(--mono); margin-right: 10px; }
 
-  /* ===== Bottom Navigation HUD (Fixed to Real Viewport) ===== */
+  .closing-left {
+    max-width: 780px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .closing-box h2 {
+    margin: 0 0 12px;
+    font-family: var(--display);
+    font-size: 31px;
+    font-weight: 600;
+    line-height: 1.26;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+  }
+
+  .closing-box p {
+    margin: 0 0 22px;
+    font-size: 17.5px;
+    color: #a1a1a6;
+    line-height: 1.66;
+  }
+
+  .closing-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 24px;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: linear-gradient(180deg, rgba(22, 134, 255, 0.96) 0%, rgba(0, 113, 227, 0.96) 100%);
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.48),
+      0 8px 24px rgba(0, 113, 227, 0.36);
+    color: #ffffff;
+    font-family: var(--sans);
+    font-size: 15.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 180ms var(--spring), filter 180ms ease;
+  }
+
+  .closing-cta-btn:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+  }
+
+  .closing-cta-btn:active { transform: scale(0.97); }
+
+  .closing-right {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    min-width: 360px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .step-chip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 20px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.08);
+    -webkit-backdrop-filter: blur(14px) saturate(185%);
+    backdrop-filter: blur(14px) saturate(185%);
+    font-size: 15.5px;
+    font-weight: 500;
+    color: #f5f5f7;
+    overflow: hidden;
+  }
+
+  .step-chip b {
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 600;
+    color: #2997ff;
+  }
+
+  /* ============================================================
+     Floating Bottom macOS Tahoe Liquid Glass HUD
+     ============================================================ */
   .hud {
     position: fixed;
-    bottom: 14px;
+    bottom: 16px;
     left: 24px;
     right: 24px;
     display: flex;
@@ -666,267 +1305,527 @@
     z-index: 80;
     pointer-events: none;
   }
-  .hud-hint {
-    font-size: 12px;
-    color: var(--muted);
-    background: rgba(255, 255, 255, 0.84);
-    backdrop-filter: blur(8px);
-    padding: 6px 14px;
-    border-radius: 999px;
-    border: 1px solid var(--border);
-    pointer-events: auto;
+
+  .hud-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
   }
+
+  .hud-home,
+  .hud-hint,
+  .hud-controls {
+    pointer-events: auto;
+    border-radius: 9999px;
+    background-color: var(--lg-bg);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.28) 0%,
+      rgba(255, 255, 255, 0.05) 55%,
+      rgba(255, 255, 255, 0.14) 100%
+    );
+    -webkit-backdrop-filter: blur(16px) saturate(190%) brightness(1.04);
+    backdrop-filter: blur(16px) saturate(190%) brightness(1.04);
+    box-shadow: var(--lg-shadow);
+    overflow: hidden;
+    transition: background-color 240ms ease, color 240ms ease, box-shadow 240ms ease, transform 180ms var(--spring);
+  }
+
+  .hud-home[data-lc-refract-ready],
+  .hud-controls[data-lc-refract-ready] {
+    backdrop-filter: blur(8px) var(--lc-lg-refract) saturate(195%) brightness(1.04);
+  }
+
+  html.dark .hud-home,
+  html.dark .hud-hint,
+  html.dark .hud-controls,
+  body.on-dark-slide .hud-home,
+  body.on-dark-slide .hud-hint,
+  body.on-dark-slide .hud-controls {
+    background-color: rgba(34, 34, 38, 0.58);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.11) 0%,
+      rgba(255, 255, 255, 0.02) 55%,
+      rgba(255, 255, 255, 0.05) 100%
+    );
+    box-shadow: 0 18px 46px rgba(0, 0, 0, 0.52), 0 2px 10px rgba(0, 0, 0, 0.28);
+  }
+
+  .hud-home {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 16px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .hud-home:hover {
+    background-color: var(--lg-bg-hover);
+    color: var(--blue-link);
+  }
+
+  .hud-hint {
+    padding: 9px 15px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
   .hud-controls {
     display: inline-flex;
     align-items: center;
-    gap: 5px;
-    background: rgba(255, 255, 255, 0.94);
-    backdrop-filter: blur(10px);
-    padding: 5px 8px;
-    border-radius: 999px;
-    border: 1px solid var(--border-strong);
-    box-shadow: var(--shadow-md);
-    pointer-events: auto;
+    gap: 4px;
+    padding: 5px 6px;
   }
-  .hud-btn {
+
+  .hud-btn,
+  .hud-counter {
+    position: relative;
+    z-index: 4;
     border: 0;
     background: transparent;
     color: var(--ink);
-    padding: 6px 13px;
-    border-radius: 999px;
+    padding: 7px 13px;
+    border-radius: 9999px;
+    font-family: var(--sans);
     font-size: 13px;
-    font-weight: 700;
+    font-weight: 500;
     cursor: pointer;
-    transition: background 0.15s, color 0.15s;
+    transition: background-color 150ms ease, color 150ms ease, transform 140ms var(--spring);
   }
-  .hud-btn:hover { background: var(--bg-warm); color: var(--green); }
-  .hud-btn:disabled { opacity: 0.35; cursor: not-allowed; }
-  .hud-btn.primary { background: var(--green); color: #ffffff; }
-  .hud-btn.primary:hover { background: var(--green-deep); color: var(--lime); }
+
+  .hud-btn:hover { background: var(--lg-within-hover); }
+  .hud-btn:active { transform: scale(0.96); }
+  .hud-btn:disabled { opacity: 0.42; cursor: not-allowed; }
+  .hud-btn:disabled:hover { background: transparent; }
+
+  .hud-btn.primary {
+    background: linear-gradient(180deg, rgba(22, 134, 255, 0.96) 0%, rgba(0, 113, 227, 0.96) 100%);
+    color: #ffffff;
+    font-weight: 500;
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.44),
+      0 4px 12px rgba(0, 113, 227, 0.30);
+  }
+
+  .hud-btn.primary:hover {
+    filter: brightness(1.07);
+    color: #ffffff;
+  }
+
+  .hud-btn.primary:disabled,
+  .hud-btn.primary:disabled:hover {
+    background: var(--lg-within);
+    color: var(--muted);
+    box-shadow: none;
+    filter: none;
+    opacity: 0.65;
+  }
+
   .hud-counter {
     font-family: var(--mono);
     font-size: 12.5px;
-    font-weight: 800;
-    color: var(--green);
-    padding: 5px 12px;
-    border-radius: 999px;
-    background: var(--bg-warm);
-    cursor: pointer;
-    border: 0;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--lg-within);
+    font-variant-numeric: tabular-nums;
   }
-  .hud-counter:hover { background: var(--lime); color: var(--green-deep); }
 
-  /* ===== Slide Grid Overview Modal (Press G) ===== */
-  .overview {
+  .hud-counter:hover {
+    background: var(--lg-within-hover);
+    color: var(--blue-link);
+  }
+
+  /* Adaptive light text on dark obsidian cover slide */
+  body.on-dark-slide .hud-home,
+  body.on-dark-slide .hud-btn:not(.primary),
+  body.on-dark-slide .hud-counter {
+    color: #f5f5f7;
+  }
+
+  body.on-dark-slide .hud-hint {
+    color: #a1a1a6;
+  }
+
+  body.on-dark-slide .hud-home:hover,
+  body.on-dark-slide .hud-btn:not(.primary):hover,
+  body.on-dark-slide .hud-counter:hover {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+  }
+
+  body.on-dark-slide .hud-counter {
+    background: rgba(255, 255, 255, 0.10);
+  }
+
+  /* ============================================================
+     Liquid Glass Modals (Slide Overview + WeChat Contact)
+     ============================================================ */
+  .overview,
+  .modal {
     position: fixed;
     inset: 0;
-    background: rgba(12, 53, 30, 0.88);
-    backdrop-filter: blur(10px);
+    background: rgba(0, 0, 0, 0.44);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
     z-index: 200;
     display: none;
     align-items: center;
     justify-content: center;
-    padding: 36px;
+    padding: 28px;
   }
-  .overview.open { display: flex; }
-  .ov-box {
+
+  .overview.open,
+  .modal.open {
+    display: flex;
+  }
+
+  .ov-box,
+  .modal-box {
     width: 100%;
-    max-width: 1080px;
-    background: var(--bg);
-    border-radius: 22px;
-    padding: 28px 30px;
-    box-shadow: var(--shadow-lg);
+    border-radius: 26px;
+    background-color: var(--lg-bg-sheet);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.24) 0%,
+      rgba(255, 255, 255, 0.04) 100%
+    );
+    -webkit-backdrop-filter: blur(28px) saturate(195%) brightness(1.04);
+    backdrop-filter: blur(28px) saturate(195%) brightness(1.04);
+    box-shadow: var(--lg-shadow-sheet);
+    overflow: hidden;
   }
-  .ov-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
-  .ov-head h3 { margin: 0; font-size: 19px; color: var(--ink); }
+
+  html.dark .ov-box,
+  html.dark .modal-box {
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.08) 0%,
+      rgba(255, 255, 255, 0.015) 100%
+    );
+  }
+
+  .ov-box {
+    max-width: 1080px;
+    padding: 28px 32px 32px;
+  }
+
+  .ov-head,
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .ov-head h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
   .ov-close {
     border: 0;
-    background: var(--green-deep);
-    color: var(--lime);
-    border-radius: 999px;
+    background: var(--lg-within);
+    color: var(--ink);
+    border-radius: 9999px;
     padding: 7px 16px;
     font-size: 13px;
-    font-weight: 700;
+    font-weight: 500;
     cursor: pointer;
+    transition: background-color 150ms ease;
   }
-  .ov-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+
+  .ov-close:hover { background: var(--lg-within-hover); }
+
+  .ov-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    position: relative;
+    z-index: 4;
+  }
+
   .ov-item {
-    background: #ffffff;
-    border: 1.5px solid var(--border);
-    border-radius: 14px;
-    padding: 15px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px;
     cursor: pointer;
-    transition: all 0.15s;
+    transition: transform 160ms var(--spring), border-color 160ms ease, box-shadow 160ms ease;
     text-align: left;
   }
-  .ov-item:hover, .ov-item.current { border-color: var(--green); background: #eef9e7; transform: translateY(-2px); }
-  .ov-num { font-family: var(--mono); font-size: 11px; font-weight: 800; color: var(--green); margin-bottom: 6px; }
-  .ov-name { font-size: 14px; font-weight: 700; color: var(--ink); line-height: 1.4; }
 
+  .ov-item:hover,
+  .ov-item.current {
+    border-color: var(--blue);
+    box-shadow: 0 8px 24px rgba(0, 113, 227, 0.14);
+    transform: translateY(-2px);
+  }
+
+  .ov-num {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--blue-link);
+    margin-bottom: 6px;
+  }
+
+  .ov-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.44;
+  }
+
+  /* WeChat Contact Modal */
+  .wechat-box {
+    max-width: 420px;
+    text-align: center;
+    padding: 24px 30px 30px;
+  }
+
+  .wechat-box h3 {
+    margin: 0 0 8px;
+    font-family: var(--display);
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--ink);
+    position: relative;
+    z-index: 4;
+  }
+
+  .wechat-box p {
+    margin: 0 0 18px;
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.65;
+    position: relative;
+    z-index: 4;
+  }
+
+  .wechat-qr-wrap {
+    display: inline-block;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 18px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+    position: relative;
+    z-index: 4;
+  }
+
+  .wechat-qr-wrap img {
+    display: block;
+    width: 220px;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .wechat-note {
+    margin: 14px 0 0 !important;
+    font-size: 12.5px !important;
+    color: var(--subtle) !important;
+  }
+
+  /* ===== Responsive HUD & Modals ===== */
+  @media (max-width: 1080px) {
+    .hud-hint { display: none; }
+    .ov-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 720px) {
+    html, body {
+      overflow: hidden;
+    }
+    .viewport {
+      display: block;
+      overflow-y: auto;
+      overflow-x: hidden;
+      -webkit-overflow-scrolling: touch;
+    }
+    .stage {
+      width: 100% !important;
+      height: auto !important;
+      transform: none !important;
+    }
+    .slide {
+      position: fixed;
+      width: 100%;
+      height: auto;
+      min-height: 100dvh;
+      padding: 24px 18px 92px;
+      transform: none;
+    }
+    .slide.prev { transform: none; }
+    .slide.active {
+      position: relative;
+      transform: none;
+    }
+    .slide[data-cover="1"] {
+      padding: 28px 18px 92px;
+    }
+    .cover-wrap,
+    .grid-2,
+    .grid-3,
+    .grid-4,
+    .compare-grid,
+    .kpi-ribbon,
+    .triage-strip,
+    .demo-split,
+    .sub-pane.active,
+    .process-track,
+    .dark-grid,
+    .roadmap-grid {
+      grid-template-columns: 1fr !important;
+      gap: 14px;
+    }
+    .cover-h1 { font-size: 32px; }
+    .cover-h2 { font-size: 21px; margin-bottom: 16px; }
+    .cover-lead { font-size: 15.5px; margin-bottom: 20px; }
+    .cover-chips { gap: 8px; margin-bottom: 20px; }
+    .cover-chip { font-size: 13.5px; padding: 8px 14px; }
+    .cover-meta { font-size: 13.5px; gap: 6px 16px; }
+    .s-head { margin-bottom: 18px; }
+    .s-title { font-size: 25px; line-height: 1.26; }
+    .s-sub { font-size: 14.5px; }
+    .s-body { justify-content: flex-start; gap: 14px; }
+    .card, .compare-col, .triage-box, .doc-stage, .ladder-card, .dark-band, .closing-box {
+      padding: 20px;
+      border-radius: 18px;
+    }
+    .card h3, .compare-col h3, .triage-box h4 { font-size: 18.5px; }
+    .card p, .check-list, .triage-box p, .clause-view, .alert-row, .ladder-row, .dark-item, .closing-box p {
+      font-size: 15px;
+      line-height: 1.65;
+    }
+    .kpi-ribbon { padding: 14px 18px; }
+    .kpi-cell {
+      padding: 12px 0;
+      border-right: none;
+      border-bottom: 1px solid var(--line);
+    }
+    .kpi-cell:last-child { border-bottom: none; }
+    .kpi-num { font-size: 32px; }
+    .doc-head { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .sub-tabs { display: flex; flex-direction: column; width: 100%; border-radius: 18px; }
+    .sub-tab { width: 100%; text-align: left; font-size: 13.5px; padding: 9px 14px; }
+    .process-line { display: none; }
+    .closing-box { flex-direction: column; align-items: flex-start; gap: 20px; }
+    .closing-box h2 { font-size: 23px; }
+    .closing-right { min-width: 0; width: 100%; }
+    .console-card { border-radius: 20px; }
+    .console-body { padding: 16px; }
+    .console-file { font-size: 13.5px; flex-wrap: wrap; gap: 8px; }
+    .hud {
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      justify-content: center;
+      gap: 6px;
+    }
+    .hud-left { display: none; }
+    .hud-controls {
+      max-width: 100%;
+      padding: 4px 5px;
+      gap: 2px;
+    }
+    .hud-btn, .hud-counter {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    #fsBtn, #printBtn { display: none; }
+    .ov-box { padding: 20px; max-height: 85dvh; overflow-y: auto; }
+    .ov-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ===== Accessibility Fallbacks ===== */
+  @media (prefers-reduced-transparency: reduce) {
+    .hud-home, .hud-hint, .hud-controls, .ov-box, .modal-box, .sub-tabs, .console-card, .dark-item, .cover-chip, .step-chip {
+      -webkit-backdrop-filter: none !important;
+      backdrop-filter: none !important;
+    }
+    .hud-home, .hud-hint, .hud-controls, .ov-box, .modal-box, .sub-tabs {
+      background: var(--surface) !important;
+      border: 1px solid var(--line-strong) !important;
+    }
+    body.on-dark-slide .hud-home,
+    body.on-dark-slide .hud-hint,
+    body.on-dark-slide .hud-controls,
+    .console-card,
+    .dark-item {
+      background: #1d1d1f !important;
+      border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    }
+    [data-lg]::before, [data-lg-interactive]::after { display: none !important; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+    [data-lg-interactive]::after { display: none !important; }
+  }
+
+  /* ===== Print / Export One-Slide-Per-Page Landscape PDF ===== */
   @media print {
     @page { size: 1600px 900px landscape; margin: 0; }
-    html, body { width: 1600px; height: auto; overflow: visible; background: var(--bg); }
-    .progress-track, .hud, .overview, .mode-switch, .sub-tabs { display: none !important; }
-    .viewport { position: static; display: block; background: transparent; }
+    html, body {
+      width: 1600px;
+      height: auto;
+      overflow: visible;
+      background: #f5f5f7;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .progress-track, .hud, .overview, .modal, .mode-switch, .sub-tabs { display: none !important; }
+    .viewport { position: static; display: block; background: transparent !important; }
     .stage { transform: none !important; width: 1600px; height: auto; }
     .slide {
       position: relative !important;
       opacity: 1 !important;
       transform: none !important;
       pointer-events: auto !important;
+      background: var(--bg);
       page-break-after: always;
       break-after: page;
     }
+    .slide[data-cover="1"] { background: #000000 !important; }
     .sub-pane { display: grid !important; grid-template-columns: 1.04fr 0.96fr; gap: 24px; margin-bottom: 14px; }
   }
-
-  .slide { padding: 48px 64px 74px !important; }
-  .s-head { margin-bottom: 24px !important; }
-  .cover-h1 { margin-top: 0 !important; }
-  .closing-box h2 { margin-top: 0 !important; }
-  .num-idx {
-    display: inline-block;
-    font-family: var(--mono);
-    font-size: 20px;
-    font-weight: 800;
-    color: var(--green);
-    margin-right: 10px;
-  }
-  .col-sub {
-    margin: -4px 0 14px;
-    font-size: 16px;
-    font-weight: 700;
-    color: var(--muted);
-  }
-  .card.featured .col-sub { color: var(--green); }
-
-  /* ===== V8: Compact Content-Hugging Cards & Larger Projection Typography (Zero Hollow Voids) ===== */
-  .slide { padding: 44px 64px 74px !important; }
-  .s-head { margin-bottom: 20px !important; }
-  .s-title { font-size: 44px !important; line-height: 1.2 !important; }
-  .s-sub { font-size: 19px !important; margin-top: 10px !important; }
-  .s-body {
-    flex: 1 !important;
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    gap: 24px !important;
-  }
-
-  /* Stop forcing hollow vertical stretch inside grids & cards */
-  .grid-2 { flex: 0 0 auto !important; gap: 26px !important; }
-  .grid-3 { flex: 0 0 auto !important; gap: 24px !important; }
-  .grid-4 { flex: 0 0 auto !important; gap: 22px !important; }
-  .triage-strip { flex: 0 0 auto !important; gap: 22px !important; }
-  .dark-band { flex: 0 0 auto !important; padding: 30px 34px !important; }
-  .dark-grid { flex: 0 0 auto !important; gap: 22px !important; }
-  .demo-split { flex: 0 0 auto !important; align-items: stretch !important; }
-  .sub-pane.active { flex: 0 0 auto !important; align-items: stretch !important; }
-
-  .card {
-    padding: 30px 32px !important;
-    gap: 20px !important;
-    justify-content: space-between !important;
-  }
-  .card h3 { font-size: 24px !important; margin: 0 0 12px !important; line-height: 1.35 !important; }
-  .num-idx { font-size: 22px !important; margin-right: 10px !important; }
-  .col-sub { font-size: 17px !important; margin: -4px 0 16px !important; }
-  .card p { font-size: 18.5px !important; line-height: 1.72 !important; }
-  .card-foot {
-    margin-top: 4px !important;
-    padding-top: 16px !important;
-    font-size: 16.5px !important;
-    line-height: 1.5 !important;
-  }
-  .check-list { gap: 15px !important; font-size: 17.5px !important; margin-top: 6px !important; }
-  .check-list li { line-height: 1.62 !important; }
-  .lime-bar { padding: 22px 30px !important; font-size: 21px !important; }
-
-  /* Slide 4 KPI + Triage */
-  .kpi-card { padding: 28px 26px !important; }
-  .kpi-num { font-size: 48px !important; }
-  .kpi-lbl { font-size: 20px !important; margin-top: 10px !important; }
-  .kpi-desc { font-size: 16px !important; line-height: 1.62 !important; }
-  .triage-box { padding: 28px 28px !important; gap: 20px !important; }
-  .triage-box h4 { font-size: 23px !important; margin-bottom: 14px !important; }
-  .triage-box p { font-size: 18px !important; line-height: 1.7 !important; margin-bottom: 12px !important; }
-  .triage-act { padding: 18px 20px !important; font-size: 17px !important; line-height: 1.68 !important; }
-
-  /* Slides 5, 6, 7 Interactive Demos */
-  .doc-stage { padding: 30px 32px !important; gap: 24px !important; }
-  .doc-title { font-size: 19px !important; }
-  .clause-view { font-size: 18.5px !important; line-height: 1.85 !important; }
-  .clause-tip { margin-top: 4px !important; padding: 16px 20px !important; font-size: 16px !important; }
-  .alert-stack.stretch .alert-row { padding: 20px 24px !important; font-size: 16.5px !important; }
-  .alert-head { font-size: 17px !important; margin-bottom: 6px !important; }
-  .ladder-card { padding: 24px 26px !important; }
-  .ladder-row { font-size: 16.5px !important; padding: 12px 0 !important; }
-
-  /* Slide 9 Dark Band */
-  .dark-band h3 { font-size: 19px !important; letter-spacing: 0.5px !important; margin-bottom: 20px !important; font-family: var(--sans) !important; font-weight: 800 !important; }
-  .dark-item { padding: 26px 26px !important; font-size: 18px !important; line-height: 1.72 !important; }
-  .dark-item strong { font-size: 21px !important; margin-bottom: 10px !important; }
-
-  /* Slide 10 Closing CTA */
-  .closing-box { padding: 38px 44px !important; }
-  .closing-box h2 { font-size: 32px !important; margin: 0 0 14px !important; }
-  .closing-box p { font-size: 18.5px !important; line-height: 1.7 !important; }
-  .closing-right { gap: 12px !important; min-width: 360px !important; }
-  .step-chip { padding: 14px 20px !important; font-size: 16.5px !important; }
-
-
-  .hud-left { display: flex; align-items: center; gap: 10px; }
-  .hud-home {
-    text-decoration: none;
-    background: rgba(255, 255, 255, 0.90);
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(14, 111, 63, 0.22);
-    border-radius: 999px;
-    padding: 7px 14px;
-    font-size: 12.5px;
-    font-weight: 700;
-    color: var(--green);
-    box-shadow: var(--shadow-sm);
-    transition: all .15s;
-  }
-  .hud-home:hover { background: var(--green); color: #ffffff; border-color: var(--green); }
-  .wechat-box { max-width: 420px; text-align: center; padding: 28px 30px; }
-  .wechat-box h3 { margin: 0 0 8px; font-size: 22px; color: var(--ink); }
-  .wechat-box p { margin: 0 0 18px; font-size: 15px; color: var(--muted); line-height: 1.65; }
-  .wechat-qr-wrap {
-    display: inline-block;
-    padding: 12px;
-    background: #ffffff;
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    box-shadow: var(--shadow-sm);
-  }
-  .wechat-qr-wrap img { display: block; width: 220px; height: auto; border-radius: 10px; }
-  .wechat-note { margin-top: 14px !important; font-size: 13px !important; color: var(--muted); }
-
 </style>
 </head>
-<body>
+<body class="on-dark-slide">
 
 <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
 
 <div class="viewport is-cover" id="viewport">
   <main class="stage" id="stage">
 
-    <!-- ==================== SLIDE 01 · COVER ==================== -->
+    <!-- ==================== SLIDE 01 · COVER (APPLE KEYNOTE OBSIDIAN) ==================== -->
     <section class="slide active" data-cover="1" data-title="封面：AI驱动的定制化合同审查系统" data-chapter="01">
-
       <div class="cover-wrap">
         <div>
+          <div class="cover-brand">
+            <img src="/logo.svg" alt="李成律师法律AI工作站">
+            <span>李成律师法律AI工作站 · Forward Deployed Engineering</span>
+          </div>
           <h1 class="cover-h1">AI驱动的定制化合同审查系统</h1>
           <div class="cover-h2">一套<span class="hl">只懂您公司业务</span>的合同审查系统</div>
           <p class="cover-lead">
             由执业律师盘点企业过往 6 至 36 个月的真实合同、历史修订与争议记录，将贵司专属历史规则、程序化硬校验工具与执业律师核心/中等/低三级风险审查结合起来，让商务签约更快、法务把关更准、重大风险提前拦在用印前。
           </p>
           <div class="cover-chips">
-            <span class="cover-chip"><b>01</b>不改造现有 OA / ERP</span>
-            <span class="cover-chip"><b>02</b>客户数据本地私有隔离</span>
-            <span class="cover-chip"><b>03</b>执业律师全程把关兜底</span>
+            <span class="cover-chip" data-lg="pill" data-lg-dark="1"><b>01</b>不改造现有 OA / ERP</span>
+            <span class="cover-chip" data-lg="pill" data-lg-dark="1"><b>02</b>客户数据本地私有隔离</span>
+            <span class="cover-chip" data-lg="pill" data-lg-dark="1"><b>03</b>执业律师全程把关兜底</span>
           </div>
           <div class="cover-meta">
             <span>主讲机构：<strong>上海市锦天城（深圳）律师事务所</strong></span>
@@ -935,7 +1834,7 @@
           </div>
         </div>
 
-        <div class="console-card">
+        <div class="console-card" data-lg="panel" data-lg-dark="1">
           <div class="console-bar">
             <div class="console-dots"><span></span><span></span><span></span></div>
             <span>合同预检实测样本</span>
@@ -946,19 +1845,19 @@
               <span class="console-time">耗时 0.8s</span>
             </div>
             <div class="alert-stack">
-              <div class="alert-row err">
+              <div class="alert-row">
                 <div class="alert-head"><span class="code-tag code-err">ERROR</span> 付款比例加总异常（30% + 95% + 5% = 130%）</div>
                 检出单笔与累计口径混用，建议规范为预付 30%、到货 65%（累计 95%）及质保金 5%。
               </div>
-              <div class="alert-row err">
+              <div class="alert-row">
                 <div class="alert-head"><span class="code-tag code-err">ERROR</span> 质保金退还“自该日起”错锚至质保期起算日</div>
                 前段插入质保期定义导致指代错位，应显式改为“自质保期届满之日起 10 个工作日内”。
               </div>
-              <div class="alert-row warn">
+              <div class="alert-row">
                 <div class="alert-head"><span class="code-tag code-warn">WARN</span> 残留旧版投运条款与企业已搬迁旧地址</div>
                 提示清除冲突残句、更新现行注册地址，外发前删除文档内 3 条内部批注。
               </div>
-              <div class="alert-row ok">
+              <div class="alert-row">
                 <div class="alert-head"><span class="code-tag code-ok">READY</span> 同步生成 Word 修订痕迹版与分级谈判口径</div>
                 常规件 3 分钟出初稿，大客户来稿自动控制微创在 5～8 处以内。
               </div>
@@ -971,6 +1870,10 @@
     <!-- ==================== SLIDE 02 · FOUR PAINS ==================== -->
     <section class="slide" data-title="痛点：纯人工与简单 AI 审合同的四大痛点" data-chapter="02">
       <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">AI驱动的定制化合同审查系统</span>
+          <span class="s-meta-num">02 / 10</span>
+        </div>
         <h2 class="s-title">人工审不过来、简单 AI 用不起来：合同审查的四大痛点</h2>
       </div>
       <div class="s-body">
@@ -980,7 +1883,7 @@
               <h3><span class="num-idx">01</span>换人审就变口径，通用 AI 更是每次“审完就忘”</h3>
               <p>资深法务或顾问律师谈妥的折中条款、公司惯用的付款和违约口径，全散落在旧邮件和个人脑子里；人员变动就重新踩坑，而简单通用 AI 每次都像陌生人，记不住贵司过往怎么改、红线与让步尺度在哪，用久了只觉得死板。</p>
             </div>
-            <div class="card-foot">→ 定制解法：把贵司历史修订、成交口径与习惯固化入库，持续更新、越用越懂业务。</div>
+            <div class="card-foot">定制解法：把贵司历史修订、成交口径与习惯固化入库，持续更新、越用越懂业务。</div>
           </div>
 
           <div class="card">
@@ -988,7 +1891,7 @@
               <h3><span class="num-idx">02</span>简单 AI 见条就改满篇标红，商务拿去谈直接碰壁</h3>
               <p>通用 AI 分不清哪份是强势大客户模板、哪份是自用合同，动辄批出几十处教科书式修改，通篇标红；商务根本发不出去，最后干脆绕开审查流程直接签字，风控形同虚设。</p>
             </div>
-            <div class="card-foot">→ 定制解法：按议价强弱分层过滤，大客户微创 5～8 处核心，中低风险入表备谈。</div>
+            <div class="card-foot">定制解法：按议价强弱分层过滤，大客户微创 5～8 处核心，中低风险入表备谈。</div>
           </div>
 
           <div class="card">
@@ -996,7 +1899,7 @@
               <h3><span class="num-idx">03</span>人工赶进度容易看走眼，大模型又天生不擅长算账</h3>
               <p>月底冲业绩、投标截标前合同扎堆，人工连夜赶稿极易漏掉付款比例加总出错、条款跳号、指代错位、旧模板残词等机械硬伤；而简单用大模型审查，受限于概率生成，算术核验和长文跨段比对同样容易漏报。</p>
             </div>
-            <div class="card-foot">→ 定制解法：机械核验写成确定性程序 1 秒扫清，律师与法务精力全花在实质谈判上。</div>
+            <div class="card-foot">定制解法：机械核验写成确定性程序 1 秒扫清，律师与法务精力全花在实质谈判上。</div>
           </div>
 
           <div class="card">
@@ -1004,85 +1907,87 @@
               <h3><span class="num-idx">04</span>不懂真实业务与交易结构，遇到高危合同没人兜底</h3>
               <p>通用 AI 不了解贵司商业模式、核心技术资产与行业监管要求，遇到多份文件暗埋隐性兜底、单边失衡或资质合规红线时，只会照字面润色词句，既给不出谈判替代方案，出了事也没有执业律师承担把关责任。</p>
             </div>
-            <div class="card-foot">→ 定制解法：结合贵司红线与执业律师三级风险审查，高危交易前置熔断并由律师主审。</div>
+            <div class="card-foot">定制解法：结合贵司红线与执业律师三级风险审查，高危交易前置熔断并由律师主审。</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SLIDE 03 · 3-WAY COMPARE ==================== -->
+    <!-- ==================== SLIDE 03 · ASYMMETRIC 3-WAY COMPARE ==================== -->
     <section class="slide" data-title="对比：传统人工 vs 通用AI vs 定制化审查系统" data-chapter="03">
       <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">AI驱动的定制化合同审查系统</span>
+          <span class="s-meta-num">03 / 10</span>
+        </div>
         <h2 class="s-title">常规人工审稿、通用 AI 与定制化审查系统的本质差别</h2>
       </div>
       <div class="s-body">
-        <div class="grid-3">
-          <div class="card">
-            <div>
-              <h3>常规人工常法</h3>
-              <div class="col-sub">质量靠个人经验，难以复用</div>
-              <ul class="check-list">
-                <li><strong>旺季排队耗时：</strong>大量常规模板小错反复占用资深法务与顾问律师时间。</li>
-                <li><strong>机械硬错难防：</strong>赶进度审稿极易看漏比例算错、跳号、错锚与旧模板残词。</li>
-                <li><strong>经验难以留存：</strong>历次谈妥的折中条款散落在旧邮件里，换经办人就口径不一。</li>
-                <li><strong>难以跨团队复用：</strong>审核标准停留在个人脑中，业务部门用印前无法前置自检。</li>
-              </ul>
-            </div>
+        <div class="compare-grid">
+          <div class="compare-col muted-col">
+            <h3>常规人工常法</h3>
+            <div class="col-sub">质量靠个人经验，难以复用</div>
+            <ul class="check-list">
+              <li><strong>旺季排队耗时：</strong>大量常规模板小错反复占用资深法务与顾问律师时间。</li>
+              <li><strong>机械硬错难防：</strong>赶进度审稿极易看漏比例算错、跳号、错锚与旧模板残词。</li>
+              <li><strong>经验难以留存：</strong>历次谈妥的折中条款散落在旧邮件里，换经办人就口径不一。</li>
+              <li><strong>难以跨团队复用：</strong>审核标准停留在个人脑中，业务部门用印前无法前置自检。</li>
+            </ul>
           </div>
 
-          <div class="card">
-            <div>
-              <h3>市面通用 AI 工具</h3>
-              <div class="col-sub">脱离企业业务，改完用不了</div>
-              <ul class="check-list">
-                <li><strong>抓小放大、漏掉真雷：</strong>不懂产品交付、回款节点与核心资产，常把行业惯例当大错乱改，却放过伤筋动骨的商业条款。</li>
-                <li><strong>不分强弱、把单子改黄：</strong>拿教科书式理想条款硬套强势大客户模板，通篇标红让商务发不出去，拖慢签约甚至谈崩。</li>
-                <li><strong>硬塞条款、反埋违约坑：</strong>不了解企业实际履约能力、开票质保与行业合规，套进通用条款落地不了，签完反倒己方违约。</li>
-                <li><strong>审完就忘、口径前后打架：</strong>记不住公司历史审核习惯与谈判让步尺度，每次审查从零开始，同类合同反复扯皮。</li>
-              </ul>
-            </div>
+          <div class="compare-col muted-col">
+            <h3>市面通用 AI 工具</h3>
+            <div class="col-sub">脱离企业业务，改完用不了</div>
+            <ul class="check-list">
+              <li><strong>抓小放大、漏掉真雷：</strong>不懂产品交付、回款节点与核心资产，常把行业惯例当大错乱改，却放过伤筋动骨的商业条款。</li>
+              <li><strong>不分强弱、把单子改黄：</strong>拿教科书式理想条款硬套强势大客户模板，通篇标红让商务发不出去，拖慢签约甚至谈崩。</li>
+              <li><strong>硬塞条款、反埋违约坑：</strong>不了解企业实际履约能力、开票质保与行业合规，套进通用条款落地不了，签完反倒己方违约。</li>
+              <li><strong>审完就忘、口径前后打架：</strong>记不住公司历史审核习惯与谈判让步尺度，每次审查从零开始，同类合同反复扯皮。</li>
+            </ul>
           </div>
 
-          <div class="card featured">
-            <div>
-              <h3>AI驱动的定制化合同审查系统</h3>
-              <div class="col-sub">懂业务、有分寸、程序防漏</div>
-              <ul class="check-list">
-                <li><strong>历史规则＋律师分级双检：</strong>老问题按贵司真实案卷精准拦截，新条款按核心/中等/低三级风险逐条排查不漏审。</li>
-                <li><strong>程序硬校验零漏报：</strong>比例加总、锚点、旧址、友商残词、涉密词 1 秒扫清。</li>
-                <li><strong>三级分级人机分工：</strong>常规件三档全量出稿；大客户仅将核心风险控在 5～8 处微创修订，中低风险入表备谈；高危件律师把关。</li>
-                <li><strong>随业务持续更新：</strong>新模板与新成交口径经律师审核入库，老问题不复发。</li>
-              </ul>
-            </div>
+          <div class="compare-col featured" data-lg="panel" data-lg-dark="1">
+            <h3>AI驱动的定制化合同审查系统</h3>
+            <div class="col-sub">懂业务、有分寸、程序防漏</div>
+            <ul class="check-list">
+              <li><strong>历史规则＋律师分级双检：</strong>老问题按贵司真实案卷精准拦截，新条款按核心/中等/低三级风险逐条排查不漏审。</li>
+              <li><strong>程序硬校验零漏报：</strong>比例加总、锚点、旧址、友商残词、涉密词 1 秒扫清。</li>
+              <li><strong>三级分级人机分工：</strong>常规件三档全量出稿；大客户仅将核心风险控在 5～8 处微创修订，中低风险入表备谈；高危件律师把关。</li>
+              <li><strong>随业务持续更新：</strong>新模板与新成交口径经律师审核入库，老问题不复发。</li>
+            </ul>
           </div>
         </div>
-        <div class="lime-bar">商务送审前先清硬错误，法务谈判时自带让步口径，高风险项目由执业律师前置把关</div>
+        <div class="takeaway-strip">商务送审前先清硬错误，法务谈判时自带让步口径，高风险项目由执业律师前置把关</div>
       </div>
     </section>
 
     <!-- ==================== SLIDE 04 · EMPIRICAL BASELINE ==================== -->
     <section class="slide" data-title="实证：某装备制造企业4年全量样本" data-chapter="04">
       <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">AI驱动的定制化合同审查系统</span>
+          <span class="s-meta-num">04 / 10</span>
+        </div>
         <h2 class="s-title">某智能装备制造企业实测：4 年 150 份合同做成的三级分诊体系</h2>
       </div>
       <div class="s-body">
-        <div class="grid-4">
-          <div class="kpi-card">
+        <div class="kpi-ribbon">
+          <div class="kpi-cell">
             <div class="kpi-num">150 份</div>
             <div class="kpi-lbl">历史全量合同挖掘</div>
             <div class="kpi-desc">涵盖央国企销售、自用模板、上游采购、委外加工、研发合作与债权重组。</div>
           </div>
-          <div class="kpi-card">
+          <div class="kpi-cell">
             <div class="kpi-num">2,238 条</div>
             <div class="kpi-lbl">真实律师修订提炼</div>
             <div class="kpi-desc">叠加 129 条实战批注与 37 份内部初审后由律师二次补漏的双层样本。</div>
           </div>
-          <div class="kpi-card">
+          <div class="kpi-cell">
             <div class="kpi-num">10 大类</div>
             <div class="kpi-lbl">全业务合同分类</div>
             <div class="kpi-desc">覆盖母公司与全部关联分子公司，按合同类别与对手强弱自动匹配规则。</div>
           </div>
-          <div class="kpi-card">
+          <div class="kpi-cell">
             <div class="kpi-num">18 / 18</div>
             <div class="kpi-lbl">历史漏洞秒级命中</div>
             <div class="kpi-desc">预检程序在 6 份经典历史真单上 1 秒全部命中预期风险，零漏报。</div>
@@ -1092,23 +1997,26 @@
         <div class="triage-strip">
           <div class="triage-box">
             <div>
-              <h4>一级 · 常规质检与模板严审</h4>
+              <span class="tier-pill t1">一级分诊</span>
+              <h4>常规质检与模板严审</h4>
               <p><strong>适用范围：</strong>自用销售/采购模板、委外加工、房产租赁、代办保险、人事外包。</p>
               <p><strong>审核目标：</strong>在商务外发与用印前，一次扫清比例、锚点、残词与跳号硬错。</p>
             </div>
             <div class="triage-act"><strong>执行动作：</strong>程序全量校验算术比例、起算锚点、残词、跳号与合规红线，3 分钟出审查初稿。</div>
           </div>
-          <div class="triage-box t2">
+          <div class="triage-box">
             <div>
-              <h4>二级 · 重点博弈与微创让步</h4>
+              <span class="tier-pill t2">二级分诊</span>
+              <h4>重点博弈与微创让步</h4>
               <p><strong>适用范围：</strong>央国企大客户销售、上游本体大厂采购、产学研与渠道居间合作。</p>
               <p><strong>审核目标：</strong>既保住核心软件 IP 与赔付封顶，又控制改动篇幅，便于商务谈成。</p>
             </div>
             <div class="triage-act"><strong>执行动作：</strong>分析覆盖核心/中等/低三档，外发修订只落 5～8 处核心风险与硬错，中低风险入表备谈并附三级让步话术。</div>
           </div>
-          <div class="triage-box t3">
+          <div class="triage-box">
             <div>
-              <h4>三级 · 高危非标专项熔断</h4>
+              <span class="tier-pill t3">三级分诊</span>
+              <h4>高危非标专项熔断</h4>
               <p><strong>适用范围：</strong>多方债权转让、关联债务承接、对外担保、电力持票挂靠、股权安排。</p>
               <p><strong>审核目标：</strong>拦住隐性千万级兜底、违规对外披露与资质挂靠刑事风险。</p>
             </div>
@@ -1121,6 +2029,10 @@
     <!-- ==================== SLIDE 05 · LIVE DEMO 1 (SOE IP) ==================== -->
     <section class="slide" data-title="演练①：央国企采购合同 IP 与源码攻防" data-chapter="05">
       <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">AI驱动的定制化合同审查系统</span>
+          <span class="s-meta-num">05 / 10</span>
+        </div>
         <h2 class="s-title">实战演练 ①：央国企采购合同中的软件 IP 与源码攻防</h2>
         <p class="s-sub">背景：某大型电力央企采购标准软硬件及实施服务，却套用技术开发格式模板。</p>
       </div>
@@ -1151,11 +2063,11 @@
 
           <div class="right-col">
             <div class="alert-stack">
-              <div class="alert-row err">
+              <div class="alert-row">
                 <div class="alert-head"><span class="code-tag code-err">ERROR</span> 命中高危词：源代码 / 批量产品生产制造</div>
                 对软件产品而言，批量生产制造与销售等同于复制和发行权失控，必须限定为甲方自身业务范围内使用。
               </div>
-              <div class="alert-row warn">
+              <div class="alert-row">
                 <div class="alert-head"><span class="code-tag code-warn">WARN</span> 合同定性预警：套用“研究开发成果”用语</div>
                 改为“本合同项下成果”，并联动增加侵权免责三项除外，降低被整体认定为委托开发的风险。
               </div>
@@ -1177,6 +2089,10 @@
     <!-- ==================== SLIDE 06 · LIVE DEMO 2 (TEMPLATES) ==================== -->
     <section class="slide" data-title="演练②：自用模板 1 秒拦截比例与错锚" data-chapter="06">
       <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">AI驱动的定制化合同审查系统</span>
+          <span class="s-meta-num">06 / 10</span>
+        </div>
         <h2 class="s-title">实战演练 ②：自用销售模板 1 秒拦截算术、错锚与残词</h2>
       </div>
       <div class="s-body">
@@ -1209,19 +2125,19 @@
           </div>
 
           <div class="alert-stack stretch">
-            <div class="alert-row err">
+            <div class="alert-row">
               <div class="alert-head"><span class="code-tag code-err">ERROR</span> 付款比例加总异常（30% + 95% + 5% = 130%）</div>
               自动抽取各节点比例求和，加总不等于 100% 或预付款留空即标红拦截。
             </div>
-            <div class="alert-row err">
+            <div class="alert-row">
               <div class="alert-head"><span class="code-tag code-err">ERROR</span> 质保金错锚（“自该日起”）＋ 旧版“投运后”残句</div>
               检测到新版验收兜底条款与旧版投运残句并存，以及质保金处使用模糊指代词，直接阻断发稿。
             </div>
-            <div class="alert-row err">
+            <div class="alert-row">
               <div class="alert-head"><span class="code-tag code-err">ERROR</span> 外部同业模板残词与已搬迁旧地址扫描</div>
               历史实测曾在一份千段长合同中 1 秒扫出 13 处误留的他方公司名与内审邮箱，以及多份旧址残留。
             </div>
-            <div class="alert-row warn">
+            <div class="alert-row">
               <div class="alert-head"><span class="code-tag code-warn">WARN</span> 编号跳号（3) → 5)）＋ 管辖未统一 ＋ 残留内部批注</div>
               提醒外发前清理内部沟通批注，避免把商务底牌直接发给交易对手。
             </div>
@@ -1233,10 +2149,14 @@
     <!-- ==================== SLIDE 07 · LIVE DEMO 3 (BUYER + L3) ==================== -->
     <section class="slide" data-title="演练③：上游采购与高危债转熔断" data-chapter="07">
       <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">AI驱动的定制化合同审查系统</span>
+          <span class="s-meta-num">07 / 10</span>
+        </div>
         <h2 class="s-title">实战演练 ③：上游霸王采购条款与高危非标债转熔断</h2>
       </div>
       <div class="s-body">
-        <div class="sub-tabs">
+        <div class="sub-tabs" data-lg="bar">
           <button class="sub-tab active" data-sub="sub-buy">场景 A · 上游核心设备采购（买方立场）</button>
           <button class="sub-tab" data-sub="sub-l3">场景 B · 多方债权转让与对外隔离（三级熔断）</button>
         </div>
@@ -1263,15 +2183,15 @@
             <div class="clause-tip"><strong>讲评要点：</strong>订单总价仅十余万元，对方却写了高达总价 7 倍的违约金与专利无偿转让条款。定制规则直接按我方“系统集成商”身份一键纠偏。</div>
           </div>
           <div class="alert-stack stretch">
-            <div class="alert-row err">
+            <div class="alert-row">
               <div class="alert-head"><span class="code-tag code-err">ERROR</span> 检出霸王专利条款（“无偿转让给乙方”）</div>
               拆分为三层权属：卖方原有归卖方、我方既有归我方、我方集成与二次开发衍生成果归我方独立所有。
             </div>
-            <div class="alert-row err">
+            <div class="alert-row">
               <div class="alert-head"><span class="code-tag code-err">ERROR</span> 缺失正常转售与系统集成授权 ＋ 卖方交货免责</div>
               增补转售及集成权利句，删除不交货仅退预付款免责，补齐逾期交货违约金与解约权。
             </div>
-            <div class="alert-row warn">
+            <div class="alert-row">
               <div class="alert-head"><span class="code-tag code-warn">WARN</span> 违约金畸高且技术资料保密无期限</div>
               违约金封顶于合同总价 20% 并前置限期纠正，保密期限定终止后 3 年并补四项公知除外。
             </div>
@@ -1299,15 +2219,15 @@
             <div class="clause-tip"><strong>讲评要点：</strong>系统遇到“新债清偿/差额补足/独立担保/资质挂靠”直接触发三级熔断，绝不盲目改词，先由律师做结构诊断再定文本。</div>
           </div>
           <div class="alert-stack stretch">
-            <div class="alert-row err">
+            <div class="alert-row">
               <div class="alert-head"><span class="code-tag code-err">L3 熔断</span> 拦截“新债清偿 ＋ 差额补足”千万级隐性兜底</div>
               先问三题（是否需要、对谁有利、能否删并），改写为转让生效即时消灭旧债，删去过手项目不实陈述。
             </div>
-            <div class="alert-row err">
+            <div class="alert-row">
               <div class="alert-head"><span class="code-tag code-err">ERROR</span> 对外出示版隔离扫描检出内部敏感词</div>
               检出「采购合同」「实际负责实施」，自动阻断外发，避免触发业主合同违约追责。
             </div>
-            <div class="alert-row warn">
+            <div class="alert-row">
               <div class="alert-head"><span class="code-tag code-warn">WARN</span> 同步提示债务人资信与破产撤销权风险</div>
               提醒查验债务人被执行状态、标的债权无查封质押及企业破产法第三十二条六个月撤销期风险。
             </div>
@@ -1319,6 +2239,10 @@
     <!-- ==================== SLIDE 08 · FOUR DELIVERABLES ==================== -->
     <section class="slide" data-title="交付：企业拿到的四项具体成果" data-chapter="08">
       <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">AI驱动的定制化合同审查系统</span>
+          <span class="s-meta-num">08 / 10</span>
+        </div>
         <h2 class="s-title">定制落地后，企业实际拿到手的四项成果</h2>
       </div>
       <div class="s-body">
@@ -1361,48 +2285,48 @@
     <!-- ==================== SLIDE 09 · GOVERNANCE & SECURITY ==================== -->
     <section class="slide" data-title="安全：受控更新与三大保障承诺" data-chapter="09">
       <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">AI驱动的定制化合同审查系统</span>
+          <span class="s-meta-num">09 / 10</span>
+        </div>
         <h2 class="s-title">规则怎么持续更新？数据安全与责任归属怎么保障？</h2>
       </div>
       <div class="s-body">
-        <div class="grid-4">
-          <div class="card">
-            <div>
-              <h3><span class="num-idx">01</span>捕获四类实战变更</h3>
-              <p>律师终审微调、大客户反改与盖章终稿、公司新模板、履约争议经验，审稿后自动进入分析队列。</p>
-            </div>
+        <div class="process-track">
+          <div class="process-step">
+            <div class="process-step-head"><span class="process-badge">01</span><span class="process-line"></span></div>
+            <h3>捕获四类实战变更</h3>
+            <p>律师终审微调、大客户反改与盖章终稿、公司新模板、履约争议经验，审稿后自动进入分析队列。</p>
           </div>
-          <div class="card">
-            <div>
-              <h3><span class="num-idx">02</span>个案让步不入通则</h3>
-              <p>差分程序提取实质改动并暂存候选池，单次项目的特殊商务妥协仅留案卷，不污染规则库。</p>
-            </div>
+          <div class="process-step">
+            <div class="process-step-head"><span class="process-badge">02</span><span class="process-line"></span></div>
+            <h3>个案让步不入通则</h3>
+            <p>差分程序提取实质改动并暂存候选池，单次项目的特殊商务妥协仅留案卷，不污染规则库。</p>
           </div>
-          <div class="card">
-            <div>
-              <h3><span class="num-idx">03</span>红线与历史全量回测</h3>
-              <p>升级前必跑强制红线检查与历史合同 100% 回归测试，漏检 1 项旧问题即自动阻断。</p>
-            </div>
+          <div class="process-step">
+            <div class="process-step-head"><span class="process-badge">03</span><span class="process-line"></span></div>
+            <h3>红线与历史全量回测</h3>
+            <p>升级前必跑强制红线检查与历史合同 100% 回归测试，漏检 1 项旧问题即自动阻断。</p>
           </div>
-          <div class="card">
-            <div>
-              <h3><span class="num-idx">04</span>全量经人工确认写入</h3>
-              <p>正常审稿交付优先，每条新规则须经执业律师明确批复后方可升级版本号并留痕。</p>
-            </div>
+          <div class="process-step">
+            <div class="process-step-head"><span class="process-badge">04</span><span class="process-line"></span></div>
+            <h3>全量经人工确认写入</h3>
+            <p>正常审稿交付优先，每条新规则须经执业律师明确批复后方可升级版本号并留痕。</p>
           </div>
         </div>
 
         <div class="dark-band">
           <h3>企业管理层最关心的三个问题</h3>
           <div class="dark-grid">
-            <div class="dark-item">
+            <div class="dark-item" data-lg="panel" data-lg-dark="1" data-lg-interactive="1">
               <strong>01 · 数据安不安全？</strong>
               一企一库本地私有隔离运行，贵司历史合同、客户名单与价格条款绝不与其他客户混用，绝不上传公网模型参与训练。
             </div>
-            <div class="dark-item">
+            <div class="dark-item" data-lg="panel" data-lg-dark="1" data-lg-interactive="1">
               <strong>02 · AI 会不会乱改规则？</strong>
               软件源码、核心知识产权、财务合规、对外担保与重大监管红线全部冻结锁定，任何更新只允许加强、严禁放宽。
             </div>
-            <div class="dark-item">
+            <div class="dark-item" data-lg="panel" data-lg-dark="1" data-lg-interactive="1">
               <strong>03 · 出了高风险谁兜底？</strong>
               AI 负责提速与机械防漏，法律判断权始终归执业律师。大额博弈与高危非标交易自动升级由锦天城律师团队把关出具意见。
             </div>
@@ -1414,27 +2338,34 @@
     <!-- ==================== SLIDE 10 · 3-WEEK ROADMAP & CTA ==================== -->
     <section class="slide" data-title="落地：三周上线安排与免费诊断体验" data-chapter="10">
       <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">AI驱动的定制化合同审查系统</span>
+          <span class="s-meta-num">10 / 10</span>
+        </div>
         <h2 class="s-title">不折腾 IT 部门，2～3 周即可为贵司定制上线</h2>
       </div>
       <div class="s-body">
-        <div class="grid-3">
+        <div class="roadmap-grid">
           <div class="card">
             <div>
-              <h3><span class="num-idx">第 1 周</span>全量读取历史合同</h3>
+              <span class="roadmap-tag">第 1 周</span>
+              <h3>全量读取历史合同</h3>
               <p>收集贵司自用模板、大客户来稿、历史修订稿及争议函件，梳理业务分类、议价地位与常见疏漏。</p>
             </div>
             <div class="card-foot">产出：《合同分类表》＋历史风险体检简报</div>
           </div>
           <div class="card">
             <div>
-              <h3><span class="num-idx">第 2 周</span>编写规则库与预检脚本</h3>
+              <span class="roadmap-tag">第 2 周</span>
+              <h3>编写规则库与预检脚本</h3>
               <p>按业务类别编写审核标准与三级谈判让步口径，开发专属预检程序，并用贵司历史真单做全量回测。</p>
             </div>
             <div class="card-foot">产出：定制技能 V1 ＋ 硬校验脚本 ＋ 标准手册</div>
           </div>
           <div class="card">
             <div>
-              <h3><span class="num-idx">第 3 周起</span>盖章定基线，投入日常</h3>
+              <span class="roadmap-tag">第 3 周起</span>
+              <h3>盖章定基线，投入日常</h3>
               <p>管理层与法务盖章确认关键商务参数后正式启用，日常合同按三级机制流转，并随新终稿持续维护。</p>
             </div>
             <div class="card-foot">持续服务：日常极速审查 ＋ 高危兜底 ＋ 定期更新</div>
@@ -1442,14 +2373,15 @@
         </div>
 
         <div class="closing-box">
-          <div>
+          <div class="closing-left">
             <h2>发来 3～5 份贵司常用合同，先做一次免费定制诊断演示</h2>
             <p>无需先采购复杂软件。带几份贵司最头疼的大客户来稿或自用模板过来，我们用真实案例演示预检、微创修订与谈判让步方案，满意后再启动正式定制部署。</p>
+            <button class="closing-cta-btn" type="button" id="closingContactBtn">扫码预约免费诊断演示</button>
           </div>
           <div class="closing-right">
-            <div class="step-chip"><b>01</b>精选 3～5 份贵司常用合同样本</div>
-            <div class="step-chip"><b>02</b>现场演示定制预检与微创修订</div>
-            <div class="step-chip"><b>03</b>2～3 周上线贵司专属合同审查系统</div>
+            <div class="step-chip" data-lg="pill" data-lg-dark="1"><b>01</b>精选 3～5 份贵司常用合同样本</div>
+            <div class="step-chip" data-lg="pill" data-lg-dark="1"><b>02</b>现场演示定制预检与微创修订</div>
+            <div class="step-chip" data-lg="pill" data-lg-dark="1"><b>03</b>2～3 周上线贵司专属合同审查系统</div>
           </div>
         </div>
       </div>
@@ -1458,27 +2390,28 @@
   </main>
 </div>
 
-<!-- Fixed Viewport Bottom Navigation HUD -->
+<!-- Fixed Viewport Floating Liquid Glass HUD -->
 <div class="hud">
   <div class="hud-left">
-    <a class="hud-home" href="/fde/" title="返回 FDE 专题目录">← FDE 目录</a>
-    <div class="hud-hint">键盘 ← / → 或空格翻页 · 按 G 呼出目录 · 按 F 全屏演示</div>
+    <a class="hud-home" href="/fde/" title="返回 FDE 专题目录" data-lg="bar" data-lg-refract="1">← FDE 目录</a>
+    <div class="hud-hint" data-lg="bar">← / → 或空格翻页 · G 目录 · F 全屏</div>
   </div>
-  <div class="hud-controls">
-    <button class="hud-btn" id="prevBtn">← 上一页</button>
-    <button class="hud-counter" id="counterBtn" title="点击查看全部页面（快捷键 G）">01 / 10</button>
-    <button class="hud-btn primary" id="nextBtn">下一页 →</button>
+  <div class="hud-controls" data-lg="bar" data-lg-refract="1">
+    <button class="hud-btn" id="prevBtn">上一页</button>
+    <button class="hud-counter" id="counterBtn" title="查看全部页面（快捷键 G）">01 / 10</button>
+    <button class="hud-btn primary" id="nextBtn">下一页</button>
+    <button class="hud-btn" id="themeBtn" title="切换浅色/深色外观">深色</button>
     <button class="hud-btn" id="fsBtn" title="全屏演示（快捷键 F）">全屏</button>
     <button class="hud-btn" id="contactBtn" title="扫码联系李成律师">联系律师</button>
-    <button class="hud-btn" onclick="window.print()" title="打印或导出每页一屏 PDF">导出 PDF</button>
+    <button class="hud-btn" id="printBtn" onclick="window.print()" title="打印或导出每页一屏 PDF">导出 PDF</button>
   </div>
 </div>
 
-<!-- WeChat Contact Modal -->
+<!-- WeChat Contact Modal (Liquid Glass Sheet) -->
 <div class="modal wechat-contact" id="wechatModal" aria-hidden="true">
-  <div class="modal-box wechat-box">
-    <div class="modal-head" style="justify-content: flex-end; margin-bottom: 4px;">
-      <button class="hud-btn" id="closeWechatBtn">关闭</button>
+  <div class="modal-box wechat-box" data-lg="panel">
+    <div class="modal-head" style="justify-content: flex-end; margin-bottom: 6px;">
+      <button class="ov-close" id="closeWechatBtn">关闭</button>
     </div>
     <h3>联系李成律师</h3>
     <p>上海市锦天城（深圳）律师事务所<br>扫码添加微信，预约企业定制化合同审查系统诊断演示</p>
@@ -1489,9 +2422,9 @@
   </div>
 </div>
 
-<!-- Slide Grid Overview Modal -->
+<!-- Slide Grid Overview Modal (Liquid Glass Sheet) -->
 <div class="overview" id="overview">
-  <div class="ov-box">
+  <div class="ov-box" data-lg="panel">
     <div class="ov-head">
       <h3>全套课件目录（点击任意页直接跳转）</h3>
       <button class="ov-close" id="ovClose">关闭 (ESC)</button>
@@ -1501,6 +2434,8 @@
 </div>
 
 <script>
+(() => {
+  /* ===== Stage Scaling & Slide Navigation ===== */
   const STAGE_W = 1600;
   const STAGE_H = 900;
   const viewport = document.getElementById('viewport');
@@ -1515,19 +2450,295 @@
   const nextBtn = document.getElementById('nextBtn');
   const overview = document.getElementById('overview');
   const ovGrid = document.getElementById('ovGrid');
+  const themeBtn = document.getElementById('themeBtn');
+  const wechatModal = document.getElementById('wechatModal');
 
   function fitStage() {
-    const vw = window.innerWidth;
-    const vh = window.innerHeight;
-    const scale = Math.min(vw / STAGE_W, vh / STAGE_H);
+    if (window.innerWidth <= 720) {
+      stage.style.transform = 'none';
+      return;
+    }
+    const scale = Math.min(window.innerWidth / STAGE_W, window.innerHeight / STAGE_H);
     stage.style.transform = `scale(${scale})`;
   }
   window.addEventListener('resize', fitStage);
   document.addEventListener('fullscreenchange', () => setTimeout(fitStage, 60));
   fitStage();
 
-  function pad(n) { return String(n).padStart(2, '0'); }
+  const pad = (n) => String(n).padStart(2, '0');
 
+  /* ===== Embedded Apple Liquid Glass Optical Engine (Snell Refraction + Retina Specular Rim) ===== */
+  const SVG_NS = 'http://www.w3.org/2000/svg';
+  const isChromium = /Chrom(?:e|ium)\//i.test(navigator.userAgent) && !/Firefox\//i.test(navigator.userAgent);
+  const reducedTransparency = () => window.matchMedia?.('(prefers-reduced-transparency: reduce)').matches;
+  const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
+
+  let svgDefs = null;
+  const filterCache = new Map();
+  const rimCache = new Map();
+  let filterIdx = 0;
+
+  function getDefs() {
+    if (svgDefs && svgDefs.isConnected) return svgDefs;
+    const svg = document.createElementNS(SVG_NS, 'svg');
+    svg.setAttribute('width', '0');
+    svg.setAttribute('height', '0');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.style.cssText = 'position:fixed;width:0;height:0;overflow:hidden;pointer-events:none;z-index:-1;';
+    svgDefs = document.createElementNS(SVG_NS, 'defs');
+    svg.appendChild(svgDefs);
+    document.body.appendChild(svg);
+    return svgDefs;
+  }
+
+  function svgEl(tag, attrs) {
+    const el = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, String(v));
+    return el;
+  }
+
+  function roundedRectEdge(x, y, hw, hh, r, out) {
+    const qx = Math.abs(x) - (hw - r);
+    const qy = Math.abs(y) - (hh - r);
+    const sx = x < 0 ? -1 : 1;
+    const sy = y < 0 ? -1 : 1;
+    if (qx > 0 && qy > 0) {
+      const len = Math.hypot(qx, qy);
+      const inv = len > 1e-6 ? 1 / len : 0;
+      out.distance = len - r;
+      out.nx = sx * qx * inv;
+      out.ny = sy * qy * inv;
+      return;
+    }
+    if (qx > qy) { out.distance = qx - r; out.nx = sx; out.ny = 0; return; }
+    out.distance = qy - r; out.nx = 0; out.ny = sy;
+  }
+
+  function buildRim(w, h, r, isBar, dark) {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const key = `${w}x${h}r${r}|${isBar ? 'a' : 'd'}|${dark ? '1' : '0'}|${dpr}`;
+    if (rimCache.has(key)) return rimCache.get(key);
+
+    const cols = Math.max(1, Math.round(w * dpr));
+    const rows = Math.max(1, Math.round(h * dpr));
+    const canvas = document.createElement('canvas');
+    canvas.width = cols;
+    canvas.height = rows;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return null;
+
+    const img = ctx.createImageData(cols, rows);
+    const data = img.data;
+    const hw = w / 2, hh = h / 2;
+    const halfPx = 0.5 / dpr;
+    const edge = { distance: 0, nx: 0, ny: 0 };
+    const shine = isBar ? (dark ? 0.42 : 0.72) : (dark ? 0.38 : 0.62);
+    const edgeRgb = dark ? [255, 255, 255] : [0, 0, 0];
+    const edgeAlpha = dark ? 0.14 : 0.085;
+    const band = (isBar ? 7.5 : 3.6) + 2 / dpr;
+
+    for (let row = 0; row < rows; row++) {
+      const py = ((row + 0.5) / rows) * h - hh;
+      const distY = hh - Math.abs(py);
+      const innerX = distY > band ? hw - Math.max(band, distY < r ? r : 0) : 0;
+      const skipFrom = innerX > 0 ? Math.ceil(((hw - innerX) / w) * cols) : cols;
+      const skipTo = cols - skipFrom;
+      for (let col = 0; col < cols; col++) {
+        if (col === skipFrom && skipTo > skipFrom) col = skipTo;
+        const px = ((col + 0.5) / cols) * w - hw;
+        roundedRectEdge(px, py, hw, hh, r, edge);
+        const depth = -edge.distance;
+        if (depth < -halfPx || depth > band) continue;
+
+        const cover = clamp((depth + halfPx) * dpr, 0, 1);
+        const lined = clamp((Math.min(0.6, depth + halfPx) - Math.max(0, depth - halfPx)) * dpr, 0, 1);
+        const inside = Math.max(0, depth);
+        let light = 0;
+        if (isBar) {
+          const vert = Math.abs(edge.ny);
+          const dk = Math.max(0, -(edge.nx + edge.ny) * Math.SQRT1_2);
+          const df = Math.max(0, (edge.nx + edge.ny) * Math.SQRT1_2);
+          const dir = Math.max(Math.pow(vert, 2.2), 0.72 * Math.pow(dk, 1.6), 0.45 * Math.pow(df, 1.8));
+          const line = inside < 1.35 ? 1 - Math.pow(inside / 1.35, 1.5) : 0;
+          const glow = 0.28 * Math.exp(-inside / 2.2) * Math.max(0, 1 - inside / 7.5);
+          light = shine * dir * Math.max(line, glow) * cover;
+        } else {
+          const dk = Math.max(0, -(edge.nx + edge.ny) * Math.SQRT1_2);
+          const df = Math.max(0, (edge.nx + edge.ny) * Math.SQRT1_2);
+          const dir = Math.min(1.25, 0.22 + 0.92 * Math.pow(dk, 1.35) + 0.52 * Math.pow(df, 1.6));
+          const rw = 1.35 * (1 + 0.35 * Math.max(dk, df));
+          const line = inside < rw ? 1 - Math.pow(inside / rw, 1.45) : 0;
+          const glow = 0.16 * Math.exp(-inside / 2.0) * Math.max(0, 1 - inside / 5.5);
+          light = shine * dir * Math.max(line, glow) * cover;
+        }
+        const la = edgeAlpha * lined * (1 - clamp(light, 0, 1));
+        const ta = clamp(light + la, 0, 1);
+        if (ta <= 0.002) continue;
+        const i = (row * cols + col) * 4;
+        data[i] = Math.round((255 * light + edgeRgb[0] * la) / ta);
+        data[i + 1] = Math.round((255 * light + edgeRgb[1] * la) / ta);
+        data[i + 2] = Math.round((255 * light + edgeRgb[2] * la) / ta);
+        data[i + 3] = Math.round(ta * 255);
+      }
+    }
+    ctx.putImageData(img, 0, 0);
+    const url = canvas.toDataURL('image/png');
+    rimCache.set(key, url);
+    return url;
+  }
+
+  function buildRefractFilter(w, h, r) {
+    if (!isChromium || w * h > 96000) return null;
+    const key = `${w}x${h}r${r}`;
+    if (filterCache.has(key)) return filterCache.get(key);
+
+    const minSide = Math.min(w, h);
+    const bezel = clamp(minSide * 0.32, 8, 16);
+    const thickness = clamp(minSide * 0.28, 10, 18);
+    const samples = new Float32Array(128);
+    let maxS = 1e-4;
+    for (let i = 0; i < 128; i++) {
+      const t = Math.max(0.002, i / 127);
+      const surf = Math.pow(1 - Math.pow(1 - t, 4), 0.25);
+      const inc = Math.atan(Math.pow(1 - t, 3) / Math.max(Math.pow(surf, 3), 1e-4));
+      const refr = Math.asin(clamp(Math.sin(inc) / 1.5, -0.999, 0.999));
+      const s = Math.tan(inc - refr) * (thickness + surf * bezel);
+      samples[i] = s;
+      if (s > maxS) maxS = s;
+    }
+
+    const canvas = document.createElement('canvas');
+    canvas.width = w;
+    canvas.height = h;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return null;
+    const img = ctx.createImageData(w, h);
+    new Uint32Array(img.data.buffer).fill(0xff808080);
+    const data = img.data;
+    const hw = w / 2, hh = h / 2;
+    const edge = { distance: 0, nx: 0, ny: 0 };
+    const skipBand = bezel + 2;
+
+    for (let row = 0; row < h; row++) {
+      const py = row + 0.5 - hh;
+      const distY = hh - Math.abs(py);
+      const innerX = distY > skipBand ? hw - Math.max(skipBand, distY < r ? r : 0) : 0;
+      const skipFrom = innerX > 0 ? Math.ceil(hw - innerX) : w;
+      const skipTo = w - skipFrom;
+      for (let col = 0; col < w; col++) {
+        if (col === skipFrom && skipTo > skipFrom) col = skipTo;
+        const px = col + 0.5 - hw;
+        roundedRectEdge(px, py, hw, hh, r, edge);
+        const depth = -edge.distance;
+        if (depth < 0 || depth >= bezel) continue;
+        const pos = (depth / bezel) * 127;
+        const idx = Math.floor(pos);
+        const shift = samples[idx] + (samples[Math.min(idx + 1, 127)] - samples[idx]) * (pos - idx);
+        const norm = shift / maxS;
+        const o = (row * w + col) * 4;
+        data[o] = Math.round(clamp(127.5 + edge.nx * norm * 127.5, 0, 255));
+        data[o + 1] = Math.round(clamp(127.5 + edge.ny * norm * 127.5, 0, 255));
+        data[o + 2] = 128;
+        data[o + 3] = 255;
+      }
+    }
+    ctx.putImageData(img, 0, 0);
+    const url = canvas.toDataURL('image/png');
+    const id = `lc-fde-lg-${++filterIdx}`;
+    const scale = clamp(maxS * 0.7, 5, 16);
+    const box = { x: 0, y: 0, width: w, height: h };
+    const f = svgEl('filter', {
+      id, ...box,
+      filterUnits: 'userSpaceOnUse',
+      primitiveUnits: 'userSpaceOnUse',
+      'color-interpolation-filters': 'sRGB'
+    });
+    f.appendChild(svgEl('feImage', { href: url, ...box, preserveAspectRatio: 'none', result: 'field' }));
+    const ch = [
+      ['r', 1.05, '1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0'],
+      ['g', 1.0,  '0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0'],
+      ['b', 0.95, '0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0']
+    ];
+    for (const [n, k, m] of ch) {
+      f.appendChild(svgEl('feDisplacementMap', {
+        in: 'SourceGraphic', in2: 'field', scale: (scale * k).toFixed(2),
+        xChannelSelector: 'R', yChannelSelector: 'G', result: `${n}d`
+      }));
+      f.appendChild(svgEl('feColorMatrix', { in: `${n}d`, type: 'matrix', values: m, result: n }));
+    }
+    f.appendChild(svgEl('feComposite', { in: 'r', in2: 'g', operator: 'arithmetic', k2: 1, k3: 1, result: 'rg' }));
+    f.appendChild(svgEl('feComposite', { in: 'rg', in2: 'b', operator: 'arithmetic', k2: 1, k3: 1 }));
+    getDefs().appendChild(f);
+    filterCache.set(key, id);
+    return id;
+  }
+
+  function refreshGlass() {
+    if (reducedTransparency()) return;
+    const isDarkPage = document.documentElement.classList.contains('dark');
+    const isCoverSlide = document.body.classList.contains('on-dark-slide');
+
+    document.querySelectorAll('[data-lg]').forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      // For elements inside the scaled 1600x900 stage, use layout offsetWidth/Height for crisp native shape
+      const insideStage = stage.contains(el);
+      const rawW = insideStage ? el.offsetWidth : rect.width;
+      const rawH = insideStage ? el.offsetHeight : rect.height;
+      const w = Math.max(16, Math.round(rawW / 2) * 2);
+      const h = Math.max(16, Math.round(rawH / 2) * 2);
+      if (rawW < 12 || rawH < 12) return;
+
+      const cs = getComputedStyle(el);
+      const r = clamp(Math.round((parseFloat(cs.borderTopLeftRadius) || 0) / 2) * 2, 0, Math.min(w, h) / 2);
+      const kind = el.dataset.lg;
+      const isHud = Boolean(el.closest('.hud'));
+      const darkRim = isDarkPage || el.dataset.lgDark === '1' || (isHud && isCoverSlide);
+
+      const rimUrl = buildRim(w, h, r, kind === 'bar', darkRim);
+      if (rimUrl) {
+        el.style.setProperty('--lc-lg-rim', `url("${rimUrl}")`);
+        el.setAttribute('data-lc-rim-ready', '');
+      }
+
+      if (el.dataset.lgRefract === '1' && !insideStage) {
+        const fid = buildRefractFilter(w, h, r);
+        if (fid) {
+          el.style.setProperty('--lc-lg-refract', `url("#${fid}")`);
+          el.setAttribute('data-lc-refract-ready', '');
+        }
+      }
+    });
+  }
+
+  if (!reducedMotion()) {
+    document.querySelectorAll('[data-lg-interactive]').forEach((el) => {
+      el.addEventListener('pointermove', (e) => {
+        const rect = el.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        el.style.setProperty('--lg-x', `${(((e.clientX - rect.left) / rect.width) * 100).toFixed(1)}%`);
+        el.style.setProperty('--lg-y', `${(((e.clientY - rect.top) / rect.height) * 100).toFixed(1)}%`);
+      }, { passive: true });
+    });
+  }
+
+  /* ===== Theme Toggle (Synced with Main Site Preference if Present) ===== */
+  function syncThemeLabel() {
+    themeBtn.textContent = document.documentElement.classList.contains('dark') ? '浅色' : '深色';
+  }
+  const savedTheme = localStorage.getItem('vitepress-theme-appearance');
+  if (savedTheme === 'dark') document.documentElement.classList.add('dark');
+  syncThemeLabel();
+
+  themeBtn.addEventListener('click', () => {
+    const nextDark = !document.documentElement.classList.contains('dark');
+    document.documentElement.classList.toggle('dark', nextDark);
+    try { localStorage.setItem('vitepress-theme-appearance', nextDark ? 'dark' : 'light'); } catch {}
+    syncThemeLabel();
+    requestAnimationFrame(refreshGlass);
+  });
+
+  /* ===== Overview Grid & Navigation ===== */
   function renderOverview() {
     ovGrid.innerHTML = '';
     slides.forEach((s, idx) => {
@@ -1550,12 +2761,16 @@
       if (idx === current) s.classList.add('active');
       else if (idx < current) s.classList.add('prev');
     });
-    viewport.classList.toggle('is-cover', slides[current].dataset.cover === '1');
+    const isCover = slides[current].dataset.cover === '1';
+    viewport.classList.toggle('is-cover', isCover);
+    document.body.classList.toggle('on-dark-slide', isCover);
     progressFill.style.width = `${((current + 1) / total) * 100}%`;
     counterBtn.textContent = `${pad(current + 1)} / ${pad(total)}`;
     prevBtn.disabled = current === 0;
     nextBtn.disabled = current === total - 1;
+    if (window.innerWidth <= 720) viewport.scrollTop = 0;
     history.replaceState(null, '', `#slide-${current + 1}`);
+    requestAnimationFrame(refreshGlass);
   }
 
   prevBtn.addEventListener('click', () => goTo(current - 1));
@@ -1564,20 +2779,40 @@
   counterBtn.addEventListener('click', () => {
     renderOverview();
     overview.classList.add('open');
+    requestAnimationFrame(refreshGlass);
   });
   document.getElementById('ovClose').addEventListener('click', () => overview.classList.remove('open'));
-  overview.addEventListener('click', e => { if (e.target === overview) overview.classList.remove('open'); });
+  overview.addEventListener('click', (e) => { if (e.target === overview) overview.classList.remove('open'); });
+
+  const openWechat = () => {
+    wechatModal.classList.add('open');
+    wechatModal.setAttribute('aria-hidden', 'false');
+    requestAnimationFrame(refreshGlass);
+  };
+  const closeWechat = () => {
+    wechatModal.classList.remove('open');
+    wechatModal.setAttribute('aria-hidden', 'true');
+  };
+  document.getElementById('contactBtn')?.addEventListener('click', openWechat);
+  document.getElementById('closingContactBtn')?.addEventListener('click', openWechat);
+  document.getElementById('closeWechatBtn')?.addEventListener('click', closeWechat);
+  wechatModal?.addEventListener('click', (e) => { if (e.target === wechatModal) closeWechat(); });
 
   document.getElementById('fsBtn').addEventListener('click', () => {
     if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
     else document.exitFullscreen?.();
   });
 
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') { overview.classList.remove('open'); return; }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (wechatModal.classList.contains('open')) { closeWechat(); return; }
+      overview.classList.remove('open');
+      return;
+    }
+    if (wechatModal.classList.contains('open')) return;
     if (e.key === 'g' || e.key === 'G') {
       if (overview.classList.contains('open')) overview.classList.remove('open');
-      else { renderOverview(); overview.classList.add('open'); }
+      else { renderOverview(); overview.classList.add('open'); requestAnimationFrame(refreshGlass); }
       return;
     }
     if (overview.classList.contains('open')) return;
@@ -1589,37 +2824,43 @@
   });
 
   let touchX = null;
-  document.addEventListener('touchstart', e => { touchX = e.changedTouches[0].clientX; }, { passive: true });
-  document.addEventListener('touchend', e => {
+  document.addEventListener('touchstart', (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
+  document.addEventListener('touchend', (e) => {
     if (touchX === null) return;
     const dx = e.changedTouches[0].clientX - touchX;
     if (Math.abs(dx) > 55) { if (dx < 0) goTo(current + 1); else goTo(current - 1); }
     touchX = null;
   }, { passive: true });
 
-  document.querySelectorAll('.mode-switch').forEach(sw => {
+  document.querySelectorAll('.mode-switch').forEach((sw) => {
     const btns = sw.querySelectorAll('.mode-btn');
     const st = sw.closest('.doc-stage');
-    btns.forEach(btn => {
+    btns.forEach((btn) => {
       btn.addEventListener('click', () => {
-        btns.forEach(b => b.classList.remove('active'));
+        btns.forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
-        st.querySelectorAll('.clause-view').forEach(v => v.classList.remove('active'));
+        st.querySelectorAll('.clause-view').forEach((v) => v.classList.remove('active'));
         const t = document.getElementById(btn.dataset.target);
         if (t) t.classList.add('active');
       });
     });
   });
 
-  document.querySelectorAll('.sub-tab').forEach(tab => {
+  document.querySelectorAll('.sub-tab').forEach((tab) => {
     tab.addEventListener('click', () => {
       const parent = tab.closest('.s-body');
-      parent.querySelectorAll('.sub-tab').forEach(t => t.classList.remove('active'));
-      parent.querySelectorAll('.sub-pane').forEach(p => p.classList.remove('active'));
+      parent.querySelectorAll('.sub-tab').forEach((t) => t.classList.remove('active'));
+      parent.querySelectorAll('.sub-pane').forEach((p) => p.classList.remove('active'));
       tab.classList.add('active');
       const target = document.getElementById(tab.dataset.sub);
       if (target) target.classList.add('active');
     });
+  });
+
+  let resizeTimer = 0;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(refreshGlass, 80);
   });
 
   const m = location.hash.match(/^#slide-(\d+)$/);
@@ -1629,18 +2870,7 @@
   } else {
     goTo(0);
   }
-</script>
-
-<script>
-(() => {
-  const wechatModal = document.getElementById('wechatModal');
-  if (!wechatModal) return;
-  const openWechat = () => { wechatModal.classList.add('open'); wechatModal.setAttribute('aria-hidden', 'false'); };
-  const closeWechat = () => { wechatModal.classList.remove('open'); wechatModal.setAttribute('aria-hidden', 'true'); };
-  document.getElementById('contactBtn')?.addEventListener('click', openWechat);
-  document.getElementById('closeWechatBtn')?.addEventListener('click', closeWechat);
-  wechatModal.addEventListener('click', (e) => { if (e.target === wechatModal) closeWechat(); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && wechatModal.classList.contains('open')) closeWechat(); });
+  window.addEventListener('load', refreshGlass);
 })();
 </script>
 </body>
