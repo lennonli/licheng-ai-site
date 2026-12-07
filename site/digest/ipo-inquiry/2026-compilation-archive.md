@@ -6,6 +6,7 @@
 
 | 版本 | 统计截止日 | 原始 Markdown |
 |---|---|---|
+| V0.19 | 2026年12月7日 | <a href="/downloads/ipo-inquiry/2026/v0.19-2026-12-07.md" download>下载</a> |
 | V0.18 | 2026年11月30日 | <a href="/downloads/ipo-inquiry/2026/v0.18-2026-11-30.md" download>下载</a> |
 | V0.17 | 2026年11月23日 | <a href="/downloads/ipo-inquiry/2026/v0.17-2026-11-23.md" download>下载</a> |
 | V0.16 | 2026年11月16日 | <a href="/downloads/ipo-inquiry/2026/v0.16-2026-11-16.md" download>下载</a> |
