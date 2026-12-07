@@ -1,0 +1,1079 @@
+/* ============================================================
+   Apple Liquid Glass Layer (iOS 26 / macOS 26 Tahoe) for ai.licheng.uk
+   Grounded in:
+   - Apple Liquid Glass HIG: glass on floating chrome & interactive controls only;
+     long-form reading surfaces remain pure, crisp, high-contrast paper.
+   - 0kzh/glisse (MIT) & kube.io Snell's Law optical refraction + retina specular rims.
+   ============================================================ */
+
+:root {
+  --vp-nav-height: 70px;
+
+  /* Light Mode Liquid Glass Material Tokens */
+  --lc-lg-bg: rgba(255, 255, 255, 0.54);
+  --lc-lg-bg-scrolled: rgba(255, 255, 255, 0.64);
+  --lc-lg-bg-control: rgba(255, 255, 255, 0.60);
+  --lc-lg-bg-control-hover: rgba(255, 255, 255, 0.84);
+  --lc-lg-bg-menu: rgba(255, 255, 255, 0.82);
+  --lc-lg-bg-clear: rgba(255, 255, 255, 0.34);
+  --lc-lg-within: rgba(0, 0, 0, 0.05);
+  --lc-lg-within-hover: rgba(0, 0, 0, 0.085);
+  --lc-lg-edge: rgba(0, 0, 0, 0.075);
+
+  --lc-lg-blur-bar: 14px;
+  --lc-lg-blur-bar-refract: 7px;
+  --lc-lg-blur-control: 12px;
+  --lc-lg-blur-control-refract: 6px;
+  --lc-lg-blur-dome: 3px;
+  --lc-lg-blur-dome-refract: 1.5px;
+  --lc-lg-blur-menu: 22px;
+  --lc-lg-saturate: 1.9;
+  --lc-lg-gain: 1.04;
+
+  --lc-lg-shadow-float:
+    0 12px 36px rgba(0, 0, 0, 0.085),
+    0 2px 8px rgba(0, 0, 0, 0.045);
+  --lc-lg-shadow-scrolled:
+    0 16px 42px rgba(0, 0, 0, 0.115),
+    0 3px 10px rgba(0, 0, 0, 0.055);
+  --lc-lg-shadow-control:
+    0 6px 20px rgba(0, 0, 0, 0.06),
+    0 1px 3px rgba(0, 0, 0, 0.045);
+  --lc-lg-shadow-menu:
+    0 20px 54px rgba(0, 0, 0, 0.14),
+    0 4px 14px rgba(0, 0, 0, 0.06);
+  --lc-lg-shadow-dome:
+    0 10px 28px rgba(0, 0, 0, 0.14),
+    0 2px 6px rgba(0, 0, 0, 0.08);
+  --lc-lg-spring: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+.dark {
+  /* Dark Mode Liquid Glass Material Tokens */
+  --lc-lg-bg: rgba(30, 30, 34, 0.56);
+  --lc-lg-bg-scrolled: rgba(24, 24, 28, 0.68);
+  --lc-lg-bg-control: rgba(255, 255, 255, 0.085);
+  --lc-lg-bg-control-hover: rgba(255, 255, 255, 0.155);
+  --lc-lg-bg-menu: rgba(28, 28, 32, 0.76);
+  --lc-lg-bg-clear: rgba(44, 44, 48, 0.44);
+  --lc-lg-within: rgba(255, 255, 255, 0.09);
+  --lc-lg-within-hover: rgba(255, 255, 255, 0.16);
+  --lc-lg-edge: rgba(255, 255, 255, 0.12);
+
+  --lc-lg-saturate: 1.85;
+  --lc-lg-gain: 1.08;
+
+  --lc-lg-shadow-float:
+    0 16px 44px rgba(0, 0, 0, 0.46),
+    0 2px 10px rgba(0, 0, 0, 0.28);
+  --lc-lg-shadow-scrolled:
+    0 20px 52px rgba(0, 0, 0, 0.58),
+    0 4px 12px rgba(0, 0, 0, 0.34);
+  --lc-lg-shadow-control:
+    0 10px 28px rgba(0, 0, 0, 0.36),
+    0 1px 4px rgba(0, 0, 0, 0.22);
+  --lc-lg-shadow-menu:
+    0 24px 64px rgba(0, 0, 0, 0.58),
+    0 4px 14px rgba(0, 0, 0, 0.32);
+  --lc-lg-shadow-dome:
+    0 12px 32px rgba(0, 0, 0, 0.56),
+    0 2px 8px rgba(0, 0, 0, 0.36);
+}
+
+.lc-liquid-glass-host {
+  display: none;
+}
+
+/* ============================================================
+   Shared Retina Specular Rim & Interactive Cursor Sheen
+   ============================================================ */
+
+[data-lc-glass] {
+  position: relative;
+  isolation: isolate;
+}
+
+[data-lc-glass]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 3;
+  background-image: var(--lc-lg-rim, none);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+/* Crisp CSS specular rim fallback before JS canvas rim finishes */
+[data-lc-glass]:not([data-lc-rim-ready])::before {
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.68),
+    inset 0 -0.5px 0.5px rgba(255, 255, 255, 0.24),
+    inset 0 0 0 0.5px var(--lc-lg-edge);
+}
+
+.dark [data-lc-glass]:not([data-lc-rim-ready])::before {
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.24),
+    inset 0 -0.5px 0.5px rgba(255, 255, 255, 0.08),
+    inset 0 0 0 0.5px var(--lc-lg-edge);
+}
+
+[data-lc-glass-interactive]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 2;
+  background: radial-gradient(
+    circle 180px at var(--lg-x, 50%) var(--lg-y, 50%),
+    rgba(255, 255, 255, 0.34),
+    rgba(255, 255, 255, 0.08) 48%,
+    transparent 74%
+  );
+  opacity: 0;
+  transition: opacity 220ms ease;
+}
+
+.dark [data-lc-glass-interactive]::after,
+.vp-doc .home-stat-item[data-lc-glass-interactive]::after,
+.lc-hero-ppt-btn[data-lc-glass-interactive]::after,
+.lc-course-stat[data-lc-glass-interactive]::after {
+  background: radial-gradient(
+    circle 200px at var(--lg-x, 50%) var(--lg-y, 50%),
+    rgba(255, 255, 255, 0.22),
+    rgba(255, 255, 255, 0.05) 52%,
+    transparent 76%
+  );
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-lc-glass-interactive]:hover::after {
+    opacity: 1;
+  }
+}
+
+[data-lc-glass-interactive][data-lg-pressed]::after {
+  opacity: 1;
+  transition-duration: 0s;
+}
+
+/* ============================================================
+   1. Floating macOS Tahoe / iOS 26 Liquid Glass Navigation Pill
+   ============================================================ */
+
+.VPNav {
+  border-bottom: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+@media (max-width: 959px) {
+  .VPNav {
+    position: sticky !important;
+    top: 0;
+    padding: 8px 12px 0 !important;
+  }
+}
+
+.VPNavBar {
+  position: relative !important;
+  width: min(1184px, calc(100% - 28px));
+  height: 52px !important;
+  margin: 10px auto 0 !important;
+  border-radius: 9999px;
+  border-bottom: none !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  pointer-events: auto !important;
+  transition: transform 280ms var(--lc-lg-spring);
+}
+
+@media (max-width: 959px) {
+  .VPNavBar {
+    width: 100%;
+    height: 48px !important;
+    margin: 0 auto !important;
+  }
+}
+
+/* Graceful pure-CSS fallback before LiquidGlassManager injects .lc-nav-glass-bg */
+.VPNavBar:not([data-lg-nav-ready]) {
+  background: var(--lc-lg-bg) !important;
+  -webkit-backdrop-filter: blur(var(--lc-lg-blur-bar)) saturate(var(--lc-lg-saturate));
+  backdrop-filter: blur(var(--lc-lg-blur-bar)) saturate(var(--lc-lg-saturate));
+  box-shadow: var(--lc-lg-shadow-float);
+}
+
+/* Isolated Liquid Glass backdrop sibling (avoids Backdrop Root conflict with .VPMenu!) */
+.lc-nav-glass-bg {
+  position: absolute !important;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+  background-color: var(--lc-lg-bg);
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(255, 255, 255, 0.04) 48%,
+    rgba(255, 255, 255, 0.12) 100%
+  );
+  -webkit-backdrop-filter: blur(var(--lc-lg-blur-bar)) saturate(var(--lc-lg-saturate)) brightness(var(--lc-lg-gain));
+  backdrop-filter: blur(var(--lc-lg-blur-bar)) saturate(var(--lc-lg-saturate)) brightness(var(--lc-lg-gain));
+  box-shadow: var(--lc-lg-shadow-float);
+  transition:
+    background-color 260ms var(--lc-lg-spring),
+    box-shadow 260ms var(--lc-lg-spring);
+}
+
+.dark .lc-nav-glass-bg {
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.09) 0%,
+    rgba(255, 255, 255, 0.015) 52%,
+    rgba(255, 255, 255, 0.05) 100%
+  );
+}
+
+.lc-nav-glass-bg[data-lc-refract-ready] {
+  backdrop-filter:
+    blur(var(--lc-lg-blur-bar-refract))
+    var(--lc-lg-refract)
+    saturate(var(--lc-lg-saturate))
+    brightness(var(--lc-lg-gain));
+}
+
+.VPNavBar[data-lg-scrolled] .lc-nav-glass-bg {
+  background-color: var(--lc-lg-bg-scrolled);
+  box-shadow: var(--lc-lg-shadow-scrolled);
+}
+
+/* Adaptive Obsidian Liquid Glass when floating over full-bleed dark bands in Light Mode */
+.VPNavBar[data-lg-over-dark] .lc-nav-glass-bg {
+  background-color: rgba(24, 24, 28, 0.56);
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(255, 255, 255, 0.02) 52%,
+    rgba(255, 255, 255, 0.06) 100%
+  );
+  box-shadow:
+    0 16px 42px rgba(0, 0, 0, 0.48),
+    0 2px 10px rgba(0, 0, 0, 0.28);
+}
+
+.VPNavBar[data-lg-over-dark] .VPNavBarTitle .title span,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuLink,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuGroup .button,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuGroup .button .text,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuGroup .button .text-icon,
+.VPNavBar[data-lg-over-dark] .VPFlyout .button,
+.VPNavBar[data-lg-over-dark] .VPFlyout .button .text,
+.VPNavBar[data-lg-over-dark] .VPFlyout .button .text-icon,
+.VPNavBar[data-lg-over-dark] .VPSocialLink,
+.VPNavBar[data-lg-over-dark] .DocSearch-Button,
+.VPNavBar[data-lg-over-dark] .DocSearch-Button-Placeholder,
+.VPNavBar[data-lg-over-dark] .DocSearch-Search-Icon {
+  color: #f5f5f7 !important;
+}
+
+.VPNavBar[data-lg-over-dark] .VPMenu {
+  background-color: rgba(28, 28, 32, 0.84) !important;
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.09) 0%,
+    rgba(255, 255, 255, 0.02) 100%
+  ) !important;
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.58),
+    0 4px 14px rgba(0, 0, 0, 0.32) !important;
+}
+
+.VPNavBar[data-lg-over-dark] .VPMenuLink .link {
+  color: #f5f5f7 !important;
+}
+
+.VPNavBar[data-lg-over-dark] .VPMenuLink .link:hover {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #47a8ff !important;
+}
+
+.VPNavBar[data-lg-over-dark] .VPNavBarTitle .logo,
+.dark .VPNavBarTitle .logo {
+  box-shadow: 0 0 0 0.75px rgba(255, 255, 255, 0.22);
+}
+
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuLink:hover,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuLink.active,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuGroup:hover .button,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuGroup:hover .button .text,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuGroup.active .button,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuGroup.active .button .text {
+  color: #47a8ff !important;
+}
+
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuLink:hover,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuLink.active,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuGroup:hover .button,
+.VPNavBar[data-lg-over-dark] .VPNavBarMenuGroup.active .button {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+.VPNavBar[data-lg-over-dark] .DocSearch-Button {
+  background: rgba(255, 255, 255, 0.12) !important;
+  box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.2) !important;
+}
+
+.VPNavBar[data-lg-over-dark] .DocSearch-Button:hover {
+  background: rgba(255, 255, 255, 0.20) !important;
+}
+
+.VPNavBar[data-lg-over-dark] .DocSearch-Button-Key {
+  color: rgba(255, 255, 255, 0.75) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+.VPNavBar[data-lg-over-dark] .VPSwitch {
+  background: rgba(255, 255, 255, 0.14) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+.VPNavBar[data-lg-over-dark] .VPNavBarHamburger .top,
+.VPNavBar[data-lg-over-dark] .VPNavBarHamburger .middle,
+.VPNavBar[data-lg-over-dark] .VPNavBarHamburger .bottom {
+  background-color: #f5f5f7 !important;
+}
+
+/* Unified pill alignment across Homepage, Hub pages, AND Sidebar Article pages.
+   Use strict child combinators so sub-components (like .VPNavBarHamburger .container) stay untouched. */
+.VPNavBar > .wrapper,
+.VPNavBar.has-sidebar > .wrapper {
+  position: relative;
+  z-index: 1;
+  height: 100% !important;
+  padding: 0 18px !important;
+}
+
+.VPNavBar > .wrapper > .container,
+.VPNavBar.has-sidebar > .wrapper > .container {
+  max-width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+}
+
+.VPNavBar > .wrapper > .container > .title,
+.VPNavBar.has-sidebar > .wrapper > .container > .title {
+  position: static !important;
+  width: auto !important;
+  height: 100% !important;
+  padding: 0 !important;
+  display: flex;
+  align-items: center;
+  background: transparent !important;
+  border-bottom: none !important;
+}
+
+.VPNavBar > .wrapper > .container > .content,
+.VPNavBar.has-sidebar > .wrapper > .container > .content {
+  position: static !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  height: 100% !important;
+}
+
+.VPNavBar > .wrapper > .container > .content > .content-body,
+.VPNavBar.has-sidebar > .wrapper > .container > .content > .content-body {
+  height: 100% !important;
+  background: transparent !important;
+  align-items: center;
+}
+
+.VPNavBarTitle,
+.VPNavBarTitle .title {
+  height: 52px !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.VPNavBarHamburger {
+  height: 48px !important;
+  width: 44px !important;
+}
+
+@media (max-width: 959px) {
+  .VPNavBar > .wrapper,
+  .VPNavBar.has-sidebar > .wrapper {
+    padding: 0 8px 0 16px !important;
+  }
+
+  .VPNavBarTitle,
+  .VPNavBarTitle .title {
+    height: 48px !important;
+  }
+}
+
+/* Subtle glass-on-glass hover capsules inside the floating nav pill */
+.VPNavBarMenu {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.VPNavBarMenuLink,
+.VPNavBarMenuGroup .button {
+  height: 32px !important;
+  line-height: 32px !important;
+  padding: 0 11px !important;
+  border-radius: 9999px !important;
+  opacity: 0.88 !important;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease,
+    opacity 180ms ease !important;
+}
+
+.VPNavBarMenuLink:hover,
+.VPNavBarMenuGroup:hover .button {
+  background: var(--lc-lg-within) !important;
+  opacity: 1 !important;
+}
+
+.VPNavBarMenuLink.active,
+.VPNavBarMenuGroup.active .button {
+  background: var(--lc-lg-within) !important;
+  font-weight: 500 !important;
+  opacity: 1 !important;
+}
+
+/* Glass-on-glass Search Trigger inside Floating Pill */
+.DocSearch-Button {
+  background: var(--lc-lg-within) !important;
+  box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.45);
+}
+
+.dark .DocSearch-Button {
+  background: var(--lc-lg-within) !important;
+  box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.14);
+}
+
+.DocSearch-Button:hover {
+  background: var(--lc-lg-within-hover) !important;
+}
+
+/* Keep Sidebar tucked cleanly beneath the floating glass pill */
+@media (min-width: 960px) {
+  .VPSidebar {
+    padding-top: calc(var(--vp-nav-height) + 12px) !important;
+  }
+}
+
+/* Mobile Nav Drawer Harmony */
+.VPNavBar.screen-open {
+  border-radius: 20px;
+}
+
+.VPNavBar.screen-open .lc-nav-glass-bg {
+  background-color: var(--vp-c-bg);
+}
+
+.VPNavScreen {
+  background: rgba(255, 255, 255, 0.84) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(190%);
+  backdrop-filter: blur(28px) saturate(190%);
+}
+
+.dark .VPNavScreen {
+  background: rgba(16, 16, 18, 0.86) !important;
+}
+
+/* ============================================================
+   2. Liquid Glass Dropdown Menus & Search Modal
+   ============================================================ */
+
+.VPNavBarMenuGroup .menu {
+  padding-top: 10px !important;
+}
+
+.VPMenu {
+  border-radius: 18px !important;
+  border: none !important;
+  background-color: var(--lc-lg-bg-menu) !important;
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(255, 255, 255, 0.04) 100%
+  ) !important;
+  -webkit-backdrop-filter: blur(var(--lc-lg-blur-menu)) saturate(var(--lc-lg-saturate)) brightness(var(--lc-lg-gain)) !important;
+  backdrop-filter: blur(var(--lc-lg-blur-menu)) saturate(var(--lc-lg-saturate)) brightness(var(--lc-lg-gain)) !important;
+  box-shadow: var(--lc-lg-shadow-menu) !important;
+  padding: 7px !important;
+  overflow: hidden;
+}
+
+.dark .VPMenu {
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0.015) 100%
+  ) !important;
+}
+
+.VPMenu[data-lc-refract-ready] {
+  backdrop-filter:
+    blur(20px)
+    var(--lc-lg-refract)
+    saturate(var(--lc-lg-saturate))
+    brightness(var(--lc-lg-gain)) !important;
+}
+
+.VPMenuLink .link {
+  position: relative;
+  z-index: 4;
+  border-radius: 11px !important;
+  transition: background-color 140ms ease, color 140ms ease !important;
+}
+
+.VPMenuLink .link:hover {
+  background: var(--lc-lg-within-hover) !important;
+}
+
+/* Local Search Modal: Frosted Liquid Glass Sheet */
+.VPLocalSearchBox .backdrop {
+  background: rgba(0, 0, 0, 0.28) !important;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.VPLocalSearchBox .shell {
+  border-radius: 22px !important;
+  border: none !important;
+  background: rgba(255, 255, 255, 0.80) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(195%) brightness(1.04) !important;
+  backdrop-filter: blur(28px) saturate(195%) brightness(1.04) !important;
+  box-shadow:
+    0 32px 84px rgba(0, 0, 0, 0.22),
+    0 6px 20px rgba(0, 0, 0, 0.08) !important;
+  overflow: hidden;
+}
+
+.dark .VPLocalSearchBox .shell {
+  background: rgba(28, 28, 32, 0.82) !important;
+  box-shadow:
+    0 36px 96px rgba(0, 0, 0, 0.64),
+    0 6px 24px rgba(0, 0, 0, 0.36) !important;
+}
+
+/* ============================================================
+   3. Act 1 Hero: Cupertino Optical Light Veil + Liquid Glass Controls
+   ============================================================ */
+
+.vp-doc .home-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 68px 24px 28px;
+  background:
+    radial-gradient(ellipse 56% 52% at 50% 74%, rgba(0, 113, 227, 0.085) 0%, rgba(56, 189, 248, 0.038) 46%, transparent 74%),
+    radial-gradient(ellipse 36% 42% at 28% 72%, rgba(99, 102, 241, 0.048) 0%, transparent 68%),
+    radial-gradient(ellipse 36% 42% at 72% 72%, rgba(14, 165, 233, 0.055) 0%, transparent 68%),
+    var(--vp-c-bg);
+}
+
+.dark .vp-doc .home-hero {
+  background:
+    radial-gradient(ellipse 56% 54% at 50% 74%, rgba(41, 151, 255, 0.16) 0%, rgba(56, 189, 248, 0.055) 46%, transparent 74%),
+    radial-gradient(ellipse 36% 42% at 28% 72%, rgba(94, 92, 230, 0.11) 0%, transparent 68%),
+    radial-gradient(ellipse 36% 42% at 72% 72%, rgba(10, 132, 255, 0.10) 0%, transparent 68%),
+    var(--vp-c-bg);
+}
+
+.vp-doc .home-search {
+  position: relative;
+  padding: 8px 24px 54px;
+  background:
+    radial-gradient(ellipse 50% 62% at 50% 40%, rgba(0, 113, 227, 0.075) 0%, rgba(56, 189, 248, 0.03) 48%, transparent 74%),
+    var(--vp-c-bg);
+}
+
+.dark .vp-doc .home-search {
+  background:
+    radial-gradient(ellipse 50% 62% at 50% 40%, rgba(41, 151, 255, 0.13) 0%, rgba(56, 189, 248, 0.045) 48%, transparent 74%),
+    var(--vp-c-bg);
+}
+
+/* Primary Tinted Liquid Glass Buttons (iOS 26 .glassProminent) */
+.vp-doc .home-primary-link,
+.vp-doc .home-dark-cta,
+.vp-doc .home-search-action,
+.lc-course-cta-btn,
+.vp-doc .tool-site-link,
+.vp-doc .tool-empty-link,
+.agent-install-btn {
+  background: linear-gradient(180deg, rgba(22, 134, 255, 0.96) 0%, rgba(0, 113, 227, 0.96) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.48),
+    inset 0 -1px 1px rgba(0, 48, 118, 0.24),
+    0 6px 20px rgba(0, 113, 227, 0.26) !important;
+  transition:
+    transform 180ms var(--lc-lg-spring),
+    box-shadow 180ms ease,
+    filter 180ms ease !important;
+}
+
+.vp-doc .home-primary-link:hover,
+.vp-doc .home-dark-cta:hover,
+.lc-course-cta-btn:hover,
+.vp-doc .tool-site-link:hover,
+.vp-doc .tool-empty-link:hover,
+.agent-install-btn:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.56),
+    inset 0 -1px 1px rgba(0, 48, 118, 0.26),
+    0 10px 26px rgba(0, 113, 227, 0.34) !important;
+}
+
+.vp-doc .home-primary-link:active,
+.vp-doc .home-dark-cta:active {
+  transform: scale(0.965);
+}
+
+/* Secondary Clear Liquid Glass Pill ("进入指令库") */
+.vp-doc .home-secondary-link {
+  color: var(--lc-blue) !important;
+  background-color: var(--lc-lg-bg-control) !important;
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.36) 0%,
+    rgba(255, 255, 255, 0.08) 100%
+  );
+  border: none !important;
+  -webkit-backdrop-filter: blur(var(--lc-lg-blur-control)) saturate(var(--lc-lg-saturate)) brightness(var(--lc-lg-gain));
+  backdrop-filter: blur(var(--lc-lg-blur-control)) saturate(var(--lc-lg-saturate)) brightness(var(--lc-lg-gain));
+  box-shadow: var(--lc-lg-shadow-control);
+  overflow: hidden;
+  transition:
+    transform 180ms var(--lc-lg-spring),
+    background-color 180ms ease,
+    box-shadow 180ms ease,
+    color 180ms ease !important;
+}
+
+.dark .vp-doc .home-secondary-link {
+  color: #54aaff !important;
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.03) 100%
+  );
+}
+
+.vp-doc .home-secondary-link[data-lc-refract-ready] {
+  backdrop-filter:
+    blur(var(--lc-lg-blur-control-refract))
+    var(--lc-lg-refract)
+    saturate(var(--lc-lg-saturate))
+    brightness(var(--lc-lg-gain));
+}
+
+.vp-doc .home-secondary-link:hover {
+  color: var(--lc-blue) !important;
+  background-color: var(--lc-lg-bg-control-hover) !important;
+  transform: translateY(-1px);
+  box-shadow:
+    0 10px 26px rgba(0, 113, 227, 0.14),
+    0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.dark .vp-doc .home-secondary-link:hover {
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.16) !important;
+}
+
+.vp-doc .home-secondary-link:active {
+  transform: scale(0.965);
+}
+
+/* Homepage Liquid Glass Search Capsule */
+.vp-doc .home-search-button {
+  min-height: 52px;
+  padding: 6px 8px 6px 20px;
+  background-color: var(--lc-lg-bg-control) !important;
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.42) 0%,
+    rgba(255, 255, 255, 0.10) 50%,
+    rgba(255, 255, 255, 0.18) 100%
+  );
+  border: none !important;
+  -webkit-backdrop-filter: blur(var(--lc-lg-blur-control)) saturate(var(--lc-lg-saturate)) brightness(var(--lc-lg-gain));
+  backdrop-filter: blur(var(--lc-lg-blur-control)) saturate(var(--lc-lg-saturate)) brightness(var(--lc-lg-gain));
+  box-shadow:
+    0 10px 30px rgba(0, 56, 128, 0.08),
+    0 2px 6px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  transition:
+    transform 200ms var(--lc-lg-spring),
+    background-color 180ms ease,
+    box-shadow 200ms ease !important;
+}
+
+.dark .vp-doc .home-search-button {
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(255, 255, 255, 0.03) 55%,
+    rgba(255, 255, 255, 0.06) 100%
+  );
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.44),
+    0 2px 8px rgba(0, 0, 0, 0.28);
+}
+
+.vp-doc .home-search-button[data-lc-refract-ready] {
+  backdrop-filter:
+    blur(var(--lc-lg-blur-control-refract))
+    var(--lc-lg-refract)
+    saturate(var(--lc-lg-saturate))
+    brightness(var(--lc-lg-gain));
+}
+
+.vp-doc .home-search-button:hover,
+.vp-doc .home-search-button:focus-visible {
+  background-color: var(--lc-lg-bg-control-hover) !important;
+  transform: translateY(-1px);
+  box-shadow:
+    0 14px 36px rgba(0, 113, 227, 0.13),
+    0 3px 10px rgba(0, 0, 0, 0.05),
+    0 0 0 2px rgba(0, 113, 227, 0.22);
+}
+
+.vp-doc .home-search-action {
+  position: relative;
+  z-index: 4;
+  height: 36px;
+}
+
+.vp-doc .home-search-icon,
+.vp-doc .home-search-text {
+  position: relative;
+  z-index: 4;
+}
+
+/* ============================================================
+   4. Act 2 Dark Showcase: Obsidian Liquid Glass Stat Tiles
+   ============================================================ */
+
+.vp-doc .home-showcase {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 76% 52% at 50% 96%, rgba(41, 151, 255, 0.20) 0%, rgba(56, 189, 248, 0.07) 42%, transparent 72%),
+    radial-gradient(ellipse 40% 44% at 16% 78%, rgba(94, 92, 230, 0.15) 0%, transparent 66%),
+    radial-gradient(ellipse 40% 44% at 84% 78%, rgba(0, 113, 227, 0.14) 0%, transparent 66%),
+    #000000;
+}
+
+.dark .vp-doc .home-showcase {
+  background:
+    radial-gradient(ellipse 76% 52% at 50% 96%, rgba(41, 151, 255, 0.22) 0%, rgba(56, 189, 248, 0.08) 42%, transparent 72%),
+    radial-gradient(ellipse 40% 44% at 16% 78%, rgba(94, 92, 230, 0.16) 0%, transparent 66%),
+    radial-gradient(ellipse 40% 44% at 84% 78%, rgba(0, 113, 227, 0.15) 0%, transparent 66%),
+    #0a0a0c;
+}
+
+.vp-doc .home-showcase-stats {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  gap: 16px;
+}
+
+.vp-doc .home-stat-item {
+  padding: 24px 16px 22px;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.065);
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(255, 255, 255, 0.02) 55%,
+    rgba(255, 255, 255, 0.045) 100%
+  );
+  -webkit-backdrop-filter: blur(14px) saturate(185%) brightness(1.08);
+  backdrop-filter: blur(14px) saturate(185%) brightness(1.08);
+  box-shadow:
+    0 12px 32px rgba(0, 0, 0, 0.36),
+    0 2px 6px rgba(0, 0, 0, 0.24);
+  overflow: hidden;
+  transition:
+    transform 220ms var(--lc-lg-spring),
+    background-color 200ms ease,
+    box-shadow 220ms ease !important;
+}
+
+.vp-doc .home-stat-item[data-lc-refract-ready] {
+  backdrop-filter:
+    blur(8px)
+    var(--lc-lg-refract)
+    saturate(190%)
+    brightness(1.08);
+}
+
+.vp-doc .home-stat-item:hover {
+  background-color: rgba(255, 255, 255, 0.115);
+  transform: translateY(-3px);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.48),
+    0 0 0 0.5px rgba(255, 255, 255, 0.18);
+}
+
+.vp-doc .home-stat-item > * {
+  position: relative;
+  z-index: 4;
+}
+
+/* Subtle architectural optical horizon on dark 2-up promo tile */
+.vp-doc .home-promo-tile--dark {
+  background:
+    radial-gradient(ellipse 75% 65% at 50% 105%, rgba(41, 151, 255, 0.14) 0%, transparent 68%),
+    #18181b;
+}
+
+.dark .vp-doc .home-promo-tile--dark {
+  background:
+    radial-gradient(ellipse 75% 65% at 50% 105%, rgba(41, 151, 255, 0.16) 0%, transparent 68%),
+    #101013;
+}
+
+/* ============================================================
+   5. Floating Back-to-Top Liquid Glass Dome Lens
+   ============================================================ */
+
+.back-to-top-button {
+  position: fixed !important;
+  right: 24px;
+  bottom: 24px;
+  width: 48px;
+  height: 48px;
+  border: none !important;
+  border-radius: 9999px;
+  overflow: hidden;
+  color: var(--lc-c-ink);
+  font-size: 19px;
+  font-weight: 600;
+  background-color: var(--lc-lg-bg-clear) !important;
+  background-image: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.48) 0%,
+    rgba(255, 255, 255, 0.08) 54%,
+    rgba(255, 255, 255, 0.24) 100%
+  );
+  -webkit-backdrop-filter: blur(var(--lc-lg-blur-dome)) saturate(200%) brightness(1.06);
+  backdrop-filter: blur(var(--lc-lg-blur-dome)) saturate(200%) brightness(1.06);
+  box-shadow: var(--lc-lg-shadow-dome);
+  transition:
+    opacity 200ms ease,
+    transform 240ms var(--lc-lg-spring),
+    background-color 180ms ease,
+    color 180ms ease,
+    box-shadow 200ms ease !important;
+}
+
+.dark .back-to-top-button {
+  background-image: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.18) 0%,
+    rgba(255, 255, 255, 0.03) 54%,
+    rgba(255, 255, 255, 0.09) 100%
+  );
+}
+
+/* Clear Spherical Dome Lens Refraction in Chromium */
+.back-to-top-button[data-lc-refract-ready] {
+  backdrop-filter:
+    blur(var(--lc-lg-blur-dome-refract))
+    var(--lc-lg-refract)
+    saturate(205%)
+    brightness(1.06);
+}
+
+.back-to-top-button > span {
+  position: relative;
+  z-index: 4;
+}
+
+.back-to-top-button:hover {
+  color: #ffffff;
+  background-color: rgba(0, 113, 227, 0.86) !important;
+  transform: translateY(-2px) scale(1.05);
+  box-shadow:
+    0 14px 32px rgba(0, 113, 227, 0.36),
+    0 3px 8px rgba(0, 0, 0, 0.14);
+}
+
+.back-to-top-button:active {
+  transform: scale(0.94);
+}
+
+/* ============================================================
+   6. Inner Page Interactive Chrome Controls (Body Text Stays Pure Paper)
+   ============================================================ */
+
+.vp-doc .article-tool-button,
+.vp-doc .article-tool-link {
+  background-color: var(--lc-lg-bg-control);
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.38) 0%,
+    rgba(255, 255, 255, 0.06) 100%
+  );
+  border: none !important;
+  -webkit-backdrop-filter: blur(10px) saturate(175%);
+  backdrop-filter: blur(10px) saturate(175%);
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.05),
+    0 1px 2px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+
+.dark .vp-doc .article-tool-button,
+.dark .vp-doc .article-tool-link {
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(255, 255, 255, 0.025) 100%
+  );
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+.vp-doc .article-tool-button:hover,
+.vp-doc .article-tool-link:hover {
+  color: #ffffff;
+  background-color: rgba(0, 113, 227, 0.94);
+  background-image: linear-gradient(180deg, rgba(22, 134, 255, 0.96), rgba(0, 113, 227, 0.96));
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.44),
+    0 6px 16px rgba(0, 113, 227, 0.28);
+}
+
+.vp-doc .article-tool-button > *,
+.vp-doc .article-tool-link > * {
+  position: relative;
+  z-index: 4;
+}
+
+/* Training Page Dark Hero Glass Elements */
+.lc-course-hero {
+  background:
+    radial-gradient(ellipse 64% 72% at 88% 12%, rgba(41, 151, 255, 0.24) 0%, transparent 66%),
+    radial-gradient(ellipse 52% 62% at 14% 96%, rgba(94, 92, 230, 0.16) 0%, transparent 66%),
+    #161618 !important;
+}
+
+.lc-course-stat,
+.vp-doc a.lc-hero-ppt-btn,
+.lc-hero-ppt-btn {
+  border: none !important;
+  background-color: rgba(255, 255, 255, 0.085) !important;
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.13) 0%,
+    rgba(255, 255, 255, 0.025) 100%
+  );
+  -webkit-backdrop-filter: blur(12px) saturate(185%);
+  backdrop-filter: blur(12px) saturate(185%);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
+  overflow: hidden;
+}
+
+.vp-doc a.lc-hero-ppt-btn:hover,
+.lc-hero-ppt-btn:hover {
+  background-color: rgba(0, 113, 227, 0.92) !important;
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.48),
+    0 8px 24px rgba(0, 113, 227, 0.36);
+}
+
+/* Case Library Year Pills & Tool Category Pills */
+.vp-doc nav[aria-label="案例库年度"] a,
+.vp-doc .tool-category-nav a {
+  background-color: var(--lc-lg-bg-control);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.045);
+  overflow: hidden;
+  transition: transform 160ms var(--lc-lg-spring), background-color 160ms ease, color 160ms ease;
+}
+
+.vp-doc nav[aria-label="案例库年度"] a:hover,
+.vp-doc .tool-category-nav a:hover {
+  transform: translateY(-1px);
+}
+
+/* Subtle specular refinement on Dark Mode Home Directory Cards */
+.dark .vp-doc .home-card {
+  box-shadow: inset 0 0.5px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* ============================================================
+   7. Accessibility: Reduced Transparency & Reduced Motion
+   ============================================================ */
+
+@media (prefers-reduced-transparency: reduce) {
+  .lc-nav-glass-bg,
+  .VPNavBar:not([data-lg-nav-ready]),
+  .VPMenu,
+  .VPLocalSearchBox .shell,
+  .vp-doc .home-search-button,
+  .vp-doc .home-secondary-link,
+  .back-to-top-button,
+  .vp-doc .article-tool-button,
+  .vp-doc .article-tool-link {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background-color: var(--vp-c-bg) !important;
+    border: 1px solid var(--lc-c-line-strong) !important;
+  }
+
+  .VPNavBar[data-lg-over-dark] .lc-nav-glass-bg,
+  .vp-doc .home-stat-item,
+  .lc-course-stat,
+  .lc-hero-ppt-btn {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    background-color: #1d1d1f !important;
+    border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  }
+
+  [data-lc-glass]::before,
+  [data-lc-glass-interactive]::after {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-lc-glass-interactive]::after {
+    display: none !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .vp-doc .home-hero {
+    padding: 40px 20px 26px;
+  }
+
+  .vp-doc .home-search {
+    padding: 4px 20px 44px;
+  }
+
+  .back-to-top-button {
+    right: 16px;
+    bottom: 16px;
+    width: 44px;
+    height: 44px;
+  }
+}

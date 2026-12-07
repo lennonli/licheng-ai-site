@@ -10,7 +10,9 @@ import HomeSearchBox from './HomeSearchBox.vue'
 import HomePopularPages from './HomePopularPages.vue'
 import InstallPrompt from './InstallPrompt.vue'
 import WeChatContact from './WeChatContact.vue'
+import LiquidGlassManager from './LiquidGlassManager.vue'
 import './custom.css'
+import './liquid-glass.css'
 
 export default {
   extends: DefaultTheme,
@@ -32,7 +34,7 @@ export default {
           h('a', { href: data.frontmatter.value.reading.parent }, data.frontmatter.value.reading.title),
           h('span', `阅读进度 ${data.frontmatter.value.reading.index} / ${data.frontmatter.value.reading.total}`)
         ]) : null,
-        'layout-bottom': () => h(Fragment, null, [h(WeChatContact), h(BackToTopButton)])
+        'layout-bottom': () => h(Fragment, null, [h(WeChatContact), h(BackToTopButton), h(LiquidGlassManager)])
       })
     }
   }),

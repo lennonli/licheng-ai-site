@@ -560,3 +560,17 @@ The structural breakpoints that matter for agents: 1440px (content lock), 1068px
 - Dark-mode counterparts for store and accessories utility cards were not surfaced on the analyzed pages; the system documented is the daytime/light-dominant variant Apple ships by default.
 - Atmospheric photography (environment page mountain vista) is a content asset, not a design token; the documented `{component.environment-quote-card}` describes the structural surface only.
 - The exact backdrop-filter blur radius on `{component.sub-nav-frosted}` and `{component.floating-sticky-bar}` is platform-dependent; production CSS uses `saturate(180%) blur(20px)` as a typical baseline but the value isn't formalized as a token.
+
+
+---
+
+## 10. Liquid Glass Layer (iOS 26 / macOS 26 Tahoe) — Site Implementation Notes
+
+Built on top of the Apple `DESIGN.md` gallery system in `site/.vitepress/theme/liquid-glass.ts`, `LiquidGlassManager.vue`, and `liquid-glass.css` (grounded in `0kzh/glisse` MIT optics & `kube.io` Snell's Law refraction):
+
+- **Apple HIG Restraint Rule**: Liquid Glass is applied strictly to the **floating chrome & interactive control layer** (floating navigation pill, dropdown menus, search modal, homepage search capsule, secondary glass CTA, dark showcase stat tiles, circular back-to-top dome lens, and article/course action pills). Long-form reading columns, article body copy, code blocks, and tables stay crisp, flat, high-contrast paper.
+- **Cross-Browser Optical Stack**:
+  - **Chromium**: Cached Snell's Law squircle bezel / spherical dome displacement maps fed into inline SVG `<filter>` (`<feDisplacementMap>` + subtle RGB chromatic dispersion) combined with retina specular rim PNGs.
+  - **Safari / Firefox**: Identical retina directional specular rims (`diagonal` iOS 26.1 key/fill + `along` macOS 26 pill lips), native high-saturation `-webkit-backdrop-filter`, and interactive cursor specular sheen — zero broken filters.
+- **Adaptive Dark-Band Luminance**: In Light Mode, when the floating navigation pill glides over full-bleed dark bands (`.home-showcase`, `.lc-course-hero`), it automatically morphs to dark obsidian Liquid Glass (`data-lg-over-dark`) with white text and dark specular rims.
+- **Accessibility**: Automatically degrades to opaque high-contrast surfaces under `prefers-reduced-transparency: reduce` and disables specular cursor motion under `prefers-reduced-motion: reduce`.
