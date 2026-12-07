@@ -14,4 +14,8 @@ description: 前线部署工程（Forward Deployed Engineering）在法律实务
     <span class="index-card-title">01 · AI驱动的定制化合同审查系统</span>
     <span class="index-card-desc">基于真实合同案卷与历史修订记录，将企业专属规则、确定性硬校验脚本与执业律师核心/中等/低三级风险审查结合起来，面向企业客户与法律团队的翻页演示课件。</span>
   </a>
+  <a class="index-card" href="/fde/product-compliance/" target="_self">
+    <span class="index-card-title">02 · 欧美英跨境产品合规审查系统</span>
+    <span class="index-card-desc">面向出海硬件与消费品企业，将高清视觉审图、确定性预检脚本、欧美英最新强制法规与四层审查结合起来，在彩盒、外箱与说明书发厂印刷前拦截扣关、下架与诉讼风险的翻页演示方案。</span>
+  </a>
 </div>

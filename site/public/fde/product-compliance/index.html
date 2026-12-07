@@ -1,0 +1,3671 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>欧美英跨境产品合规审查系统 | 李成律师法律AI工作站</title>
+<meta name="description" content="面向中国出海硬件与消费品企业，将视觉审图、确定性预检脚本、欧美英最新强制法规与执业律师四层审查结合起来，在彩盒、外箱、说明书与电商详情页发厂印刷前拦下扣关、下架与集体诉讼风险。">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://ai.licheng.uk/fde/product-compliance/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="欧美英跨境产品合规审查系统 | 李成律师法律AI工作站">
+<meta property="og:description" content="将视觉审图、确定性预检脚本、欧美英最新强制法规与执业律师四层审查结合起来，在发厂打样印刷前拦下扣关、下架与集体诉讼风险。">
+<meta property="og:url" content="https://ai.licheng.uk/fde/product-compliance/">
+<meta property="og:image" content="https://ai.licheng.uk/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="欧美英跨境产品合规审查系统 | 李成律师法律AI工作站">
+<meta name="twitter:image" content="https://ai.licheng.uk/og-image.jpg">
+<style>
+  /* ============================================================
+     Apple Design System + Apple Liquid Glass (iOS 26 / macOS 26 Tahoe)
+     Aligned with ai.licheng.uk DESIGN.md & Anti-Slop Visual Discipline
+     ============================================================ */
+  :root {
+    --bg: #f5f5f7;
+    --surface: #ffffff;
+    --surface-subtle: #fbfbfd;
+    --surface-recessed: #ededf0;
+    --ink: #1d1d1f;
+    --body: #333336;
+    --muted: #6e6e73;
+    --subtle: #86868b;
+    --blue: #0071e3;
+    --blue-link: #0066cc;
+    --blue-hover: #0077ed;
+    --blue-soft: rgba(0, 113, 227, 0.10);
+    --line: rgba(0, 0, 0, 0.08);
+    --line-strong: rgba(0, 0, 0, 0.14);
+
+    /* Semantic risk palette (Apple HIG) */
+    --err: #d70015;
+    --err-soft: rgba(255, 59, 48, 0.10);
+    --err-bg: #fff5f5;
+    --warn: #b25000;
+    --warn-soft: rgba(255, 149, 0, 0.13);
+    --warn-bg: #fffaf0;
+    --ok: #127038;
+    --ok-soft: rgba(52, 199, 89, 0.14);
+    --ok-bg: #f2fbf5;
+
+    /* Liquid Glass Light Tokens */
+    --lg-bg: rgba(255, 255, 255, 0.62);
+    --lg-bg-hover: rgba(255, 255, 255, 0.84);
+    --lg-bg-sheet: rgba(255, 255, 255, 0.82);
+    --lg-within: rgba(0, 0, 0, 0.055);
+    --lg-within-hover: rgba(0, 0, 0, 0.095);
+    --lg-shadow: 0 14px 38px rgba(0, 0, 0, 0.09), 0 2px 8px rgba(0, 0, 0, 0.045);
+    --lg-shadow-sheet: 0 32px 88px rgba(0, 0, 0, 0.24), 0 6px 20px rgba(0, 0, 0, 0.08);
+    --card-shadow: 0 2px 12px rgba(0, 0, 0, 0.035);
+    --spring: cubic-bezier(0.32, 0.72, 0, 1);
+
+    /* Blueprint surface tokens */
+    --bp-bg: #fafafc;
+    --bp-grid: rgba(0, 0, 0, 0.045);
+    --bp-stroke: rgba(29, 29, 31, 0.24);
+    --bp-panel: #ffffff;
+
+    --display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    --sans: "SF Pro Text", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    --mono: "SF Mono", SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, monospace;
+  }
+
+  html.dark {
+    --bg: #000000;
+    --surface: #161618;
+    --surface-subtle: #1c1c1e;
+    --surface-recessed: #111113;
+    --ink: #f5f5f7;
+    --body: #d2d2d7;
+    --muted: #a1a1a6;
+    --subtle: #86868b;
+    --blue: #2997ff;
+    --blue-link: #47a8ff;
+    --blue-hover: #47a8ff;
+    --blue-soft: rgba(41, 151, 255, 0.16);
+    --line: rgba(255, 255, 255, 0.11);
+    --line-strong: rgba(255, 255, 255, 0.20);
+
+    --err: #ff6961;
+    --err-soft: rgba(255, 69, 58, 0.18);
+    --err-bg: rgba(255, 69, 58, 0.10);
+    --warn: #ffb340;
+    --warn-soft: rgba(255, 159, 10, 0.18);
+    --warn-bg: rgba(255, 159, 10, 0.10);
+    --ok: #30d158;
+    --ok-soft: rgba(48, 209, 88, 0.18);
+    --ok-bg: rgba(48, 209, 88, 0.10);
+
+    --lg-bg: rgba(32, 32, 36, 0.62);
+    --lg-bg-hover: rgba(54, 54, 60, 0.72);
+    --lg-bg-sheet: rgba(26, 26, 30, 0.84);
+    --lg-within: rgba(255, 255, 255, 0.10);
+    --lg-within-hover: rgba(255, 255, 255, 0.17);
+    --lg-shadow: 0 18px 46px rgba(0, 0, 0, 0.52), 0 2px 10px rgba(0, 0, 0, 0.30);
+    --lg-shadow-sheet: 0 36px 96px rgba(0, 0, 0, 0.68), 0 6px 24px rgba(0, 0, 0, 0.36);
+    --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
+
+    --bp-bg: #121214;
+    --bp-grid: rgba(255, 255, 255, 0.05);
+    --bp-stroke: rgba(245, 245, 247, 0.24);
+    --bp-panel: #1b1b1e;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: var(--bg);
+    color: var(--body);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 260ms ease, color 260ms ease;
+  }
+
+  /* ===== Shared Liquid Glass Primitives ===== */
+  [data-lg] {
+    position: relative;
+    isolation: isolate;
+  }
+
+  [data-lg]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 3;
+    background-image: var(--lc-lg-rim, none);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+
+  [data-lg]:not([data-lc-rim-ready])::before {
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.45),
+      inset 0 -0.5px 0.5px rgba(255, 255, 255, 0.14),
+      inset 0 0 0 0.5px var(--line-strong);
+  }
+
+  [data-lg-interactive]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 2;
+    background: radial-gradient(
+      circle 200px at var(--lg-x, 50%) var(--lg-y, 50%),
+      rgba(255, 255, 255, 0.22),
+      rgba(255, 255, 255, 0.04) 50%,
+      transparent 75%
+    );
+    opacity: 0;
+    transition: opacity 200ms ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    [data-lg-interactive]:hover::after { opacity: 1; }
+  }
+
+  /* ===== Top Progress Hairline ===== */
+  .progress-track {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: rgba(128, 128, 134, 0.14);
+    z-index: 100;
+  }
+
+  .progress-fill {
+    height: 100%;
+    width: 10%;
+    background: linear-gradient(90deg, #0071e3 0%, #38bdf8 100%);
+    transition: width 320ms var(--spring);
+  }
+
+  /* ===== Fullscreen Viewport + 1600x900 Proportional Stage ===== */
+  .viewport {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+    overflow: hidden;
+    transition: background-color 160ms ease;
+  }
+
+  .viewport.is-cover {
+    background:
+      radial-gradient(ellipse 68% 66% at 76% 52%, rgba(41, 151, 255, 0.16) 0%, rgba(56, 189, 248, 0.05) 45%, transparent 74%),
+      radial-gradient(ellipse 46% 50% at 18% 88%, rgba(0, 113, 227, 0.11) 0%, transparent 68%),
+      #000000;
+  }
+
+  .stage {
+    position: relative;
+    width: 1600px;
+    height: 900px;
+    flex-shrink: 0;
+    transform-origin: center center;
+  }
+
+  /* ===== Slides Inside 1600x900 Stage ===== */
+  .slide {
+    position: absolute;
+    inset: 0;
+    width: 1600px;
+    height: 900px;
+    padding: 48px 72px 84px;
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(36px);
+    transition: opacity 260ms ease, transform 320ms var(--spring);
+  }
+
+  .slide.prev { transform: translateX(-36px); }
+
+  .slide.active {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateX(0);
+    z-index: 5;
+  }
+
+  /* Slide Header */
+  .s-head {
+    flex-shrink: 0;
+    margin-bottom: 24px;
+  }
+
+  .s-meta-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: var(--subtle);
+    font-weight: 400;
+  }
+
+  .s-meta-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: -0.005em;
+  }
+
+  .s-meta-brand img {
+    width: 18px;
+    height: 18px;
+    border-radius: 5px;
+    display: block;
+  }
+
+  .s-meta-num {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .s-title {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+  }
+
+  .s-sub {
+    margin: 8px 0 0;
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  .s-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 0;
+    gap: 20px;
+  }
+
+  /* ============================================================
+     SLIDE 01 · Apple Keynote Obsidian Cover + Liquid Glass Console
+     ============================================================ */
+  .slide[data-cover="1"] {
+    color: #f5f5f7;
+    padding: 56px 76px 90px;
+  }
+
+  .cover-wrap {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.02fr 0.98fr;
+    gap: 54px;
+    align-items: center;
+  }
+
+  .cover-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #a1a1a6;
+    letter-spacing: 0.01em;
+  }
+
+  .cover-brand img {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    box-shadow: 0 0 0 0.75px rgba(255, 255, 255, 0.24);
+  }
+
+  .cover-h1 {
+    margin: 0 0 14px;
+    font-family: var(--display);
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    color: #ffffff;
+  }
+
+  .cover-h2 {
+    margin: 0 0 24px;
+    font-family: var(--display);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.32;
+    letter-spacing: -0.018em;
+    color: #a1a1a6;
+  }
+
+  .cover-h2 .hl {
+    color: #2997ff;
+  }
+
+  .cover-lead {
+    margin: 0 0 30px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #d2d2d7;
+    max-width: 660px;
+  }
+
+  .cover-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 34px;
+  }
+
+  .cover-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 18px;
+    border-radius: 9999px;
+    font-size: 14.5px;
+    font-weight: 400;
+    color: #f5f5f7;
+    background: rgba(255, 255, 255, 0.075);
+    -webkit-backdrop-filter: blur(14px) saturate(180%);
+    backdrop-filter: blur(14px) saturate(180%);
+    overflow: hidden;
+  }
+
+  .cover-meta {
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 14.5px;
+    color: #86868b;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+  }
+
+  .cover-meta strong {
+    color: #f5f5f7;
+    font-weight: 600;
+  }
+
+  .console-card {
+    border-radius: 26px;
+    background-color: rgba(28, 28, 32, 0.64);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.10) 0%,
+      rgba(255, 255, 255, 0.02) 52%,
+      rgba(255, 255, 255, 0.04) 100%
+    );
+    -webkit-backdrop-filter: blur(22px) saturate(190%) brightness(1.06);
+    backdrop-filter: blur(22px) saturate(190%) brightness(1.06);
+    box-shadow:
+      0 28px 72px rgba(0, 0, 0, 0.56),
+      0 4px 16px rgba(0, 0, 0, 0.34);
+    overflow: hidden;
+  }
+
+  .console-bar {
+    padding: 15px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+    font-size: 13px;
+    font-weight: 400;
+    color: #a1a1a6;
+  }
+
+  .console-dots {
+    display: flex;
+    gap: 8px;
+  }
+
+  .console-dots span {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+  }
+  .console-dots span:nth-child(1) { background: #ff5f57; }
+  .console-dots span:nth-child(2) { background: #febc2e; }
+  .console-dots span:nth-child(3) { background: #28c840; }
+
+  .console-body {
+    padding: 20px 24px 22px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .console-file {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 16px;
+    margin-bottom: 14px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    font-size: 14.5px;
+    color: #f5f5f7;
+  }
+
+  .console-time {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 600;
+    color: #30d158;
+    background: rgba(48, 209, 88, 0.16);
+    padding: 4px 11px;
+    border-radius: 9999px;
+    flex-shrink: 0;
+  }
+
+  .console-card .alert-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .console-card .alert-row {
+    border-radius: 15px;
+    padding: 13px 16px;
+    font-size: 14px;
+    line-height: 1.54;
+    color: #d2d2d7;
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: none;
+  }
+
+  .console-card .alert-head {
+    color: #ffffff;
+    font-size: 14.5px;
+    margin-bottom: 4px;
+  }
+
+  .console-card .code-err { background: rgba(255, 69, 58, 0.22); color: #ff7b73; }
+  .console-card .code-warn { background: rgba(255, 159, 10, 0.22); color: #ffb84d; }
+  .console-card .code-ok { background: rgba(48, 209, 88, 0.20); color: #4cd964; }
+
+  /* ============================================================
+     Shared Cards & Grids (Clean Apple Surfaces, No Side Stripes)
+     ============================================================ */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 28px 30px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .card-tag {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blue-link);
+    margin-bottom: 8px;
+    letter-spacing: 0.01em;
+  }
+
+  .card h3 {
+    margin: 0 0 10px;
+    font-family: var(--display);
+    font-size: 21.5px;
+    font-weight: 600;
+    line-height: 1.34;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .card p {
+    margin: 0;
+    font-size: 16.5px;
+    line-height: 1.68;
+    color: var(--body);
+  }
+
+  .card-foot {
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.54;
+    font-weight: 600;
+    color: var(--blue-link);
+  }
+
+  /* ============================================================
+     SLIDE 03 · Asymmetric 3-Way Comparison
+     ============================================================ */
+  .compare-grid {
+    display: grid;
+    grid-template-columns: 0.95fr 0.95fr 1.14fr;
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  .compare-col {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 28px 28px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .compare-col.muted-col {
+    background: var(--surface-subtle);
+  }
+
+  .compare-col h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .col-sub {
+    margin: -4px 0 4px;
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--muted);
+  }
+
+  .check-list {
+    list-style: none;
+    padding: 0;
+    margin: 4px 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    font-size: 15.5px;
+  }
+
+  .check-list li {
+    position: relative;
+    padding-left: 20px;
+    line-height: 1.6;
+    color: var(--body);
+  }
+
+  .check-list li::before {
+    content: "·";
+    position: absolute;
+    left: 4px;
+    top: -1px;
+    font-size: 20px;
+    color: var(--subtle);
+    font-weight: 700;
+  }
+
+  .check-list strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .compare-col.featured {
+    background:
+      radial-gradient(ellipse 85% 60% at 80% 100%, rgba(41, 151, 255, 0.24) 0%, transparent 70%),
+      radial-gradient(ellipse 60% 45% at 15% 0%, rgba(56, 189, 248, 0.14) 0%, transparent 65%),
+      #111114;
+    border: none;
+    color: #f5f5f7;
+    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.22);
+    overflow: hidden;
+  }
+
+  .compare-col.featured > * {
+    position: relative;
+    z-index: 4;
+  }
+
+  .compare-col.featured h3 { color: #ffffff; }
+  .compare-col.featured .col-sub { color: #2997ff; }
+  .compare-col.featured .check-list li { color: #d2d2d7; }
+  .compare-col.featured .check-list strong { color: #ffffff; }
+  .compare-col.featured .check-list li::before {
+    content: "✓";
+    left: 0;
+    top: 0;
+    font-size: 14px;
+    color: #2997ff;
+  }
+
+  .takeaway-strip {
+    padding: 16px 28px;
+    border-radius: 18px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    text-align: center;
+    font-family: var(--display);
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+
+  /* ============================================================
+     SLIDE 04 · 4-Tier Horizontal Architecture Bands (Distinct Layout)
+     ============================================================ */
+  .layer-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .layer-band {
+    display: grid;
+    grid-template-columns: 270px 1fr 290px;
+    gap: 24px;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 22px 28px;
+    box-shadow: var(--card-shadow);
+  }
+
+  .layer-band.highlight-band {
+    background:
+      radial-gradient(ellipse 60% 100% at 95% 50%, rgba(41, 151, 255, 0.16) 0%, transparent 72%),
+      #111114;
+    border: none;
+    color: #f5f5f7;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+  }
+
+  .layer-band.highlight-band > * {
+    position: relative;
+    z-index: 4;
+  }
+
+  .layer-label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border-right: 1px solid var(--line);
+    padding-right: 20px;
+  }
+
+  .layer-band.highlight-band .layer-label {
+    border-right-color: rgba(255, 255, 255, 0.14);
+  }
+
+  .layer-code {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--blue-link);
+    letter-spacing: 0.03em;
+  }
+
+  .layer-band.highlight-band .layer-code { color: #2997ff; }
+
+  .layer-name {
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }
+
+  .layer-band.highlight-band .layer-name { color: #ffffff; }
+
+  .layer-detail {
+    font-size: 15.5px;
+    line-height: 1.62;
+    color: var(--body);
+  }
+
+  .layer-detail strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .layer-band.highlight-band .layer-detail { color: #d2d2d7; }
+  .layer-band.highlight-band .layer-detail strong { color: #ffffff; }
+
+  .layer-tool {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 16px;
+    border-radius: 14px;
+    background: var(--bg);
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+
+  .layer-tool b {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .layer-band.highlight-band .layer-tool {
+    background: rgba(255, 255, 255, 0.08);
+    color: #d2d2d7;
+  }
+
+  .layer-band.highlight-band .layer-tool b { color: #ffffff; }
+
+  /* ============================================================
+     SLIDE 05 · KPI Ribbon + 3-Tier Triage
+     ============================================================ */
+  .kpi-ribbon {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 26px 12px;
+    box-shadow: var(--card-shadow);
+  }
+
+  .kpi-cell {
+    padding: 4px 26px;
+    border-right: 1px solid var(--line);
+  }
+
+  .kpi-cell:last-child { border-right: none; }
+
+  .kpi-num {
+    font-family: var(--display);
+    font-size: 44px;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    line-height: 1.08;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .kpi-cell:last-child .kpi-num { color: var(--blue); }
+
+  .kpi-lbl {
+    margin-top: 8px;
+    font-size: 17.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .kpi-desc {
+    margin-top: 6px;
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.56;
+  }
+
+  .triage-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .triage-box {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 24px 26px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .tier-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+
+  .tier-pill.t1 { background: var(--blue-soft); color: var(--blue-link); }
+  .tier-pill.t2 { background: var(--warn-soft); color: var(--warn); }
+  .tier-pill.t3 { background: var(--err-soft); color: var(--err); }
+
+  .triage-box h4 {
+    margin: 0 0 10px;
+    font-family: var(--display);
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .triage-box p {
+    margin: 0;
+    font-size: 15.5px;
+    color: var(--body);
+    line-height: 1.66;
+  }
+
+  .triage-act {
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: var(--bg);
+    font-size: 14.5px;
+    line-height: 1.58;
+    color: var(--ink);
+  }
+
+  /* ============================================================
+     SLIDE 06 · Interactive Visual Red-Box Annotation Workbench
+     ============================================================ */
+  .visual-split {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 22px;
+    align-items: stretch;
+  }
+
+  .bp-stage {
+    background: var(--bp-bg);
+    background-image:
+      linear-gradient(var(--bp-grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--bp-grid) 1px, transparent 1px);
+    background-size: 24px 24px;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 20px 22px 18px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+  }
+
+  .bp-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .bp-topbar strong {
+    font-family: var(--display);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .bp-sheets {
+    display: grid;
+    grid-template-columns: 1.32fr 0.68fr;
+    gap: 16px;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .bp-sheet {
+    position: relative;
+    background: var(--bp-panel);
+    border: 1px dashed var(--bp-stroke);
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .bp-sheet-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--subtle);
+    letter-spacing: 0.02em;
+  }
+
+  .bp-box-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .bp-brand-mock {
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+
+  .bp-brand-sub {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .bp-kettle-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 0;
+  }
+
+  .bp-kettle-svg {
+    width: 140px;
+    height: 104px;
+    color: var(--ink);
+    opacity: 0.82;
+  }
+
+  .bp-pdp-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+  }
+
+  .bp-flap-row {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 10px;
+  }
+
+  .bp-carton-table {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    color: var(--body);
+  }
+
+  .bp-carton-line {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .bp-carton-line:last-child { border-bottom: none; padding-bottom: 0; }
+
+  /* Interactive Red-Box Hotspot Buttons */
+  .rb-spot {
+    position: relative;
+    border: 2px solid var(--err);
+    background: var(--err-soft);
+    border-radius: 10px;
+    padding: 8px 10px;
+    text-align: left;
+    cursor: pointer;
+    font-family: var(--sans);
+    color: var(--ink);
+    transition: transform 160ms var(--spring), box-shadow 160ms ease, background-color 160ms ease;
+  }
+
+  .rb-spot:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(215, 0, 21, 0.16);
+  }
+
+  .rb-spot.active {
+    background: rgba(215, 0, 21, 0.16);
+    box-shadow: 0 0 0 3px rgba(215, 0, 21, 0.22);
+  }
+
+  html.dark .rb-spot.active {
+    background: rgba(255, 69, 58, 0.24);
+    box-shadow: 0 0 0 3px rgba(255, 69, 58, 0.28);
+  }
+
+  .rb-pin {
+    position: absolute;
+    top: -10px;
+    right: -8px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--err);
+    color: #ffffff;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(215, 0, 21, 0.34);
+  }
+
+  .rb-mock-flag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .rb-mock-faint {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--subtle);
+    opacity: 0.65;
+    letter-spacing: 0.02em;
+  }
+
+  .rb-mock-sub {
+    display: block;
+    font-size: 11px;
+    color: var(--err);
+    font-weight: 600;
+    margin-top: 3px;
+  }
+
+  .bp-banner {
+    padding: 9px 14px;
+    border-radius: 12px;
+    background: var(--err-bg);
+    border: 1px solid rgba(215, 0, 21, 0.24);
+    color: var(--err);
+    font-size: 12.5px;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  /* Right Inspector Panel */
+  .inspector-col {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 24px 26px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .spot-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .spot-pill {
+    border: 1px solid var(--line-strong);
+    background: var(--surface-subtle);
+    color: var(--muted);
+    border-radius: 9999px;
+    padding: 6px 13px;
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+  }
+
+  .spot-pill:hover { color: var(--ink); }
+
+  .spot-pill.active {
+    background: var(--err);
+    border-color: var(--err);
+    color: #ffffff;
+  }
+
+  .insp-pane {
+    display: none;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+  }
+
+  .insp-pane.active { display: flex; }
+
+  .insp-title {
+    margin: 6px 0 0;
+    font-family: var(--display);
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.32;
+  }
+
+  .insp-fix {
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: var(--ok-bg);
+    border: 1px solid rgba(18, 112, 56, 0.20);
+    font-size: 14.5px;
+    line-height: 1.58;
+    color: var(--ink);
+  }
+
+  .insp-fix strong {
+    display: block;
+    color: var(--ok);
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+
+  /* ============================================================
+     SLIDE 07 · Interactive Statutory Redline Switcher
+     ============================================================ */
+  .doc-stage {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 24px 28px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .doc-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .doc-title {
+    font-family: var(--display);
+    font-size: 17.5px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  .mode-switch {
+    display: inline-flex;
+    align-items: center;
+    background: var(--lg-within);
+    padding: 4px;
+    border-radius: 9999px;
+    gap: 2px;
+    flex-shrink: 0;
+  }
+
+  .mode-btn {
+    border: 0;
+    background: transparent;
+    padding: 6px 14px;
+    border-radius: 9999px;
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--muted);
+    cursor: pointer;
+    transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+  }
+
+  .mode-btn.active {
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+  }
+
+  .clause-view {
+    display: none;
+    font-size: 15.5px;
+    line-height: 1.72;
+    color: var(--ink);
+  }
+
+  .clause-view.active { display: block; }
+
+  .clause-view p { margin: 0 0 11px; }
+  .clause-view p:last-child { margin-bottom: 0; }
+
+  .clause-view del {
+    background: var(--err-soft);
+    color: var(--err);
+    text-decoration: line-through;
+    padding: 1px 5px;
+    border-radius: 5px;
+  }
+
+  .clause-view ins {
+    background: var(--ok-soft);
+    color: var(--ok);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 1px 5px;
+    border-radius: 5px;
+  }
+
+  .clause-tip {
+    padding: 13px 16px;
+    background: var(--bg);
+    border-radius: 14px;
+    font-size: 14.5px;
+    color: var(--body);
+    line-height: 1.58;
+  }
+
+  .clause-tip strong { color: var(--ink); }
+
+  .right-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+  }
+
+  .alert-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .alert-row {
+    border-radius: 18px;
+    padding: 16px 20px;
+    font-size: 15px;
+    line-height: 1.58;
+    color: var(--body);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    box-shadow: var(--card-shadow);
+  }
+
+  .alert-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 5px;
+    font-size: 15.5px;
+  }
+
+  .code-tag {
+    display: inline-flex;
+    align-items: center;
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 3px 9px;
+    border-radius: 9999px;
+    flex-shrink: 0;
+  }
+
+  .code-err { background: var(--err-soft); color: var(--err); }
+  .code-warn { background: var(--warn-soft); color: var(--warn); }
+  .code-ok { background: var(--ok-soft); color: var(--ok); }
+
+  .ladder-card {
+    flex: 1;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 18px 22px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .ladder-hdr {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blue-link);
+    letter-spacing: 0.02em;
+    margin-bottom: 8px;
+  }
+
+  .ladder-row {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 12px;
+    font-size: 14.5px;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--line);
+    line-height: 1.56;
+    color: var(--body);
+  }
+
+  .ladder-row:last-child { border-bottom: 0; padding-bottom: 0; }
+  .ladder-k { font-weight: 600; color: var(--ink); }
+
+  .sub-tabs {
+    display: inline-flex;
+    align-self: flex-start;
+    gap: 6px;
+    padding: 5px;
+    border-radius: 9999px;
+    background: var(--lg-bg);
+    -webkit-backdrop-filter: blur(14px) saturate(185%);
+    backdrop-filter: blur(14px) saturate(185%);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.055);
+    overflow: hidden;
+  }
+
+  .sub-tab {
+    position: relative;
+    z-index: 4;
+    border: 0;
+    background: transparent;
+    border-radius: 9999px;
+    padding: 8px 20px;
+    font-family: var(--sans);
+    font-size: 14.5px;
+    font-weight: 400;
+    color: var(--muted);
+    cursor: pointer;
+    transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+  }
+
+  .sub-tab:hover { color: var(--ink); }
+
+  .sub-tab.active {
+    background: linear-gradient(180deg, rgba(22, 134, 255, 0.96) 0%, rgba(0, 113, 227, 0.96) 100%);
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.44),
+      0 4px 14px rgba(0, 113, 227, 0.28);
+  }
+
+  .sub-pane { display: none; }
+  .sub-pane.active {
+    display: grid;
+    grid-template-columns: 1.06fr 0.94fr;
+    gap: 22px;
+    align-items: stretch;
+  }
+
+  /* ============================================================
+     SLIDE 08 · Deliverables Spec Showcase (Asymmetric 3+1 Split)
+     ============================================================ */
+  .deliv-split {
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  .deliv-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .deliv-row {
+    flex: 1;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 22px 26px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .deliv-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .deliv-row h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }
+
+  .deliv-fmt {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--blue-link);
+    background: var(--blue-soft);
+    padding: 3px 10px;
+    border-radius: 9999px;
+    flex-shrink: 0;
+  }
+
+  .deliv-row p {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.62;
+    color: var(--body);
+  }
+
+  .deliv-optional {
+    background:
+      radial-gradient(ellipse 80% 55% at 80% 100%, rgba(41, 151, 255, 0.22) 0%, transparent 70%),
+      #111114;
+    border-radius: 24px;
+    padding: 26px 28px;
+    color: #f5f5f7;
+    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.20);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    overflow: hidden;
+  }
+
+  .deliv-optional > * {
+    position: relative;
+    z-index: 4;
+  }
+
+  .opt-pill {
+    display: inline-flex;
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    background: rgba(255, 159, 10, 0.22);
+    color: #ffb84d;
+  }
+
+  .deliv-optional h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 24px;
+    font-weight: 600;
+    color: #ffffff;
+    letter-spacing: -0.015em;
+  }
+
+  .deliv-optional p {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.64;
+    color: #d2d2d7;
+  }
+
+  .pdf-mini {
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .pdf-mini-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .pdf-mini-art {
+    border: 1px dashed rgba(255, 255, 255, 0.24);
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .pdf-mini-redbox {
+    border: 1.5px solid #ff6961;
+    background: rgba(255, 69, 58, 0.18);
+    border-radius: 6px;
+    padding: 6px 8px;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: #ff9f99;
+  }
+
+  .pdf-mini-notes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 12px;
+    color: #d2d2d7;
+    line-height: 1.48;
+  }
+
+  .pdf-mini-notes span {
+    padding: 7px 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.07);
+  }
+
+  .pdf-mini-footer {
+    border-radius: 8px;
+    background: rgba(255, 69, 58, 0.22);
+    border: 1px solid rgba(255, 105, 97, 0.45);
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffd1ce;
+    text-align: center;
+  }
+
+  .opt-note {
+    font-size: 14px;
+    line-height: 1.56;
+    color: #a1a1a6;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 12px;
+  }
+
+  /* ============================================================
+     SLIDE 09 · Sequential 4-Step Process + Obsidian Governance Band
+     ============================================================ */
+  .process-track {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    position: relative;
+    padding: 6px 4px 4px;
+  }
+
+  .process-step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .process-step-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .process-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blue-link);
+    background: var(--blue-soft);
+    flex-shrink: 0;
+  }
+
+  .process-line {
+    flex: 1;
+    height: 1px;
+    background: var(--line-strong);
+  }
+
+  .process-step:last-child .process-line { display: none; }
+
+  .process-step h3 {
+    margin: 4px 0 0;
+    font-family: var(--display);
+    font-size: 19.5px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .process-step p {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.66;
+    color: var(--muted);
+  }
+
+  .dark-band {
+    border-radius: 26px;
+    padding: 28px 32px 30px;
+    background:
+      radial-gradient(ellipse 72% 72% at 50% 105%, rgba(41, 151, 255, 0.22) 0%, rgba(56, 189, 248, 0.06) 44%, transparent 74%),
+      #0a0a0c;
+    color: #f5f5f7;
+    box-shadow: 0 22px 54px rgba(0, 0, 0, 0.18);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .dark-band h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 19.5px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: #ffffff;
+  }
+
+  .dark-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .dark-item {
+    border-radius: 20px;
+    padding: 22px 24px;
+    background-color: rgba(255, 255, 255, 0.065);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.10) 0%,
+      rgba(255, 255, 255, 0.02) 56%,
+      rgba(255, 255, 255, 0.04) 100%
+    );
+    -webkit-backdrop-filter: blur(14px) saturate(185%);
+    backdrop-filter: blur(14px) saturate(185%);
+    font-size: 15.5px;
+    line-height: 1.66;
+    color: #d2d2d7;
+    overflow: hidden;
+  }
+
+  .dark-item > * {
+    position: relative;
+    z-index: 4;
+  }
+
+  .dark-item strong {
+    display: block;
+    margin-bottom: 8px;
+    font-family: var(--display);
+    font-size: 18.5px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  /* ============================================================
+     SLIDE 10 · 3-Phase Roadmap + Obsidian Closing Card
+     ============================================================ */
+  .roadmap-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .roadmap-tag {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    background: var(--blue-soft);
+    color: var(--blue-link);
+    margin-bottom: 10px;
+  }
+
+  .closing-box {
+    border-radius: 28px;
+    padding: 34px 42px;
+    background:
+      radial-gradient(ellipse 68% 82% at 86% 100%, rgba(41, 151, 255, 0.26) 0%, rgba(56, 189, 248, 0.08) 44%, transparent 74%),
+      radial-gradient(ellipse 46% 58% at 12% 0%, rgba(0, 113, 227, 0.16) 0%, transparent 66%),
+      #0a0a0c;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 38px;
+    box-shadow: 0 26px 64px rgba(0, 0, 0, 0.22);
+    overflow: hidden;
+  }
+
+  .closing-left {
+    max-width: 760px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .closing-box h2 {
+    margin: 0 0 12px;
+    font-family: var(--display);
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.26;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+  }
+
+  .closing-box p {
+    margin: 0 0 22px;
+    font-size: 17px;
+    color: #a1a1a6;
+    line-height: 1.64;
+  }
+
+  .closing-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 24px;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: linear-gradient(180deg, rgba(22, 134, 255, 0.96) 0%, rgba(0, 113, 227, 0.96) 100%);
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.48),
+      0 8px 24px rgba(0, 113, 227, 0.36);
+    color: #ffffff;
+    font-family: var(--sans);
+    font-size: 15.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 180ms var(--spring), filter 180ms ease;
+  }
+
+  .closing-cta-btn:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+  }
+
+  .closing-cta-btn:active { transform: scale(0.96); }
+
+  .closing-right {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    min-width: 390px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .step-chip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 18px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.08);
+    -webkit-backdrop-filter: blur(14px) saturate(185%);
+    backdrop-filter: blur(14px) saturate(185%);
+    font-size: 15px;
+    font-weight: 400;
+    color: #f5f5f7;
+    overflow: hidden;
+  }
+
+  .step-chip b {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #2997ff;
+    flex-shrink: 0;
+  }
+
+  /* ============================================================
+     Floating Bottom macOS Tahoe Liquid Glass HUD
+     ============================================================ */
+  .hud {
+    position: fixed;
+    bottom: 16px;
+    left: 24px;
+    right: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 80;
+    pointer-events: none;
+  }
+
+  .hud-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .hud-home,
+  .hud-hint,
+  .hud-controls {
+    pointer-events: auto;
+    border-radius: 9999px;
+    background-color: var(--lg-bg);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.28) 0%,
+      rgba(255, 255, 255, 0.05) 55%,
+      rgba(255, 255, 255, 0.14) 100%
+    );
+    -webkit-backdrop-filter: blur(16px) saturate(190%) brightness(1.04);
+    backdrop-filter: blur(16px) saturate(190%) brightness(1.04);
+    box-shadow: var(--lg-shadow);
+    overflow: hidden;
+    transition: background-color 240ms ease, color 240ms ease, box-shadow 240ms ease, transform 180ms var(--spring);
+  }
+
+  .hud-home[data-lc-refract-ready],
+  .hud-controls[data-lc-refract-ready] {
+    backdrop-filter: blur(8px) var(--lc-lg-refract) saturate(195%) brightness(1.04);
+  }
+
+  html.dark .hud-home,
+  html.dark .hud-hint,
+  html.dark .hud-controls,
+  body.on-dark-slide .hud-home,
+  body.on-dark-slide .hud-hint,
+  body.on-dark-slide .hud-controls {
+    background-color: rgba(34, 34, 38, 0.58);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.11) 0%,
+      rgba(255, 255, 255, 0.02) 55%,
+      rgba(255, 255, 255, 0.05) 100%
+    );
+    box-shadow: 0 18px 46px rgba(0, 0, 0, 0.52), 0 2px 10px rgba(0, 0, 0, 0.28);
+  }
+
+  .hud-home {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 16px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .hud-home:hover {
+    background-color: var(--lg-bg-hover);
+    color: var(--blue-link);
+  }
+
+  .hud-hint {
+    padding: 9px 15px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  .hud-controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px 6px;
+  }
+
+  .hud-btn,
+  .hud-counter {
+    position: relative;
+    z-index: 4;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    padding: 7px 13px;
+    border-radius: 9999px;
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background-color 150ms ease, color 150ms ease, transform 140ms var(--spring);
+  }
+
+  .hud-btn:hover { background: var(--lg-within-hover); }
+  .hud-btn:active { transform: scale(0.96); }
+  .hud-btn:disabled { opacity: 0.42; cursor: not-allowed; }
+  .hud-btn:disabled:hover { background: transparent; }
+
+  .hud-btn.primary {
+    background: linear-gradient(180deg, rgba(22, 134, 255, 0.96) 0%, rgba(0, 113, 227, 0.96) 100%);
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.44),
+      0 4px 12px rgba(0, 113, 227, 0.30);
+  }
+
+  .hud-btn.primary:hover {
+    filter: brightness(1.07);
+    color: #ffffff;
+  }
+
+  .hud-btn.primary:disabled,
+  .hud-btn.primary:disabled:hover {
+    background: var(--lg-within);
+    color: var(--muted);
+    box-shadow: none;
+    filter: none;
+    opacity: 0.65;
+  }
+
+  .hud-counter {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--lg-within);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .hud-counter:hover {
+    background: var(--lg-within-hover);
+    color: var(--blue-link);
+  }
+
+  body.on-dark-slide .hud-home,
+  body.on-dark-slide .hud-btn:not(.primary),
+  body.on-dark-slide .hud-counter {
+    color: #f5f5f7;
+  }
+
+  body.on-dark-slide .hud-hint { color: #a1a1a6; }
+
+  body.on-dark-slide .hud-home:hover,
+  body.on-dark-slide .hud-btn:not(.primary):hover,
+  body.on-dark-slide .hud-counter:hover {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+  }
+
+  body.on-dark-slide .hud-counter {
+    background: rgba(255, 255, 255, 0.10);
+  }
+
+  /* ============================================================
+     Liquid Glass Modals (Slide Overview + WeChat Contact)
+     ============================================================ */
+  .overview,
+  .modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.44);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    z-index: 200;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 28px;
+  }
+
+  .overview.open,
+  .modal.open {
+    display: flex;
+  }
+
+  .ov-box,
+  .modal-box {
+    width: 100%;
+    border-radius: 26px;
+    background-color: var(--lg-bg-sheet);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.24) 0%,
+      rgba(255, 255, 255, 0.04) 100%
+    );
+    -webkit-backdrop-filter: blur(28px) saturate(195%) brightness(1.04);
+    backdrop-filter: blur(28px) saturate(195%) brightness(1.04);
+    box-shadow: var(--lg-shadow-sheet);
+    overflow: hidden;
+  }
+
+  html.dark .ov-box,
+  html.dark .modal-box {
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.08) 0%,
+      rgba(255, 255, 255, 0.015) 100%
+    );
+  }
+
+  .ov-box {
+    max-width: 1080px;
+    padding: 28px 32px 32px;
+  }
+
+  .ov-head,
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .ov-head h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .ov-close {
+    border: 0;
+    background: var(--lg-within);
+    color: var(--ink);
+    border-radius: 9999px;
+    padding: 7px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 150ms ease;
+  }
+
+  .ov-close:hover { background: var(--lg-within-hover); }
+
+  .ov-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .ov-item {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px;
+    cursor: pointer;
+    transition: transform 160ms var(--spring), border-color 160ms ease, box-shadow 160ms ease;
+    text-align: left;
+  }
+
+  .ov-item:hover,
+  .ov-item.current {
+    border-color: var(--blue);
+    box-shadow: 0 8px 24px rgba(0, 113, 227, 0.14);
+    transform: translateY(-2px);
+  }
+
+  .ov-num {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--blue-link);
+    margin-bottom: 6px;
+  }
+
+  .ov-name {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.44;
+  }
+
+  /* WeChat Contact Modal */
+  .wechat-box {
+    max-width: 420px;
+    text-align: center;
+    padding: 24px 30px 30px;
+  }
+
+  .wechat-box h3 {
+    margin: 0 0 8px;
+    font-family: var(--display);
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--ink);
+    position: relative;
+    z-index: 4;
+  }
+
+  .wechat-box p {
+    margin: 0 0 18px;
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.65;
+    position: relative;
+    z-index: 4;
+  }
+
+  .wechat-qr-wrap {
+    display: inline-block;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 18px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+    position: relative;
+    z-index: 4;
+  }
+
+  .wechat-qr-wrap img {
+    display: block;
+    width: 220px;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .wechat-note {
+    margin: 14px 0 0 !important;
+    font-size: 12.5px !important;
+    color: var(--subtle) !important;
+  }
+
+  /* ===== Responsive HUD & Mobile Flow ===== */
+  @media (max-width: 1080px) {
+    .hud-hint { display: none; }
+    .ov-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 720px) {
+    html, body { overflow: hidden; }
+    .viewport {
+      display: block;
+      overflow-y: auto;
+      overflow-x: hidden;
+      -webkit-overflow-scrolling: touch;
+    }
+    .stage {
+      width: 100% !important;
+      height: auto !important;
+      transform: none !important;
+    }
+    .slide {
+      position: fixed;
+      width: 100%;
+      height: auto;
+      min-height: 100dvh;
+      padding: 24px 18px 92px;
+      transform: none;
+    }
+    .slide.prev { transform: none; }
+    .slide.active {
+      position: relative;
+      transform: none;
+    }
+    .slide[data-cover="1"] { padding: 28px 18px 92px; }
+    .cover-wrap,
+    .grid-2,
+    .compare-grid,
+    .layer-band,
+    .kpi-ribbon,
+    .triage-strip,
+    .visual-split,
+    .bp-sheets,
+    .bp-flap-row,
+    .sub-pane.active,
+    .deliv-split,
+    .pdf-mini-grid,
+    .process-track,
+    .dark-grid,
+    .roadmap-grid {
+      grid-template-columns: 1fr !important;
+      gap: 14px;
+    }
+    .layer-label {
+      border-right: none;
+      border-bottom: 1px solid var(--line);
+      padding-right: 0;
+      padding-bottom: 10px;
+    }
+    .layer-band.highlight-band .layer-label {
+      border-bottom-color: rgba(255, 255, 255, 0.14);
+    }
+    .cover-h1 { font-size: 31px; }
+    .cover-h2 { font-size: 20px; margin-bottom: 16px; }
+    .cover-lead { font-size: 15px; margin-bottom: 18px; }
+    .cover-chips { gap: 8px; margin-bottom: 18px; }
+    .cover-chip { font-size: 13px; padding: 7px 14px; }
+    .cover-meta { font-size: 13px; gap: 6px 16px; }
+    .s-head { margin-bottom: 16px; }
+    .s-title { font-size: 24px; line-height: 1.26; }
+    .s-sub { font-size: 14px; }
+    .s-body { justify-content: flex-start; gap: 14px; }
+    .card, .compare-col, .layer-band, .triage-box, .bp-stage, .inspector-col, .doc-stage, .ladder-card, .deliv-row, .deliv-optional, .dark-band, .closing-box {
+      padding: 18px;
+      border-radius: 18px;
+    }
+    .card h3, .compare-col h3, .triage-box h4, .deliv-row h3 { font-size: 18px; }
+    .card p, .check-list, .layer-detail, .triage-box p, .clause-view, .alert-row, .ladder-row, .deliv-row p, .dark-item, .closing-box p {
+      font-size: 14.5px;
+      line-height: 1.62;
+    }
+    .kpi-ribbon { padding: 14px 18px; }
+    .kpi-cell {
+      padding: 12px 0;
+      border-right: none;
+      border-bottom: 1px solid var(--line);
+    }
+    .kpi-cell:last-child { border-bottom: none; }
+    .kpi-num { font-size: 32px; }
+    .doc-head { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .sub-tabs { display: flex; flex-direction: column; width: 100%; border-radius: 18px; }
+    .sub-tab { width: 100%; text-align: left; font-size: 13.5px; padding: 9px 14px; }
+    .process-line { display: none; }
+    .closing-box { flex-direction: column; align-items: flex-start; gap: 20px; }
+    .closing-box h2 { font-size: 22px; }
+    .closing-right { min-width: 0; width: 100%; }
+    .console-card { border-radius: 20px; }
+    .console-body { padding: 16px; }
+    .console-file { font-size: 13px; flex-wrap: wrap; gap: 8px; }
+    .hud {
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      justify-content: center;
+      gap: 6px;
+    }
+    .hud-left { display: none; }
+    .hud-controls {
+      max-width: 100%;
+      padding: 4px 5px;
+      gap: 2px;
+    }
+    .hud-btn, .hud-counter {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    #fsBtn, #printBtn { display: none; }
+    .ov-box { padding: 20px; max-height: 85dvh; overflow-y: auto; }
+    .ov-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ===== Accessibility Fallbacks ===== */
+  @media (prefers-reduced-transparency: reduce) {
+    .hud-home, .hud-hint, .hud-controls, .ov-box, .modal-box, .sub-tabs, .console-card, .dark-item, .cover-chip, .step-chip {
+      -webkit-backdrop-filter: none !important;
+      backdrop-filter: none !important;
+    }
+    .hud-home, .hud-hint, .hud-controls, .ov-box, .modal-box, .sub-tabs {
+      background: var(--surface) !important;
+      border: 1px solid var(--line-strong) !important;
+    }
+    body.on-dark-slide .hud-home,
+    body.on-dark-slide .hud-hint,
+    body.on-dark-slide .hud-controls,
+    .console-card,
+    .dark-item {
+      background: #1d1d1f !important;
+      border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    }
+    [data-lg]::before, [data-lg-interactive]::after { display: none !important; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+    [data-lg-interactive]::after { display: none !important; }
+  }
+
+  /* ===== Print / Export One-Slide-Per-Page Landscape PDF ===== */
+  @media print {
+    @page { size: 1600px 900px landscape; margin: 0; }
+    html, body {
+      width: 1600px;
+      height: auto;
+      overflow: visible;
+      background: #f5f5f7;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .progress-track, .hud, .overview, .modal, .mode-switch, .sub-tabs { display: none !important; }
+    .viewport { position: static; display: block; background: transparent !important; }
+    .stage { transform: none !important; width: 1600px; height: auto; }
+    .slide {
+      position: relative !important;
+      opacity: 1 !important;
+      transform: none !important;
+      pointer-events: auto !important;
+      background: var(--bg);
+      page-break-after: always;
+      break-after: page;
+    }
+    .slide[data-cover="1"] { background: #000000 !important; }
+    .sub-pane { display: grid !important; grid-template-columns: 1.06fr 0.94fr; gap: 22px; margin-bottom: 14px; }
+  }
+</style>
+</head>
+<body class="on-dark-slide">
+
+<div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+<div class="viewport is-cover" id="viewport">
+  <main class="stage" id="stage">
+
+    <!-- ==================== SLIDE 01 · COVER (APPLE KEYNOTE OBSIDIAN) ==================== -->
+    <section class="slide active" data-cover="1" data-title="封面：欧美英跨境产品合规审查系统" data-chapter="01">
+      <div class="cover-wrap">
+        <div>
+          <div class="cover-brand">
+            <img src="/logo.svg" alt="李成律师法律AI工作站">
+            <span>李成律师法律AI工作站 · Forward Deployed Engineering</span>
+          </div>
+          <h1 class="cover-h1">欧美英跨境产品合规审查系统</h1>
+          <div class="cover-h2">把扣关、下架与集体诉讼，<span class="hl">拦在发厂打样印刷之前</span></div>
+          <p class="cover-lead">
+            面向中国出海硬件与消费品企业，将高清视觉审图、确定性预检脚本、欧美英最新强制法规与执业律师四层审查结合起来，在彩盒、外箱、说明书、铭牌与电商详情页定稿前逐项排雷，直接输出法定英文替换原文与分部门整改台账。
+          </p>
+          <div class="cover-chips">
+            <span class="cover-chip" data-lg="pill" data-lg-dark="1">视觉审图与程序硬校验</span>
+            <span class="cover-chip" data-lg="pill" data-lg-dark="1">欧美英官方新规实时复核</span>
+            <span class="cover-chip" data-lg="pill" data-lg-dark="1">新品图纸本地隔离脱敏</span>
+          </div>
+          <div class="cover-meta">
+            <span>主讲机构：<strong>上海市锦天城（深圳）律师事务所</strong></span>
+            <span>主讲人：<strong>李成律师</strong></span>
+            <span>日期：<strong>2026年12月</strong></span>
+          </div>
+        </div>
+
+        <div class="console-card" data-lg="panel" data-lg-dark="1">
+          <div class="console-bar">
+            <div class="console-dots"><span></span><span></span><span></span></div>
+            <span>脱敏实测样本 · 发厂前自动初筛</span>
+          </div>
+          <div class="console-body">
+            <div class="console-file">
+              <strong>某出口美国控温电水壶 · 三件设计图（彩盒／外箱／说明书）</strong>
+              <span class="console-time">初筛 0.9s</span>
+            </div>
+            <div class="alert-stack">
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-err">P0 阻断</span> 质保条款禁用户自修并写明“最终解释权”</div>
+                涉嫌违反美国《Magnuson-Moss 保修法》反搭售规则，须删去排斥表述并补印州法权利声明。
+              </div>
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-err">P0 阻断</span> 境外组件外旗徽标旁未紧邻标注原产国</div>
+                触发 19 CFR § 134.46 强制近邻标注规则，须在同面紧邻以同等醒目字号印制 Made in China。
+              </div>
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-warn">P1 强制</span> 整箱净重算术冲突且主面漏印美制双单位</div>
+                检出单重与整箱净重相差 1.2 kg、底栏浅灰微字漏字母与多国售后串台残留。
+              </div>
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-ok">READY</span> 交付 Word 审查报告、5 表整改台账及按需红框批注 PDF</div>
+                同步拆出 NRTL／FCC／FDA 硬件与实验室认证前置清单，交由研发同步排期。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 02 · FOUR BLINDSPOTS ==================== -->
+    <section class="slide" data-title="盲区：肉眼核对与通用 AI 审包装的四类漏洞" data-chapter="02">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">欧美英跨境产品合规审查系统</span>
+          <span class="s-meta-num">02 / 10</span>
+        </div>
+        <h2 class="s-title">纯文字核对与通用 AI 审包装，四类硬伤最容易漏到发厂之后</h2>
+      </div>
+      <div class="s-body">
+        <div class="grid-2">
+          <div class="card">
+            <div>
+              <div class="card-tag">视觉图件盲区</div>
+              <h3>印刷刀版全量转曲，只抽文字看不见图标、字号与拼写</h3>
+              <p>工厂交付的彩盒、外箱与琴折说明书 PDF 普遍经过文字转曲处理；依赖普通文本提取或肉眼快扫，极易放过 CE 标志比例失真、复合彩盒误印无限定循环箭头、浅灰微字对比度不足以及漏印字母等印刷硬伤。</p>
+            </div>
+            <div class="card-foot">FDE 解法：先分页高清渲染与局部裁切，再执行视觉审图与正则硬扫，图文一并核查。</div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-tag">跨市场串台隐患</div>
+              <h3>一版多国模板改稿，电压、语种与售后信息暗埋冲突</h3>
+              <p>出海团队常沿用旧款多国包装直接修改出美规或欧规新版本，导致 120V 美规彩盒与说明书混入马来语字符、多地售后邮箱、英国插头标志或 230V 参数，一经海关抽检、渠道验货或客诉即暴露合规硬伤。</p>
+            </div>
+            <div class="card-foot">FDE 解法：运行跨文档一致性校验脚本，自动碰撞电压、功率、型号后缀、箱规重量与语种。</div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-tag">强制原话被改写</div>
+              <h3>通用模型擅自意译法定英文，甚至漏看误抄他类设备警示</h3>
+              <p>通用大模型不熟悉 UL 1082、FCC Part 15B 与 IEC 82079-1 强制措辞，常把必须逐字照印的短电源线原话润色成普通英语，也可能漏掉设计师从电视机说明书误抄进小家电的“严禁拆后盖”错误警示框。</p>
+            </div>
+            <div class="card-foot">FDE 解法：内置欧美英强制英文原话库，凡属标准逐字句式一律锁定原句，拒绝意译发挥。</div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-tag">纸面与硬件脱节</div>
+              <h3>只改说明书字句，漏查实验室认证与结构件硬门槛</h3>
+              <p>不少团队误以为改完彩盒和说明书文字即可出货，却未同步核查美国 120V 加热电器所需的 NRTL 列名与极性插头、数字温控板对应的 FCC Part 15B 认证以及内胆接触部件的 FDA 食品接触证明。</p>
+            </div>
+            <div class="card-foot">FDE 解法：初审伊始即将“改字可解项”与“硬件及认证阻断项”分开建表，前置联动研发测试。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 03 · ASYMMETRIC 3-WAY COMPARISON ==================== -->
+    <section class="slide" data-title="对比：传统自查 vs 通用 AI vs FDE 合规审查系统" data-chapter="03">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">欧美英跨境产品合规审查系统</span>
+          <span class="s-meta-num">03 / 10</span>
+        </div>
+        <h2 class="s-title">传统外贸自查、市面通用 AI 与 FDE 产品合规审查系统的差别</h2>
+      </div>
+      <div class="s-body">
+        <div class="compare-grid">
+          <div class="compare-col muted-col">
+            <h3>传统外贸与设计自查</h3>
+            <div class="col-sub">沿用旧模板，盲区多且返工重</div>
+            <ul class="check-list">
+              <li><strong>肉眼校对易看漏：</strong>面对上万字多语种说明书与密集刀版图，极易遗漏型号后缀不符、整箱重量算错与微字拼写。</li>
+              <li><strong>法规动态难跟紧：</strong>欧盟 GPSR、PPWR、EmpCo 及加州 Prop 65 过渡期规则接连生效，照搬旧款即踩线。</li>
+              <li><strong>营销直译埋诉讼坑：</strong>把“抗菌除味”“零毒环保”“最终解释权”直接译成英文，易触发 EPA、FTC 或集体索赔。</li>
+              <li><strong>跨部门沟通耗船期：</strong>批注分散在聊天记录中，平面设计、研发测试与运营理解不一，多轮返工拖延交期。</li>
+            </ul>
+          </div>
+
+          <div class="compare-col muted-col">
+            <h3>市面通用大模型审稿</h3>
+            <div class="col-sub">只读文字不看图，难直接落地</div>
+            <ul class="check-list">
+              <li><strong>转曲图件几乎盲审：</strong>难以准确辨识印刷刀版上的标志比例、浅灰微字对比度、主展示面底栏占区与多件排版差异。</li>
+              <li><strong>容易编造与错判新规：</strong>常引用失效条文，或把 2028 年到期的 Prop 65 过渡期误读为“可暂免贴标”。</li>
+              <li><strong>泛泛提示缺标准原文：</strong>只给原则性建议，无法提供 UL、FCC、16 CFR 与欧盟 GPSR 可直接贴入图稿的法定英文。</li>
+              <li><strong>缺乏责任划分与质检：</strong>不区分文字改版与实验室硬认证，也不提示中国律所初步审阅与境外执业分工。</li>
+            </ul>
+          </div>
+
+          <div class="compare-col featured" data-lg="panel" data-lg-dark="1">
+            <h3>FDE 跨境产品合规审查系统</h3>
+            <div class="col-sub">视觉审图、确定性脚本与律师核查合一</div>
+            <ul class="check-list">
+              <li><strong>视觉渲染＋程序防漏：</strong>全量转曲 PDF 先渲染高清全图与局部裁切，再跑红旗词库与跨件算术脚本，消除机械漏检。</li>
+              <li><strong>官方源动态逐条核验：</strong>凡涉 2025～2028 生效新规，实时核对 eCFR、EUR-Lex、OEHHA、CPSC 与 GOV.UK 原文。</li>
+              <li><strong>直接交付可落地改稿：</strong>逐项列明 P0／P1／P2 分级、法规出处、可直接复制的英文替换句与责任部门。</li>
+              <li><strong>标准套组＋按需红框图：</strong>默认交付 Word 报告与 5 表整改台账，客户明确提出时再定制 A3 横版红框箭头批注 PDF。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="takeaway-strip">发厂打样前一次清干净视觉硬伤、跨件冲突与违法宣称，同时把实验室认证清单提前交到研发手上</div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 04 · 4-LAYER ARCHITECTURE STACK ==================== -->
+    <section class="slide" data-title="架构：四层审查体系与 2026 欧美英法规雷达" data-chapter="04">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">欧美英跨境产品合规审查系统</span>
+          <span class="s-meta-num">04 / 10</span>
+        </div>
+        <h2 class="s-title">四层审查体系：把 2026 欧美英最新强制法规写进可复用检查规则</h2>
+      </div>
+      <div class="s-body">
+        <div class="layer-stack">
+          <div class="layer-band">
+            <div class="layer-label">
+              <span class="layer-code">第一层</span>
+              <span class="layer-name">通用规范与载体分工</span>
+            </div>
+            <div class="layer-detail">
+              对照 <strong>IEC 82079-1</strong> 说明书编制规则与 <strong>ANSI Z535</strong> 信号词体系（DANGER／WARNING／CAUTION／NOTICE），核查字号对比度、图示可读性，明确<strong>关键安全警示必须纸质印制、不得用二维码替代</strong>。
+            </div>
+            <div class="layer-tool">
+              <b>pdf_visual_prep.py</b>
+              <span>大图安全渲染＋局部高分辨率裁切</span>
+            </div>
+          </div>
+
+          <div class="layer-band highlight-band" data-lg="panel" data-lg-dark="1">
+            <div class="layer-label">
+              <span class="layer-code">第二层</span>
+              <span class="layer-name">欧美英 2026 法规红线</span>
+            </div>
+            <div class="layer-detail">
+              <strong>欧盟：</strong>GPSR 欧代与可追溯信息、PPWR 包装新规、EmpCo 反洗绿（2026-09 生效）、USB-C 接口。<br>
+              <strong>英国：</strong>GB 与北爱 NI 双轨标识、PSTI 物联网安全。<strong>美国：</strong>19 CFR 134 原产地近邻、加州 Prop 65 过渡期（<span style="white-space:nowrap;">2025～2028</span>）、CPSC eFiling 电子合规申报与 FCC Part 15B。
+            </div>
+            <div class="layer-tool">
+              <b>官方数据库实时复核</b>
+              <span>eCFR ／ EUR-Lex ／ OEHHA ／ GOV.UK</span>
+            </div>
+          </div>
+
+          <div class="layer-band">
+            <div class="layer-label">
+              <span class="layer-code">第三层</span>
+              <span class="layer-name">五类出海品类专标</span>
+            </div>
+            <div class="layer-detail">
+              按产品线加载专项标准模块：<strong>小家电</strong>（UL 1082／EN 60335）、<strong>3C 与物联网</strong>（FCC／RED／RED-DA）、<strong>美妆与食品接触</strong>（FDA MoCRA／21 CFR／LFGB）、<strong>宠物与户外</strong>、<strong>电动工具与机器人</strong>铭牌及警示原话。
+            </div>
+            <div class="layer-tool">
+              <b>consistency_checker.py</b>
+              <span>跨彩盒／外箱／说明书参数与算术碰撞</span>
+            </div>
+          </div>
+
+          <div class="layer-band">
+            <div class="layer-label">
+              <span class="layer-code">第四层</span>
+              <span class="layer-name">宣称改写与平台门禁</span>
+            </div>
+            <div class="layer-detail">
+              专项排查 <strong>EPA FIFRA</strong> 抗菌杀菌触发词、<strong>FDA</strong> 医疗器械越界宣称、<strong>FTC</strong> 无限定环保声明、<strong>Magnuson-Moss</strong> 违法质保条款，并同步核对 Amazon、TikTok Shop 与 Temu 上架必备合规字段。
+            </div>
+            <div class="layer-tool">
+              <b>redflag_scanner.py</b>
+              <span>高危词正则扫描＋合规英文替换库</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 05 · ANONYMIZED CASE KPI + 3-TIER TRIAGE ==================== -->
+    <section class="slide" data-title="实测：脱敏出口美国小家电三件设计图检出概览" data-chapter="05">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">欧美英跨境产品合规审查系统</span>
+          <span class="s-meta-num">05 / 10</span>
+        </div>
+        <h2 class="s-title">脱敏实测：某出口美国控温电水壶三件设计图，发厂前拦下 18 项缺陷</h2>
+      </div>
+      <div class="s-body">
+        <div class="kpi-ribbon">
+          <div class="kpi-cell">
+            <div class="kpi-num">3 份</div>
+            <div class="kpi-lbl">全量转曲印刷设计图</div>
+            <div class="kpi-desc">彩盒刀版、主外箱麦头与琴折说明书同步渲染审图，未受字体转曲限制。</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num">18 项</div>
+            <div class="kpi-lbl">分级风险与 8 处高危宣称</div>
+            <div class="kpi-desc">含 6 项 P0 阻断、8 项 P1 强制改版与 4 项 P2 抗辩优化，均附替换英文。</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num">10 项</div>
+            <div class="kpi-lbl">跨文件参数与语种冲突</div>
+            <div class="kpi-desc">检出型号后缀串用、整箱净重算术误差、多国售后残留及语种混排。</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num">6 项</div>
+            <div class="kpi-lbl">硬件与实验室认证缺口</div>
+            <div class="kpi-desc">提前向研发交办 NRTL 列名、FCC、FDA 食品接触报告及极性插头核验。</div>
+          </div>
+        </div>
+
+        <div class="triage-strip">
+          <div class="triage-box">
+            <div>
+              <span class="tier-pill t3">P0 · 扣关下架阻断级（6 项）</span>
+              <h4>冻结打样印刷，改妥方可下单</h4>
+              <p>涵盖违法保修免责与“最终解释权”、境外徽标旁漏印原产国、加州 Prop 65 缺失、UL 1082 电源线原话缺失、误抄他类设备警示与温控电路认证缺口。</p>
+            </div>
+            <div class="triage-act">处置口径：涉及联邦及州强行规则，未全部落实前暂缓发厂打样与出货。</div>
+          </div>
+
+          <div class="triage-box">
+            <div>
+              <span class="tier-pill t2">P1 · 强制改版合规级（8 项）</span>
+              <h4>本批印刷前同步修正核销</h4>
+              <p>包括 FCC Part 15B 三段原文、彩盒主展示面底部缺美制双单位、复合彩盒无限定循环箭头、浅灰微字拼写漏字母、整箱净重算术不符及型号后缀不统一。</p>
+            </div>
+            <div class="triage-act">处置口径：进入 Excel 整改台账分派平面设计与外贸工程，逐项打钩验收。</div>
+          </div>
+
+          <div class="triage-box">
+            <div>
+              <span class="tier-pill t1">P2 · 诉讼抗辩优化级（4 项）</span>
+              <h4>压缩产品责任索赔与客诉敞口</h4>
+              <p>修订“可煮沸非饮用水”“装满水位线加醋煮沸除垢”等易引发喷溅烫伤的操作指引，完善免责与保养表述，提升美国产品责任抗辩稳定性。</p>
+            </div>
+            <div class="triage-act">处置口径：随本轮说明书改稿一并更新，兼顾可读性与售后风控。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 06 · INTERACTIVE DEMO ①: VISUAL RED-BOX WORKBENCH ==================== -->
+    <section class="slide" data-title="演练 ①：视觉审图与红框坐标定位交互演示" data-chapter="06">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">欧美英跨境产品合规审查系统</span>
+          <span class="s-meta-num">06 / 10</span>
+        </div>
+        <h2 class="s-title">实战演练 ①：视觉审图与红框坐标定位，专抓纯文本漏检的印刷硬伤</h2>
+        <p class="s-sub">以下为脱敏模拟的包装与外箱示意刀版图；点击左侧红框编号或右侧切换标签，查看检出细节与改稿指令</p>
+      </div>
+      <div class="s-body">
+        <div class="visual-split">
+          <div class="bp-stage">
+            <div class="bp-topbar">
+              <strong>脱敏示意刀版 · MODEL-X1 控温电水壶（120V～ 60Hz）</strong>
+              <span>视觉定位模式 · 5 处典型印刷硬伤</span>
+            </div>
+
+            <div class="bp-sheets">
+              <!-- Left Synthetic Sheet: Color Box -->
+              <div class="bp-sheet">
+                <div class="bp-sheet-label">COLOR BOX · 主展示面与底折页示意</div>
+
+                <div class="bp-box-top">
+                  <div>
+                    <div class="bp-brand-mock">BRAND-X</div>
+                    <div class="bp-brand-sub">Precision Gooseneck Kettle · MODEL-X1</div>
+                  </div>
+                  <button class="rb-spot active" type="button" data-spot="1" aria-label="查看红框1：外旗徽标原产国冲突">
+                    <span class="rb-pin">1</span>
+                    <span class="rb-mock-flag">
+                      <svg width="16" height="11" viewBox="0 0 16 11" aria-hidden="true">
+                        <rect width="16" height="11" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/>
+                        <path d="M0 5.5H16M8 0V11M1 1L15 10M15 1L1 10" stroke="currentColor" stroke-width="1"/>
+                      </svg>
+                      TempCtrl Tech
+                    </span>
+                    <span class="rb-mock-sub">旁侧无 Made in China</span>
+                  </button>
+                </div>
+
+                <div class="bp-kettle-wrap">
+                  <svg class="bp-kettle-svg" viewBox="0 0 180 118" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M56 34 H116 L124 94 H48 Z"/>
+                    <path d="M62 34 C66 22 106 22 110 34"/>
+                    <circle cx="86" cy="21" r="4"/>
+                    <path d="M51 74 C32 70 28 48 16 32"/>
+                    <path d="M119 42 C142 42 146 82 123 86"/>
+                    <rect x="42" y="96" width="88" height="10" rx="4"/>
+                    <line x1="68" y1="101" x2="104" y2="101" stroke-dasharray="3 3"/>
+                  </svg>
+                </div>
+
+                <div class="bp-pdp-row">
+                  <span style="font-size:12px;color:var(--muted);">120V~ 60Hz · 1200W</span>
+                  <button class="rb-spot" type="button" data-spot="2" aria-label="查看红框2：主展示面底部缺美制双单位">
+                    <span class="rb-pin">2</span>
+                    <span style="font-family:var(--mono);font-size:12.5px;font-weight:600;">Net Capacity: 1.0 L</span>
+                    <span class="rb-mock-sub">缺美制 fl oz 双单位</span>
+                  </button>
+                </div>
+
+                <div class="bp-flap-row">
+                  <button class="rb-spot" type="button" data-spot="3" aria-label="查看红框3：复合彩盒无限定循环箭头">
+                    <span class="rb-pin">3</span>
+                    <span class="rb-mock-flag">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="14.5 3.5 18 9.5 15 11.2"/>
+                        <path d="M9.5 3.5h5L12 8"/>
+                        <polyline points="20.5 14 17 20 13.5 18.2"/>
+                        <path d="M18 10l2.5 4H15"/>
+                        <polyline points="6.5 20 3.5 14.5 6.8 12.6"/>
+                        <path d="M13 20H6.5l2.8-4.8"/>
+                      </svg>
+                      无限定循环标
+                    </span>
+                    <span class="rb-mock-sub">覆膜彩盒禁裸印</span>
+                  </button>
+
+                  <button class="rb-spot" type="button" data-spot="4" aria-label="查看红框4：拼写漏字母与低对比度">
+                    <span class="rb-pin">4</span>
+                    <span class="rb-mock-faint">EAD ALL INSTRUCTIONS BEFORE USE</span>
+                    <span class="rb-mock-sub">首字漏 R ＋ 浅灰低对比</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Right Synthetic Sheet: Master Carton -->
+              <div class="bp-sheet">
+                <div class="bp-sheet-label">MASTER CARTON · 外箱规格栏</div>
+                <div class="bp-carton-table">
+                  <div class="bp-carton-line"><span>ITEM NO.</span><strong>MODEL-X1</strong></div>
+                  <div class="bp-carton-line"><span>QTY / CTN</span><strong>6 PCS</strong></div>
+                  <div class="bp-carton-line"><span>UNIT WEIGHT</span><strong>1.5 kg</strong></div>
+                  <div class="bp-carton-line"><span>RATING</span><strong>120V~ 60Hz</strong></div>
+                </div>
+                <button class="rb-spot" type="button" data-spot="5" aria-label="查看红框5：整箱净重算术冲突">
+                  <span class="rb-pin">5</span>
+                  <div style="font-family:var(--mono);font-size:12.5px;font-weight:600;line-height:1.5;">
+                    N.W.: 7.8 kg<br>G.W.: 10.6 kg
+                  </div>
+                  <span class="rb-mock-sub">6 × 1.5 = 9.0 ≠ 7.8 kg</span>
+                </button>
+                <div style="font-size:11.5px;color:var(--muted);line-height:1.5;">
+                  同步复核外箱英制英寸尺寸、托盘堆码标识及原产国清晰度。
+                </div>
+              </div>
+            </div>
+
+            <div class="bp-banner">批注版 PDF 同步于每页底部大字提示：其他系统性法规与硬件认证问题，请务必查阅《产品文档初步审查报告》</div>
+          </div>
+
+          <div class="inspector-col">
+            <div>
+              <div class="spot-pills" role="tablist" aria-label="切换红框检出点">
+                <button class="spot-pill active" type="button" data-spot="1">1 外旗原产国</button>
+                <button class="spot-pill" type="button" data-spot="2">2 美制双单位</button>
+                <button class="spot-pill" type="button" data-spot="3">3 循环图标</button>
+                <button class="spot-pill" type="button" data-spot="4">4 拼写字色</button>
+                <button class="spot-pill" type="button" data-spot="5">5 外箱算术</button>
+              </div>
+            </div>
+
+            <!-- Inspector Pane 1 -->
+            <div class="insp-pane active" data-insp="1">
+              <div>
+                <span class="code-tag code-err">P0-06 · 海关扣货阻断</span>
+                <h3 class="insp-title">外旗组件徽标旁未紧邻标示原产国</h3>
+              </div>
+              <div>
+                <div class="ladder-row"><div class="ladder-k">为何漏检</div><div>外旗徽标属于矢量图形，纯文本抽提难以检出，仅能通过视觉渲染识别出非中国地理暗示标识。</div></div>
+                <div class="ladder-row"><div class="ladder-k">法规依据</div><div>美国海关规则 <strong>19 CFR § 134.46</strong>：凡包装出现非原产国国名、地名或国旗徽标，须在同一版面紧邻处以同等醒目字号标明真实原产国，否则可能扣货并征收 10% 额外标识税。</div></div>
+              </div>
+              <div class="insp-fix">
+                <strong>平面设计改稿指令</strong>
+                在组件徽标紧邻位置加印同字号高对比度 <code>Made in China</code>，或移除外旗图形仅保留中性技术文字说明。
+              </div>
+            </div>
+
+            <!-- Inspector Pane 2 -->
+            <div class="insp-pane" data-insp="2">
+              <div>
+                <span class="code-tag code-warn">P1-03 · 包装法强制改版</span>
+                <h3 class="insp-title">主展示面底部缺少美制与公制双单位净含量</h3>
+              </div>
+              <div>
+                <div class="ladder-row"><div class="ladder-k">为何漏检</div><div>需要结合彩盒主展示面（PDP）底端 30% 区域的版面比例与字体高度实测，纯文字列表无法校验位置是否合规。</div></div>
+                <div class="ladder-row"><div class="ladder-k">法规依据</div><div>美国《公平包装与标签法》（<strong>16 CFR Part 500</strong>）要求消费品包装主展示面底部 30% 区域清晰标明美制与公制双单位净含量，且字号随主展示面面积分级受限。</div></div>
+              </div>
+              <div class="insp-fix">
+                <strong>平面设计改稿指令</strong>
+                移至主展示面底部 30% 区域，规范标注为 <code>1.0 L (33.8 fl oz)</code>，确保与四周图文留足安全边距。
+              </div>
+            </div>
+
+            <!-- Inspector Pane 3 -->
+            <div class="insp-pane" data-insp="3">
+              <div>
+                <span class="code-tag code-warn">P1-04 · 反洗绿风险改版</span>
+                <h3 class="insp-title">覆膜复合彩盒裸印无限定三箭头循环标志</h3>
+              </div>
+              <div>
+                <div class="ladder-row"><div class="ladder-k">为何漏检</div><div>回收箭头为图形元素，常规文档查重工具无法判断纸盒是否覆膜、是否附加限定说明或已获实质可回收核验。</div></div>
+                <div class="ladder-row"><div class="ladder-k">法规依据</div><div>美国 <strong>FTC Green Guides（16 CFR § 260.12）</strong> 与加州 <strong>SB 343</strong> 严格限制无限定可回收标识；如覆膜或复合结构无法在绝大多数社区回收，裸印箭头存在误导宣称及集体索赔风险。</div></div>
+              </div>
+              <div class="insp-fix">
+                <strong>平面设计改稿指令</strong>
+                若无加州 SB 343 实质可回收证明，直接删去无限定三箭头图标，或按纸箱实际材质替换为合规的有限定说明。
+              </div>
+            </div>
+
+            <!-- Inspector Pane 4 -->
+            <div class="insp-pane" data-insp="4">
+              <div>
+                <span class="code-tag code-warn">P1-06 · 可读性与印刷校对</span>
+                <h3 class="insp-title">安全提示拼写漏字母且浅灰小字对比度严重不足</h3>
+              </div>
+              <div>
+                <div class="ladder-row"><div class="ladder-k">为何漏检</div><div>小号转曲字体叠加浅灰底色在整页缩略图中几乎隐形，必须通过分区高清裁切逐格审视才能揪出 <code>EAD</code> 漏字。</div></div>
+                <div class="ladder-row"><div class="ladder-k">法规依据</div><div><strong>IEC 82079-1</strong> 与 <strong>ANSI Z535.4</strong> 要求安全说明文字须保证清晰可读、色彩对比充分且措辞准确；关键警示拼写错误会削弱诉讼中的充分警示抗辩。</div></div>
+              </div>
+              <div class="insp-fix">
+                <strong>平面设计改稿指令</strong>
+                补全拼写为 <code>READ ALL INSTRUCTIONS BEFORE USE</code>，将字体改用深黑高对比色并调大至可读字号以上。
+              </div>
+            </div>
+
+            <!-- Inspector Pane 5 -->
+            <div class="insp-pane" data-insp="5">
+              <div>
+                <span class="code-tag code-warn">P1-07 · 跨件算术与报关校验</span>
+                <h3 class="insp-title">外箱整箱净重与单台净重算术冲突</h3>
+              </div>
+              <div>
+                <div class="ladder-row"><div class="ladder-k">为何漏检</div><div>彩盒、说明书与外箱分属不同设计文件，人工只看单页难以交叉核验 <code style="white-space:nowrap;">6 × 1.5 kg = 9.0 kg</code> 与外箱标称 <code style="white-space:nowrap;">7.8 kg</code> 的差额。</div></div>
+                <div class="ladder-row"><div class="ladder-k">法规依据</div><div>外箱箱规与净毛重直接关系海运订舱、美国海关查验及 Amazon FBA 入仓核重，差额超限将触发查验扣留或仓库拒收。</div></div>
+              </div>
+              <div class="insp-fix">
+                <strong>外贸与设计联动指令</strong>
+                请仓库对成品连彩盒及裸机复称，统一修正外箱 <code>N.W. / G.W.</code> 及对应英制磅数（lbs），确保三件文件口径一致。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 07 · INTERACTIVE DEMO ②: STATUTORY REDLINE & PROP 65 ==================== -->
+    <section class="slide" data-title="演练 ②：法定英文逐字替换与 Prop 65 过渡期双方案" data-chapter="07">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">欧美英跨境产品合规审查系统</span>
+          <span class="s-meta-num">07 / 10</span>
+        </div>
+        <h2 class="s-title">实战演练 ②：法定英文逐字替换与加州 Prop 65 过渡期双方案</h2>
+      </div>
+      <div class="s-body">
+        <div class="sub-tabs" data-lg="bar" role="tablist">
+          <button class="sub-tab active" type="button" data-sub="tab-warranty">场景 A · 违法质保、误抄警示与烫伤陷阱</button>
+          <button class="sub-tab" type="button" data-sub="tab-standards">场景 B · UL 1082、FCC 与加州 Prop 65 过渡期</button>
+        </div>
+
+        <!-- TAB A -->
+        <div class="sub-pane active" id="tab-warranty">
+          <div class="doc-stage">
+            <div>
+              <div class="doc-head">
+                <div class="doc-title">说明书质保与安全章节 · 脱敏改稿实录</div>
+                <div class="mode-switch">
+                  <button class="mode-btn active" type="button" data-target="w-red">合规替换预览</button>
+                  <button class="mode-btn" type="button" data-target="w-orig">送审原稿</button>
+                </div>
+              </div>
+
+              <div class="clause-view active" id="w-red">
+                <p><strong>质保条款：</strong><del>Warranty is void if opened or repaired by non-authorized personnel. The company reserves the right of final interpretation.</del><ins>This limited warranty covers defects in materials and workmanship under normal household use for 1 year from purchase. Damage caused by improper unauthorized repair is not covered. This warranty gives you specific legal rights, and you may also have other rights which vary from State to State.</ins></p>
+                <p><strong>安全警示框：</strong><del>CAUTION: To reduce the risk of electric shock, do not remove back cover. No user-serviceable parts inside.</del><ins>［已删去误抄的电视机后盖警示框，替换为小家电水壶防水防触电及防干烧专条］</ins></p>
+                <p><strong>除垢指引：</strong>Fill with water and vinegar <del>up to the MAX line and boil</del><ins>to no more than half capacity (well below the MAX line) to prevent boiling overflow scalds</ins>.</p>
+              </div>
+
+              <div class="clause-view" id="w-orig">
+                <p><strong>质保条款：</strong>Warranty is void if opened or repaired by non-authorized personnel or if non-original parts are used. The company reserves the right of final interpretation.</p>
+                <p><strong>安全警示框：</strong>CAUTION: To reduce the risk of electric shock, do not remove back cover. No user-serviceable parts inside.</p>
+                <p><strong>除垢指引：</strong>Fill with water and white vinegar up to the MAX line and bring to a full boil to descale.</p>
+              </div>
+            </div>
+
+            <div class="clause-tip">
+              <strong>实务要点：</strong>既删除违反美国联邦反搭售规则的免责表述，又堵住除垢满水沸腾喷溅烫伤的产品责任漏洞。
+            </div>
+          </div>
+
+          <div class="right-col">
+            <div class="alert-stack">
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-err">P0-01</span> 违反《Magnuson-Moss 保修法》反搭售规定</div>
+                根据 15 U.S.C. § 2302(c) 与 16 CFR § 701.3，不得以“禁止第三方维修”直接宣告整机保修作废，且书面有限质保必须附带州法权利保留原话；“最终解释权”亦无法排除美国各州消费者强制性法规保护。
+              </div>
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-err">P0-02</span> 误抄他类设备警示＋满线加醋煮沸烫伤风险</div>
+                电水壶无电视机式“后盖”，误抄外行模板警示易在诉讼中被质疑缺乏合理警示注意义务；加醋至 MAX 线沸腾易剧烈起泡喷溅，须压降至半水位以下。
+              </div>
+            </div>
+
+            <div class="ladder-card">
+              <div class="ladder-hdr">三类常见文案改造要点</div>
+              <div class="ladder-row"><div class="ladder-k">保修口径</div><div>明确区分“非授权拆修直接导致的损坏不保”与“整机自动失保”，补齐州法权利原句。</div></div>
+              <div class="ladder-row"><div class="ladder-k">适用场景</div><div>删除“可用于煮沸非饮用水／汤饮”等宽泛句式，严格限定为家用饮用水加热。</div></div>
+              <div class="ladder-row"><div class="ladder-k">清洁除垢</div><div>降低除垢液位至半箱以下，提示静置冷却后再倾倒，降低高温喷溅索赔敞口。</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB B -->
+        <div class="sub-pane" id="tab-standards">
+          <div class="doc-stage">
+            <div>
+              <div class="doc-head">
+                <div class="doc-title">法定逐字英文与加州 Prop 65 过渡期双方案</div>
+                <div class="mode-switch">
+                  <button class="mode-btn active" type="button" data-target="s-red">合规替换预览</button>
+                  <button class="mode-btn" type="button" data-target="s-orig">送审原稿</button>
+                </div>
+              </div>
+
+              <div class="clause-view active" id="s-red">
+                <p><strong>UL 1082 电源线原话：</strong><del>Never use an extension cord... (next line) If an extension cord is used, its rating shall match.</del><ins>a) A short power-supply cord is provided to reduce the risk resulting from becoming entangled in or tripping over a longer cord. b) Extension cords are available and may be used if care is exercised in their use...</ins></p>
+                <p><strong>FCC Part 15B（47 CFR § 15.19）：</strong><ins>This device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions: (1) This device may not cause harmful interference, and (2) this device must accept any interference received...</ins></p>
+                <p><strong>加州 Prop 65 新版简式警示（2025-01-01 生效）：</strong><ins>WARNING: Risk of cancer and reproductive harm from exposure to [name of listed chemical]. See www.P65Warnings.ca.gov.</ins></p>
+              </div>
+
+              <div class="clause-view" id="s-orig">
+                <p><strong>电源线章节：</strong>Never use an extension cord with this appliance. If an extension cord must be used, make sure the electrical rating is at least as great as the appliance.（前后条款自相矛盾，且缺失 UL 1082 必备首句）</p>
+                <p><strong>数字温控板电磁兼容：</strong>说明书及彩盒均未印制 FCC Part 15B 合规声明与 15.21 未授权改装提示。</p>
+                <p><strong>加州 Prop 65 警示：</strong>彩盒与说明书均为空白，未印制警示，也未附带重金属及邻苯二甲酸酯测试排除报告。</p>
+              </div>
+            </div>
+
+            <div class="clause-tip">
+              <strong>核心提醒：</strong>OEHHA 2025～2028 三年过渡期<strong>仅允许沿用 2018 旧版简式警示，绝不豁免空白未贴标情形</strong>。
+            </div>
+          </div>
+
+          <div class="right-col">
+            <div class="alert-stack">
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-err">P0-03</span> 加州 Prop 65 三年过渡期切勿误读</div>
+                加州 OEHHA 修订法规自 2025 年 1 月 1 日生效，要求新版简式警示至少列名 1 种具体致癌／生殖毒性化学物质；2028 年 1 月 1 日前允许沿用旧版简式，但若未做检测且空白出货，仍易遭 60 天赏金律师函索赔。
+              </div>
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-warn">P0-04 / P1</span> 法定标准原话不得交由翻译工具改写</div>
+                UL 1082 短电源线与接地原话、FCC Part 15B（47 CFR § 15.19 与 § 15.21）均须逐字保留，防止因自相矛盾或缺失原句导致实验室发证延误。
+              </div>
+            </div>
+
+            <div class="ladder-card">
+              <div class="ladder-hdr">加州 Prop 65 落地双方案与根本解法</div>
+              <div class="ladder-row"><div class="ladder-k">一步到位</div><div>结合材料清单直接采用 2025 新版列名警示，2028 年到期无需二次换版。</div></div>
+              <div class="ladder-row"><div class="ladder-k">过渡应急</div><div>2028-01-01 前赶船期批次可先贴 2018 旧版简式警示，同时排期换版。</div></div>
+              <div class="ladder-row"><div class="ladder-k">根本排除</div><div>委托第三方实验室做邻苯、铅、双酚 A 等暴露量评估，低于安全港限值即可免贴。</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 08 · DELIVERABLES SPEC SHOWCASE ==================== -->
+    <section class="slide" data-title="交付：三件标准成果与按需红框批注 PDF" data-chapter="08">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">欧美英跨境产品合规审查系统</span>
+          <span class="s-meta-num">08 / 10</span>
+        </div>
+        <h2 class="s-title">一套审查按需交付四类可用文件，设计、研发与法务照单落地</h2>
+      </div>
+      <div class="s-body">
+        <div class="deliv-split">
+          <div class="deliv-list">
+            <div class="deliv-row">
+              <div class="deliv-head">
+                <h3>产品文档初步审查报告</h3>
+                <span class="deliv-fmt">DOCX · 标准默认</span>
+              </div>
+              <p>采用统一律所官方信头与无页眉清洁排版，封面动态匹配欧盟／英国／美国目标市场，首页独立列明涉外初步审查范围提示；正文按 P0／P1／P2 详述事实、法规出处与可直接粘贴的英文替换原文，交付前自动完成几何排版巡检。</p>
+            </div>
+
+            <div class="deliv-row">
+              <div class="deliv-head">
+                <h3>5-Sheet 分部门整改与宣称改写台账</h3>
+                <span class="deliv-fmt">XLSX · 标准默认</span>
+              </div>
+              <p>内置总览统计、逐项整改清单、高危宣称合规改写表、跨文件一致性冲突表及硬件认证前置核查表，按平面设计、研发测试、法务与电商运营自动分派任务，支持逐条核销与复审追踪。</p>
+            </div>
+
+            <div class="deliv-row">
+              <div class="deliv-head">
+                <h3>说明书原稿 OOXML 局部修订留痕版</h3>
+                <span class="deliv-fmt">DOCX · 来稿支持</span>
+              </div>
+              <p>当客户提供可编辑 Word 说明书原稿时，程序与律师直接以标准修订痕迹（Track Changes）与侧栏批注回写改稿，完整保留原版式与图表编号，便于法务及研发逐处审阅采纳。</p>
+            </div>
+          </div>
+
+          <div class="deliv-optional" data-lg="panel" data-lg-dark="1">
+            <div>
+              <span class="opt-pill">按需可选 · 客户明确提出时制作</span>
+              <h3 style="margin-top:12px;">A3 横版设计图红框箭头批注 PDF</h3>
+              <p style="margin-top:8px;">专为平面设计师与印刷厂打造的可视化校对件：在高清渲染的彩盒、外箱与说明书页面上直接框出问题位置，由箭头引出编号气泡与中英文改稿要点。</p>
+            </div>
+
+            <div class="pdf-mini">
+              <div class="pdf-mini-grid">
+                <div class="pdf-mini-art">
+                  <div style="font-family:var(--mono);font-size:10.5px;color:#a1a1a6;">第 1 页 · 彩盒刀版高清原图</div>
+                  <div class="pdf-mini-redbox">［红框 1］外旗徽标旁补印 Made in China →</div>
+                  <div class="pdf-mini-redbox">［红框 2］底栏改写 1.0 L (33.8 fl oz) →</div>
+                </div>
+                <div class="pdf-mini-notes">
+                  <span><strong>1 · P0</strong> 触发 19 CFR § 134.46 近邻规则</span>
+                  <span><strong>2 · P1</strong> 按 16 CFR Part 500 补美制单位</span>
+                </div>
+              </div>
+              <div class="pdf-mini-footer">【重要提示】本批注版仅标注可直接定位的版面问题，其余系统合规事项请详见《产品文档初步审查报告》</div>
+            </div>
+
+            <div class="opt-note">
+              <strong>触发说明：</strong>因逐页坐标标定与箭头防遮挡排布耗时较长，本文件默认不自动制作，仅在客户明确提出需要视觉批注版时启动，并经字体子集化压缩控制文件体积。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 09 · WORKFLOW & GOVERNANCE ==================== -->
+    <section class="slide" data-title="流程：四步作业机制与执业分工" data-chapter="09">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">欧美英跨境产品合规审查系统</span>
+          <span class="s-meta-num">09 / 10</span>
+        </div>
+        <h2 class="s-title">四步作业流程与执业分工：先分清“改字可解”与“认证硬门槛”</h2>
+      </div>
+      <div class="s-body">
+        <div class="process-track">
+          <div class="process-step">
+            <div class="process-step-head">
+              <span class="process-badge">01</span>
+              <div class="process-line"></div>
+            </div>
+            <h3>建档分诊与按需加载</h3>
+            <p>先锁定销售市场（美国／欧盟／英国）、产品品类、电源规格与销售渠道，按需挂载对应法规库与专项标准模板。</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-head">
+              <span class="process-badge">02</span>
+              <div class="process-line"></div>
+            </div>
+            <h3>视觉渲染与程序预检</h3>
+            <p>对全量转曲 PDF 自动渲染全图与关键局部裁切，同步运行高危词扫描与跨件算术校验脚本，清零机械漏检。</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-head">
+              <span class="process-badge">03</span>
+              <div class="process-line"></div>
+            </div>
+            <h3>四层核查与官方复核</h3>
+            <p>逐项执行通用规范、2026 强制新规、品类专标与宣称改写审查，关键法条实时回溯欧美英官方源核验现行有效。</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-head">
+              <span class="process-badge">04</span>
+              <div class="process-line"></div>
+            </div>
+            <h3>排版质检与律师交付</h3>
+            <p>生成 Word 报告与 5 表整改台账，过几何排版检查与正文审校后由执业律师复核交付；有需时再追加红框 PDF。</p>
+          </div>
+        </div>
+
+        <div class="dark-band">
+          <h3>企业法务与出海负责人最关心的三个问题</h3>
+          <div class="dark-grid">
+            <div class="dark-item" data-lg="panel" data-lg-dark="1">
+              <strong>未上市新品与刀版图如何保密？</strong>
+              全部设计稿、型号参数与物料表均在律师本地私有环境处理，严禁将客户数据用于公共模型训练；脱敏规则库按项目独立隔离。
+            </div>
+            <div class="dark-item" data-lg="panel" data-lg-dark="1">
+              <strong>改完包装与说明书就能直接出货吗？</strong>
+              纸面改字无法替代硬件与实验室硬认证。系统第一轮即单独拆出 NRTL／UL、FCC、FDA 食品接触、欧代英代登记及化学测试清单交研发并行推进。
+            </div>
+            <div class="dark-item" data-lg="panel" data-lg-dark="1">
+              <strong>中国律所的涉外分工如何界定？</strong>
+              本系统与中国执业律师出具《初步审查报告》，聚焦识别发厂前高发风险与英文文本改稿；涉及目标法域终局法律效力与监管确认，须由当地持牌律师最终核定。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 10 · 3-PHASE ONBOARDING + CLOSING CTA ==================== -->
+    <section class="slide" data-title="落地：三阶段接入与预约合规体检" data-chapter="10">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">欧美英跨境产品合规审查系统</span>
+          <span class="s-meta-num">10 / 10</span>
+        </div>
+        <h2 class="s-title">发厂打样前即可接入，三阶段帮出海团队把好包装与说明书关</h2>
+      </div>
+      <div class="s-body">
+        <div class="roadmap-grid">
+          <div class="card">
+            <div>
+              <span class="roadmap-tag">阶段 1 · 1～2 天</span>
+              <h3>单品发厂前快速体检</h3>
+              <p>发来 1 款即将打样或改版的出海新品彩盒、外箱、说明书 PDF 或电商详情页，快速出具初步审查报告、5 表整改台账与认证缺口清单，直观验证拦截实效。</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="roadmap-tag">阶段 2 · 1～2 周</span>
+              <h3>固化品类专属检查库</h3>
+              <p>结合贵司主力产品线（小家电、3C 物联网、个护、户外或工具等）历史客诉、平台申诉与工厂常错项，固化为贵司专属预检脚本与标准英文库。</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="roadmap-tag">阶段 3 · 持续跟进</span>
+              <h3>随 2026～2028 新规动态更新</h3>
+              <p>紧跟欧盟 EmpCo、PPWR、美国 CPSC eFiling 与加州 Prop 65 过渡期截止节点滚动更新检查口径，让后续每一款新品出货前都有稳定防线。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="closing-box" data-lg="panel" data-lg-dark="1">
+          <div class="closing-left">
+            <h2>发厂打样前，先拿一款出海新品做一次实测</h2>
+            <p>不必改动现有设计与研发流程，只需发来一套彩盒、外箱与说明书初稿，即可亲眼看到这套 FDE 产品合规审查系统如何在印刷前拦下扣关、下架与集体诉讼隐患。</p>
+            <button class="closing-cta-btn" type="button" id="closingContactBtn">扫码预约产品合规体检</button>
+          </div>
+          <div class="closing-right">
+            <div class="step-chip" data-lg="panel" data-lg-dark="1"><b>第一步</b> 发送 1 套拟出海产品设计图或说明书草稿</div>
+            <div class="step-chip" data-lg="panel" data-lg-dark="1"><b>第二步</b> 获取初步审查报告、5 表台账与认证清单</div>
+            <div class="step-chip" data-lg="panel" data-lg-dark="1"><b>第三步</b> 按需追加红框批注 PDF 或定制品类规则库</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- Floating Bottom macOS Tahoe Liquid Glass HUD -->
+<div class="hud" role="navigation" aria-label="演示导航">
+  <div class="hud-left">
+    <a class="hud-home" href="/fde/" data-lg="bar" data-lg-refract="1" data-lg-interactive>← 返回 FDE 目录</a>
+    <div class="hud-hint" data-lg="bar">方向键 ← / → 或空格翻页 · G 总览 · F 全屏</div>
+  </div>
+  <div class="hud-controls" data-lg="bar" data-lg-refract="1">
+    <button class="hud-btn" id="prevBtn" type="button">上一页</button>
+    <button class="hud-counter" id="counterBtn" type="button" title="点击查看全部页面">01 / 10</button>
+    <button class="hud-btn primary" id="nextBtn" type="button">下一页</button>
+    <button class="hud-btn" id="contactBtn" type="button">预约沟通</button>
+    <button class="hud-btn" id="themeBtn" type="button" title="切换浅色或深色外观">深色</button>
+    <button class="hud-btn" id="fsBtn" type="button">全屏</button>
+    <button class="hud-btn" id="printBtn" type="button" onclick="window.print()">导出 PDF</button>
+  </div>
+</div>
+
+<!-- Slide Overview Modal -->
+<div class="overview" id="overview" role="dialog" aria-modal="true" aria-label="演示页面总览">
+  <div class="ov-box" data-lg="panel">
+    <div class="ov-head">
+      <h3>演示页面总览（共 10 页，点击快速跳转）</h3>
+      <button class="ov-close" id="ovClose" type="button">关闭 (Esc)</button>
+    </div>
+    <div class="ov-grid" id="ovGrid"></div>
+  </div>
+</div>
+
+<!-- WeChat Contact Modal -->
+<div class="modal wechat-contact" id="wechatModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="联系李成律师">
+  <div class="modal-box wechat-box" data-lg="panel">
+    <div class="modal-head">
+      <span style="font-size:13px;font-weight:600;color:var(--blue-link);">预约产品合规体检</span>
+      <button class="ov-close" id="closeWechatBtn" type="button">关闭</button>
+    </div>
+    <h3>联系李成律师</h3>
+    <p>微信扫码添加好友，备注「产品合规 FDE」即可预约单品设计图发厂前快速体检或企业品类规则库定制沟通。</p>
+    <div class="wechat-qr-wrap">
+      <img src="/wechat-li-cheng.jpg" alt="李成律师微信二维码">
+    </div>
+    <p class="wechat-note">上海市锦天城（深圳）律师事务所 · 李成律师法律AI工作站</p>
+  </div>
+</div>
+
+<script>
+(() => {
+  const STAGE_W = 1600, STAGE_H = 900;
+  const stage = document.getElementById('stage');
+  const viewport = document.getElementById('viewport');
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const total = slides.length;
+  let current = 0;
+
+  const progressFill = document.getElementById('progressFill');
+  const counterBtn = document.getElementById('counterBtn');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const overview = document.getElementById('overview');
+  const ovGrid = document.getElementById('ovGrid');
+  const themeBtn = document.getElementById('themeBtn');
+  const wechatModal = document.getElementById('wechatModal');
+
+  function fitStage() {
+    if (window.innerWidth <= 720) {
+      stage.style.transform = 'none';
+      return;
+    }
+    const scale = Math.min(window.innerWidth / STAGE_W, window.innerHeight / STAGE_H);
+    stage.style.transform = `scale(${scale})`;
+  }
+  window.addEventListener('resize', fitStage);
+  document.addEventListener('fullscreenchange', () => setTimeout(fitStage, 60));
+  fitStage();
+
+  const pad = (n) => String(n).padStart(2, '0');
+
+  /* ===== Embedded Apple Liquid Glass Optical Engine (Snell Refraction + Retina Specular Rim) ===== */
+  const SVG_NS = 'http://www.w3.org/2000/svg';
+  const isChromium = /Chrom(?:e|ium)\//i.test(navigator.userAgent) && !/Firefox\//i.test(navigator.userAgent);
+  const reducedTransparency = () => window.matchMedia?.('(prefers-reduced-transparency: reduce)').matches;
+  const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
+
+  let svgDefs = null;
+  const filterCache = new Map();
+  const rimCache = new Map();
+  let filterIdx = 0;
+
+  function getDefs() {
+    if (svgDefs && svgDefs.isConnected) return svgDefs;
+    const svg = document.createElementNS(SVG_NS, 'svg');
+    svg.setAttribute('width', '0');
+    svg.setAttribute('height', '0');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.style.cssText = 'position:fixed;width:0;height:0;overflow:hidden;pointer-events:none;z-index:-1;';
+    svgDefs = document.createElementNS(SVG_NS, 'defs');
+    svg.appendChild(svgDefs);
+    document.body.appendChild(svg);
+    return svgDefs;
+  }
+
+  function svgEl(tag, attrs) {
+    const el = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, String(v));
+    return el;
+  }
+
+  function roundedRectEdge(x, y, hw, hh, r, out) {
+    const qx = Math.abs(x) - (hw - r);
+    const qy = Math.abs(y) - (hh - r);
+    const sx = x < 0 ? -1 : 1;
+    const sy = y < 0 ? -1 : 1;
+    if (qx > 0 && qy > 0) {
+      const len = Math.hypot(qx, qy);
+      const inv = len > 1e-6 ? 1 / len : 0;
+      out.distance = len - r;
+      out.nx = sx * qx * inv;
+      out.ny = sy * qy * inv;
+      return;
+    }
+    if (qx > qy) { out.distance = qx - r; out.nx = sx; out.ny = 0; return; }
+    out.distance = qy - r; out.nx = 0; out.ny = sy;
+  }
+
+  function buildRim(w, h, r, isBar, dark) {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const key = `${w}x${h}r${r}|${isBar ? 'a' : 'd'}|${dark ? '1' : '0'}|${dpr}`;
+    if (rimCache.has(key)) return rimCache.get(key);
+
+    const cols = Math.max(1, Math.round(w * dpr));
+    const rows = Math.max(1, Math.round(h * dpr));
+    const canvas = document.createElement('canvas');
+    canvas.width = cols;
+    canvas.height = rows;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return null;
+
+    const img = ctx.createImageData(cols, rows);
+    const data = img.data;
+    const hw = w / 2, hh = h / 2;
+    const halfPx = 0.5 / dpr;
+    const edge = { distance: 0, nx: 0, ny: 0 };
+    const shine = isBar ? (dark ? 0.42 : 0.72) : (dark ? 0.38 : 0.62);
+    const edgeRgb = dark ? [255, 255, 255] : [0, 0, 0];
+    const edgeAlpha = dark ? 0.14 : 0.085;
+    const band = (isBar ? 7.5 : 3.6) + 2 / dpr;
+
+    for (let row = 0; row < rows; row++) {
+      const py = ((row + 0.5) / rows) * h - hh;
+      const distY = hh - Math.abs(py);
+      const innerX = distY > band ? hw - Math.max(band, distY < r ? r : 0) : 0;
+      const skipFrom = innerX > 0 ? Math.ceil(((hw - innerX) / w) * cols) : cols;
+      const skipTo = cols - skipFrom;
+      for (let col = 0; col < cols; col++) {
+        if (col === skipFrom && skipTo > skipFrom) col = skipTo;
+        const px = ((col + 0.5) / cols) * w - hw;
+        roundedRectEdge(px, py, hw, hh, r, edge);
+        const depth = -edge.distance;
+        if (depth < -halfPx || depth > band) continue;
+
+        const cover = clamp((depth + halfPx) * dpr, 0, 1);
+        const lined = clamp((Math.min(0.6, depth + halfPx) - Math.max(0, depth - halfPx)) * dpr, 0, 1);
+        const inside = Math.max(0, depth);
+        let light = 0;
+        if (isBar) {
+          const vert = Math.abs(edge.ny);
+          const dk = Math.max(0, -(edge.nx + edge.ny) * Math.SQRT1_2);
+          const df = Math.max(0, (edge.nx + edge.ny) * Math.SQRT1_2);
+          const dir = Math.max(Math.pow(vert, 2.2), 0.72 * Math.pow(dk, 1.6), 0.45 * Math.pow(df, 1.8));
+          const line = inside < 1.35 ? 1 - Math.pow(inside / 1.35, 1.5) : 0;
+          const glow = 0.28 * Math.exp(-inside / 2.2) * Math.max(0, 1 - inside / 7.5);
+          light = shine * dir * Math.max(line, glow) * cover;
+        } else {
+          const dk = Math.max(0, -(edge.nx + edge.ny) * Math.SQRT1_2);
+          const df = Math.max(0, (edge.nx + edge.ny) * Math.SQRT1_2);
+          const dir = Math.min(1.25, 0.22 + 0.92 * Math.pow(dk, 1.35) + 0.52 * Math.pow(df, 1.6));
+          const rw = 1.35 * (1 + 0.35 * Math.max(dk, df));
+          const line = inside < rw ? 1 - Math.pow(inside / rw, 1.45) : 0;
+          const glow = 0.16 * Math.exp(-inside / 2.0) * Math.max(0, 1 - inside / 5.5);
+          light = shine * dir * Math.max(line, glow) * cover;
+        }
+        const la = edgeAlpha * lined * (1 - clamp(light, 0, 1));
+        const ta = clamp(light + la, 0, 1);
+        if (ta <= 0.002) continue;
+        const i = (row * cols + col) * 4;
+        data[i] = Math.round((255 * light + edgeRgb[0] * la) / ta);
+        data[i + 1] = Math.round((255 * light + edgeRgb[1] * la) / ta);
+        data[i + 2] = Math.round((255 * light + edgeRgb[2] * la) / ta);
+        data[i + 3] = Math.round(ta * 255);
+      }
+    }
+    ctx.putImageData(img, 0, 0);
+    const url = canvas.toDataURL('image/png');
+    rimCache.set(key, url);
+    return url;
+  }
+
+  function buildRefractFilter(w, h, r) {
+    if (!isChromium || w * h > 96000) return null;
+    const key = `${w}x${h}r${r}`;
+    if (filterCache.has(key)) return filterCache.get(key);
+
+    const minSide = Math.min(w, h);
+    const bezel = clamp(minSide * 0.32, 8, 16);
+    const thickness = clamp(minSide * 0.28, 10, 18);
+    const samples = new Float32Array(128);
+    let maxS = 1e-4;
+    for (let i = 0; i < 128; i++) {
+      const t = Math.max(0.002, i / 127);
+      const surf = Math.pow(1 - Math.pow(1 - t, 4), 0.25);
+      const inc = Math.atan(Math.pow(1 - t, 3) / Math.max(Math.pow(surf, 3), 1e-4));
+      const refr = Math.asin(clamp(Math.sin(inc) / 1.5, -0.999, 0.999));
+      const s = Math.tan(inc - refr) * (thickness + surf * bezel);
+      samples[i] = s;
+      if (s > maxS) maxS = s;
+    }
+
+    const canvas = document.createElement('canvas');
+    canvas.width = w;
+    canvas.height = h;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return null;
+    const img = ctx.createImageData(w, h);
+    new Uint32Array(img.data.buffer).fill(0xff808080);
+    const data = img.data;
+    const hw = w / 2, hh = h / 2;
+    const edge = { distance: 0, nx: 0, ny: 0 };
+    const skipBand = bezel + 2;
+
+    for (let row = 0; row < h; row++) {
+      const py = row + 0.5 - hh;
+      const distY = hh - Math.abs(py);
+      const innerX = distY > skipBand ? hw - Math.max(skipBand, distY < r ? r : 0) : 0;
+      const skipFrom = innerX > 0 ? Math.ceil(hw - innerX) : w;
+      const skipTo = w - skipFrom;
+      for (let col = 0; col < w; col++) {
+        if (col === skipFrom && skipTo > skipFrom) col = skipTo;
+        const px = col + 0.5 - hw;
+        roundedRectEdge(px, py, hw, hh, r, edge);
+        const depth = -edge.distance;
+        if (depth < 0 || depth >= bezel) continue;
+        const pos = (depth / bezel) * 127;
+        const idx = Math.floor(pos);
+        const shift = samples[idx] + (samples[Math.min(idx + 1, 127)] - samples[idx]) * (pos - idx);
+        const norm = shift / maxS;
+        const o = (row * w + col) * 4;
+        data[o] = Math.round(clamp(127.5 + edge.nx * norm * 127.5, 0, 255));
+        data[o + 1] = Math.round(clamp(127.5 + edge.ny * norm * 127.5, 0, 255));
+        data[o + 2] = 128;
+        data[o + 3] = 255;
+      }
+    }
+    ctx.putImageData(img, 0, 0);
+    const url = canvas.toDataURL('image/png');
+    const id = `lc-pc-lg-${++filterIdx}`;
+    const scale = clamp(maxS * 0.7, 5, 16);
+    const box = { x: 0, y: 0, width: w, height: h };
+    const f = svgEl('filter', {
+      id, ...box,
+      filterUnits: 'userSpaceOnUse',
+      primitiveUnits: 'userSpaceOnUse',
+      'color-interpolation-filters': 'sRGB'
+    });
+    f.appendChild(svgEl('feImage', { href: url, ...box, preserveAspectRatio: 'none', result: 'field' }));
+    const ch = [
+      ['r', 1.05, '1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0'],
+      ['g', 1.0,  '0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0'],
+      ['b', 0.95, '0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0']
+    ];
+    for (const [n, k, m] of ch) {
+      f.appendChild(svgEl('feDisplacementMap', {
+        in: 'SourceGraphic', in2: 'field', scale: (scale * k).toFixed(2),
+        xChannelSelector: 'R', yChannelSelector: 'G', result: `${n}d`
+      }));
+      f.appendChild(svgEl('feColorMatrix', { in: `${n}d`, type: 'matrix', values: m, result: n }));
+    }
+    f.appendChild(svgEl('feComposite', { in: 'r', in2: 'g', operator: 'arithmetic', k2: 1, k3: 1, result: 'rg' }));
+    f.appendChild(svgEl('feComposite', { in: 'rg', in2: 'b', operator: 'arithmetic', k2: 1, k3: 1 }));
+    getDefs().appendChild(f);
+    filterCache.set(key, id);
+    return id;
+  }
+
+  function refreshGlass() {
+    if (reducedTransparency()) return;
+    const isDarkPage = document.documentElement.classList.contains('dark');
+    const isCoverSlide = document.body.classList.contains('on-dark-slide');
+
+    document.querySelectorAll('[data-lg]').forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      const insideStage = stage.contains(el);
+      const rawW = insideStage ? el.offsetWidth : rect.width;
+      const rawH = insideStage ? el.offsetHeight : rect.height;
+      const w = Math.max(16, Math.round(rawW / 2) * 2);
+      const h = Math.max(16, Math.round(rawH / 2) * 2);
+      if (rawW < 12 || rawH < 12) return;
+
+      const cs = getComputedStyle(el);
+      const r = clamp(Math.round((parseFloat(cs.borderTopLeftRadius) || 0) / 2) * 2, 0, Math.min(w, h) / 2);
+      const kind = el.dataset.lg;
+      const isHud = Boolean(el.closest('.hud'));
+      const darkRim = isDarkPage || el.dataset.lgDark === '1' || (isHud && isCoverSlide);
+
+      const rimUrl = buildRim(w, h, r, kind === 'bar', darkRim);
+      if (rimUrl) {
+        el.style.setProperty('--lc-lg-rim', `url("${rimUrl}")`);
+        el.setAttribute('data-lc-rim-ready', '');
+      }
+
+      if (el.dataset.lgRefract === '1' && !insideStage) {
+        const fid = buildRefractFilter(w, h, r);
+        if (fid) {
+          el.style.setProperty('--lc-lg-refract', `url("#${fid}")`);
+          el.setAttribute('data-lc-refract-ready', '');
+        }
+      }
+    });
+  }
+
+  if (!reducedMotion()) {
+    document.querySelectorAll('[data-lg-interactive]').forEach((el) => {
+      el.addEventListener('pointermove', (e) => {
+        const rect = el.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        el.style.setProperty('--lg-x', `${(((e.clientX - rect.left) / rect.width) * 100).toFixed(1)}%`);
+        el.style.setProperty('--lg-y', `${(((e.clientY - rect.top) / rect.height) * 100).toFixed(1)}%`);
+      }, { passive: true });
+    });
+  }
+
+  /* ===== Theme Toggle ===== */
+  function syncThemeLabel() {
+    themeBtn.textContent = document.documentElement.classList.contains('dark') ? '浅色' : '深色';
+  }
+  const savedTheme = localStorage.getItem('vitepress-theme-appearance');
+  if (savedTheme === 'dark') document.documentElement.classList.add('dark');
+  syncThemeLabel();
+
+  themeBtn.addEventListener('click', () => {
+    const nextDark = !document.documentElement.classList.contains('dark');
+    document.documentElement.classList.toggle('dark', nextDark);
+    try { localStorage.setItem('vitepress-theme-appearance', nextDark ? 'dark' : 'light'); } catch {}
+    syncThemeLabel();
+    requestAnimationFrame(refreshGlass);
+  });
+
+  /* ===== Overview Grid & Slide Navigation ===== */
+  function renderOverview() {
+    ovGrid.innerHTML = '';
+    slides.forEach((s, idx) => {
+      const btn = document.createElement('button');
+      btn.className = 'ov-item' + (idx === current ? ' current' : '');
+      btn.innerHTML = `<div class="ov-num">SLIDE ${pad(idx + 1)}</div><div class="ov-name">${s.dataset.title || ''}</div>`;
+      btn.addEventListener('click', () => {
+        goTo(idx);
+        overview.classList.remove('open');
+      });
+      ovGrid.appendChild(btn);
+    });
+  }
+
+  function goTo(index) {
+    if (index < 0 || index >= total) return;
+    current = index;
+    slides.forEach((s, idx) => {
+      s.classList.remove('active', 'prev');
+      if (idx === current) s.classList.add('active');
+      else if (idx < current) s.classList.add('prev');
+    });
+    const isCover = slides[current].dataset.cover === '1';
+    viewport.classList.toggle('is-cover', isCover);
+    document.body.classList.toggle('on-dark-slide', isCover);
+    progressFill.style.width = `${((current + 1) / total) * 100}%`;
+    counterBtn.textContent = `${pad(current + 1)} / ${pad(total)}`;
+    prevBtn.disabled = current === 0;
+    nextBtn.disabled = current === total - 1;
+    if (window.innerWidth <= 720) viewport.scrollTop = 0;
+    history.replaceState(null, '', `#slide-${current + 1}`);
+    requestAnimationFrame(refreshGlass);
+  }
+
+  prevBtn.addEventListener('click', () => goTo(current - 1));
+  nextBtn.addEventListener('click', () => goTo(current + 1));
+
+  counterBtn.addEventListener('click', () => {
+    renderOverview();
+    overview.classList.add('open');
+    requestAnimationFrame(refreshGlass);
+  });
+  document.getElementById('ovClose').addEventListener('click', () => overview.classList.remove('open'));
+  overview.addEventListener('click', (e) => { if (e.target === overview) overview.classList.remove('open'); });
+
+  const openWechat = () => {
+    wechatModal.classList.add('open');
+    wechatModal.setAttribute('aria-hidden', 'false');
+    requestAnimationFrame(refreshGlass);
+  };
+  const closeWechat = () => {
+    wechatModal.classList.remove('open');
+    wechatModal.setAttribute('aria-hidden', 'true');
+  };
+  document.getElementById('contactBtn')?.addEventListener('click', openWechat);
+  document.getElementById('closingContactBtn')?.addEventListener('click', openWechat);
+  document.getElementById('closeWechatBtn')?.addEventListener('click', closeWechat);
+  wechatModal?.addEventListener('click', (e) => { if (e.target === wechatModal) closeWechat(); });
+
+  document.getElementById('fsBtn').addEventListener('click', () => {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+    else document.exitFullscreen?.();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (wechatModal.classList.contains('open')) { closeWechat(); return; }
+      overview.classList.remove('open');
+      return;
+    }
+    if (wechatModal.classList.contains('open')) return;
+    if (e.key === 'g' || e.key === 'G') {
+      if (overview.classList.contains('open')) overview.classList.remove('open');
+      else { renderOverview(); overview.classList.add('open'); requestAnimationFrame(refreshGlass); }
+      return;
+    }
+    if (overview.classList.contains('open')) return;
+    if (e.key === 'f' || e.key === 'F') document.getElementById('fsBtn').click();
+    else if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); goTo(current + 1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); goTo(current - 1); }
+    else if (e.key === 'Home') goTo(0);
+    else if (e.key === 'End') goTo(total - 1);
+  });
+
+  let touchX = null;
+  document.addEventListener('touchstart', (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
+  document.addEventListener('touchend', (e) => {
+    if (touchX === null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    if (Math.abs(dx) > 55) { if (dx < 0) goTo(current + 1); else goTo(current - 1); }
+    touchX = null;
+  }, { passive: true });
+
+  /* ===== Slide 06 Interactive Red-Box Synchronizer ===== */
+  const spotBtns = Array.from(document.querySelectorAll('[data-spot]'));
+  const inspPanes = Array.from(document.querySelectorAll('[data-insp]'));
+  function selectSpot(id) {
+    spotBtns.forEach((b) => b.classList.toggle('active', b.dataset.spot === id));
+    inspPanes.forEach((p) => p.classList.toggle('active', p.dataset.insp === id));
+  }
+  spotBtns.forEach((btn) => btn.addEventListener('click', () => selectSpot(btn.dataset.spot)));
+
+  /* ===== Slide 07 Redline Mode Switch & Sub-Tabs ===== */
+  document.querySelectorAll('.mode-switch').forEach((sw) => {
+    const btns = sw.querySelectorAll('.mode-btn');
+    const st = sw.closest('.doc-stage');
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        btns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        st.querySelectorAll('.clause-view').forEach((v) => v.classList.remove('active'));
+        const t = document.getElementById(btn.dataset.target);
+        if (t) t.classList.add('active');
+      });
+    });
+  });
+
+  document.querySelectorAll('.sub-tab').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const parent = tab.closest('.s-body');
+      parent.querySelectorAll('.sub-tab').forEach((t) => t.classList.remove('active'));
+      parent.querySelectorAll('.sub-pane').forEach((p) => p.classList.remove('active'));
+      tab.classList.add('active');
+      const target = document.getElementById(tab.dataset.sub);
+      if (target) target.classList.add('active');
+    });
+  });
+
+  let resizeTimer = 0;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(refreshGlass, 80);
+  });
+
+  function syncFromHash() {
+    const m = location.hash.match(/^#slide-(\d+)$/);
+    if (m) {
+      const n = parseInt(m[1], 10) - 1;
+      goTo(n >= 0 && n < total ? n : 0);
+    } else {
+      goTo(0);
+    }
+  }
+  window.addEventListener('hashchange', syncFromHash);
+  syncFromHash();
+  window.addEventListener('load', refreshGlass);
+})();
+</script>
+</body>
+</html>

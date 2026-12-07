@@ -136,6 +136,7 @@ export default defineConfig({
       { text: '专题与 FDE', items: [
         { text: 'FDE 总览', link: '/fde/' },
         { text: 'AI驱动的定制化合同审查系统', link: '/fde/contract-review/', target: '_self' },
+        { text: '欧美英跨境产品合规审查系统', link: '/fde/product-compliance/', target: '_self' },
         { text: '法律尽调报告专项', link: '/legal-dd-report/' }
       ] },
       { text: '实用工具', items: [
