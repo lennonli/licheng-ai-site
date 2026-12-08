@@ -180,6 +180,7 @@
 
 .VPNavBar {
   position: relative !important;
+  z-index: 2;
   width: min(1184px, calc(100% - 28px));
   height: 52px !important;
   margin: 10px auto 0 !important;
@@ -417,13 +418,65 @@
   .VPNavBarTitle .title {
     height: 48px !important;
   }
+
+  /* Keep tablet (768px–959px) on the clean mobile hamburger drawer so 7 nav items never overflow */
+  .VPNavBarMenu,
+  .VPNavBarExtra {
+    display: none !important;
+  }
+
+  .VPNavBarHamburger {
+    display: flex !important;
+  }
+
+  .VPNavBarSearch {
+    flex-grow: 0 !important;
+    padding-left: 0 !important;
+  }
+
+  .DocSearch-Button .DocSearch-Button-Placeholder,
+  .DocSearch-Button .DocSearch-Button-Keys {
+    display: none !important;
+  }
+
+  /* Prevent VPLocalNav from sticking behind the floating glass navbar pill on mobile/tablet */
+  .VPLocalNav.has-sidebar {
+    position: relative !important;
+    top: auto !important;
+    z-index: 1 !important;
+    margin-top: 6px;
+    background: transparent !important;
+    border-bottom: 1px solid var(--lc-c-line) !important;
+  }
+
+  .VPLocalNav.empty .VPLocalNavOutlineDropdown {
+    display: none !important;
+  }
+}
+
+@media (max-width: 374px) {
+  .VPNavBar > .wrapper,
+  .VPNavBar.has-sidebar > .wrapper {
+    padding: 0 6px 0 12px !important;
+  }
+
+  .VPNavBarTitle .title span {
+    font-size: 13.5px;
+  }
+}
+
+/* Never mount the empty scrolled VPLocalNav bar behind the floating glass navbar pill */
+.VPLocalNav.empty:not(.has-sidebar) {
+  display: none !important;
 }
 
 /* Subtle glass-on-glass hover capsules inside the floating nav pill */
-.VPNavBarMenu {
-  display: flex;
-  align-items: center;
-  gap: 2px;
+@media (min-width: 960px) {
+  .VPNavBarMenu {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+  }
 }
 
 .VPNavBarMenuLink,
@@ -452,6 +505,54 @@
   opacity: 1 !important;
 }
 
+@media (min-width: 960px) and (max-width: 1180px) {
+  .VPNavBar > .wrapper,
+  .VPNavBar.has-sidebar > .wrapper {
+    padding: 0 14px !important;
+  }
+
+  .VPNavBarSearch {
+    padding-left: 12px !important;
+  }
+
+  .VPNavBarMenu {
+    gap: 0 !important;
+  }
+
+  .VPNavBarMenuLink,
+  .VPNavBarMenuGroup .button {
+    padding: 0 7px !important;
+    font-size: 12.5px !important;
+  }
+
+  .VPNavBarExtra {
+    margin-right: 0 !important;
+  }
+
+  .DocSearch-Button .DocSearch-Button-Placeholder,
+  .DocSearch-Button .DocSearch-Button-Keys {
+    display: none !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1180px) {
+  .DocSearch-Button {
+    justify-content: center !important;
+    width: 36px !important;
+    padding: 0 !important;
+  }
+
+  .DocSearch-Button .DocSearch-Search-Icon {
+    margin-right: 0 !important;
+  }
+}
+
+@media (min-width: 1181px) and (max-width: 1279px) {
+  .VPNavBarExtra {
+    margin-right: 0 !important;
+  }
+}
+
 /* Glass-on-glass Search Trigger inside Floating Pill */
 .DocSearch-Button {
   background: var(--lc-lg-within) !important;
@@ -476,7 +577,7 @@
 
 /* Mobile Nav Drawer Harmony */
 .VPNavBar.screen-open {
-  border-radius: 20px;
+  border-radius: 9999px;
 }
 
 .VPNavBar.screen-open .lc-nav-glass-bg {
@@ -484,13 +585,22 @@
 }
 
 .VPNavScreen {
-  background: rgba(255, 255, 255, 0.84) !important;
+  background: rgba(255, 255, 255, 0.88) !important;
   -webkit-backdrop-filter: blur(28px) saturate(190%);
   backdrop-filter: blur(28px) saturate(190%);
 }
 
+@media (max-width: 959px) {
+  .VPNavScreen {
+    display: block !important;
+    top: 0 !important;
+    z-index: 1;
+    padding-top: 72px !important;
+  }
+}
+
 .dark .VPNavScreen {
-  background: rgba(16, 16, 18, 0.86) !important;
+  background: rgba(16, 16, 18, 0.90) !important;
 }
 
 /* ============================================================
@@ -1058,6 +1168,12 @@
 @media (prefers-reduced-motion: reduce) {
   [data-lc-glass-interactive]::after {
     display: none !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .VPLocalSearchBox .shell {
+    border-radius: 0 !important;
   }
 }
 

@@ -2412,8 +2412,17 @@ body {
   border-top: 1px solid var(--lc-c-line);
 }
 
-.VPFooter.has-sidebar ~ .wechat-contact {
-  padding-left: calc(var(--vp-sidebar-width) + 24px);
+@media (min-width: 960px) {
+  .VPFooter.has-sidebar ~ .wechat-contact {
+    padding-left: calc(var(--vp-sidebar-width) + 24px);
+  }
+}
+
+@media (min-width: 1440px) {
+  .VPFooter.has-sidebar ~ .wechat-contact {
+    padding-left: calc((100% - var(--vp-layout-max-width)) / 2 + var(--vp-sidebar-width) + 24px);
+    padding-right: calc((100% - var(--vp-layout-max-width)) / 2 + 24px);
+  }
 }
 
 .wechat-contact-inner {
@@ -2762,7 +2771,7 @@ body {
   }
 }
 
-@media (max-width: 960px) {
+@media (max-width: 959px) {
   .vp-doc .home-showcase-stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -2912,6 +2921,10 @@ body {
 
   .wechat-contact-inner {
     padding: 26px 20px;
+  }
+
+  .VPFooter {
+    padding: 24px 20px 68px !important;
   }
 
   .back-to-top-button {
