@@ -24,6 +24,6 @@ description: 前线部署工程（Forward Deployed Engineering）在法律实务
   </a>
   <a class="index-card" href="/fde/tech-outbound/" target="_self">
     <span class="index-card-title">04 · 硬科技与智能硬件企业全球出海合规方案</span>
-    <span class="index-card-desc">直击硬科技出海“百万年薪难招全能法务、样机参展与出货面临两用管制扣柜、欧美大客户全英文霸王合同索赔无上限、开源传染卡住审厂融资、海外律所小时账单失控”五项痛点，覆盖中国出口侧、美欧英加与东南亚五国的外部总法务部解决方案。</span>
+    <span class="index-card-desc">面向机器人、AI算法、云端SaaS与智能硬件出海企业，完整承接出海法务专家岗位九项核心职责：境内外出口管制（中国两用物项与美国EAR/制裁穿透）、欧美英加产品说明书铭牌彩盒印刷前审核、AI算法与跨境数据合规、10类全英文合同谈判、ODI与海外设司用工、全球合规建制、海外知产FTO与海关稽查国际仲裁。</span>
   </a>
 </div>

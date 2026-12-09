@@ -226,16 +226,17 @@ for (const file of htmlFiles) {
   }
   const legacyFdeDecks = new Set(['/fde/contract-review/', '/fde/product-compliance/', '/fde/export-control/'])
   if (route.startsWith('/fde/') && route !== '/fde/' && !legacyFdeDecks.has(route)) {
-    const radialCount = (html.match(/radial-gradient\(/gi) || []).length
-    if (radialCount > 2) fail(`${route}: decorative radial-gradient count (${radialCount}) exceeds anti-slop limit (<= 2)`)
+    const cleanCss = [...html.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/gi)].map((m) => m[1]).join('\n').replace(/\/\*[\s\S]*?\*\//g, '')
+    const radialCount = (cleanCss.match(/radial-gradient\(/gi) || []).length
+    if (radialCount > 0) fail(`${route}: decorative radial-gradient (${radialCount}) prohibited by anti-slop policy`)
     if (/console-dots/i.test(html)) fail(`${route}: fake window .console-dots prohibited by anti-slop policy`)
-    const codeTagCount = (html.match(/class="[^"]*\bcode-tag\b[^"]*"/gi) || []).length
-    if (codeTagCount > 6) fail(`${route}: badge pill .code-tag count (${codeTagCount}) exceeds anti-slop limit (<= 6)`)
+    const codeTagCount = (html.match(/class="[^"]*\b(?:code-tag|eyebrow|kicker|hero-eyebrow|card-tag)\b[^"]*"/gi) || []).length
+    if (codeTagCount > 6) fail(`${route}: badge pill count (${codeTagCount}) exceeds anti-slop limit (<= 6)`)
     if (/独立担责/.test(html)) fail(`${route}: self-binding liability badge '独立担责' prohibited on public brochures`)
     if (/单一事实源|传参载荷|画像隔离校验|双样本回归|docx_geo_check|0禁用词/.test(html)) {
       fail(`${route}: internal AI script jargon must not appear on client-facing brochures`)
     }
-    if (/linear-gradient\([^)]*(?:#8b5cf6|#7c3aed|#6366f1|#a855f7|#9333ea)/i.test(html)) {
+    if (/(?:linear-gradient|radial-gradient)\([^;{}]*(?:#8b5cf6|#7c3aed|#6366f1|#a855f7|#9333ea)/i.test(cleanCss)) {
       fail(`${route}: purple/indigo AI gradient prohibited by anti-slop policy`)
     }
   }
