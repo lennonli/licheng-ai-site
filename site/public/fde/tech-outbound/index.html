@@ -3,63 +3,51 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>硬科技与智能硬件企业全球出海合规系统 | 李成律师法律AI工作站</title>
-<meta name="description" content="面向人工智能算法、云端SaaS、物联网与智能机器人出海企业，覆盖中国出口侧、欧美英加与东南亚五国（新加坡、马来西亚、泰国、越南、印尼）十大法域，整合2026至2028监管时间窗、双向出口管制、开源与模型许可核查、六类双语商事合同修订与海外本地律所统筹管理。">
+<title>硬科技与智能硬件企业全球出海合规方案 | 李成律师法律AI工作站</title>
+<meta name="description" content="面向机器人、AI算法、云端SaaS与智能硬件出海企业，解决高薪难招全能出海法务、跨年两用物项报关扣柜、欧美大客户全英文霸王合同、固件开源传染与海外律所天价账单五项痛点，覆盖中国出口侧、美欧英加与东南亚五国。">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://ai.licheng.uk/fde/tech-outbound/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="硬科技与智能硬件企业全球出海合规系统 | 李成律师法律AI工作站">
-<meta property="og:description" content="覆盖中国出口侧、欧美英加与东南亚五国十大法域，整合2026至2028监管时间窗、中美双向出口管制、EU AI Act与CRA、开源与模型许可核查、六类硬科技双语合同与海外本地律所统筹管理的完整法律服务方案。">
+<meta property="og:title" content="硬科技与智能硬件企业全球出海合规方案 | 李成律师法律AI工作站">
+<meta property="og:description" content="不到自招一名资深出海法务一半的年度预算，接入覆盖中国出口侧、美欧英加与东南亚五国的多专业执业律师团队，解决出运办证、英文合同微创谈判、开源审厂与海外律所封顶控费。">
 <meta property="og:url" content="https://ai.licheng.uk/fde/tech-outbound/">
 <meta property="og:image" content="https://ai.licheng.uk/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="硬科技与智能硬件企业全球出海合规系统 | 李成律师法律AI工作站">
+<meta name="twitter:title" content="硬科技与智能硬件企业全球出海合规方案 | 李成律师法律AI工作站">
 <meta name="twitter:image" content="https://ai.licheng.uk/og-image.jpg">
 <style>
   /* ============================================================
-     Apple Gallery Design System (ai.licheng.uk DESIGN.md)
-     Strict Anti-Slop Discipline:
-     - Zero decorative gradients / radial spotlights
-     - Zero card drop-shadows; hierarchy via surface contrast & 1px hairlines
-     - Container nesting strictly <= 2 levels (no box-in-box, no badge soup)
+     Bespoke Apple Editorial Product Brochure (DESIGN.md Native)
+     Independently architected around client pain points & buying flow:
+     - Full-bleed alternating tiles (#000000 / #ffffff / #f5f5f7 / #161618)
+     - Sticky 52px frosted sub-nav with instant WeChat consultation CTA
+     - Zero decorative gradients, zero card shadows, zero badge soup
      - Single Action Blue (#0066cc / #2997ff on dark)
-     - Liquid Glass strictly reserved for floating HUD & modal sheets
      ============================================================ */
   :root {
-    --bg: #f5f5f7;
-    --surface: #ffffff;
-    --surface-subtle: #fafafc;
-    --tile-dark: #1d1d1f;
-    --tile-obsidian: #161618;
+    --canvas: #ffffff;
+    --parchment: #f5f5f7;
+    --pearl: #fafafc;
+    --dark-1: #161618;
+    --dark-2: #1d1d1f;
+    --black: #000000;
     --ink: #1d1d1f;
-    --body: #1d1d1f;
-    --body-secondary: #333336;
+    --body: #333336;
     --muted: #6e6e73;
     --subtle: #7a7a7a;
     --blue: #0066cc;
     --blue-focus: #0071e3;
-    --blue-on-dark: #2997ff;
+    --blue-dark: #2997ff;
     --blue-tint: rgba(0, 102, 204, 0.07);
-    --line: rgba(0, 0, 0, 0.08);
-    --line-strong: rgba(0, 0, 0, 0.14);
-    --line-on-dark: rgba(255, 255, 255, 0.12);
-
+    --hairline: rgba(0, 0, 0, 0.09);
+    --hairline-strong: rgba(0, 0, 0, 0.16);
+    --hairline-dark: rgba(255, 255, 255, 0.13);
     --err: #c91b26;
     --err-soft: rgba(201, 27, 38, 0.09);
-    --warn: #9e4700;
     --ok: #116632;
     --ok-soft: rgba(17, 102, 50, 0.10);
-
-    /* Floating Chrome Liquid Glass Tokens (HUD & Modal Sheets only) */
-    --lg-bg: rgba(255, 255, 255, 0.76);
-    --lg-bg-hover: rgba(255, 255, 255, 0.92);
-    --lg-bg-sheet: rgba(255, 255, 255, 0.88);
-    --lg-within: rgba(0, 0, 0, 0.055);
-    --lg-within-hover: rgba(0, 0, 0, 0.095);
-    --lg-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-    --lg-shadow-sheet: 0 28px 72px rgba(0, 0, 0, 0.22);
-    --spring: cubic-bezier(0.32, 0.72, 0, 1);
+    --nav-bg: rgba(245, 245, 247, 0.82);
 
     --display: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
     --sans: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
@@ -67,2927 +55,1783 @@
   }
 
   html.dark {
-    --bg: #000000;
-    --surface: #161618;
-    --surface-subtle: #1c1c1e;
-    --tile-dark: #252527;
-    --tile-obsidian: #1c1c1e;
+    --canvas: #111113;
+    --parchment: #000000;
+    --pearl: #1c1c1e;
+    --dark-1: #161618;
+    --dark-2: #1c1c1e;
     --ink: #f5f5f7;
-    --body: #e5e5ea;
-    --body-secondary: #d2d2d7;
+    --body: #d2d2d7;
     --muted: #a1a1a6;
     --subtle: #86868b;
     --blue: #2997ff;
     --blue-focus: #47a8ff;
-    --blue-on-dark: #2997ff;
     --blue-tint: rgba(41, 151, 255, 0.14);
-    --line: rgba(255, 255, 255, 0.11);
-    --line-strong: rgba(255, 255, 255, 0.20);
-    --line-on-dark: rgba(255, 255, 255, 0.12);
-
+    --hairline: rgba(255, 255, 255, 0.11);
+    --hairline-strong: rgba(255, 255, 255, 0.20);
     --err: #ff6961;
     --err-soft: rgba(255, 105, 97, 0.16);
-    --warn: #ffb340;
     --ok: #30d158;
     --ok-soft: rgba(48, 209, 88, 0.16);
-
-    --lg-bg: rgba(32, 32, 36, 0.72);
-    --lg-bg-hover: rgba(48, 48, 54, 0.84);
-    --lg-bg-sheet: rgba(26, 26, 30, 0.88);
-    --lg-within: rgba(255, 255, 255, 0.10);
-    --lg-within-hover: rgba(255, 255, 255, 0.17);
-    --lg-shadow: 0 14px 36px rgba(0, 0, 0, 0.48);
-    --lg-shadow-sheet: 0 32px 84px rgba(0, 0, 0, 0.64);
+    --nav-bg: rgba(22, 22, 24, 0.84);
   }
 
   * { box-sizing: border-box; }
 
-  html, body {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 60px;
+  }
+
+  body {
     margin: 0;
     padding: 0;
-    width: 100%;
-    height: 100%;
-    overflow: hidden;
-    background: var(--bg);
+    background: var(--canvas);
     color: var(--body);
     font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.58;
+    letter-spacing: -0.008em;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    transition: background-color 220ms ease, color 220ms ease;
   }
 
-  /* ===== Top Progress Hairline (Solid Action Blue, No Gradient) ===== */
-  .progress-track {
-    position: fixed;
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .container {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  /* ===== Sticky Frosted Sub-Nav (DESIGN.md sub-nav-frosted) ===== */
+  .sub-nav {
+    position: sticky;
     top: 0;
-    left: 0;
-    width: 100%;
-    height: 2px;
-    background: rgba(128, 128, 134, 0.16);
     z-index: 100;
+    height: 54px;
+    background: var(--nav-bg);
+    border-bottom: 1px solid var(--hairline);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
   }
 
-  .progress-fill {
+  .sub-nav-inner {
+    max-width: 1280px;
     height: 100%;
-    width: 8.33%;
-    background: var(--blue-focus);
-    transition: width 280ms var(--spring);
-  }
-
-  /* ===== Fullscreen Viewport + 1600x900 Proportional Stage ===== */
-  .viewport {
-    position: fixed;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--bg);
-    overflow: hidden;
-    transition: background-color 160ms ease;
-  }
-
-  .viewport.is-cover {
-    background: #000000;
-  }
-
-  .stage {
-    position: relative;
-    width: 1600px;
-    height: 900px;
-    flex-shrink: 0;
-    transform-origin: center center;
-  }
-
-  .slide {
-    position: absolute;
-    inset: 0;
-    width: 1600px;
-    height: 900px;
-    padding: 48px 76px 84px;
-    display: flex;
-    flex-direction: column;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 220ms ease;
-  }
-
-  .slide.active {
-    opacity: 1;
-    pointer-events: auto;
-    z-index: 5;
-  }
-
-  /* ===== Consistent Slide Header ===== */
-  .s-head {
-    flex-shrink: 0;
-    margin-bottom: 24px;
-  }
-
-  .s-meta-row {
+    margin: 0 auto;
+    padding: 0 28px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 10px;
-    font-size: 13px;
-    color: var(--subtle);
-    font-weight: 400;
+    gap: 16px;
   }
 
-  .s-meta-brand {
+  .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+  }
+
+  .nav-back {
+    font-size: 13.5px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .nav-back:hover { color: var(--blue); text-decoration: none; }
+
+  .nav-sep {
+    width: 1px;
+    height: 16px;
+    background: var(--hairline-strong);
+  }
+
+  .nav-title {
+    font-family: var(--display);
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }
+
+  .nav-link {
+    font-size: 13.5px;
+    color: var(--body);
+    white-space: nowrap;
+  }
+
+  .nav-link:hover { color: var(--blue); text-decoration: none; }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .btn-utility {
+    border: 1px solid var(--hairline-strong);
+    background: transparent;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 13px;
+    padding: 6px 13px;
+    border-radius: 9999px;
+    cursor: pointer;
+    transition: transform 140ms ease;
+  }
+
+  .btn-utility:active { transform: scale(0.95); }
+
+  .btn-pill {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-  }
-
-  .s-meta-brand img {
-    width: 18px;
-    height: 18px;
-    border-radius: 4px;
-    display: block;
-  }
-
-  .s-meta-num {
-    font-family: var(--mono);
-    font-size: 12.5px;
+    justify-content: center;
+    border: 0;
+    background: var(--blue);
+    color: #ffffff;
+    font-family: var(--sans);
+    font-size: 13.5px;
     font-weight: 600;
-    font-variant-numeric: tabular-nums;
+    padding: 7px 18px;
+    border-radius: 9999px;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 150ms ease, transform 140ms ease;
   }
 
-  .s-title {
-    margin: 0;
+  .btn-pill:hover { background: var(--blue-focus); color: #ffffff; text-decoration: none; }
+  .btn-pill:active { transform: scale(0.95); }
+
+  .btn-pill-lg {
+    font-size: 16px;
+    padding: 13px 26px;
+  }
+
+  .btn-ghost-dark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    background: transparent;
+    color: #ffffff;
+    font-family: var(--sans);
+    font-size: 16px;
+    font-weight: 400;
+    padding: 12px 24px;
+    border-radius: 9999px;
+    text-decoration: none;
+    transition: border-color 150ms ease, transform 140ms ease;
+  }
+
+  .btn-ghost-dark:hover { border-color: #ffffff; text-decoration: none; }
+  .btn-ghost-dark:active { transform: scale(0.95); }
+
+  /* ===== Tile Canvas Alternation ===== */
+  .tile-black {
+    background: var(--black);
+    color: #ffffff;
+    padding: 84px 0 76px;
+  }
+
+  .tile-white {
+    background: var(--canvas);
+    color: var(--body);
+    padding: 84px 0;
+  }
+
+  .tile-parchment {
+    background: var(--parchment);
+    color: var(--body);
+    padding: 84px 0;
+  }
+
+  .tile-dark {
+    background: var(--dark-1);
+    color: #ffffff;
+    padding: 84px 0;
+  }
+
+  .sec-head {
+    max-width: 880px;
+    margin-bottom: 48px;
+  }
+
+  .sec-head h2 {
+    margin: 0 0 14px;
     font-family: var(--display);
-    font-size: 36px;
+    font-size: 40px;
     font-weight: 600;
-    line-height: 1.18;
-    letter-spacing: -0.022em;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
     color: var(--ink);
   }
 
-  .s-sub {
-    margin: 8px 0 0;
-    font-size: 16px;
-    font-weight: 400;
-    color: var(--muted);
-    line-height: 1.47;
-  }
-
-  .s-body {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-height: 0;
-    gap: 18px;
-  }
-
-  /* ============================================================
-     SLIDE 01 · Pure Obsidian Cover + Flat Specimen Sheet
-     ============================================================ */
-  .slide[data-cover="1"] {
+  .tile-dark .sec-head h2,
+  .tile-black .sec-head h2 {
     color: #ffffff;
-    padding: 56px 80px 88px;
   }
 
-  .cover-wrap {
-    flex: 1;
-    display: grid;
-    grid-template-columns: 1.04fr 0.96fr;
-    gap: 56px;
-    align-items: center;
+  .sec-lead {
+    margin: 0;
+    font-size: 19px;
+    line-height: 1.56;
+    color: var(--muted);
   }
 
-  .cover-brand {
+  .tile-dark .sec-lead { color: #a1a1a6; }
+
+  /* ===== ACT 1 · HERO (Commercial ROI Hook) ===== */
+  .hero-meta {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    margin-bottom: 22px;
     font-size: 14px;
     color: #a1a1a6;
+    margin-bottom: 24px;
   }
 
-  .cover-brand img {
+  .hero-meta img {
     width: 22px;
     height: 22px;
     border-radius: 5px;
   }
 
-  .cover-h1 {
-    margin: 0 0 14px;
-    font-family: var(--display);
-    font-size: 50px;
-    font-weight: 600;
-    line-height: 1.10;
-    letter-spacing: -0.028em;
-    color: #ffffff;
-  }
-
-  .cover-h2 {
+  .hero-h1 {
     margin: 0 0 22px;
     font-family: var(--display);
-    font-size: 25px;
-    font-weight: 400;
-    line-height: 1.34;
-    letter-spacing: -0.012em;
-    color: #cccccc;
-  }
-
-  .cover-h2 strong {
-    color: var(--blue-on-dark);
+    font-size: 52px;
     font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.028em;
+    color: #ffffff;
+    max-width: 1020px;
   }
 
-  .cover-lead {
-    margin: 0 0 28px;
-    font-size: 17px;
-    line-height: 1.62;
+  .hero-h1 span {
+    color: var(--blue-dark);
+  }
+
+  .hero-lead {
+    margin: 0 0 34px;
+    font-size: 20px;
+    line-height: 1.6;
     color: #cccccc;
-    max-width: 660px;
+    max-width: 880px;
   }
 
-  .cover-metrics {
+  .hero-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 56px;
+  }
+
+  .hero-ledger {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    padding: 18px 0;
-    margin-bottom: 24px;
-    border-top: 1px solid rgba(255, 255, 255, 0.14);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    border-top: 1px solid var(--hairline-dark);
+    padding-top: 34px;
+    gap: 36px;
   }
 
-  .cover-metric {
-    padding-right: 18px;
-    border-right: 1px solid rgba(255, 255, 255, 0.12);
+  .ledger-col {
+    border-right: 1px solid var(--hairline-dark);
+    padding-right: 32px;
   }
 
-  .cover-metric + .cover-metric {
-    padding-left: 20px;
-  }
-
-  .cover-metric:last-child {
+  .ledger-col:last-child {
     border-right: none;
     padding-right: 0;
   }
 
-  .cover-metric-val {
-    font-family: var(--display);
-    font-size: 26px;
-    font-weight: 600;
-    color: #ffffff;
-    letter-spacing: -0.02em;
-    font-variant-numeric: tabular-nums;
-  }
-
-  .cover-metric-lbl {
-    margin-top: 4px;
-    font-size: 13.5px;
-    color: #a1a1a6;
-    line-height: 1.4;
-  }
-
-  .cover-meta {
-    font-size: 14px;
-    color: #86868b;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 28px;
-  }
-
-  .cover-meta strong {
-    color: #f5f5f7;
-    font-weight: 600;
-  }
-
-  .specimen-sheet {
-    background: #161618;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 18px;
-    padding: 24px 28px;
-  }
-
-  .specimen-head {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 12px;
-    padding-bottom: 14px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-  }
-
-  .specimen-head strong {
-    font-family: var(--display);
-    font-size: 16px;
-    font-weight: 600;
-    color: #ffffff;
-  }
-
-  .specimen-head span {
-    font-family: var(--mono);
-    font-size: 12px;
-    color: #a1a1a6;
-  }
-
-  .specimen-row {
-    padding: 14px 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
-  }
-
-  .specimen-row:last-child {
-    border-bottom: none;
-    padding-bottom: 0;
-  }
-
-  .specimen-row-top {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 4px;
-  }
-
-  .specimen-row-title {
-    font-size: 15px;
-    font-weight: 600;
-    color: #ffffff;
-  }
-
-  .specimen-status {
-    font-family: var(--mono);
-    font-size: 11.5px;
-    font-weight: 600;
-    flex-shrink: 0;
-  }
-
-  .specimen-status.st-high { color: #ff6961; }
-  .specimen-status.st-mid { color: #ffb340; }
-  .specimen-status.st-ok { color: #30d158; }
-
-  .specimen-row-desc {
-    font-size: 13.8px;
-    line-height: 1.54;
-    color: #cccccc;
-  }
-
-  /* ============================================================
-     Flat Gallery Surfaces & Lists (Zero Shadows, Zero Nested Boxes)
-     ============================================================ */
-  .card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 24px 28px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 14px;
-  }
-
-  .card h3 {
-    margin: 0 0 8px;
-    font-family: var(--display);
-    font-size: 20px;
-    font-weight: 600;
-    line-height: 1.3;
-    letter-spacing: -0.015em;
-    color: var(--ink);
-  }
-
-  .card p {
-    margin: 0;
-    font-size: 15.5px;
-    line-height: 1.62;
-    color: var(--body-secondary);
-  }
-
-  .card-foot {
-    padding-top: 12px;
-    border-top: 1px solid var(--line);
-    font-size: 14px;
-    line-height: 1.5;
-    color: var(--muted);
-  }
-
-  .card-foot strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  .check-list {
-    list-style: none;
-    padding: 0;
-    margin: 6px 0 0;
-    display: flex;
-    flex-direction: column;
-    gap: 11px;
-    font-size: 15px;
-  }
-
-  .check-list li {
-    padding-bottom: 10px;
-    border-bottom: 1px solid var(--line);
-    line-height: 1.56;
-    color: var(--body-secondary);
-  }
-
-  .check-list li:last-child {
-    border-bottom: none;
-    padding-bottom: 0;
-  }
-
-  .check-list strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  .slide-footnote {
-    font-size: 14px;
-    line-height: 1.52;
-    color: var(--muted);
-    padding-top: 4px;
-  }
-
-  .slide-footnote strong {
-    color: var(--ink);
-    font-weight: 600;
-  }
-
-  /* ============================================================
-     SLIDE 02 · Asymmetric 3-Column Comparison
-     ============================================================ */
-  .compare-grid {
-    display: grid;
-    grid-template-columns: 0.94fr 0.94fr 1.14fr;
-    gap: 20px;
-    align-items: stretch;
-  }
-
-  .compare-col {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 24px 26px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .compare-col h3 {
-    margin: 0;
-    font-family: var(--display);
-    font-size: 21px;
-    font-weight: 600;
-    letter-spacing: -0.015em;
-    color: var(--ink);
-  }
-
-  .col-sub {
-    margin: -2px 0 6px;
-    font-size: 14px;
-    color: var(--muted);
-  }
-
-  .compare-col.featured {
-    background: var(--tile-dark);
-    border-color: var(--tile-dark);
-    color: #ffffff;
-  }
-
-  .compare-col.featured h3 { color: #ffffff; }
-  .compare-col.featured .col-sub { color: var(--blue-on-dark); font-weight: 600; }
-  .compare-col.featured .check-list li {
-    color: #cccccc;
-    border-bottom-color: var(--line-on-dark);
-  }
-  .compare-col.featured .check-list li:last-child { border-bottom: none; }
-  .compare-col.featured .check-list strong { color: #ffffff; }
-
-  /* ============================================================
-     SLIDE 03 · 3-Column Hairline Timeline (Zero Nested Sub-Cards)
-     ============================================================ */
-  .timeline-grid {
-    display: grid;
-    grid-template-columns: 0.95fr 1.12fr 0.93fr;
-    gap: 20px;
-    align-items: stretch;
-  }
-
-  .tl-col {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 22px 24px;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .tl-col.urgent {
-    background: var(--tile-dark);
-    border-color: var(--tile-dark);
-    color: #ffffff;
-  }
-
-  .tl-head {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--line-strong);
-    margin-bottom: 4px;
-    gap: 8px;
-  }
-
-  .tl-col.urgent .tl-head {
-    border-bottom-color: rgba(255, 255, 255, 0.18);
-  }
-
-  .tl-head h3 {
-    margin: 0;
-    font-family: var(--display);
-    font-size: 18.5px;
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .tl-col.urgent .tl-head h3 { color: #ffffff; }
-
-  .tl-period {
-    font-family: var(--mono);
-    font-size: 12px;
-    color: var(--muted);
-  }
-
-  .tl-col.urgent .tl-period { color: var(--blue-on-dark); font-weight: 600; }
-
-  .tl-list {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    justify-content: space-between;
-  }
-
-  .tl-row {
-    padding: 11px 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .tl-col.urgent .tl-row {
-    border-bottom-color: var(--line-on-dark);
-  }
-
-  .tl-row:last-child {
-    border-bottom: none;
-    padding-bottom: 0;
-  }
-
-  .tl-meta {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 8px;
-    margin-bottom: 3px;
-  }
-
-  .tl-date {
-    font-family: var(--mono);
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--blue);
-    font-variant-numeric: tabular-nums;
-  }
-
-  .tl-col.urgent .tl-date { color: #ff6961; }
-
-  .tl-jur {
-    font-family: var(--mono);
-    font-size: 11px;
-    color: var(--subtle);
-  }
-
-  .tl-col.urgent .tl-jur { color: #a1a1a6; }
-
-  .tl-title {
-    font-size: 14.5px;
-    font-weight: 600;
-    color: var(--ink);
-    line-height: 1.38;
-    margin-bottom: 2px;
-  }
-
-  .tl-col.urgent .tl-title { color: #ffffff; }
-
-  .tl-desc {
-    font-size: 13px;
-    line-height: 1.5;
-    color: var(--muted);
-  }
-
-  .tl-col.urgent .tl-desc { color: #cccccc; }
-
-  /* ============================================================
-     SLIDE 04 · Unified Architectural Sheet (Single Surface, Hairlines)
-     ============================================================ */
-  .arch-sheet {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    overflow: hidden;
-  }
-
-  .arch-row {
-    display: grid;
-    grid-template-columns: 240px 1fr 270px;
-    gap: 28px;
-    align-items: start;
-    padding: 22px 28px;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .arch-row:last-child { border-bottom: none; }
-
-  .arch-row.arch-emphasis {
-    background: var(--surface-subtle);
-  }
-
-  .arch-name {
-    font-family: var(--display);
-    font-size: 19px;
-    font-weight: 600;
-    color: var(--ink);
-    letter-spacing: -0.015em;
-    line-height: 1.32;
-  }
-
-  .arch-sub {
-    margin-top: 4px;
-    font-size: 13px;
-    color: var(--muted);
-  }
-
-  .arch-detail {
-    font-size: 15px;
-    line-height: 1.62;
-    color: var(--body-secondary);
-  }
-
-  .arch-detail strong { color: var(--ink); font-weight: 600; }
-
-  .arch-output {
-    border-left: 1px solid var(--line);
-    padding-left: 20px;
-    font-size: 13.5px;
-    line-height: 1.54;
-    color: var(--muted);
-  }
-
-  .arch-output strong {
-    display: block;
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--ink);
-    margin-bottom: 3px;
-  }
-
-  /* ============================================================
-     SLIDE 05 · Bilateral Split + Flat Dark Conflict Strip
-     ============================================================ */
-  .bilateral-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-    align-items: stretch;
-  }
-
-  .bi-panel {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 20px 26px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .bi-head {
-    padding-bottom: 10px;
-    border-bottom: 1px solid var(--line-strong);
-  }
-
-  .bi-head h3 {
-    margin: 0;
-    font-family: var(--display);
-    font-size: 20px;
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .bi-rows {
-    display: flex;
-    flex-direction: column;
-    gap: 9px;
-    flex: 1;
-    justify-content: space-between;
-  }
-
-  .bi-row {
-    display: grid;
-    grid-template-columns: 122px 1fr;
-    gap: 14px;
-    padding-bottom: 9px;
-    border-bottom: 1px solid var(--line);
-    font-size: 14.2px;
-    line-height: 1.54;
-    color: var(--body-secondary);
-  }
-
-  .bi-row:last-child { border-bottom: none; padding-bottom: 0; }
-  .bi-row strong { color: var(--ink); font-weight: 600; }
-
-  .bi-k {
-    font-weight: 600;
-    color: var(--ink);
-    font-size: 14px;
-  }
-
-  .bi-k-date {
-    display: block;
-    font-family: var(--mono);
-    font-size: 11.5px;
-    font-weight: 400;
-    color: var(--muted);
-    margin-top: 2px;
-  }
-
-  .safe-harbor-bar {
-    border-radius: 18px;
-    padding: 16px 24px;
-    background: var(--tile-dark);
-    color: #cccccc;
-    font-size: 14.5px;
-    line-height: 1.58;
-  }
-
-  .safe-harbor-bar strong { color: #ffffff; font-weight: 600; }
-
-  /* ============================================================
-     SLIDE 06 · Clean Master-Detail Legal Workbench (Zero Alarm Pins)
-     ============================================================ */
-  .master-detail {
-    display: grid;
-    grid-template-columns: 0.96fr 1.04fr;
-    gap: 22px;
-    align-items: stretch;
-  }
-
-  .domain-list {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .domain-btn {
-    flex: 1;
-    border: 0;
-    border-bottom: 1px solid var(--line);
-    background: transparent;
-    padding: 15px 22px;
-    text-align: left;
-    cursor: pointer;
-    font-family: var(--sans);
-    color: var(--ink);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 4px;
-    transition: background-color 150ms ease;
-  }
-
-  .domain-btn:last-child { border-bottom: none; }
-  .domain-btn:hover { background: var(--surface-subtle); }
-
-  .domain-btn.active {
-    background: var(--blue-tint);
-  }
-
-  .domain-btn-top {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 10px;
-  }
-
-  .domain-btn-name {
-    font-family: var(--display);
-    font-size: 16px;
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .domain-btn.active .domain-btn-name {
-    color: var(--blue);
-  }
-
-  .domain-btn-cite {
-    font-family: var(--mono);
-    font-size: 11.5px;
-    color: var(--subtle);
-    flex-shrink: 0;
-  }
-
-  .domain-btn-desc {
-    font-size: 13.5px;
-    color: var(--muted);
-    line-height: 1.46;
-  }
-
-  .inspector-col {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 26px 28px;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .insp-pane {
-    display: none;
-    flex: 1;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 16px;
-  }
-
-  .insp-pane.active { display: flex; }
-
-  .insp-title {
-    margin: 0;
-    font-family: var(--display);
-    font-size: 22px;
-    font-weight: 600;
-    color: var(--ink);
-    line-height: 1.3;
-    letter-spacing: -0.015em;
-  }
-
-  .ladder-row {
-    display: grid;
-    grid-template-columns: 92px 1fr;
-    gap: 14px;
-    font-size: 14.5px;
-    padding: 11px 0;
-    border-bottom: 1px solid var(--line);
-    line-height: 1.58;
-    color: var(--body-secondary);
-  }
-
-  .ladder-row:last-child { border-bottom: 0; padding-bottom: 0; }
-  .ladder-k { font-weight: 600; color: var(--ink); }
-
-  .insp-action {
-    padding-top: 14px;
-    border-top: 1px solid var(--line-strong);
-    font-size: 14.5px;
-    line-height: 1.58;
-    color: var(--body-secondary);
-  }
-
-  .insp-action strong {
-    color: var(--blue);
-    font-weight: 600;
-    margin-right: 6px;
-  }
-
-  /* ============================================================
-     SLIDE 07 · SEA 5-Country Structured Comparison Table
-     ============================================================ */
-  .sea-table-wrap {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    overflow: hidden;
-  }
-
-  .sea-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 13.8px;
-    line-height: 1.52;
-  }
-
-  .sea-table th {
-    background: var(--surface-subtle);
-    color: var(--ink);
-    font-family: var(--display);
-    font-weight: 600;
-    font-size: 13.8px;
-    text-align: left;
-    padding: 13px 16px;
-    border-bottom: 1px solid var(--line-strong);
-  }
-
-  .sea-table td {
-    padding: 12px 16px;
-    border-bottom: 1px solid var(--line);
-    vertical-align: top;
-    color: var(--body-secondary);
-  }
-
-  .sea-table tr:last-child td { border-bottom: none; }
-  .sea-table td strong { color: var(--ink); font-weight: 600; }
-
-  .sea-country {
-    white-space: nowrap;
-    width: 118px;
-  }
-
-  .sea-role {
-    display: block;
-    font-size: 12px;
-    color: var(--muted);
-    margin-top: 2px;
-  }
-
-  /* ============================================================
-     SLIDE 08 · True Numeric KPI Ribbon + 3-Tier License Rules
-     ============================================================ */
-  .kpi-ribbon {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 20px 10px;
-  }
-
-  .kpi-cell {
-    padding: 2px 24px;
-    border-right: 1px solid var(--line);
-  }
-
-  .kpi-cell:last-child { border-right: none; }
-
-  .kpi-num {
+  .metric-num {
     font-family: var(--display);
     font-size: 38px;
     font-weight: 600;
-    letter-spacing: -0.028em;
-    color: var(--ink);
-    line-height: 1.08;
+    letter-spacing: -0.025em;
+    color: #ffffff;
+    line-height: 1.1;
+    margin-bottom: 10px;
     font-variant-numeric: tabular-nums;
   }
 
-  .kpi-lbl {
-    margin-top: 6px;
-    font-size: 16px;
+  .metric-num em {
+    font-style: normal;
+    color: var(--blue-dark);
+  }
+
+  .ledger-title {
+    font-size: 16.5px;
     font-weight: 600;
-    color: var(--ink);
-  }
-
-  .kpi-desc {
-    margin-top: 4px;
-    font-size: 13.5px;
-    color: var(--muted);
-    line-height: 1.5;
-  }
-
-  .triage-strip {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
-  }
-
-  .triage-box {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 22px 24px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 14px;
-  }
-
-  .triage-level {
-    font-size: 13px;
-    font-weight: 600;
+    color: #ffffff;
     margin-bottom: 6px;
   }
 
-  .triage-level.lv-high { color: var(--err); }
-  .triage-level.lv-mid { color: var(--warn); }
-  .triage-level.lv-low { color: var(--blue); }
+  .ledger-desc {
+    font-size: 14.5px;
+    line-height: 1.58;
+    color: #a1a1a6;
+  }
 
-  .triage-box h4 {
-    margin: 0 0 10px;
-    font-family: var(--display);
-    font-size: 18.5px;
+  /* ===== ACT 2 · FIVE BLEEDING PAIN POINTS VS SOLUTIONS ===== */
+  .pain-table {
+    border-top: 1px solid var(--hairline-strong);
+  }
+
+  .pain-head-row {
+    display: grid;
+    grid-template-columns: 56px 1fr 1.08fr;
+    gap: 32px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--hairline-strong);
+    font-size: 13.5px;
     font-weight: 600;
-    letter-spacing: -0.012em;
-    line-height: 1.34;
+    color: var(--muted);
+  }
+
+  .pain-row {
+    display: grid;
+    grid-template-columns: 56px 1fr 1.08fr;
+    gap: 32px;
+    padding: 30px 0;
+    border-bottom: 1px solid var(--hairline);
+    align-items: start;
+  }
+
+  .pain-idx {
+    font-family: var(--mono);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--subtle);
+    padding-top: 3px;
+  }
+
+  .pain-left h3 {
+    margin: 0 0 8px;
+    font-family: var(--display);
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.015em;
     color: var(--ink);
   }
 
-  .triage-box p {
+  .pain-left p {
     margin: 0;
-    font-size: 14.5px;
-    color: var(--body-secondary);
-    line-height: 1.62;
+    font-size: 15.8px;
+    line-height: 1.64;
+    color: var(--body);
   }
 
-  .triage-foot {
-    padding-top: 12px;
-    border-top: 1px solid var(--line);
-    font-size: 13.8px;
-    line-height: 1.54;
-    color: var(--muted);
+  .pain-right {
+    border-left: 1px solid var(--hairline);
+    padding-left: 32px;
   }
 
-  .triage-foot strong { color: var(--ink); font-weight: 600; }
-
-  /* ============================================================
-     SLIDE 09 · Bilingual Contract Studio (2 Clean Cards, Zero Pills)
-     ============================================================ */
-  .sub-tabs {
-    display: inline-flex;
-    align-self: flex-start;
-    gap: 4px;
-    padding: 4px;
-    border-radius: 9999px;
-    background: var(--surface);
-    border: 1px solid var(--line);
+  .pain-right h4 {
+    margin: 0 0 8px;
+    font-family: var(--display);
+    font-size: 18.5px;
+    font-weight: 600;
+    line-height: 1.32;
+    color: var(--blue);
   }
 
-  .sub-tab {
-    border: 0;
-    background: transparent;
-    border-radius: 9999px;
-    padding: 7px 18px;
+  .pain-right p {
+    margin: 0;
+    font-size: 15.8px;
+    line-height: 1.64;
+    color: var(--body);
+  }
+
+  /* ===== ACT 3 · INTERACTIVE PRODUCT-TYPE DEADLINE FILTER ===== */
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 28px;
+  }
+
+  .filter-btn {
+    border: 1px solid var(--hairline-strong);
+    background: var(--canvas);
+    color: var(--body);
     font-family: var(--sans);
-    font-size: 14px;
-    font-weight: 400;
-    color: var(--muted);
+    font-size: 14.5px;
+    padding: 9px 18px;
+    border-radius: 9999px;
     cursor: pointer;
-    transition: background-color 160ms ease, color 160ms ease;
+    transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
   }
 
-  .sub-tab:hover { color: var(--ink); }
+  .filter-btn:hover { border-color: var(--blue); color: var(--blue); }
 
-  .sub-tab.active {
+  .filter-btn.active {
     background: var(--blue);
+    border-color: var(--blue);
     color: #ffffff;
     font-weight: 600;
   }
 
-  .sub-pane { display: none; }
-  .sub-pane.active {
-    display: grid;
-    grid-template-columns: 1.14fr 0.86fr;
-    gap: 20px;
-    align-items: stretch;
-  }
-
-  .doc-stage {
-    background: var(--surface);
-    border: 1px solid var(--line);
+  .dl-sheet {
+    background: var(--canvas);
+    border: 1px solid var(--hairline);
     border-radius: 18px;
-    padding: 22px 26px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 14px;
+    overflow: hidden;
   }
 
-  .doc-head {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 10px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--line);
+  .dl-row {
+    display: grid;
+    grid-template-columns: 185px 1.05fr 1.15fr;
+    gap: 28px;
+    padding: 20px 28px;
+    border-bottom: 1px solid var(--hairline);
+    align-items: start;
   }
 
-  .doc-title {
-    font-family: var(--display);
-    font-size: 17px;
+  .dl-row:last-child { border-bottom: none; }
+  .dl-row.is-hidden { display: none; }
+
+  .dl-date {
+    font-family: var(--mono);
+    font-size: 14px;
     font-weight: 600;
     color: var(--ink);
+    font-variant-numeric: tabular-nums;
   }
 
-  .mode-switch {
-    display: inline-flex;
-    align-items: center;
-    background: var(--bg);
-    padding: 3px;
-    border-radius: 9999px;
-    gap: 2px;
-    flex-shrink: 0;
-  }
+  .dl-date.imminent { color: var(--err); }
 
-  .mode-btn {
-    border: 0;
-    background: transparent;
-    padding: 5px 13px;
-    border-radius: 9999px;
-    font-family: var(--sans);
+  .dl-jur {
+    display: block;
     font-size: 12.5px;
     color: var(--muted);
+    margin-top: 3px;
+  }
+
+  .dl-what strong {
+    display: block;
+    font-size: 16.5px;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+
+  .dl-what span {
+    font-size: 14.8px;
+    color: var(--body);
+    line-height: 1.56;
+  }
+
+  .dl-act {
+    font-size: 14.8px;
+    color: var(--body);
+    line-height: 1.56;
+  }
+
+  .dl-act strong {
+    color: var(--blue);
+    font-weight: 600;
+  }
+
+  /* ===== ACT 4 · INTERACTIVE CONTRACT & OSS BATTLEFIELD ===== */
+  .tab-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  .tab-btn {
+    border: 1px solid var(--hairline-strong);
+    background: var(--parchment);
+    color: var(--body);
+    font-family: var(--sans);
+    font-size: 14.5px;
+    padding: 10px 20px;
+    border-radius: 9999px;
     cursor: pointer;
     transition: background-color 150ms ease, color 150ms ease;
   }
 
-  .mode-btn.active {
-    background: var(--surface);
+  .tab-btn.active {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--canvas);
+    font-weight: 600;
+  }
+
+  .tab-panel {
+    display: none;
+    border: 1px solid var(--hairline);
+    border-radius: 18px;
+    background: var(--pearl);
+    overflow: hidden;
+  }
+
+  .tab-panel.active {
+    display: grid;
+    grid-template-columns: 1.18fr 0.82fr;
+  }
+
+  .clause-col {
+    padding: 28px 32px;
+    background: var(--canvas);
+    border-right: 1px solid var(--hairline);
+  }
+
+  .clause-col-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid var(--hairline);
+  }
+
+  .clause-col-head h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .lang-switch {
+    display: inline-flex;
+    background: var(--parchment);
+    padding: 3px;
+    border-radius: 9999px;
+    gap: 2px;
+  }
+
+  .lang-btn {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: 12.5px;
+    padding: 5px 13px;
+    border-radius: 9999px;
+    cursor: pointer;
+  }
+
+  .lang-btn.active {
+    background: var(--canvas);
     color: var(--ink);
     font-weight: 600;
   }
 
-  .clause-view {
-    display: none;
-    font-size: 14.5px;
-    line-height: 1.66;
-    color: var(--ink);
-  }
+  .lang-pane { display: none; font-size: 15px; line-height: 1.68; color: var(--ink); }
+  .lang-pane.active { display: block; }
+  .lang-pane p { margin: 0 0 12px; }
+  .lang-pane p:last-child { margin-bottom: 0; }
 
-  .clause-view.active { display: block; }
-  .clause-view p { margin: 0 0 10px; }
-  .clause-view p:last-child { margin-bottom: 0; }
-
-  .clause-view del {
+  .lang-pane del {
     background: var(--err-soft);
     color: var(--err);
     text-decoration: line-through;
-    padding: 1px 4px;
+    padding: 1px 5px;
     border-radius: 4px;
   }
 
-  .clause-view ins {
+  .lang-pane ins {
     background: var(--ok-soft);
     color: var(--ok);
     text-decoration: none;
     font-weight: 600;
-    padding: 1px 4px;
+    padding: 1px 5px;
     border-radius: 4px;
   }
 
-  .clause-foot {
-    padding-top: 12px;
-    border-top: 1px solid var(--line);
-    font-size: 13.5px;
-    color: var(--muted);
-    line-height: 1.54;
-  }
-
-  .clause-foot strong { color: var(--ink); font-weight: 600; }
-
-  .side-spec-card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 22px 24px;
+  .tactic-col {
+    padding: 28px 30px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    gap: 18px;
   }
 
-  .side-spec-item {
-    padding: 12px 0;
-    border-bottom: 1px solid var(--line);
-    font-size: 14px;
-    line-height: 1.56;
-    color: var(--body-secondary);
+  .tactic-item {
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--hairline);
+    font-size: 14.8px;
+    line-height: 1.6;
   }
 
-  .side-spec-item:first-child { padding-top: 0; }
-  .side-spec-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .tactic-item:last-child { border-bottom: none; padding-bottom: 0; }
 
-  .side-spec-item h4 {
-    margin: 0 0 4px;
+  .tactic-item h4 {
+    margin: 0 0 6px;
     font-family: var(--display);
-    font-size: 15.5px;
+    font-size: 16.5px;
     font-weight: 600;
     color: var(--ink);
   }
 
-  /* ============================================================
-     SLIDE 10 · IP / FTO + Flat Hairline PMO Band (Zero Nested Cards)
-     ============================================================ */
-  .ip-top-grid {
+  /* ===== ACT 5 · DARK TILE: 10-COUNTRY PLAYBOOK & OVERSEAS FEE CUTTING ===== */
+  .bi-strip {
     display: grid;
-    grid-template-columns: 1.02fr 0.98fr;
-    gap: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    margin-bottom: 40px;
   }
 
-  .pmo-band {
+  .dark-sheet {
+    background: #1f1f22;
+    border: 1px solid var(--hairline-dark);
     border-radius: 18px;
-    padding: 22px 28px;
-    background: var(--tile-dark);
+    padding: 26px 30px;
+  }
+
+  .dark-sheet h3 {
+    margin: 0 0 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--hairline-dark);
+    font-family: var(--display);
+    font-size: 21px;
+    font-weight: 600;
     color: #ffffff;
+  }
+
+  .dark-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .dark-list li {
+    padding: 11px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    font-size: 14.8px;
+    line-height: 1.6;
+    color: #cccccc;
+  }
+
+  .dark-list li:last-child { border-bottom: none; padding-bottom: 0; }
+  .dark-list strong { color: #ffffff; font-weight: 600; }
+
+  .sea-wrap {
+    background: #1f1f22;
+    border: 1px solid var(--hairline-dark);
+    border-radius: 18px;
+    overflow: hidden;
+    margin-bottom: 40px;
+  }
+
+  .sea-tbl {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.2px;
+    line-height: 1.56;
+  }
+
+  .sea-tbl th {
+    text-align: left;
+    padding: 14px 18px;
+    background: rgba(255, 255, 255, 0.04);
+    border-bottom: 1px solid var(--hairline-dark);
+    font-family: var(--display);
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  .sea-tbl td {
+    padding: 14px 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    color: #cccccc;
+    vertical-align: top;
+  }
+
+  .sea-tbl tr:last-child td { border-bottom: none; }
+  .sea-tbl td strong { color: #ffffff; font-weight: 600; }
+
+  .pmo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid var(--hairline-dark);
+    padding-top: 28px;
+    gap: 28px;
+  }
+
+  .pmo-item {
+    border-right: 1px solid var(--hairline-dark);
+    padding-right: 24px;
+    font-size: 14.5px;
+    line-height: 1.58;
+    color: #cccccc;
+  }
+
+  .pmo-item:last-child { border-right: none; padding-right: 0; }
+
+  .pmo-item h4 {
+    margin: 0 0 8px;
+    font-family: var(--display);
+    font-size: 17.5px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  .pmo-item h4 span {
+    color: var(--blue-dark);
+    margin-right: 6px;
+  }
+
+  /* ===== ACT 6 · TANGIBLE DELIVERABLES BY ROLE ===== */
+  .role-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .role-card {
+    background: var(--canvas);
+    border: 1px solid var(--hairline);
+    border-radius: 18px;
+    padding: 28px 30px;
+  }
+
+  .role-who {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--blue);
+    margin-bottom: 6px;
+  }
+
+  .role-card h3 {
+    margin: 0 0 10px;
+    font-family: var(--display);
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .role-card p {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.64;
+    color: var(--body);
+  }
+
+  /* ===== ACT 7 · THREE BUYING TIERS + CONVERSION BLOCK ===== */
+  .tier-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+    margin-bottom: 28px;
+  }
+
+  .tier-card {
+    background: var(--parchment);
+    border: 1px solid var(--hairline);
+    border-radius: 18px;
+    padding: 30px 28px;
     display: flex;
     flex-direction: column;
-    gap: 16px;
-  }
-
-  .pmo-band-head {
-    display: flex;
-    align-items: baseline;
     justify-content: space-between;
-    padding-bottom: 12px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-    gap: 16px;
+    gap: 22px;
   }
 
-  .pmo-band h3 {
+  .tier-card.recommended {
+    background: var(--dark-2);
+    border-color: var(--dark-2);
+    color: #ffffff;
+  }
+
+  .tier-label {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--blue);
+    margin-bottom: 8px;
+  }
+
+  .tier-card.recommended .tier-label { color: var(--blue-dark); }
+
+  .tier-card h3 {
+    margin: 0 0 8px;
+    font-family: var(--display);
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.28;
+    color: var(--ink);
+  }
+
+  .tier-card.recommended h3 { color: #ffffff; }
+
+  .tier-fit {
+    font-size: 14.5px;
+    color: var(--muted);
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--hairline);
+  }
+
+  .tier-card.recommended .tier-fit {
+    color: #a1a1a6;
+    border-bottom-color: var(--hairline-dark);
+  }
+
+  .tier-items {
+    list-style: none;
     margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    font-size: 15px;
+    line-height: 1.58;
+  }
+
+  .tier-card.recommended .tier-items { color: #e5e5ea; }
+
+  .tier-foot {
+    padding-top: 16px;
+    border-top: 1px solid var(--hairline);
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .tier-card.recommended .tier-foot {
+    border-top-color: var(--hairline-dark);
+    color: #cccccc;
+  }
+
+  .fine-note {
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--subtle);
+  }
+
+  /* ===== INLINE CONVERSION BLOCK (WECHAT QR DIRECTLY ON PAGE) ===== */
+  .cta-wrap {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    gap: 48px;
+    align-items: center;
+  }
+
+  .cta-wrap h2 {
+    margin: 0 0 14px;
+    font-family: var(--display);
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -0.022em;
+    color: #ffffff;
+  }
+
+  .cta-wrap p {
+    margin: 0 0 26px;
+    font-size: 17.5px;
+    line-height: 1.62;
+    color: #cccccc;
+  }
+
+  .cta-steps {
+    border-top: 1px solid var(--hairline-dark);
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 15px;
+    color: #cccccc;
+  }
+
+  .cta-steps strong {
+    color: var(--blue-dark);
+    margin-right: 10px;
+  }
+
+  .qr-panel {
+    background: #161618;
+    border: 1px solid var(--hairline-dark);
+    border-radius: 18px;
+    padding: 28px;
+    text-align: center;
+  }
+
+  .qr-frame {
+    display: inline-block;
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 14px;
+    margin-bottom: 14px;
+  }
+
+  .qr-frame img {
+    display: block;
+    width: 210px;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  .qr-title {
     font-family: var(--display);
     font-size: 19px;
     font-weight: 600;
     color: #ffffff;
+    margin-bottom: 4px;
   }
 
-  .pmo-band-sub {
+  .qr-sub {
     font-size: 13.5px;
     color: #a1a1a6;
-  }
-
-  .pmo-steps {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .pmo-col {
-    padding-right: 20px;
-    border-right: 1px solid rgba(255, 255, 255, 0.12);
-    font-size: 13.8px;
-    line-height: 1.56;
-    color: #cccccc;
-  }
-
-  .pmo-col + .pmo-col {
-    padding-left: 20px;
-  }
-
-  .pmo-col:last-child {
-    border-right: none;
-    padding-right: 0;
-  }
-
-  .pmo-col-title {
-    font-family: var(--display);
-    font-size: 15.5px;
-    font-weight: 600;
-    color: #ffffff;
-    margin-bottom: 6px;
-  }
-
-  .pmo-col-title span {
-    color: var(--blue-on-dark);
-    margin-right: 6px;
-  }
-
-  .pmo-col strong {
-    color: #ffffff;
-    font-weight: 600;
-  }
-
-  /* ============================================================
-     SLIDE 11 · Unified Deliverable Spec Sheet + 7-Sheet Dark Panel
-     ============================================================ */
-  .deliv-split {
-    display: grid;
-    grid-template-columns: 1.12fr 0.88fr;
-    gap: 22px;
-    align-items: stretch;
-  }
-
-  .deliv-sheet {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 8px 26px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-  }
-
-  .deliv-item {
-    padding: 15px 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .deliv-item:last-child { border-bottom: none; }
-
-  .deliv-head {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 5px;
-  }
-
-  .deliv-item h3 {
-    margin: 0;
-    font-family: var(--display);
-    font-size: 18.5px;
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .deliv-fmt {
-    font-family: var(--mono);
-    font-size: 12px;
-    color: var(--blue);
-    font-weight: 600;
-    flex-shrink: 0;
-  }
-
-  .deliv-item p {
-    margin: 0;
-    font-size: 14.4px;
-    line-height: 1.58;
-    color: var(--body-secondary);
-  }
-
-  .ledger-panel {
-    background: var(--tile-dark);
-    border-radius: 18px;
-    padding: 24px 26px;
-    color: #ffffff;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 14px;
-  }
-
-  .ledger-panel h3 {
-    margin: 0 0 6px;
-    font-family: var(--display);
-    font-size: 20px;
-    font-weight: 600;
-    color: #ffffff;
-  }
-
-  .ledger-panel p {
-    margin: 0;
-    font-size: 14px;
-    line-height: 1.54;
-    color: #a1a1a6;
-  }
-
-  .sheet-list {
-    border-top: 1px solid rgba(255, 255, 255, 0.14);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-    padding: 6px 0;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .sheet-row {
-    display: grid;
-    grid-template-columns: 74px 1fr;
-    gap: 10px;
-    font-size: 13px;
-    line-height: 1.46;
-    padding: 7px 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    color: #cccccc;
-  }
-
-  .sheet-row:last-child { border-bottom: none; }
-  .sheet-row b { font-family: var(--mono); color: var(--blue-on-dark); font-size: 12px; }
-  .sheet-row strong { color: #ffffff; font-weight: 600; }
-
-  .ledger-foot {
-    font-size: 13.5px;
-    line-height: 1.52;
-    color: #a1a1a6;
-  }
-
-  .ledger-foot strong { color: #ffffff; }
-
-  /* ============================================================
-     SLIDE 12 · 3-Stage Cooperation + Fine-Print + Flat Dark Closing
-     ============================================================ */
-  .roadmap-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
-  }
-
-  .stage-meta {
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--blue);
-    margin-bottom: 6px;
-  }
-
-  .closing-box {
-    border-radius: 18px;
-    padding: 26px 34px;
-    background: var(--tile-dark);
-    color: #ffffff;
-    display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
-    align-items: center;
-    gap: 36px;
-  }
-
-  .closing-box h2 {
-    margin: 0 0 8px;
-    font-family: var(--display);
-    font-size: 25px;
-    font-weight: 600;
-    line-height: 1.26;
-    letter-spacing: -0.02em;
-    color: #ffffff;
-  }
-
-  .closing-box p {
-    margin: 0 0 18px;
-    font-size: 15px;
-    color: #cccccc;
-    line-height: 1.58;
-  }
-
-  .closing-cta-btn {
-    display: inline-flex;
-    align-items: center;
-    padding: 11px 22px;
-    border-radius: 9999px;
-    border: 0;
-    background: var(--blue);
-    color: #ffffff;
-    font-family: var(--sans);
-    font-size: 15px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: transform 150ms ease, background-color 150ms ease;
-  }
-
-  .closing-cta-btn:hover { background: var(--blue-focus); }
-  .closing-cta-btn:active { transform: scale(0.95); }
-
-  .closing-steps {
-    border-left: 1px solid rgba(255, 255, 255, 0.14);
-    padding-left: 28px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .closing-step {
-    font-size: 14px;
     line-height: 1.5;
-    color: #cccccc;
-    padding-bottom: 10px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
   }
 
-  .closing-step:last-child { border-bottom: none; padding-bottom: 0; }
-
-  .closing-step strong {
-    color: var(--blue-on-dark);
-    font-weight: 600;
-    margin-right: 8px;
-  }
-
-  /* ============================================================
-     Floating Bottom Chrome HUD & Modals (Frosted Translucent Chrome)
-     ============================================================ */
-  .hud {
-    position: fixed;
-    bottom: 16px;
-    left: 24px;
-    right: 24px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    z-index: 80;
-    pointer-events: none;
-  }
-
-  .hud-left {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-
-  .hud-home,
-  .hud-hint,
-  .hud-controls {
-    pointer-events: auto;
-    border-radius: 9999px;
-    background-color: var(--lg-bg);
-    border: 1px solid var(--line);
-    -webkit-backdrop-filter: blur(18px) saturate(180%);
-    backdrop-filter: blur(18px) saturate(180%);
-    box-shadow: var(--lg-shadow);
-  }
-
-  html.dark .hud-home,
-  html.dark .hud-hint,
-  html.dark .hud-controls,
-  body.on-dark-slide .hud-home,
-  body.on-dark-slide .hud-hint,
-  body.on-dark-slide .hud-controls {
-    background-color: rgba(34, 34, 38, 0.72);
-    border-color: rgba(255, 255, 255, 0.14);
-  }
-
-  .hud-home {
-    display: inline-flex;
-    align-items: center;
-    padding: 9px 16px;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .hud-home:hover { background-color: var(--lg-bg-hover); color: var(--blue); }
-
-  .hud-hint {
-    padding: 9px 15px;
-    font-size: 12.5px;
-    color: var(--muted);
-  }
-
-  .hud-controls {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    padding: 4px 6px;
-  }
-
-  .hud-btn,
-  .hud-counter {
-    border: 0;
-    background: transparent;
-    color: var(--ink);
-    padding: 7px 13px;
-    border-radius: 9999px;
-    font-family: var(--sans);
-    font-size: 13px;
-    cursor: pointer;
-    transition: background-color 140ms ease, color 140ms ease, transform 140ms ease;
-  }
-
-  .hud-btn:hover { background: var(--lg-within-hover); }
-  .hud-btn:active { transform: scale(0.95); }
-  .hud-btn:disabled { opacity: 0.40; cursor: not-allowed; }
-  .hud-btn:disabled:hover { background: transparent; }
-
-  .hud-btn.primary {
-    background: var(--blue);
-    color: #ffffff;
-    font-weight: 600;
-  }
-
-  .hud-btn.primary:hover { background: var(--blue-focus); color: #ffffff; }
-  .hud-btn.primary:disabled,
-  .hud-btn.primary:disabled:hover {
-    background: var(--lg-within);
-    color: var(--muted);
-    opacity: 0.65;
-  }
-
-  .hud-counter {
-    font-family: var(--mono);
-    font-size: 12.5px;
-    font-weight: 600;
-    color: var(--ink);
-    background: var(--lg-within);
-    font-variant-numeric: tabular-nums;
-  }
-
-  .hud-counter:hover { background: var(--lg-within-hover); color: var(--blue); }
-
-  body.on-dark-slide .hud-home,
-  body.on-dark-slide .hud-btn:not(.primary),
-  body.on-dark-slide .hud-counter { color: #f5f5f7; }
-  body.on-dark-slide .hud-hint { color: #a1a1a6; }
-  body.on-dark-slide .hud-home:hover,
-  body.on-dark-slide .hud-btn:not(.primary):hover,
-  body.on-dark-slide .hud-counter:hover { background: rgba(255, 255, 255, 0.14); color: #ffffff; }
-  body.on-dark-slide .hud-counter { background: rgba(255, 255, 255, 0.10); }
-
-  .overview,
+  /* ===== Modal for Sticky Nav Instant Trigger ===== */
   .modal {
     position: fixed;
     inset: 0;
-    background: rgba(0, 0, 0, 0.44);
+    background: rgba(0, 0, 0, 0.52);
     -webkit-backdrop-filter: blur(12px);
     backdrop-filter: blur(12px);
     z-index: 200;
     display: none;
     align-items: center;
     justify-content: center;
-    padding: 28px;
+    padding: 24px;
   }
 
-  .overview.open,
   .modal.open { display: flex; }
 
-  .ov-box,
   .modal-box {
     width: 100%;
-    border-radius: 22px;
-    background-color: var(--lg-bg-sheet);
-    border: 1px solid var(--line-strong);
-    -webkit-backdrop-filter: blur(24px) saturate(180%);
-    backdrop-filter: blur(24px) saturate(180%);
-    box-shadow: var(--lg-shadow-sheet);
+    max-width: 410px;
+    background: var(--canvas);
+    border: 1px solid var(--hairline-strong);
+    border-radius: 20px;
+    padding: 24px 28px 28px;
+    text-align: center;
   }
 
-  .ov-box { max-width: 1120px; padding: 26px 30px 30px; }
-
-  .ov-head,
-  .modal-head {
+  .modal-top {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 18px;
+    margin-bottom: 14px;
   }
 
-  .ov-head h3 {
-    margin: 0;
-    font-family: var(--display);
-    font-size: 20px;
-    font-weight: 600;
-    color: var(--ink);
-  }
-
-  .ov-close {
-    border: 0;
-    background: var(--lg-within);
-    color: var(--ink);
-    border-radius: 9999px;
-    padding: 7px 16px;
+  .modal-top span {
     font-size: 13px;
     font-weight: 600;
-    cursor: pointer;
-  }
-
-  .ov-close:hover { background: var(--lg-within-hover); }
-
-  .ov-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 12px;
-  }
-
-  .ov-item {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 14px 16px;
-    cursor: pointer;
-    text-align: left;
-    transition: border-color 150ms ease;
-  }
-
-  .ov-item:hover,
-  .ov-item.current {
-    border-color: var(--blue);
-  }
-
-  .ov-num {
-    font-family: var(--mono);
-    font-size: 11px;
-    font-weight: 600;
     color: var(--blue);
-    margin-bottom: 5px;
   }
 
-  .ov-name {
-    font-size: 13.2px;
-    font-weight: 600;
+  .modal-close {
+    border: 0;
+    background: var(--parchment);
     color: var(--ink);
-    line-height: 1.44;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 9999px;
+    cursor: pointer;
   }
 
-  .wechat-box { max-width: 420px; text-align: center; padding: 24px 30px 30px; }
-  .wechat-box h3 {
+  .modal-box h3 {
     margin: 0 0 8px;
     font-family: var(--display);
-    font-size: 24px;
-    font-weight: 600;
+    font-size: 23px;
     color: var(--ink);
   }
-  .wechat-box p {
+
+  .modal-box p {
     margin: 0 0 18px;
     font-size: 14.5px;
     color: var(--muted);
-    line-height: 1.62;
+    line-height: 1.58;
   }
-  .wechat-qr-wrap {
-    display: inline-block;
-    padding: 12px;
-    background: #ffffff;
-    border: 1px solid rgba(0, 0, 0, 0.08);
-    border-radius: 16px;
-  }
-  .wechat-qr-wrap img { display: block; width: 220px; height: auto; border-radius: 8px; }
-  .wechat-note { margin: 14px 0 0 !important; font-size: 12.5px !important; color: var(--subtle) !important; }
 
-  /* ===== Responsive Mobile Flow ===== */
-  @media (max-width: 1080px) {
-    .hud-hint { display: none; }
-    .ov-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* ===== Responsive Mobile & Tablet ===== */
+  @media (max-width: 1024px) {
+    .nav-links { display: none; }
+    .hero-ledger,
+    .tier-grid,
+    .pmo-grid {
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+    .ledger-col,
+    .pmo-item {
+      border-right: none;
+      padding-right: 0;
+      border-bottom: 1px solid var(--hairline-dark);
+      padding-bottom: 20px;
+    }
+    .ledger-col:last-child,
+    .pmo-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .tab-panel.active,
+    .bi-strip,
+    .role-grid,
+    .cta-wrap {
+      grid-template-columns: 1fr;
+    }
+    .clause-col {
+      border-right: none;
+      border-bottom: 1px solid var(--hairline);
+    }
   }
 
   @media (max-width: 720px) {
-    html, body { overflow: hidden; }
-    .viewport {
-      display: block;
-      overflow-y: auto;
-      overflow-x: hidden;
-      -webkit-overflow-scrolling: touch;
+    .container { padding: 0 20px; }
+    .sub-nav-inner { padding: 0 16px; }
+    .nav-title, .nav-sep { display: none; }
+    .tile-black, .tile-white, .tile-parchment, .tile-dark { padding: 52px 0; }
+    .hero-h1 { font-size: 32px; line-height: 1.18; }
+    .hero-lead { font-size: 16.5px; }
+    .btn-pill-lg, .btn-ghost-dark { width: 100%; font-size: 15px; padding: 12px 20px; }
+    .sec-head { margin-bottom: 30px; }
+    .sec-head h2 { font-size: 27px; }
+    .sec-lead { font-size: 16px; }
+    .pain-head-row { display: none; }
+    .pain-row {
+      grid-template-columns: 1fr;
+      gap: 16px;
+      padding: 24px 0;
     }
-    .stage { width: 100% !important; height: auto !important; transform: none !important; }
-    .slide {
-      position: fixed;
-      width: 100%;
-      height: auto;
-      min-height: 100dvh;
-      padding: 24px 18px 92px;
+    .pain-right {
+      border-left: none;
+      padding-left: 0;
+      padding-top: 14px;
+      border-top: 1px dashed var(--hairline-strong);
     }
-    .slide.active { position: relative; }
-    .slide[data-cover="1"] { padding: 26px 18px 92px; }
-    .cover-wrap,
-    .cover-metrics,
-    .compare-grid,
-    .timeline-grid,
-    .arch-row,
-    .bilateral-grid,
-    .master-detail,
-    .kpi-ribbon,
-    .triage-strip,
-    .sub-pane.active,
-    .ip-top-grid,
-    .pmo-steps,
-    .deliv-split,
-    .roadmap-grid,
-    .closing-box {
-      grid-template-columns: 1fr !important;
-      gap: 14px;
+    .dl-row {
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding: 18px 20px;
     }
-    .cover-metric {
-      padding: 10px 0 !important;
-      border-right: none;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-    .cover-metric:last-child { border-bottom: none; }
-    .arch-output { border-left: none; border-top: 1px solid var(--line); padding-left: 0; padding-top: 10px; }
-    .bi-row, .ladder-row { grid-template-columns: 1fr; gap: 4px; }
-    .pmo-band-head { flex-direction: column; gap: 4px; }
-    .pmo-col { padding: 12px 0 !important; border-right: none; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
-    .pmo-col:last-child { border-bottom: none; padding-bottom: 0 !important; }
-    .closing-steps { border-left: none; border-top: 1px solid rgba(255, 255, 255, 0.14); padding-left: 0; padding-top: 14px; }
-    .sea-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-    .sea-table { min-width: 680px; font-size: 13px; }
-    .cover-h1 { font-size: 30px; }
-    .cover-h2 { font-size: 19px; margin-bottom: 14px; }
-    .cover-lead { font-size: 15px; margin-bottom: 18px; }
-    .cover-meta { font-size: 12.8px; gap: 6px 16px; }
-    .s-head { margin-bottom: 16px; }
-    .s-title { font-size: 23px; line-height: 1.26; }
-    .s-sub { font-size: 13.8px; }
-    .s-body { justify-content: flex-start; gap: 14px; }
-    .card, .compare-col, .tl-col, .bi-panel, .triage-box, .inspector-col, .doc-stage, .side-spec-card, .deliv-sheet, .ledger-panel, .pmo-band, .closing-box, .specimen-sheet {
-      padding: 18px;
-      border-radius: 16px;
-    }
-    .arch-row { padding: 18px; }
-    .kpi-ribbon { padding: 12px 18px; }
-    .kpi-cell { padding: 10px 0; border-right: none; border-bottom: 1px solid var(--line); }
-    .kpi-cell:last-child { border-bottom: none; }
-    .kpi-num { font-size: 30px; }
-    .doc-head { flex-direction: column; align-items: flex-start; gap: 10px; }
-    .sub-tabs { display: flex; flex-direction: column; width: 100%; border-radius: 16px; }
-    .sub-tab { width: 100%; text-align: left; font-size: 13.5px; padding: 8px 14px; }
-    .closing-box h2 { font-size: 21px; }
-    .hud { left: 10px; right: 10px; bottom: 10px; justify-content: center; gap: 6px; }
-    .hud-left { display: none; }
-    .hud-controls { max-width: 100%; padding: 4px 5px; gap: 2px; }
-    .hud-btn, .hud-counter { padding: 6px 9px; font-size: 12px; }
-    #fsBtn, #printBtn { display: none; }
-    .ov-box { padding: 20px; max-height: 85dvh; overflow-y: auto; }
-    .ov-grid { grid-template-columns: 1fr; }
-  }
-
-  @media (prefers-reduced-transparency: reduce) {
-    .hud-home, .hud-hint, .hud-controls, .ov-box, .modal-box {
-      -webkit-backdrop-filter: none !important;
-      backdrop-filter: none !important;
-      background: var(--surface) !important;
-    }
-    body.on-dark-slide .hud-home,
-    body.on-dark-slide .hud-hint,
-    body.on-dark-slide .hud-controls {
-      background: #1d1d1f !important;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-      transition-duration: 0.01ms !important;
-      animation-duration: 0.01ms !important;
-    }
-  }
-
-  @media print {
-    @page { size: 1600px 900px landscape; margin: 0; }
-    html, body {
-      width: 1600px;
-      height: auto;
-      overflow: visible;
-      background: #f5f5f7;
-      -webkit-print-color-adjust: exact;
-      print-color-adjust: exact;
-    }
-    .progress-track, .hud, .overview, .modal, .mode-switch, .sub-tabs { display: none !important; }
-    .viewport { position: static; display: block; background: transparent !important; }
-    .stage { transform: none !important; width: 1600px; height: auto; }
-    .slide {
-      position: relative !important;
-      opacity: 1 !important;
-      pointer-events: auto !important;
-      background: var(--bg);
-      page-break-after: always;
-      break-after: page;
-    }
-    .slide[data-cover="1"] { background: #000000 !important; }
+    .clause-col, .tactic-col, .role-card, .tier-card, .dark-sheet { padding: 22px 20px; }
+    .clause-col-head { flex-direction: column; align-items: flex-start; }
+    .sea-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .sea-tbl { min-width: 680px; }
+    .cta-wrap h2 { font-size: 26px; }
   }
 </style>
 </head>
-<body class="on-dark-slide">
-
-<div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
-
-<div class="viewport is-cover" id="viewport">
-  <main class="stage" id="stage">
-
-    <!-- ==================== SLIDE 01 · COVER ==================== -->
-    <section class="slide active" data-cover="1" data-title="封面：硬科技与智能硬件企业全球出海合规系统" data-chapter="01">
-      <div class="cover-wrap">
-        <div>
-          <div class="cover-brand">
-            <img src="/logo.svg" alt="李成律师法律AI工作站">
-            <span>李成律师法律AI工作站 / Forward Deployed Engineering</span>
-          </div>
-          <h1 class="cover-h1">硬科技与智能硬件企业<br>全球出海合规系统</h1>
-          <div class="cover-h2">以出海虚拟总法务官与结构化法规核查引擎，<strong>统筹十大法域产品准入、数据合规与涉外交易</strong></div>
-          <p class="cover-lead">
-            面向人工智能算法、云端 SaaS、物联网与智能机器人出海企业，覆盖中国出口侧、欧美英加与东南亚五国（新加坡、马来西亚、泰国、越南、印尼），整合监管时间窗预警、双向出口管制、开源与模型许可核查、六类双语商事合同修订与海外本地律所统筹管理，直接交付合规体检方案与七表管理台账。
-          </p>
-          <div class="cover-metrics">
-            <div class="cover-metric">
-              <div class="cover-metric-val">10 个法域</div>
-              <div class="cover-metric-lbl">中国出口侧、美欧英加与东南亚五国</div>
-            </div>
-            <div class="cover-metric">
-              <div class="cover-metric-val">66 项法规</div>
-              <div class="cover-metric-lbl">分级核验法规底座与 12 个关键时间窗</div>
-            </div>
-            <div class="cover-metric">
-              <div class="cover-metric-val">18 类许可</div>
-              <div class="cover-metric-lbl">开源代码与模型核查及 8 组双语合同条款</div>
-            </div>
-          </div>
-          <div class="cover-meta">
-            <span>主讲机构：<strong>上海市锦天城（深圳）律师事务所</strong></span>
-            <span>主讲人：<strong>李成律师</strong></span>
-            <span>基准日：<strong>2026年12月</strong></span>
-          </div>
-        </div>
-
-        <div class="specimen-sheet">
-          <div class="specimen-head">
-            <strong>脱敏样本：某出海智能机器人与算法企业十法域初筛摘要</strong>
-            <span>基准日 2026-12-09</span>
-          </div>
-          <div class="specimen-row">
-            <div class="specimen-row-top">
-              <span class="specimen-row-title">中国 2026 年第 63 号公告与中美跨年暂停窗</span>
-              <span class="specimen-status st-high">高风险 / 20 日内生效</span>
-            </div>
-            <div class="specimen-row-desc">腿式整机（2B905.a）、高扭矩关节（2B905.b）及专用软技术（2D905/2E905）12 月 29 日施行，样机与参展展品无自动豁免；中方 58 号与美方 BIS 关联方 50% 规则暂停期于 2027-01-10 同日届满。</div>
-          </div>
-          <div class="specimen-row">
-            <div class="specimen-row-top">
-              <span class="specimen-row-title">欧盟产品责任指令、CRA 漏洞通报与新机械法规</span>
-              <span class="specimen-status st-high">高风险 / 存量溯及</span>
-            </div>
-            <div class="specimen-row-desc">软件与 AI 已纳入欧盟产品责任范围；CRA 24h/72h 漏洞通报已生效并溯及在售产品；新机械法规 2027-01-20 强制切换；美国 FCC 26-50 扩及受限逻辑组件。</div>
-          </div>
-          <div class="specimen-row">
-            <div class="specimen-row-top">
-              <span class="specimen-row-title">训练数据集许可瑕疵与东南亚认证过渡期</span>
-              <span class="specimen-status st-mid">重点关注 / 出货前整改</span>
-            </div>
-            <div class="specimen-row-desc">识别出非商用 CC-BY-NC 训练数据集影响商用模型权属；预警印尼 DJID 境外实验室报告认可过渡期于 2026-12-31 届满，以及越南 2026 新个人数据保护法报备义务。</div>
-          </div>
-          <div class="specimen-row">
-            <div class="specimen-row-top">
-              <span class="specimen-row-title">标准化交付件与五个专项模块联动</span>
-              <span class="specimen-status st-ok">已生成交付清单</span>
-            </div>
-            <div class="specimen-row-desc">同步输出全球合规体检报告、7-Sheet 整改与法规核验台账、Word 修订留痕涉外合同及海外本地律所比价邀请函（RFP）。</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 02 · ROI & 3-WAY COMPARISON ==================== -->
-    <section class="slide" data-title="对比：自招百万法务、通用大模型与律所出海总控系统" data-chapter="02">
-      <div class="s-head">
-        <div class="s-meta-row">
-          <span class="s-meta-brand"><img src="/logo.svg" alt="">硬科技与智能硬件企业全球出海合规系统</span>
-          <span class="s-meta-num">02 / 12</span>
-        </div>
-        <h2 class="s-title">自招单名高薪法务难以兼顾十国专业领域，多专业律师团队配标准化控费更具性价比</h2>
-      </div>
-      <div class="s-body">
-        <div class="compare-grid">
-          <div class="compare-col">
-            <h3>企业自招出海法务专家</h3>
-            <div class="col-sub">年综合用工成本约 110～150 万元</div>
-            <ul class="check-list">
-              <li><strong>招聘周期长且人选稀缺：</strong>同时要求十年以上资历、全英文谈判、中美欧东盟合规、硬件准入、专利 FTO 与跨境争议经验，数月难招齐。</li>
-              <li><strong>单一自然人存在专业盲区：</strong>熟悉商事合同的往往不掌握两用物项技术参数与无线认证，懂出口管制的未必熟悉开源协议或东南亚劳动法。</li>
-              <li><strong>境外外聘缺乏议价抓力：</strong>遇欧美专利检索、337 调查或当地落地仍须另聘境外律所，缺乏标准化比价与账单核减机制，易产生高额小时账单。</li>
-              <li><strong>人员离职易致体系断档：</strong>个人离职后，历史合同修订尺度、多国认证台账与外部律所协作记录随之流失。</li>
-            </ul>
-          </div>
-
-          <div class="compare-col">
-            <h3>通用大模型加零散海外律所</h3>
-            <div class="col-sub">易引废止旧规，境外沟通成本高昂</div>
-            <ul class="check-list">
-              <li><strong>高频误引已废止法规：</strong>通用模型常将已废止的科罗拉多 SB 24-205、越南旧 13 号令、原中国网安法第 37 条或旧版欧盟 AI 时间表当作现行依据。</li>
-              <li><strong>脱离产品形态泛泛拼凑：</strong>纯软件 SaaS 项目混入机械安全指令，或将东南亚五国笼统概括为遵循当地隐私法，缺少具体门槛与时限。</li>
-              <li><strong>直聘境外大所账单失控：</strong>将未经整理的中文背景直接发给欧美律所，每小时 800～1,500 美元耗费在背景沟通上，交付长篇备忘录却缺决策方案。</li>
-              <li><strong>忽视中外强制法冲突：</strong>单一境外所仅顾当地法，易在合同中写入触发中国《出口管制法》或《反外国制裁法》合规冲突的承诺。</li>
-            </ul>
-          </div>
-
-          <div class="compare-col featured">
-            <h3>律所出海总控系统加虚拟总法务官</h3>
-            <div class="col-sub">多专业执业律师团队、十法域法规底座与海外所统筹</div>
-            <ul class="check-list">
-              <li><strong>显著降低年度法务投入：</strong>以低于单名高级法务的年度顾问预算，直接配置出口管制、数据合规、知识产权与跨境交易多专业执业律师。</li>
-              <li><strong>按七类产品画像精准组装：</strong>区分具身机器人、协作与服务机器人、智能硬件、AI 算法 SDK 与云端 SaaS，纯软件与硬件项目互不串文。</li>
-              <li><strong>分部门输出可执行文件：</strong>面向管理层出 90/180/365 天路线图，面向研发出开源与参数自查表，面向销售出双语修订合同，面向法务出七表台账。</li>
-              <li><strong>前置收敛压降境外律师费：</strong>先由中国律师梳理技术特征与待查问题清单，以固定或封顶报价向东道国持牌所发标，实务可压降 40%～60% 境外费用。</li>
-            </ul>
-          </div>
-        </div>
-        <div class="slide-footnote"><strong>核心价值：</strong>将高昂的单人招聘成本转化为可沉淀、可复核的企业多法域合规制度、合同母版库与受控的全球外部律所协作网络。</div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 03 · 2026–2028 REGULATORY COUNTDOWN ==================== -->
-    <section class="slide" data-title="时间窗：2026至2028硬科技全球监管12个关键节点" data-chapter="03">
-      <div class="s-head">
-        <div class="s-meta-row">
-          <span class="s-meta-brand"><img src="/logo.svg" alt="">硬科技与智能硬件企业全球出海合规系统</span>
-          <span class="s-meta-num">03 / 12</span>
-        </div>
-        <h2 class="s-title">2026 至 2028 年十二个强制生效时间窗密集交汇，出货与签约须前置核查</h2>
-      </div>
-      <div class="s-body">
-        <div class="timeline-grid">
-          <!-- Column 1 -->
-          <div class="tl-col">
-            <div class="tl-head">
-              <h3>2026 年内已施行基线</h3>
-              <span class="tl-period">须即刻合规</span>
-            </div>
-            <div class="tl-list">
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2026-01-01 / 03-01</span><span class="tl-jur">CN / VN</span></div>
-                <div class="tl-title">中国新网安法与新仲裁法、越南新个保法</div>
-                <div class="tl-desc">中国网安法第 20 条（AI）与第 39 条（原 37 条）、仲裁法第 81 条涉外仲裁地；越南 Law 91/2025 与 Decree 356/2025 取代旧 13 号令。</div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2026-08 / 09 / 10</span><span class="tl-jur">EU / US</span></div>
-                <div class="tl-title">欧盟 AI 透明标识、CRA 漏洞上报与美国 FCC 26-50</div>
-                <div class="tl-desc">CRA Art.14 24h/72h 上报溯及存量在售产品；Data Act 须设欧盟代表；FCC 26-50（91 FR 57798）10 月 13 日起限制含受控逻辑组件设备。</div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2026-12-01</span><span class="tl-jur">CN</span></div>
-                <div class="tl-title">国家发改委令第 49 号对外投资新规施行</div>
-                <div class="tl-desc">废止原 11 号令，规范境内企业、自然人海外设立公司及境外再投资备案与核准程序。</div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2026-12-09</span><span class="tl-jur">EU</span></div>
-                <div class="tl-title">欧盟新《产品责任指令》2024/2853 转化截止</div>
-                <div class="tl-desc">适用于 2026-12-08 后投放欧盟市场产品；软件及人工智能系统纳入产品范畴，安全更新缺失可构成产品缺陷。</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Column 2 (Dark Tile) -->
-          <div class="tl-col urgent">
-            <div class="tl-head">
-              <h3>跨年 45 日刚性节点</h3>
-              <span class="tl-period">2026.12 — 2027.01</span>
-            </div>
-            <div class="tl-list">
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2026-12-29（剩 20 日）</span><span class="tl-jur">CN</span></div>
-                <div class="tl-title">商务部、海关总署 2026 年第 63 号公告施行</div>
-                <div class="tl-desc">腿式及轮足机器人（2B905.a）、高扭矩关节（2B905.b，&gt;200 N·m 且 &gt;100 N·m/kg）及专用软技术（2D905/2E905）纳管，样机展品无自动豁免。</div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2026-12-31</span><span class="tl-jur">ID / SG</span></div>
-                <div class="tl-title">印尼 DJID 境外实验室过渡届满与新加坡停用 NRIC</div>
-                <div class="tl-desc">印尼 DJID 13/2025 境外检测报告认可过渡期截止，2027 起收紧转向本土测试；新加坡次日起禁止以 NRIC 号码做身份认证。</div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2027-01-01</span><span class="tl-jur">US-CO</span></div>
-                <div class="tl-title">美国科罗拉多州自动化决策新法 SB 26-189 生效</div>
-                <div class="tl-desc">已废止原 SB 24-205，由州总检察长专属执法（无私人诉权），涉重大决策辅助 AI/SaaS 须履行告知与退出机制。</div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2027-01-10（中美同日）</span><span class="tl-jur">CN / US</span></div>
-                <div class="tl-title">中方 58 号公告与美方 BIS 关联方 50% 规则暂停届满</div>
-                <div class="tl-desc">中方 6 项暂停公告（含锂电池/石墨/稀土扩项）与美方 91 FR 70789 暂停窗同日到期；跨年订单须提前约定政策变动免责条款。</div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2027-01-20（无过渡期）</span><span class="tl-jur">EU</span></div>
-                <div class="tl-title">欧盟新《机械法规》(EU) 2023/1230 强制实施</div>
-                <div class="tl-desc">废止旧机械指令 2006/42/EC；具自主演进 AI 安全控制功能的机器人触发公告机构评审，并须落实网络安全与新版符合性声明。</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Column 3 -->
-          <div class="tl-col">
-            <div class="tl-head">
-              <h3>中长期产品架构准备</h3>
-              <span class="tl-period">2027.04 — 2028.08</span>
-            </div>
-            <div class="tl-list">
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">约 2027-04-26</span><span class="tl-jur">US</span></div>
-                <div class="tl-title">美国机器人第 232 条调查 180 日谈判汇报节点</div>
-                <div class="tl-desc">第 11077 号总统公告（91 FR 69199）确认国安认定但暂未加征关税，责成商务部与 USTR 180 日内谈判汇报，合同须设关税分担条款。</div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2027-12-02</span><span class="tl-jur">EU</span></div>
-                <div class="tl-title">欧盟《人工智能法案》Annex III 独立高风险义务生效</div>
-                <div class="tl-desc">经 2026 Omnibus（EU 2026/1744）修订顺延；涉生物识别、关键基础设施等独立高风险 AI 须完成风险管理体系与欧盟注册。</div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2027-12-11</span><span class="tl-jur">EU</span></div>
-                <div class="tl-title">欧盟《网络韧性法案》CRA 全量网络安全与 CE 生效</div>
-                <div class="tl-desc">含数字要素的联网硬件须具备软件物料清单（SBOM）、产品生命周期漏洞处置流程与 CRA 符合性评估。</div>
-              </div>
-              <div class="tl-row">
-                <div class="tl-meta"><span class="tl-date">2028-08-02</span><span class="tl-jur">EU</span></div>
-                <div class="tl-title">欧盟《人工智能法案》Annex I 嵌入式安全组件生效</div>
-                <div class="tl-desc">作为机械或医疗产品安全组件的 AI 系统适用高风险要求，宜与欧盟新机械法规公告机构评审合并规划，避免重复认证。</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 04 · "1 + 5" ARCHITECTURE & SSOT ==================== -->
-    <section class="slide" data-title="架构：单一事实源底座、旧规拦截与五大专项衔接" data-chapter="04">
-      <div class="s-head">
-        <div class="s-meta-row">
-          <span class="s-meta-brand"><img src="/logo.svg" alt="">硬科技与智能硬件企业全球出海合规系统</span>
-          <span class="s-meta-num">04 / 12</span>
-        </div>
-        <h2 class="s-title">一套单一事实源总控引擎按产品画像动态组装，联动五个纵深法律专项</h2>
-      </div>
-      <div class="s-body">
-        <div class="arch-sheet">
-          <div class="arch-row">
-            <div>
-              <div class="arch-name">七类产品画像按需组装</div>
-              <div class="arch-sub">硬件与纯软件项目严格隔离</div>
-            </div>
-            <div class="arch-detail">
-              支持<strong>具身机器人、工业协作机器人、商用服务机器人、智能硬件 IoT、AI 算法 SDK、云端 SaaS、自主移动平台</strong>七类画像。系统根据硬件构成、传感器配置、数据流向与目标国家自动抽取适用规则，确保纯美国 AI SaaS 报告不会混入腿式机器人或东南亚无线认证内容。
-            </div>
-            <div class="arch-output">
-              <strong>画像隔离校验</strong>
-              双样本自动化回归测试，杜绝跨品类模板串文
-            </div>
-          </div>
-
-          <div class="arch-row arch-emphasis">
-            <div>
-              <div class="arch-name">66 项法规底座与旧规阻断</div>
-              <div class="arch-sub">30 天保鲜巡检与八项废止规则门禁</div>
-            </div>
-            <div class="arch-detail">
-              统一维护 <strong>66 项分级核验法规源</strong>与 <strong>30 天时效巡检机制</strong>。交付前强制运行<strong>八项废止旧口径拦截</strong>：阻断误引已废止的科罗拉多 SB 24-205、越南 Decree 13/2023、过时欧盟 AI 时间线、旧机械指令 2006/42/EC、原中国网安法第 37 条、原发改委 11 号令、原印尼 SDPPI 与已合并的越南 MIC。
-            </div>
-            <div class="arch-output">
-              <strong>单一事实源同步</strong>
-              法规条号与生效日期在报告和 Excel 台账同源生成
-            </div>
-          </div>
-
-          <div class="arch-row">
-            <div>
-              <div class="arch-name">“1 + 5”纵深专项参数直连</div>
-              <div class="arch-sub">一次信息采集，多专项复用</div>
-            </div>
-            <div class="arch-detail">
-              全域初筛自动生成结构化传参，衔接律所五个纵深专项系统：① <strong>中国境内出口管制筛查</strong>（单品铭牌与五层物料穿透）；② <strong>欧美英加产品合规审查</strong>（说明书、铭牌与刀版图逐行审校）；③ <strong>中国数据出境四轨意见</strong>；④ <strong>发改委 49 号令 ODI 与架构搭建</strong>；⑤ <strong>跨境电商投流、KOL 与物流索赔</strong>。
-            </div>
-            <div class="arch-output">
-              <strong>总控与专项分工</strong>
-              总控负责十国全局规划，专项负责单点逐行落地
-            </div>
-          </div>
-
-          <div class="arch-row">
-            <div>
-              <div class="arch-name">法规核验分级外显机制</div>
-              <div class="arch-sub">如实区分已核验原文与待当地复核项</div>
-            </div>
-            <div class="arch-detail">
-              系统将每条所引法规按<strong>官方公报核验、权威法律数据库核验、待东道国持牌律师复核</strong>三级如实标注。因境外官网访问限制或需结合当地行业编码裁量的规则，在 Word 报告批注与 Excel 第七张工作表中逐条列明核验状态与复核路径，不将二手信息包装为终局结论。
-            </div>
-            <div class="arch-output">
-              <strong>透明审计追踪</strong>
-              批注与 Sheet 7 台账逐条列示依据来源与官方链接
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 05 · PRC EXPORT & US RESTRICTIONS ==================== -->
-    <section class="slide" data-title="双向管制：中国出口侧与美国涉华专限核查" data-chapter="05">
-      <div class="s-head">
-        <div class="s-meta-row">
-          <span class="s-meta-brand"><img src="/logo.svg" alt="">硬科技与智能硬件企业全球出海合规系统</span>
-          <span class="s-meta-num">05 / 12</span>
-        </div>
-        <h2 class="s-title">中国出口管制与美国涉华限制双向核查，以强制法冲突条款化解履约僵局</h2>
-      </div>
-      <div class="s-body">
-        <div class="bilateral-grid">
-          <div class="bi-panel">
-            <div class="bi-head">
-              <h3>中国内地出口、数据出境与对外投资</h3>
-            </div>
-            <div class="bi-rows">
-              <div class="bi-row">
-                <div class="bi-k">腿式机器人新规<span class="bi-k-date">2026-12-29 施行</span></div>
-                <div><strong>商务部、海关总署 2026 年第 63 号</strong>：管辖腿式/轮足整机（<code>2B905.a</code>）、专用高扭矩关节（<code>2B905.b</code>，&gt;200 N·m 且 &gt;100 N·m/kg）及专用控制、感知与灵巧手软技术（<code>2D905/2E905</code>，覆盖各类腿式机器人且无双足豁免）；<strong>样机、展品无自动豁免</strong>。</div>
-              </div>
-              <div class="bi-row">
-                <div class="bi-k">稀土、锂电与 AI<span class="bi-k-date">现行有效与暂停窗</span></div>
-                <div><strong>2025 年第 18 号</strong>（7 种中重稀土含镝/铽永磁体）<strong>持续现行有效</strong>；<strong>2026 年第 58 号</strong>将锂电池/石墨等 6 项公告暂缓至 <code>2027-01-10</code>；<strong>2026 年第 48 号</strong>要求 40 项技术（含 23 项 AI）经 <code>ecomp</code> 出口前临时登记（已公开开源技术除外）。</div>
-              </div>
-              <div class="bi-row">
-                <div class="bi-k">法定罚则与留档</div>
-                <div>根据《出口管制法》第 34 条，无证出口违法经营额 50 万元以上的处 <strong>5～10 倍罚款</strong>，不足 50 万元或无经营额处 <strong>50 万～500 万元</strong>，情节严重可吊销资格并追究走私刑责；最终用户核查档案保存不少于 5 年。</div>
-              </div>
-              <div class="bi-row">
-                <div class="bi-k">数据出境与 ODI</div>
-                <div>新《网络安全法》第 39 条衔接网信办第 16 号令（当年 1 月 1 日起累计人数阈值）与第 20 号令（个人信息出境认证）；境外设立子公司或再投资须在资金出境前按<strong>国家发改委令 2026 年第 49 号</strong>办妥 ODI 备案与外汇登记。</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="bi-panel">
-            <div class="bi-head">
-              <h3>美国涉华出口管制、通信限制与贸易调查</h3>
-            </div>
-            <div class="bi-rows">
-              <div class="bi-row">
-                <div class="bi-k">EAR 与关联方规则<span class="bi-k-date">暂停至 2027-01-10</span></div>
-                <div>按 <code>15 CFR 734.4</code> 核算美国原产受控芯片/软件最小占比（常规 25%、特定国家 10%、9x515/600 系列 .y 项涉华 0%）与外国直接产品规则；<strong>BIS 关联方 50% 规则</strong>已由 <strong>91 FR 70789 暂停至 2027-01-10</strong>，同步核查 OFAC 50% 所有权清单。</div>
-              </div>
-              <div class="bi-row">
-                <div class="bi-k">FCC 涵盖清单<span class="bi-k-date">2026-10-13 扩围</span></div>
-                <div><code>47 CFR 2.903</code> 已纳入境外制造无人机及关键部件；<strong>FCC 26-50（91 FR 57798）</strong>将禁令扩展至包含受限实体逻辑承载硬件组件的设备，并要求线上销售页面清晰展示 FCC ID。</div>
-              </div>
-              <div class="bi-row">
-                <div class="bi-k">ICTS 供应链规则</div>
-                <div><code>15 CFR Part 791</code> 联网汽车最终规则（90 FR 5360）明确软硬件限制时程（软件 MY2027 / 硬件 MY2030 或 2029-01-01）；无人机 ICTS 处于预研征求意见阶段（90 FR 271），移动底盘与联网终端须提前规划模组选型。</div>
-              </div>
-              <div class="bi-row">
-                <div class="bi-k">232 调查与原产地<span class="bi-k-date">约 2027-04-26 节点</span></div>
-                <div><strong>美国第 232 条机器人与工业机械调查</strong>：<strong>第 11077 号总统公告（91 FR 69199）</strong>目前<strong>尚未加征关税</strong>，设定 180 日谈判汇报期；同步核查 301 关税归类与海外组装实质性改变留痕，防范反规避调查。</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="safe-harbor-bar">
-          <strong>跨法域强制法冲突安全港条款：</strong>针对境外客户合同常见的单边制裁兜底承诺或特定地区禁售条款，系统内置双向合规表述——将中国出口许可审批列为交货先决条件，明确合同合规义务不得要求任一方违反其注册地、主要营业地或货物原产地强制性法律（含《中华人民共和国反外国制裁法》第十二条），发生直接法律冲突经 30 日协商无果可无责终止受影响订单。
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 06 · INTERACTIVE EU/UK/US/CA WORKBENCH ==================== -->
-    <section class="slide" data-title="欧美英加：AI算法、机械安全与数据隐私核查工作台" data-chapter="06">
-      <div class="s-head">
-        <div class="s-meta-row">
-          <span class="s-meta-brand"><img src="/logo.svg" alt="">硬科技与智能硬件企业全球出海合规系统</span>
-          <span class="s-meta-num">06 / 12</span>
-        </div>
-        <h2 class="s-title">欧美英加人工智能、机械安全与数据隐私强制义务可按业务场景逐项核对</h2>
-        <p class="s-sub">点击左侧任一监管板块，右侧同步显示 2026 年 12 月现行有效条文门槛、时间线与企业整改动作</p>
-      </div>
-      <div class="s-body">
-        <div class="master-detail">
-          <div class="domain-list" role="tablist" aria-label="欧美英加五大合规板块">
-            <button class="domain-btn active" type="button" data-spot="1">
-              <div class="domain-btn-top">
-                <span class="domain-btn-name">欧盟《人工智能法案》（2026 Omnibus 修订）</span>
-                <span class="domain-btn-cite">EU 2024/1689</span>
-              </div>
-              <div class="domain-btn-desc">Art.5 禁区、GPAI 与 Art.50 透明标识已生效；高风险 Annex III 与 Annex I 分步顺延</div>
-            </button>
-
-            <button class="domain-btn" type="button" data-spot="2">
-              <div class="domain-btn-top">
-                <span class="domain-btn-name">欧盟新机械法规与新产品责任指令</span>
-                <span class="domain-btn-cite">2023/1230 / 2024/2853</span>
-              </div>
-              <div class="domain-btn-desc">2027-01-20 无过渡期切换新机械法规；软件、AI 与安全更新缺失纳入法定产品缺陷</div>
-            </button>
-
-            <button class="domain-btn" type="button" data-spot="3">
-              <div class="domain-btn-top">
-                <span class="domain-btn-name">欧盟网络韧性法 CRA、数据法与 GDPR</span>
-                <span class="domain-btn-cite">2024/2847 / 2023/2854</span>
-              </div>
-              <div class="domain-btn-desc">CRA 24h/72h 漏洞上报已溯及存量在售硬件；Data Act 要求非欧盟企业指定欧盟法定代表人</div>
-            </button>
-
-            <button class="domain-btn" type="button" data-spot="4">
-              <div class="domain-btn-top">
-                <span class="domain-btn-name">美国生物识别、州级 AI 法、UL 与 FDA 激光备案</span>
-                <span class="domain-btn-cite">BIPA / SB 26-189 / FDA</span>
-              </div>
-              <div class="domain-btn-desc">伊利诺伊 BIPA 集体诉讼、科罗拉多 SB 26-189、FTC 宣传执法、UL 1740/3300 与激光 Accession Number</div>
-            </button>
-
-            <button class="domain-btn" type="button" data-spot="5">
-              <div class="domain-btn-top">
-                <span class="domain-btn-name">英国联网产品安全 PSTI 与加拿大英法双语准入</span>
-                <span class="domain-btn-cite">SI 2023/1007 / Law 25</span>
-              </div>
-              <div class="domain-btn-desc">英国安全更新期声明与 UKBA 第 7 条反贿赂；加拿大 cULus 标识、魁北克法语同等显著与出境 PIA</div>
-            </button>
-          </div>
-
-          <div class="inspector-col">
-            <!-- Pane 1 -->
-            <div class="insp-pane active" data-insp="1">
-              <h3 class="insp-title">按 2026 Omnibus 最新时间表对齐，优先核查禁区与生成内容标识</h3>
-              <div>
-                <div class="ladder-row"><div class="ladder-k">已生效义务</div><div><strong>Art.5 禁止类实践</strong>（2025-02-02 施行，工作场所与教育机构情绪识别除医疗或安全目的外禁止投放；新增 Art.5(1)(ba)(bb) 于 2026-12-02 施行）；<strong>GPAI 通用模型义务</strong>（2025-08-02）；<strong>Art.50 透明度标识</strong>（2026-08-02，存量合成内容标记过渡期至 2026-12-02）。</div></div>
-                <div class="ladder-row"><div class="ladder-k">高风险顺延</div><div>经 <strong>Digital Omnibus Regulation (EU) 2026/1744</strong>（2026-07-27 生效）修订：<strong>Annex III 独立高风险 AI 系统延至 2027-12-02</strong>；<strong>Annex I 嵌入式产品安全组件适用日为 2028-08-02</strong>。</div></div>
-                <div class="ladder-row"><div class="ladder-k">法定罚则</div><div>违反禁止类规定最高处 3,500 万欧元或全球年营业额 7% 罚款；违反高风险或 GPAI 义务最高处 1,500 万欧元或 3% 罚款。</div></div>
-              </div>
-              <div class="insp-action">
-                <strong>实操建议：</strong>清理面向欧盟职场与校园的情绪识别功能描述；在 AI 交互界面与生成内容中补齐 Art.50 机器可读标识；将 Annex I 安全组件技术文档与新机械法规公告机构评审合并准备。
-              </div>
-            </div>
-
-            <!-- Pane 2 -->
-            <div class="insp-pane" data-insp="2">
-              <h3 class="insp-title">2027-01-20 切换欧盟新机械法规，软件缺陷与更新断供纳入产品责任</h3>
-              <div>
-                <div class="ladder-row"><div class="ladder-k">新机械法规</div><div><strong>Regulation (EU) 2023/1230</strong> 自 <code>2027-01-20</code> 取代旧机械指令 2006/42/EC（无过渡期）。须对标 <strong>ISO 10218-1/2:2025</strong>（标准文本由认可检测机构实测核验），具备自主演进 AI 安全控制功能的机器人须经公告机构评审。</div></div>
-                <div class="ladder-row"><div class="ladder-k">新产品责任</div><div><strong>Directive (EU) 2024/2853</strong> 转化截止 <code>2026-12-09</code>（适用于 2026-12-08 后投放市场产品）：软件及人工智能系统明确属于产品，OTA 安全更新缺失或网络安全漏洞均可构成产品缺陷，并降低受损害方举证门槛。</div></div>
-              </div>
-              <div class="insp-action">
-                <strong>实操建议：</strong>2027 年 1 月出运前切换新版欧盟符合性声明（EU DoC）并核验数字说明书五项法定条件；建立固件安全更新版本档案，复核欧盟产品责任险保单承保范围。
-              </div>
-            </div>
-
-            <!-- Pane 3 -->
-            <div class="insp-pane" data-insp="3">
-              <h3 class="insp-title">CRA 24 小时漏洞通报已溯及在售产品，Data Act 须委任欧盟法定代表人</h3>
-              <div>
-                <div class="ladder-row"><div class="ladder-k">CRA 网安</div><div><strong>Regulation (EU) 2024/2847</strong>：<code>Art.14</code> 强制报告（知悉被主动利用漏洞或严重事件后 <strong>24 小时早期预警、72 小时漏洞通报</strong>）已于 <code>2026-09-11</code> 生效且<strong>覆盖欧盟存量在售产品</strong>；全量 SBOM 与 CE 要求于 <code>2027-12-11</code> 生效。</div></div>
-                <div class="ladder-row"><div class="ladder-k">Data Act</div><div><strong>Regulation (EU) 2023/2854</strong>（2026-09-12 联网产品默认数据可访问生效）：欧盟委员会官方问答明确非欧盟联网产品提供方须指定<strong>欧盟法定代表人</strong>，并在签约前披露生成数据类型、频次与访问接口。</div></div>
-                <div class="ladder-row"><div class="ladder-k">GDPR 落地</div><div>委任 Art.27 欧盟代表，签署数据处理协议（DPA）与标准合同条款（SCC 及传输影响评估）；带视觉或拾音传感器的设备须支持端侧脱敏与现场标识提示。</div></div>
-              </div>
-              <div class="insp-action">
-                <strong>实操建议：</strong>配置对接 ENISA 与成员国 CSIRT 的 24h/72h 应急通报流程；在欧盟销售协议前页补充 Data Act 售前数据披露附件并落实欧盟法定代表人委任。
-              </div>
-            </div>
-
-            <!-- Pane 4 -->
-            <div class="insp-pane" data-insp="4">
-              <h3 class="insp-title">防范伊利诺伊 BIPA 集体诉讼、科州新法、FTC 宣传审查与激光备案误区</h3>
-              <div>
-                <div class="ladder-row"><div class="ladder-k">生物识别</div><div><strong>伊利诺伊州 BIPA（740 ILCS 14）</strong>：未经书面知情同意采集人脸、声纹或步态信息可诉法定赔偿 <code>$1,000/$5,000</code>；2024 年 <code>P.A. 103-0769</code> 修法将同方式重复采集归并为单次索赔，但按用户规模累计仍面临高额集体诉讼风险。</div></div>
-                <div class="ladder-row"><div class="ladder-k">州法与 FTC</div><div><strong>科罗拉多 SB 26-189</strong>（<code>2027-01-01</code> 生效，废止原 SB 24-205，由州总检察长专属执法）；<strong>FTC Act Section 5</strong> 严查夸大 AI 自动化水平与隐私保护宣称；加州 CCPA/CPRA 须落实删除权与退出机制。</div></div>
-                <div class="ladder-row"><div class="ladder-k">安规与激光</div><div>工业与商用机器人分别适用 <strong>UL 1740 / UL 3300</strong>、FCC Part 15、加州 Prop 65；含激光雷达设备须按 <strong>FDA 21 CFR 1040.10 / 1002.10</strong> 提交报告获取 Accession Number（该编号系通关入库凭证而非审批背书，Laser Notice 56 衔接 IEC 60825-1 Ed.3）。</div></div>
-              </div>
-              <div class="insp-action">
-                <strong>实操建议：</strong>美国出货版本默认关闭人脸与声纹特征持久化存储，确需启用须单独获取书面同意；英文官网与宣传资料中的算法性能指标须留存实测报告备查。
-              </div>
-            </div>
-
-            <!-- Pane 5 -->
-            <div class="insp-pane" data-insp="5">
-              <h3 class="insp-title">英国联网设备安全更新期声明与加拿大双语标识不可直接沿用美欧原稿</h3>
-              <div>
-                <div class="ladder-row"><div class="ladder-k">英国要求</div><div><strong>UK PSTI（SI 2023/1007，2024-04-29 已生效）</strong>：消费类联网硬件禁止通用默认密码，须随附合规声明并公示最短安全更新支持截止日；<strong>UKBA 2010 第 7 条</strong>规定商业组织未能防止贿赂严格责任，须建立充分合规程序作为法定抗辩；跨境数据适用 UK IDTA 或 Addendum。</div></div>
-                <div class="ladder-row"><div class="ladder-k">加拿大要求</div><div>电气安规须采用带小写 c 的 <strong>cULus / cETLus / CSA</strong> 标志，无线模块须满足 <strong>ISED ICES-003 / RSS-Gen</strong> 英法双语标签；进入魁北克市场须符合 <strong>Bill 96</strong>（包装、说明书与标准合同法语同等显著）及 <strong>Law 25</strong>（数据出省或出境前完成书面隐私影响评估 PIA）。</div></div>
-              </div>
-              <div class="insp-action">
-                <strong>实操建议：</strong>包装彩盒与说明书发厂印刷前，联动律所欧美英加产品合规审查系统逐行核对英法双语版式、安规角标与英国 PSTI 声明，避免到港返工或平台下架。
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 07 · SEA 5-COUNTRY MATRIX ==================== -->
-    <section class="slide" data-title="东南亚五国：硬件准入、数据新法与外资设司用工对照" data-chapter="07">
-      <div class="s-head">
-        <div class="s-meta-row">
-          <span class="s-meta-brand"><img src="/logo.svg" alt="">硬科技与智能硬件企业全球出海合规系统</span>
-          <span class="s-meta-num">07 / 12</span>
-        </div>
-        <h2 class="s-title">东南亚五国无线安全认证、个人数据新法与外资设立公司用工要求差异显著</h2>
-      </div>
-      <div class="s-body">
-        <div class="sea-table-wrap">
-          <table class="sea-table">
-            <thead>
-              <tr>
-                <th style="width:12%;">目标国家</th>
-                <th style="width:28%;">无线与安全准入（须本地主体持证）</th>
-                <th style="width:30%;">个人数据保护与数字监管新规</th>
-                <th style="width:30%;">外资设立公司、资本门槛与劳动用工</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td class="sea-country"><strong>新加坡</strong><span class="sea-role">区域控股与仲裁</span></td>
-                <td><strong>IMDA</strong> 无线设备登记（须由新加坡持牌交易商 Dealer 申办，3～6 周）；<strong>CPSR</strong> 45 类受控品安全标志；工业机器人适用 WSH 与 SS ISO 10218。</td>
-                <td><strong>PDPA</strong>：须指定 DPO 并公开联系方式，重大泄露 <strong>3 个自然日</strong>内通报 PDPC，最高罚当地营收 10% 或 100 万新元；<strong>2026-12-31 起停用 NRIC</strong> 身份认证。</td>
-                <td><strong>Pte. Ltd.</strong> 适合作为区域控股、IP 持有与 <strong>SIAC 仲裁中心</strong>；须至少 1 名新加坡常驻董事；外籍 EP 适用 COMPASS 打分；严格执行战略物资转运许可管理。</td>
-              </tr>
-              <tr>
-                <td class="sea-country"><strong>马来西亚</strong><span class="sea-role">研发与供应链</span></td>
-                <td><strong>MCMC / SIRIM</strong> 通信射频认证（须马来西亚注册主体或代理持证贴标）；<strong>ST 能源委员会</strong>电气安全 COA（适配器与电源，6～10 周）。</td>
-                <td><strong>PDPA 2024 修正（官方手册已核验 Sec. 12B）</strong>：数据处理者首次直接承担法定义务；强制设 DPO；<strong>72 小时</strong>泄露通报（超 1,000 人属重大规模）；最高罚 100 万林吉特。</td>
-                <td><strong>Sdn. Bhd.</strong>；<strong>MACC 第 17A 条</strong>确立企业商业贿赂严格责任；部分政企招标涉土著股比要求；解雇员工须具备正当理由，无故解雇面临复职或最高 24 个月回溯薪资赔付。</td>
-              </tr>
-              <tr>
-                <td class="sea-country"><strong>泰国</strong><span class="sea-role">制造与 BOI 优惠</span></td>
-                <td><strong>NBTC</strong> 无线电射频认证（本地持证商）；<strong>TISI</strong> 强制工业与电气安全标准（涵盖插头、电源、锂电池，部分品类涉及审厂，6～14 周）。</td>
-                <td><strong>PDPA（B.E. 2562）</strong>采用类 GDPR 规则：须具备合法性基础、DPA 与处理记录 ROPA，泄露后 <strong>72 小时</strong>通报，跨境传输适用东盟标准合同或适配条款。</td>
-                <td>《外商经营法》服务与贸易类原则限制外资不超 49%，<strong>科技研发与高端制造优先申办 BOI 获 100% 外资持股及免税期</strong>；法定遣散费按工龄阶梯最高达 <strong>400 天工资</strong>。</td>
-              </tr>
-              <tr>
-                <td class="sea-country"><strong>越南</strong><span class="sea-role">代工制造与销售</span></td>
-                <td><strong>MOST 科技部</strong>（2025 年合并原信息通信部 MIC）统一归口 <strong>CR 符合性标志</strong>（29/2025 废除旧 ICT 标）；带摄像头设备关注 <strong>QCVN 135</strong> 网安标准与锂电 QCVN 101。</td>
-                <td><strong>《个人数据保护法》（91/2025/QH15）与 Decree 356/2025</strong>（2026-01-01 施行，<strong>取代旧 Decree 13/2023</strong>）：须向公安部报备数据处理与跨境影响评估档案，72 小时通报泄露。</td>
-                <td>设立 LLC 须依次申领 <strong>IRC 与 ERC</strong>；外籍工程师驻场须办工作许可；<strong>劳务派遣实行持牌准入，慎防误用无资质名义雇主（EOR）</strong>；在越组装转口欧美须留存实质性加工凭据。</td>
-              </tr>
-              <tr>
-                <td class="sea-country"><strong>印尼</strong><span class="sea-role">大型终端市场</span></td>
-                <td><strong>KOMDIGI 下属 DJID</strong>（原 SDPPI，<strong>境外实验室报告广泛认可过渡期至 2026-12-31 届满</strong>）；<strong>SNI</strong> 强制国家标准；政企与蜂窝设备常设 <strong>TKDN</strong> 本地含率门槛。</td>
-                <td><strong>PDP Law（27/2022）</strong>：72 小时通知、高风险处理设 DPO、最高行政罚款达年营收 2% 并设刑责；境外云控与 App 运营方须完成 <strong>私有 PSE 登记</strong>。</td>
-                <td>外资 <strong>PT PMA</strong> 每类 5 位 KBLI 行业须承诺超 100 亿印尼盾投资计划（最低实缴资本新规待当地复核）；<strong>与印尼主体签署合同须备印尼语版本</strong>（双语并列约定英文优先），防范合同效力瑕疵。</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="slide-footnote">
-          <strong>核验说明：</strong>马来西亚 PDPA 第 12B 条通报门槛已对照马方 2026 年 2 月官方指南原文核实；其余东南亚各国因部分官方公报站访问受限且外资准入高度依赖具体行业编码（SSIC / BOI / VSIC / KBLI），正式办理认证、设立公司及聘用本地员工前，均通过本所统筹流程交东道国持牌律师书面复核。
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 08 · OSS & AI MODEL SCREENING ==================== -->
-    <section class="slide" data-title="开源与模型：18类代码、数据集与大模型权重分级核查" data-chapter="08">
-      <div class="s-head">
-        <div class="s-meta-row">
-          <span class="s-meta-brand"><img src="/logo.svg" alt="">硬科技与智能硬件企业全球出海合规系统</span>
-          <span class="s-meta-num">08 / 12</span>
-        </div>
-        <h2 class="s-title">十八类开源代码、训练数据集与大模型权重按传染风险分三级管控</h2>
-      </div>
-      <div class="s-body">
-        <div class="kpi-ribbon">
-          <div class="kpi-cell">
-            <div class="kpi-num">18 类</div>
-            <div class="kpi-lbl">代码、数据集与模型协议</div>
-            <div class="kpi-desc">覆盖 Linux/ROS 嵌入式固件、云端服务栈、学术训练数据集与主流开源大模型许可证。</div>
-          </div>
-          <div class="kpi-cell">
-            <div class="kpi-num">6 类</div>
-            <div class="kpi-lbl">P0 级传染与权属禁区</div>
-            <div class="kpi-desc">拦截闭源紧耦合 GPL、云端交互传染 AGPL/SSPL、非商用训练数据集与无许可证代码仓。</div>
-          </div>
-          <div class="kpi-cell">
-            <div class="kpi-num">7 类</div>
-            <div class="kpi-lbl">P1 级动态隔离与义务传递</div>
-            <div class="kpi-desc">核查嵌入式 LGPL 动态链接、BSL 商业限制及开源大模型使用政策向下游合同传递。</div>
-          </div>
-          <div class="kpi-cell">
-            <div class="kpi-num">2 份</div>
-            <div class="kpi-lbl">随货与尽调标准留痕台账</div>
-            <div class="kpi-desc">同步建立软件物料清单（SBOM）与训练数据来源台账，满足欧盟 CRA、大客户审厂与融资尽调。</div>
-          </div>
-        </div>
-
-        <div class="triage-strip">
-          <div class="triage-box">
-            <div>
-              <div class="triage-level lv-high">P0 级禁区（须剥离替换或进程级隔离）</div>
-              <h4>GPL-2.0/3.0、AGPL-3.0、SSPL、CC-BY-NC 与无许可仓库</h4>
-              <p><strong>GPL-3.0</strong> 与闭源运控固件紧耦合分发将触发衍生源码公开义务，且反硬件锁定条款与欧盟 CRA 安全启动机制存在冲突；<strong>AGPL-3.0 与 SSPL</strong> 在云端 SaaS 及远程机器人云控场景下经网络交互即触发开源义务；<strong>CC-BY-NC-4.0</strong> 学术数据集用于训练商用模型将造成权重权属瑕疵；<strong>未附 LICENSE 仓库</strong>默认保留著作权，不可直接商用。</p>
-            </div>
-            <div class="triage-foot"><strong>处置要求：</strong>改用独立进程标准协议通信或替换 MIT/Apache-2.0 组件；清理非商用训练语料并重整数据来源记录；或向权利人采购商业双许可。</div>
-          </div>
-
-          <div class="triage-box">
-            <div>
-              <div class="triage-level lv-mid">P1 级有条件使用（须严守链接方式与附加限制）</div>
-              <h4>LGPL-2.1/3.0、MPL-2.0、CC-BY-SA、BSL 与 Llama / DeepSeek / Gemma</h4>
-              <p>嵌入式设备静态编译链接 <strong>LGPL</strong> 库若未提供可重新链接目标文件即构成违约；<strong>Llama 社区许可</strong>须核对具体版本的 7 亿月活上限、Built with Llama 署名、禁止蒸馏训练他系模型及欧盟多模态条款；<strong>DeepSeek 与 Gemma</strong> 再分发权重或衍生模型须向下游客户传递禁止用途附件；<strong>BSL-1.1</strong> 转换日前不得用于竞争性商业托管。</p>
-            </div>
-            <div class="triage-foot"><strong>处置要求：</strong>采用动态链接（.so/.dll）；固化所引模型仓 Commit 哈希与许可证快照；在下游客户许可协议中同步写入禁止用途传递条款。</div>
-          </div>
-
-          <div class="triage-box">
-            <div>
-              <div class="triage-level lv-low">P2 级商用友好（须落实声明保留与依赖树扫描）</div>
-              <h4>Apache-2.0、MIT、BSD-3-Clause 与 Qwen（Apache-2.0 版）</h4>
-              <p><strong>Apache-2.0</strong> 允许商业闭源并含明示专利授权及反专利诉讼终止条款，须保留完整 LICENSE 与 NOTICE 文件；<strong>BSD-3-Clause</strong>（ROS/ROS2 核心常用）严禁未经授权借原贡献机构名称背书宣传，且须扫描 ROS 第三方功能包全量依赖树防止夹带 GPL 组件；<strong>Qwen 系列</strong>须严格核对参数版本，区分 Apache-2.0 商用版与 Research 非商用版。</p>
-            </div>
-            <div class="triage-foot"><strong>处置要求：</strong>通过自动化扫描工具随固件和客户端输出第三方开源声明页；建立研发引入外部代码与权重的合规白名单制度。</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 09 · BILINGUAL B2B CONTRACT STUDIO ==================== -->
-    <section class="slide" data-title="涉外合同：6类硬科技B2B协议与8组中英双语核心条款" data-chapter="09">
-      <div class="s-head">
-        <div class="s-meta-row">
-          <span class="s-meta-brand"><img src="/logo.svg" alt="">硬科技与智能硬件企业全球出海合规系统</span>
-          <span class="s-meta-num">09 / 12</span>
-        </div>
-        <h2 class="s-title">六类硬科技涉外商事合同配备八组中英双语核心风险防范条款</h2>
-      </div>
-      <div class="s-body">
-        <div class="sub-tabs" role="tablist">
-          <button class="sub-tab active" type="button" data-sub="tab-ai-ip">场景一：算法责任上限与知识产权划分</button>
-          <button class="sub-tab" type="button" data-sub="tab-poc-data">场景二：海外样机试用与脱敏遥测数据</button>
-          <button class="sub-tab" type="button" data-sub="tab-export-arb">场景三：双向出口管制与国际仲裁条款</button>
-        </div>
-
-        <!-- TAB A -->
-        <div class="sub-pane active" id="tab-ai-ip">
-          <div class="doc-stage">
-            <div>
-              <div class="doc-head">
-                <div class="doc-title">AI 概率属性声明、12 个月赔偿上限与反模型蒸馏条款</div>
-                <div class="mode-switch">
-                  <button class="mode-btn active" type="button" data-target="a-cn">中文条款</button>
-                  <button class="mode-btn" type="button" data-target="a-en">英文条款</button>
-                  <button class="mode-btn" type="button" data-target="a-trap">常见风险点</button>
-                </div>
-              </div>
-
-              <div class="clause-view active" id="a-cn">
-                <p><strong>AI 概率运行与现场安全：</strong><ins>客户知悉人工智能导航、视觉感知与运动控制模块系基于概率统计模型运行，受环境光照、地面摩擦及遮挡影响，除技术规格书明示指标外不作零故障默示保证；客户应按《安全操作手册》划定作业区、保持急停可用与人工监督，不得关闭限速、碰撞检测或安全互锁，亦不得用于高危医疗、核能、航空或军事用途。</ins></p>
-                <p><strong>赔偿总额上限：</strong><del>供应商就合同违约、侵权或数据损失向客户承担全部直接与间接损害赔偿责任</del><ins>双方均不就利润损失、停产或间接损害担责；供应商累计赔偿总额以索赔事由发生前 12 个月客户就涉案产品实付费用为上限（适用强制法禁止限制人身伤亡或故意、重大过失责任的除外）。</ins></p>
-                <p><strong>前背景知识产权与反蒸馏：</strong><ins>履约中对供应商底盘、核心关节、基础模型与 SDK 所作改进及衍生权重归供应商独占；禁止客户反编译、提取权重或通过系统性输出蒸馏（Model Distillation）训练竞争性模型。</ins></p>
-              </div>
-
-              <div class="clause-view" id="a-en">
-                <p><strong>AI Probabilistic Operation &amp; Safety:</strong> Customer acknowledges that AI navigation, perception, and motion-control modules operate probabilistically. Except as expressly warranted in the Technical Specifications, Supplier disclaims implied warranties of error-free operation. Customer shall maintain emergency-stop access and human oversight and shall not disable speed limits, collision detection, or safety interlocks.</p>
-                <p><strong>Limitation of Liability:</strong> Neither Party shall be liable for lost profits, business interruption, or consequential damages. Supplier's aggregate cumulative liability shall not exceed total fees actually paid by Customer for the affected Product during the preceding twelve (12) months, except where mandatory applicable law prohibits limitation for personal injury, death, fraud, or willful misconduct.</p>
-                <p><strong>IP Allocation &amp; Anti-Distillation:</strong> Enhancements or derivative weights to Supplier's chassis, actuators, foundational AI models, and SDKs vest exclusively in Supplier. Customer shall not reverse engineer, extract model weights, or conduct systematic output distillation to train competing models.</p>
-              </div>
-
-              <div class="clause-view" id="a-trap">
-                <p><strong>风险点一（无上限赔偿敞口）：</strong>直接签署欧美买方标准采购模板中的无上限责任条款及停产损失赔偿，单台设备现场停机即可引发远超合同额的商业索赔。</p>
-                <p><strong>风险点二（定制开发侵蚀底层技术）：</strong>在海外联合开发或代工协议中笼统约定项目产出知识产权归买方所有，导致企业通用底盘、控制算法与基础模型无法向其他客户复用销售。</p>
-                <p><strong>风险点三（遗漏模型蒸馏禁令）：</strong>仅沿用传统软件反编译条款，未限制下游客户利用 API 接口批量采集输入输出进行模型蒸馏复刻。</p>
-              </div>
-            </div>
-            <div class="clause-foot">
-              <strong>合同改稿交付标准：</strong>初筛脚本内置否定语境识别（区分 <code>shall not exceed</code> 与真实无上限条款），并在客户原稿上直接生成署名 <code>锦天城</code> 的 Word 原生修订痕迹与中英批注。
-            </div>
-          </div>
-
-          <div class="side-spec-card">
-            <div class="side-spec-item">
-              <h4>覆盖六类核心涉外交易文本</h4>
-              软硬件主销售协议（MSA）、海外概念验证（POC）试用协议、算法/SDK/API 许可协议、云端 SaaS 服务与 DPA、海外 OEM/ODM 联合研发协议、海外招投标/经销与名义雇主（EOR）协议。
-            </div>
-            <div class="side-spec-item">
-              <h4>配套开源披露与全球反贿赂条款</h4>
-              同步内置随货提供 SBOM 及无强传染组件保证条款，以及衔接中国反腐败法、美国 FCPA、英国 UKBA、新加坡 PCA 与马来西亚 MACC 第 17A 条的反商业贿赂解约条款。
-            </div>
-            <div class="side-spec-item">
-              <h4>欧美与东南亚渠道反垄断及代理保护</h4>
-              欧盟经销协议须符合纵向豁免条例（VBER 2022/720），严禁固定最低转售价与限制被动销售；德、法、印尼渠道合同须明示买断经销而非商业代理，并与印尼主体同步签署印尼语双语版本。
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB B -->
-        <div class="sub-pane" id="tab-poc-data">
-          <div class="doc-stage">
-            <div>
-              <div class="doc-head">
-                <div class="doc-title">海外 POC 试点样机按现状交付与匿名遥测数据授权条款</div>
-                <div class="mode-switch">
-                  <button class="mode-btn active" type="button" data-target="b-cn">中文条款</button>
-                  <button class="mode-btn" type="button" data-target="b-en">英文条款</button>
-                  <button class="mode-btn" type="button" data-target="b-trap">常见风险点</button>
-                </div>
-              </div>
-
-              <div class="clause-view active" id="b-cn">
-                <p><strong>样机权属与受控场地限制：</strong><ins>POC 测试样机所有权归供应商所有，仅限客户在指定封闭场地开展非商业化内部评估，按“现状（AS-IS）”提供且不适用量产 SLA；跨境发运以办妥出口管制及临时进口（如 ATA 单证册）手续为前提；尚未完成目标国量产准入认证的样机须由受训人员全程监护，严禁向社会公众开放接触。</ins></p>
-                <p><strong>匿名运行日志与算法迭代权：</strong><del>设备运行期间产生的数据及参数优化成果均归客户独占所有，供应商不得留存或使用</del><ins>客户对业务数据及可识别个人数据保留所有权；客户不可撤销地授权供应商采集并永久使用经不可逆匿名化处理的运行日志、关节功耗、故障码与避障统计数据用于安全维护及基础算法改进，据此产生的模型参数归供应商独占。</ins></p>
-                <p><strong>部署现场隐私告知义务：</strong><ins>涉及摄像头、激光雷达或拾音模块的测试场景，客户作为现场数据控制者负责张贴显著监控提示并取得现场员工与访客的合法性基础。</ins></p>
-              </div>
-
-              <div class="clause-view" id="b-en">
-                <p><strong>POC AS-IS &amp; Controlled Site:</strong> Title to Evaluation Units remains exclusively with Supplier. Units are provided strictly "AS-IS" for internal, non-commercial evaluation at the Designated Test Site without production SLAs. Shipment is conditioned on export clearance and temporary import (e.g., ATA Carnet). Pre-certification units must operate solely in controlled industrial/lab areas with zero public exposure.</p>
-                <p><strong>Anonymized Telemetry License:</strong> Customer retains ownership of Customer Data. Customer grants Supplier a perpetual, irrevocable, royalty-free right to use irreversibly anonymized operational logs, actuator telemetry, fault diagnostics, and statistical metrics to maintain safety and improve Supplier's foundational algorithms, with all resulting model parameters owned exclusively by Supplier.</p>
-                <p><strong>On-Site Privacy Notice:</strong> Acting as local Data Controller, Customer is responsible for conspicuous on-site privacy signage and valid legal bases for employees and visitors under GDPR, CCPA, or applicable SEA laws.</p>
-              </div>
-
-              <div class="clause-view" id="b-trap">
-                <p><strong>风险点一（未认证工程样机公开投放）：</strong>将尚未取得 UL/CE/DJID 量产认证的测试机直接放入海外商场、展厅或公共区域运行，易引发海关扣留及无证投放市场行政处罚。</p>
-                <p><strong>风险点二（设备工况遥测被全面封锁）：</strong>买方数据处理协议模板禁止供应商留存非个人化的硬件运行日志，导致远程故障排查与基础运控算法优化均面临违约风险。</p>
-                <p><strong>风险点三（现场视觉采集责任未划分）：</strong>设备进入海外厂区或园区采集人员影像，合同未明确由买方履行现场告知与员工同意手续，致使设备供应商被追加为隐私诉讼共同被告。</p>
-              </div>
-            </div>
-            <div class="clause-foot">
-              <strong>期满退机要求：</strong>试用期届满或终止后 10 个工作日内，买方须按原包装完好退回样机或转为正式采购订单，并书面确认销毁本地留存的测试版固件与技术资料。
-            </div>
-          </div>
-
-          <div class="side-spec-card">
-            <div class="side-spec-item">
-              <h4>参展与试点样机出口管制核查</h4>
-              中国 2026 年第 63 号公告对海外参展展品与客户现场测试样机无自动豁免；发运受控腿式机器人或高扭矩关节前，须评估申领单项许可或适用《两用物项出口管制条例》第十六条复运进境登记凭证。
-            </div>
-            <div class="side-spec-item">
-              <h4>个人数据与工程工况日志双轨分流</h4>
-              将含人脸、声纹及客户身份标识的数据严格保留在客户本地或履行法定跨境程序，仅抽取不可逆去标识化的电机电流、温度与避障统计遥测支持产品安全迭代。
-            </div>
-            <div class="side-spec-item">
-              <h4>海外发运前四项风控核对</h4>
-              逐单确认出口许可与目的国 ATA 单证册、核实商业综合责任险（CGL）承保地域覆盖测试国、开启测试软件到期自动停用机制并完成现场急停操作培训签收。
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB C -->
-        <div class="sub-pane" id="tab-export-arb">
-          <div class="doc-stage">
-            <div>
-              <div class="doc-head">
-                <div class="doc-title">双向出口管制先决条件、强制法安全港与国际仲裁地条款</div>
-                <div class="mode-switch">
-                  <button class="mode-btn active" type="button" data-target="c-cn">中文条款</button>
-                  <button class="mode-btn" type="button" data-target="c-en">英文条款</button>
-                  <button class="mode-btn" type="button" data-target="c-trap">常见风险点</button>
-                </div>
-              </div>
-
-              <div class="clause-view active" id="c-cn">
-                <p><strong>出口许可交货先决条件：</strong><ins>双方就硬件、核心部件、软件与技术资料跨境转移遵守中国《出口管制法》及其他具合法管辖权的出口管制法；依法须申领许可或登记的，供应商交货义务以获批为先决条件，审批迟延或政策调整不构成违约；买方保证纯民用用途并配合出具真实有效的《最终用户和最终用途说明》（EUS）。</ins></p>
-                <p><strong>强制法冲突安全港：</strong><del>供应商承诺无条件遵守买方所在国及第三国发布的各项单边制裁与禁运措施</del><ins>本合同合规条款的解释与履行不得要求任一方违反其注册地、主要营业地或货物原产地强制法（含《中华人民共和国反外国制裁法》及阻断办法）；发生直接法律冲突经 30 日协商不成的，任一方可书面终止受影响订单且互不承担违约责任。</ins></p>
-                <p><strong>准据法、CISG 与明确仲裁地：</strong><ins>根据《联合国国际货物销售合同公约》（CISG）第六条明确约定排除或适用该公约；争议提交 HKIAC 或 SIAC 仲裁，<strong>明确指定仲裁地（Seat of Arbitration）为香港或新加坡</strong>，并保留向有管辖权法院申请知识产权与商业秘密临时禁令的权利。</ins></p>
-              </div>
-
-              <div class="clause-view" id="c-en">
-                <p><strong>Export License Condition Precedent:</strong> Where governmental export license or pre-export registration is required under PRC or other lawfully applicable export control laws, Supplier's delivery obligation is strictly conditioned upon receipt of authorization, and governmental review delays or denials shall not constitute a breach. Buyer warrants civilian end-use and shall furnish truthful EUS.</p>
-                <p><strong>Mandatory Law Safe Harbor:</strong> Nothing herein shall require either Party to act in violation of mandatory laws of its jurisdiction of incorporation, principal place of business, or origin of Contract Items (including the PRC Anti-Foreign Sanctions Law). Upon direct legal conflict failing resolution within 30 days, either Party may terminate the affected order without breach liability.</p>
-                <p><strong>Arbitration Seat &amp; CISG:</strong> Pursuant to Article 6 of the CISG, the Parties expressly [exclude/include] the CISG. Disputes shall be finally resolved by HKIAC / SIAC arbitration with an expressly designated Seat of Arbitration, preserving either Party's right to seek interim injunctive relief from competent courts for IP or trade secret protection.</p>
-              </div>
-
-              <div class="clause-view" id="c-trap">
-                <p><strong>风险点一（遗漏仲裁地 Seat 约定）：</strong>仅写明仲裁机构名称或将开庭地点误作仲裁地，引发仲裁协议准据法与裁决撤销管辖法院争议；中国 2025 修订《仲裁法》（2026-03-01 施行）第 81 条已确立涉外仲裁地规则。</p>
-                <p><strong>风险点二（未显式约定 CISG 适用与否）：</strong>与美国、德国、法国、新加坡等缔约国客户签货物买卖合同约定适用当地法却未显式排除 CISG，导致自动适用国际货物销售公约。</p>
-                <p><strong>风险点三（纯仲裁排斥法院临时救济）：</strong>未明确保留向法院申请临时禁令及证据保全的权利，海外发生技术泄密或抢注时难以及时获取紧急禁令止损。</p>
-              </div>
-            </div>
-            <div class="clause-foot">
-              <strong>机构选择建议：</strong>东南亚交易优先选择新加坡国际仲裁中心（SIAC），欧美及跨境交易常选香港国际仲裁中心（HKIAC，便于衔接内地法院财产与证据保全安排）；小额争议可约定独任仲裁员简易程序。
-            </div>
-          </div>
-
-          <div class="side-spec-card">
-            <div class="side-spec-item">
-              <h4>衔接 2026 施行新《仲裁法》</h4>
-              全面对照 2026 年 3 月 1 日施行的修订后《中华人民共和国仲裁法》第 78、81、87 条，更新涉外企业标准合同中的仲裁地、仲裁协议效力准据法与临时措施衔接表述。
-            </div>
-            <div class="side-spec-item">
-              <h4>客户原稿微创修订与留痕规范</h4>
-              审改境外交易对手起草的英文合同时，聚焦责任上限、知识产权归属、付款保障、出口管制与争议解决等核心实质风险，不在次要格式条款上大面积改写拖慢商务谈判。
-            </div>
-            <div class="side-spec-item">
-              <h4>管理层中文风险分级清单配套</h4>
-              除直接可发回交易对手的 Word 修订留痕英文合同外，同步附送精炼中文审查意见，明确标注必争红线条款与商务可让步替代口径。
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 10 · IP / FTO / 337 & LOCAL COUNSEL PMO ==================== -->
-    <section class="slide" data-title="知产与海外所统筹：专利商标布局、FTO收敛与四步控费" data-chapter="10">
-      <div class="s-head">
-        <div class="s-meta-row">
-          <span class="s-meta-brand"><img src="/logo.svg" alt="">硬科技与智能硬件企业全球出海合规系统</span>
-          <span class="s-meta-num">10 / 12</span>
-        </div>
-        <h2 class="s-title">参展与出货前布局海外专利商标，通过前置技术收敛与四步流程压降境外律师费</h2>
-      </div>
-      <div class="s-body">
-        <div class="ip-top-grid">
-          <div class="card">
-            <div>
-              <h3>严控海外专利、外观与商标优先权窗口，区分专利公开与商业秘密</h3>
-              <ul class="check-list">
-                <li><strong>核心发明与传动结构：</strong>中国首申后 <strong>12 个月优先权期</strong>内提交 PCT 国际申请，利用 30 个月窗口按市场开拓进度进入美、欧、英、新国家阶段。</li>
-                <li><strong>整机工业外观与交互界面：</strong>6 个月优先权期内通过<strong>《海牙协定》</strong>工业品外观设计国际注册覆盖欧盟、美国、英国、新加坡、越南等缔约方。</li>
-                <li><strong>参展与签约前商标确权：</strong>赴 CES、汉诺威工博会或接洽当地代理前，先行经马德里体系或单国直申第 <strong>7、9、42 类</strong>商标，禁止由海外经销商代持注册。</li>
-                <li><strong>专利与商业秘密分界：</strong>外部可逆向拆解的机械结构与硬件接口申请专利保护；云端训练流程、超参数配置与核心权重作为<strong>商业秘密</strong>分级封存。</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="card">
-            <div>
-              <h3>不用通用 AI 替代正式 FTO 意见，靠前置模块收敛与 72 小时机制控险降本</h3>
-              <ul class="check-list">
-                <li><strong>FTO 专业执业要求：</strong>正式自由实施（FTO）不侵权法律意见书须由目标国持牌专利律师基于全权利要求比对签发（系美国专利诉讼抗辩<strong>故意侵权三倍赔偿</strong>的关键依据）。</li>
-                <li><strong>中国律所前置范围收敛：</strong>先与研发将整机分解为丝杠、灵巧手、SLAM、激光封装等高风险模块并锁定竞品专利池，编制《FTO 委托技术范围书（SOW）》，压降 40%～60% 境外检索账单。</li>
-                <li><strong>收到海外警告函 72 小时纪律：</strong>严禁业务人员私自回复邮件解释技术细节；即刻向涉案团队下发<strong>证据保全通知（Litigation Hold）</strong>，防范欧美诉讼证据开示制裁。</li>
-                <li><strong>展会禁令与美国 337 预案：</strong>赴德国参展前视竞品态势提前向法院提交<strong>保护函（Schutzschrift）</strong>防单方临时禁令扣机；遇美 USITC 337 调查严防缺席导致普遍排除令。</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="pmo-band">
-          <div class="pmo-band-head">
-            <h3>海外本地律所统筹管理（Local Counsel PMO 四步控费机制）</h3>
-            <span class="pmo-band-sub">境外持牌律所与专利所费用由客户直付，本所负责招标比价、范围锁定与账单核减</span>
-          </div>
-          <div class="pmo-steps">
-            <div class="pmo-col">
-              <div class="pmo-col-title"><span>第一步</span>双语 RFP 同步比价</div>
-              向目标法域 2～3 家候选所（重大争议选综合大所、日常认证与劳动选专业精品所）发标，要求确认无利益冲突并提供<strong>分阶段固定报价或封顶报价</strong>。
-            </div>
-            <div class="pmo-col">
-              <div class="pmo-col-title"><span>第二步</span>四维量化评分定标</div>
-              在管理台账第六张表按同类硬科技经验（35%）、固定或封顶报价合理性（30%）、跨文化响应效率（20%）及本地监管实绩（15%）综合评分选聘。
-            </div>
-            <div class="pmo-col">
-              <div class="pmo-col-title"><span>第三步</span>英文指令书锁定范围</div>
-              先由中国律师将商业背景与已完成初筛事实浓缩为 2～3 页英文委托指令书，<strong>限定仅回答列明的关键东道国法律问题</strong>，节约高价工时。
-            </div>
-            <div class="pmo-col">
-              <div class="pmo-col-title"><span>第四步</span>账单核减与中文转化</div>
-              依据计费指引剔除未经批准的多人重复参会、初级律师基础学习与超预算未预警工时，并将英文法律意见提炼为管理层可执行的中文决策方案。
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 11 · DELIVERABLES SHOWCASE ==================== -->
-    <section class="slide" data-title="交付物：六类实质合规文件与七表管理台账" data-chapter="11">
-      <div class="s-head">
-        <div class="s-meta-row">
-          <span class="s-meta-brand"><img src="/logo.svg" alt="">硬科技与智能硬件企业全球出海合规系统</span>
-          <span class="s-meta-num">11 / 12</span>
-        </div>
-        <h2 class="s-title">向企业高管、研发、销售与法务交付六类可直接落地的合规文件与台账</h2>
-      </div>
-      <div class="s-body">
-        <div class="deliv-split">
-          <div class="deliv-sheet">
-            <div class="deliv-item">
-              <div class="deliv-head">
-                <h3>全球出海合规体检与体系建设方案报告</h3>
-                <span class="deliv-fmt">DOCX</span>
-              </div>
-              <p>开篇一页速览列明核心风险与优先事项；正文覆盖十法域准入与数据要求、2026～2028 时间窗预警、双向出口管制、开源与模型核查及 90/180/365 天实施计划；待企业确认事实或待东道国律师复核事项以批注附于对应段落。</p>
-            </div>
-
-            <div class="deliv-item">
-              <div class="deliv-head">
-                <h3>7-Sheet 全球出海总控整改与法规核验台账</h3>
-                <span class="deliv-fmt">XLSX</span>
-              </div>
-              <p>整合高管看板、时间窗倒计时、十国准入与数据任务、开源与模型核查清单、涉外合同追踪、海外律所比价预算及法规依据核验状态七张联动工作表，便于各部门按月跟踪销号。</p>
-            </div>
-
-            <div class="deliv-item">
-              <div class="deliv-head">
-                <h3>企业出海信息收集问卷与 Word 修订留痕涉外合同</h3>
-                <span class="deliv-fmt">DOCX</span>
-              </div>
-              <p>项目启动阶段发出一份结构化问卷摸清硬件参数、传感器、数据路径、开源依赖与海外渠道；日常涉外合同直接交付带原生修订标记与中英批注的可发回文本，配套八组双语核心条款。</p>
-            </div>
-
-            <div class="deliv-item">
-              <div class="deliv-head">
-                <h3>海外本地律所 RFP、FTO 范围书与六套出海内控制度</h3>
-                <span class="deliv-fmt">DOCX / 培训</span>
-              </div>
-              <p>按需出具双语海外律所遴选邀请函（RFP）、限定范围指令书与 FTO 技术范围书（SOW）；协助建立出口管制、反商业贿赂、反垄断与商业秘密管理制度，并开展研发、销售、供应链分部门季度合规内训。</p>
-            </div>
-          </div>
-
-          <div class="ledger-panel">
-            <div>
-              <h3>七表联动台账结构与法规核验透明机制</h3>
-              <p>每项合规任务均关联具体责任部门与法规来源，清晰区分已核验官方依据与需东道国持牌律师确认事项。</p>
-            </div>
-
-            <div class="sheet-list">
-              <div class="sheet-row"><b>Sheet 1</b><div><strong>高管总览看板：</strong>分法域风险分布、90/180/365 天里程碑与预算概览。</div></div>
-              <div class="sheet-row"><b>Sheet 2</b><div><strong>监管时间窗倒计时：</strong>12 个生效与届满节点、剩余天数及应对动作。</div></div>
-              <div class="sheet-row"><b>Sheet 3</b><div><strong>准入、数据与设立公司：</strong>美欧英加与东南亚五国认证、DPO 与 ODI 任务。</div></div>
-              <div class="sheet-row"><b>Sheet 4</b><div><strong>开源代码与模型清单：</strong>18 类协议三级风险评定、SBOM 与替换责任人。</div></div>
-              <div class="sheet-row"><b>Sheet 5</b><div><strong>涉外合同审查追踪：</strong>6 类商事协议核心条款缺口与谈判修订状态。</div></div>
-              <div class="sheet-row"><b>Sheet 6</b><div><strong>海外律所与 FTO 统筹：</strong>候选律所四维评分、固定或封顶报价与账单审核。</div></div>
-              <div class="sheet-row"><b>Sheet 7</b><div><strong>法规依据核验状态表：</strong>逐条列示官方公报、权威库核验状态与原文链接。</div></div>
-            </div>
-
-            <div class="ledger-foot">
-              <strong>跨部门协作：</strong>高管据以排定年度预算，研发按表核销技术参数与开源依赖，销售调用双语条款签约，法务统一归档合规留痕。
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SLIDE 12 · 3-STAGE COOPERATION & CTA ==================== -->
-    <section class="slide" data-title="合作模式：三类出海服务方案、执业分工与预约沟通" data-chapter="12">
-      <div class="s-head">
-        <div class="s-meta-row">
-          <span class="s-meta-brand"><img src="/logo.svg" alt="">硬科技与智能硬件企业全球出海合规系统</span>
-          <span class="s-meta-num">12 / 12</span>
-        </div>
-        <h2 class="s-title">按单次合规诊断、年度虚拟总法务官与里程碑专项三类模式灵活合作</h2>
-      </div>
-      <div class="s-body">
-        <div class="roadmap-grid">
-          <div class="card">
-            <div>
-              <div class="stage-meta">模式一（1～2 周交付）</div>
-              <h3>全球出海合规诊断与窗口期核查</h3>
-              <p>面向即将海外参展、发运 POC 测试样机或首次拓展欧美与东南亚市场的企业：固定总价交付《全球出海合规体检与体系方案报告》、7-Sheet 总控台账、开源与模型高危核查清单及一场管理层汇报；后续签约年度顾问可按约抵扣。</p>
-            </div>
-            <div class="card-foot"><strong>目标成果：</strong>两周内摸清 2026～2027 监管红线与优先整改顺序。</div>
-          </div>
-
-          <div class="card">
-            <div>
-              <div class="stage-meta">模式二（年度常年法律顾问）</div>
-              <h3>出海虚拟总法务官（Outbound GC）</h3>
-              <p>对标替代百万级单人招聘预算（设基础、标准、尊享三档）：包含日常涉外全英文及双语合同修订留痕、新品出运前中国出口管制与产品文档快筛、月度全球监管动态简报、每季度一场分部门合规内训及海外本地律所比价与账单审核。</p>
-            </div>
-            <div class="card-foot"><strong>目标成果：</strong>持续支撑高频海外签约、新品迭代与外部律所成本管控。</div>
-          </div>
-
-          <div class="card">
-            <div>
-              <div class="stage-meta">模式三（按业务里程碑启动）</div>
-              <h3>四大纵深里程碑法律专项</h3>
-              <p>① 全球合规体系从零搭建（六套内控制度与六类双语标准合同库）；② 发改委 49 号令 ODI 备案与欧美、东南亚设立子公司统筹；③ 欧美英加说明书、铭牌与包装逐行审校及中国数据出境备案；④ FTO 范围书统筹与海关稽查、337 应急响应。</p>
-            </div>
-            <div class="card-foot"><strong>目标成果：</strong>配合海外实体落户、大批量认证上市或突发争议处置。</div>
-          </div>
-        </div>
-
-        <div class="slide-footnote">
-          <strong>执业分工说明：</strong>本系统就欧美英加及东南亚五国输出内容属前置合规架构规划、风险筛查与项目统筹方案；产品物理安全与射频指标以认可检测实验室实测报告为准，目标国当地法终局意见及正式专利 FTO 不侵权意见书由本所协助遴选的东道国持牌律师或专利代理师确认出具。
-        </div>
-
-        <div class="closing-box">
-          <div>
-            <h2>出运样机、赴海外参展或签署涉外大单前，先做一次合规诊断</h2>
-            <p>发送主力出海产品形态、目标国家清单或一份拟签涉外英文合同，即可预约针对贵司业务场景的合规体检演示与合作方案沟通。</p>
-            <button class="closing-cta-btn" type="button" id="closingContactBtn">扫码预约出海合规诊断与方案沟通</button>
-          </div>
-          <div class="closing-steps">
-            <div class="closing-step"><strong>第一步</strong>填写产品形态、传感器、数据流向与目标国家简表</div>
-            <div class="closing-step"><strong>第二步</strong>获取定制化体检报告、七表管理台账与开源及合同核查意见</div>
-            <div class="closing-step"><strong>第三步</strong>按出海节奏衔接年度虚拟总法务官顾问或海外本地律所统筹</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-</div>
-
-<!-- Floating Bottom Frosted Chrome HUD -->
-<div class="hud" role="navigation" aria-label="演示导航">
-  <div class="hud-left">
-    <a class="hud-home" href="/fde/">← 返回 FDE 目录</a>
-    <div class="hud-hint">方向键 ← / → 或空格翻页 · G 总览 · F 全屏</div>
-  </div>
-  <div class="hud-controls">
-    <button class="hud-btn" id="prevBtn" type="button">上一页</button>
-    <button class="hud-counter" id="counterBtn" type="button" title="点击查看全部页面">01 / 12</button>
-    <button class="hud-btn primary" id="nextBtn" type="button">下一页</button>
-    <button class="hud-btn" id="contactBtn" type="button">预约沟通</button>
-    <button class="hud-btn" id="themeBtn" type="button" title="切换浅色或深色外观">深色</button>
-    <button class="hud-btn" id="fsBtn" type="button">全屏</button>
-    <button class="hud-btn" id="printBtn" type="button" onclick="window.print()">导出 PDF</button>
-  </div>
-</div>
-
-<!-- Slide Overview Modal -->
-<div class="overview" id="overview" role="dialog" aria-modal="true" aria-label="演示页面总览">
-  <div class="ov-box">
-    <div class="ov-head">
-      <h3>演示页面总览（共 12 页，点击快速跳转）</h3>
-      <button class="ov-close" id="ovClose" type="button">关闭 (Esc)</button>
+<body>
+
+<!-- ==================== STICKY FROSTED SUB-NAV ==================== -->
+<header class="sub-nav" role="navigation" aria-label="方案导航">
+  <div class="sub-nav-inner">
+    <div class="nav-brand">
+      <a class="nav-back" href="/fde/">← FDE 专题目录</a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <span class="nav-title">硬科技企业全球出海合规方案</span>
     </div>
-    <div class="ov-grid" id="ovGrid"></div>
+    <nav class="nav-links" aria-label="章节跳转">
+      <a class="nav-link" href="#pain-points">五项出海痛点</a>
+      <a class="nav-link" href="#deadlines">跨年监管大限</a>
+      <a class="nav-link" href="#contracts">英文合同与开源</a>
+      <a class="nav-link" href="#global-pmo">十国准入与控费</a>
+      <a class="nav-link" href="#packages">合作方案</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn-utility" id="themeBtn" type="button">深色</button>
+      <button class="btn-pill" id="navCtaBtn" type="button">预约 1 对 1 诊断</button>
+    </div>
   </div>
-</div>
+</header>
 
-<!-- WeChat Contact Modal -->
-<div class="modal wechat-contact" id="wechatModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="联系李成律师">
-  <div class="modal-box wechat-box">
-    <div class="modal-head">
-      <span style="font-size:13px;font-weight:600;color:var(--blue);">预约硬科技全球出海合规诊断</span>
-      <button class="ov-close" id="closeWechatBtn" type="button">关闭</button>
+<!-- ==================== ACT 1 · HERO (COMMERCIAL ROI HOOK) ==================== -->
+<section class="tile-black">
+  <div class="container">
+    <div class="hero-meta">
+      <img src="/logo.svg" alt="李成律师法律AI工作站">
+      <span>上海市锦天城（深圳）律师事务所 / 李成律师团队硬科技出海专项</span>
+    </div>
+    <h1 class="hero-h1">花 120 万招不到一名全能出海法务，<br><span>不如直接接入一支懂硬科技的外部总法务部</span></h1>
+    <p class="hero-lead">
+      专为具身智能机器人、人工智能算法、云端 SaaS 与智能硬件出海企业设计。覆盖中国出口侧、美欧英加与东南亚五国（新加坡、马来西亚、泰国、越南、印尼）十大市场——从近在眼前的两用物项报关办证、欧美大客户全英文霸王合同谈判、固件开源与训练数据清理，到东南亚落地设立公司与海外专利律所砍价统筹，让每一笔海外订单签得快、出得去、不赔穿。
+    </p>
+    <div class="hero-ctas">
+      <button class="btn-pill btn-pill-lg" id="heroCtaBtn" type="button">拿 1 款产品或 1 份英文合同预约实测</button>
+      <a class="btn-ghost-dark" href="#packages">查看三种合作方案与预算</a>
+    </div>
+
+    <div class="hero-ledger">
+      <div class="ledger-col">
+        <div class="metric-num"><em>&lt; 50%</em> 年度成本</div>
+        <div class="ledger-title">对比自招年薪 110～150 万元的出海法务专家</div>
+        <div class="ledger-desc">猎头寻访 3～6 个月仍难招到兼通出口管制、欧美 AI 法、英文合同与海外专利诉讼的单兵；接入律所“出海虚拟总法务官”，签约即配齐多专业执业律师团队，且人员永不断档。</div>
+      </div>
+      <div class="ledger-col">
+        <div class="metric-num"><em>20 天</em> 办证窗口</div>
+        <div class="ledger-title">2026 年 12 月 29 日中国腿式机器人出口管制生效</div>
+        <div class="ledger-desc">覆盖四足/轮足整机、高扭矩关节与全部腿式控制及采训软技术，连免费测试样机与海外参展展机均无自动豁免；跨年还叠加印尼认证、欧盟新机械法规与中美暂停期同日届满。</div>
+      </div>
+      <div class="ledger-col">
+        <div class="metric-num"><em>省 40%～60%</em> 账单</div>
+        <div class="ledger-title">终结欧美与东南亚本地律所失控的按小时计费</div>
+        <div class="ledger-desc">不做甩手二传手：先由中国律师与研发锁定高危专利模块与待查问题单，向东道国律所发标锁定固定总价或封顶价，审完核减水分工时后直接交付管理层能拍板的中文方案。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ACT 2 · FIVE VISCERAL CLIENT PAIN POINTS ==================== -->
+<section class="tile-white" id="pain-points">
+  <div class="container">
+    <div class="sec-head">
+      <h2>硬科技出海最扎心的五项业务痛点，哪几条正在拖慢您的海外订单？</h2>
+      <p class="sec-lead">出海企业缺的从来不是去网上搜几条外国法条，而是业务火烧眉毛时，有人能替销售改完今晚要发的英文合同、替关务定好下周出运样机的报关口径、替老板管住海外大所的账单。</p>
+    </div>
+
+    <div class="pain-table">
+      <div class="pain-head-row">
+        <div>序号</div>
+        <div>企业每天正在经历的棘手现场（业务痛点）</div>
+        <div style="padding-left:32px;">我们上场后的具体解法与交付结果</div>
+      </div>
+
+      <div class="pain-row">
+        <div class="pain-idx">01</div>
+        <div class="pain-left">
+          <h3>高薪挂岗半年招不到全能单兵，业务被迫在无保护状态下出货</h3>
+          <p>既要英语流利能独立跟欧美五百强法务谈判，又要懂机器人两用物项技术阈值、欧盟 AI 法案、美国 EAR 与 FCC 禁令、东南亚五国认证设司，还要管专利 FTO 和美国 337 调查——市场上几乎不存在这样的单一个人。岗位空缺期间，样机已经发出去了，高危合同已经签出去了。</p>
+        </div>
+        <div class="pain-right">
+          <h4>签约即组建“外部出海总法务部”，合规资产留在公司</h4>
+          <p>按企业出海阶段配置出口管制、数据隐私、涉外商事与知识产权执业律师。不经历漫长招聘空窗期，不担心核心法务离职带走经验；每一次合同谈判尺度、十国认证排期与外部律所比价记录均固化为贵司自有台账与合同母版库。</p>
+        </div>
+      </div>
+
+      <div class="pain-row">
+        <div class="pain-idx">02</div>
+        <div class="pain-left">
+          <h3>测试样机与海外展机急着发运，误以为“民用样机不管制”酿成扣柜与重罚</h3>
+          <p>销售催着发两台样机去欧美客户现场做 POC 或去 CES、汉诺威参展，货代只看普通海关税号说能走，却漏查轻型四足触及 55℃ 温域或 15 km 续航红线、漏查双足人形随附的仿真采训软件受控、漏查伺服电机内含镝/铽重稀土永磁体，或漏建欧盟在售硬件 24 小时漏洞上报机制。一旦口岸扣柜，不仅展会泡汤，更面临违法经营额 5～10 倍罚款。</p>
+        </div>
+        <div class="pain-right">
+          <h4>出运前逐款核定技术参数，能直接走的给足报关依据</h4>
+          <p>穿透整机、一体化关节、电机磁材、锂电池包与云端软件五层指标：落入管制的提前排期申领单项许可或建立内控制度申领通用许可；临近门槛但不受管制的，指导研发完成实测核销并出具规范的报关单备注栏填报文本，帮关务合法顺畅通关。</p>
+        </div>
+      </div>
+
+      <div class="pain-row">
+        <div class="pain-idx">03</div>
+        <div class="pain-left">
+          <h3>欧美大客户甩来几十页英文采购合同，不签丢单、照签可能赔穿公司或丢掉核心算法</h3>
+          <p>跨国客户发来的标准 MSA、POC 试用或联合开发协议里，往往藏着三处致命陷阱：索赔金额无上限（含停产与利润损失）、约定合作期间产生的一切改进与衍生模型权重归买方所有、强迫无条件遵守第三国单边制裁（直接触发中国《反外国制裁法》合规冲突）。找海外律所审一份动辄数万美元，还改得满篇飘红把客户吓跑。</p>
+        </div>
+        <div class="pain-right">
+          <h4>24～48 小时微创精准改稿，既促成签单又封住致命赔偿敞口</h4>
+          <p>绝不在次要格式条款上大拆大改拖慢销售签单节奏，只精准动刀最核心的 3～5 处风险点：锁定 12 个月实付费用赔偿上限、保住底盘与基础模型知识产权并禁止客户 API 蒸馏复刻、保留匿名工况遥测回流权、植入强制法冲突安全港条款，直接交付带修订留痕的可外发英文合同与商务谈判话术。</p>
+        </div>
+      </div>
+
+      <div class="pain-row">
+        <div class="pain-idx">04</div>
+        <div class="pain-left">
+          <h3>固件混用传染性开源库、模型用了非商用学术数据，到大客户审厂和融资尽调时突然爆雷</h3>
+          <p>嵌入式团队为赶进度在闭源运控固件里静态编译了 GPL/LGPL 代码，云端控制平台引入了 AGPL 或 SSPL 组件（不发软件包、只要联网提供云服务即触发服务端源码公开义务），算法团队随手下载了 <code>CC-BY-NC</code> 非商用学术数据集训练商用模型。等欧洲车厂索要 SBOM 清单或机构投资人进场尽调时，整代产品面临开源索赔与权属瑕疵。</p>
+        </div>
+        <div class="pain-right">
+          <h4>审厂与融资前系统清障，配齐随货 SBOM 与数据来源档案</h4>
+          <p>对照 18 类开源代码、数据集与主流大模型（Llama、Qwen、DeepSeek、Gemma 等）许可证规则，逐项给出进程隔离、宽松库替换或商业双许可补救方案，帮研发一次性建好同时满足欧盟 CRA 法规、跨国大客户审厂与资本市场尽调的合规档案。</p>
+        </div>
+      </div>
+
+      <div class="pain-row">
+        <div class="pain-idx">05</div>
+        <div class="pain-left">
+          <h3>去欧美做专利 FTO、去东南亚落地设厂，直接找境外律所被每小时上千美元敞口账单掏空预算</h3>
+          <p>企业自己联系美国专利律所做 FTO，对方把整台机器所有通用零件按小时检索一遍，几十万花出去只拿回一厚摞模棱两可的英文检索表；去新、马、泰、越、印尼找错中介，踩中越南无牌劳务派遣违法、马来西亚解雇员工赔 24 个月工资、印尼合同缺印尼语版本被判无效等深坑。</p>
+        </div>
+        <div class="pain-right">
+          <h4>中国律师替您招标、锁范围、砍水分，交付老板能拍板的中文方案</h4>
+          <p>做 FTO 前先由我们与研发把整机收敛到丝杠、灵巧手、SLAM 等真正高危核心模块再去向美欧持牌专利所定标检索；聘请东道国律所一律同步发双语招标函（RFP）锁定固定总价或封顶报价，用 2 页英文指令书限定只答关键问题，核减重复参会与学习水分工时后转化为清晰的中文决策意见。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ACT 3 · INTERACTIVE REGULATORY COUNTDOWN ==================== -->
+<section class="tile-parchment" id="deadlines">
+  <div class="container">
+    <div class="sec-head">
+      <h2>点选您的产品形态，查看未来 60 天到 2028 年直接撞上的强制监管大限</h2>
+      <p class="sec-lead">以下全部法规与时间节点均以 2026 年 12 月最新现行有效文本为准（已自动剔除科罗拉多旧 SB 24-205、越南旧 13 号令、欧盟旧版 AI 时间线等网上常见过时口径）。</p>
+    </div>
+
+    <div class="filter-bar" role="tablist" aria-label="按产品形态筛选监管节点">
+      <button class="filter-btn active" type="button" data-filter="all">全部出海硬科技（10 项核心节点）</button>
+      <button class="filter-btn" type="button" data-filter="robot">具身 / 四足 / 人形与工业机器人</button>
+      <button class="filter-btn" type="button" data-filter="iot">智能硬件与无线联网设备</button>
+      <button class="filter-btn" type="button" data-filter="ai">AI 算法 SDK 与云端 SaaS</button>
+    </div>
+
+    <div class="dl-sheet" id="deadlineList">
+      <div class="dl-row" data-tags="robot">
+        <div>
+          <span class="dl-date imminent">2026-12-29（剩 20 天）</span>
+          <span class="dl-jur">中国出口管制 · 63 号公告</span>
+        </div>
+        <div class="dl-what">
+          <strong>腿式机器人整机、高扭矩关节与专用控制软技术正式纳管</strong>
+          <span>含四足/轮足（2B905.a）、峰值扭矩 &gt;200 N·m 且扭矩密度 &gt;100 N·m/kg 专用关节（2B905.b）及覆盖各类腿式机器人的 OS、仿真、采训与灵巧手软技术（2D905/2E905）。<strong>测试样机与海外参展展品均无自动豁免。</strong></span>
+        </div>
+        <div class="dl-act">
+          <strong>止损动作：</strong>跨 12 月 29 日出运订单立即核对 7 项单票技术阈值并排期申领许可；纯双足硬件出运须与 2D905 受控软件物理隔离，临近不落管机型在报关单备注栏规范填报实测参数。
+        </div>
+      </div>
+
+      <div class="dl-row" data-tags="robot iot">
+        <div>
+          <span class="dl-date imminent">2026-12-31（剩 22 天）</span>
+          <span class="dl-jur">印尼无线准入 · DJID 13/2025</span>
+        </div>
+        <div class="dl-what">
+          <strong>印尼 DJID（原 SDPPI）广泛认可境外实验室测试报告过渡期届满</strong>
+          <span>带 Wi-Fi、蓝牙或蜂窝模块的机器人与智能硬件销往印尼，2027 年起境外报告认可大幅收紧并转向印尼本土测试，认证周期预计拉长 6～10 周且样机清关成本成倍增加。</span>
+        </div>
+        <div class="dl-act">
+          <strong>止损动作：</strong>已持有合格国际射频报告的在研或拟售机型，抢在 12 月 31 日前由印尼本地持证进口商递交 DJID 型号核准申请。
+        </div>
+      </div>
+
+      <div class="dl-row" data-tags="ai iot">
+        <div>
+          <span class="dl-date imminent">2026-12-31 / 2027-01-01</span>
+          <span class="dl-jur">新加坡 NRIC / 美国科州 SB 26-189</span>
+        </div>
+        <div class="dl-what">
+          <strong>新加坡停用身份证号认证 ＋ 美国科罗拉多自动化决策新法生效</strong>
+          <span>新加坡要求年底前移除以 NRIC 号码作为账号登录或默认验证凭证；科罗拉多州 SB 26-189（已废止原 SB 24-205，由州总检察长执法）于元旦生效。</span>
+        </div>
+        <div class="dl-act">
+          <strong>止损动作：</strong>清查面向新加坡的客户端与操作后台认证逻辑；涉及就业、信贷、医疗等重大决策辅助的美国 SaaS/算法补齐告知与退出机制。
+        </div>
+      </div>
+
+      <div class="dl-row" data-tags="robot iot">
+        <div>
+          <span class="dl-date imminent">2027-01-10（中美同日届满）</span>
+          <span class="dl-jur">中方 58 号公告 / 美方 91 FR 70789</span>
+        </div>
+        <div class="dl-what">
+          <strong>中国高能量密度锂电池等暂停令与美国 BIS 关联方 50% 规则暂停期同日到期</strong>
+          <span>中方 6 项公告（含 ≥300 Wh/kg 锂电池、人造石墨与稀土扩项；注：2025 年第 18 号含镝/铽永磁体从未暂停）与美方实体清单 50% 股权穿透规则同日迎来窗口节点。</span>
+        </div>
+        <div class="dl-act">
+          <strong>止损动作：</strong>跨 2027 年 1 月交付的海外长协订单，必须在年底前补签“出口许可先决条件与政策恢复免责条款”，并穿透核查美源芯片供应链与买方股东结构。
+        </div>
+      </div>
+
+      <div class="dl-row" data-tags="robot">
+        <div>
+          <span class="dl-date imminent">2027-01-20（无过渡期）</span>
+          <span class="dl-jur">欧盟机械准入 · EU 2023/1230</span>
+        </div>
+        <div class="dl-what">
+          <strong>欧盟新《机械法规》强制实施，旧机械指令 2006/42/EC 同日废止</strong>
+          <span>1 月 20 日后投放欧盟市场的机器人必须切换新法规符合性声明（EU DoC）并落实抗网络攻击要求；具备自主演进 AI 安全控制功能的整机须经欧盟公告机构评审。</span>
+        </div>
+        <div class="dl-act">
+          <strong>止损动作：</strong>立即核查在途发欧货柜到港清关日，1 月 20 日后通关批次全面启用新版技术文档、数字说明书五项条件与新 EU DoC。
+        </div>
+      </div>
+
+      <div class="dl-row" data-tags="robot iot ai">
+        <div>
+          <span class="dl-date">已生效 · 存量溯及</span>
+          <span class="dl-jur">欧盟 PLD / CRA / Data Act</span>
+        </div>
+        <div class="dl-what">
+          <strong>软件与 AI 纳入欧盟产品责任，CRA 24 小时漏洞上报已溯及在售设备</strong>
+          <span>2026-12-09 转化落地的欧盟新《产品责任指令》（2024/2853）将软件、AI 及安全更新缺失纳入法定缺陷；RED 无线网安（EN 18031）已在执，CRA Art.14 要求在售联网硬件发现被主动利用漏洞 24 小时内预警；Data Act 要求非欧盟联网产品方委任欧盟法定代表人。</span>
+        </div>
+        <div class="dl-act">
+          <strong>止损动作：</strong>搭建对接 ENISA 的 24h/72h 漏洞通报通道，复核欧洲产品责任险是否覆盖软件与算法致害，并在欧盟销售合同前页增补 Data Act 数据披露清单。
+        </div>
+      </div>
+
+      <div class="dl-row" data-tags="robot iot">
+        <div>
+          <span class="dl-date">已生效 · 2026-10-13 扩围</span>
+          <span class="dl-jur">美国通信与供应链 · FCC 26-50</span>
+        </div>
+        <div class="dl-what">
+          <strong>美国 FCC 涵盖清单扩展至含受限逻辑组件的设备，线上平台强制展示 FCC ID</strong>
+          <span>继境外制造无人机及关键部件纳入限制后，FCC 26-50（91 FR 57798）将禁令扩及内置受限实体逻辑承载硬件组件的终端设备；美国联网汽车 ICTS 规则亦已锁定 MY2027 软件时间表。</span>
+        </div>
+        <div class="dl-act">
+          <strong>止损动作：</strong>对销美硬件的主控模组、通信板卡与激光雷达执行供应链原产地摸底，核对美国电商与官网详情页 FCC ID 公示合规性。
+        </div>
+      </div>
+
+      <div class="dl-row" data-tags="robot iot ai">
+        <div>
+          <span class="dl-date">已生效 · 2026 新规</span>
+          <span class="dl-jur">中国发改委 49 号令 / 越南新个保法</span>
+        </div>
+        <div class="dl-what">
+          <strong>境外设司适用发改委 2026 年第 49 号令；越南新《个人数据保护法》施行</strong>
+          <span>境外新设子公司或再投资未办妥 49 号令 ODI 备案会导致资金无法合规汇出，更会在后续股权融资与上市尽调中留下硬伤；越南 Law 91/2025 与 Decree 356/2025 已取代旧 13 号令，要求向公安部报备数据处理与跨境评估档案。</span>
+        </div>
+        <div class="dl-act">
+          <strong>止损动作：</strong>打款出境设立新加坡控股或欧美、东南亚子公司前先行跑通发改委、商务部与外汇登记；更新越南与马来西亚本地隐私合规文本。
+        </div>
+      </div>
+
+      <div class="dl-row" data-tags="robot">
+        <div>
+          <span class="dl-date">约 2027-04-26</span>
+          <span class="dl-jur">美国贸易救济 · 第 11077 号总统公告</span>
+        </div>
+        <div class="dl-what">
+          <strong>美国机器人与工业机械第 232 条国安调查 180 日谈判汇报节点</strong>
+          <span>2026-10-28 签署的第 11077 号公告（91 FR 69199）确认国安威胁认定但目前尚未加征额外关税，责成美国商务部与 USTR 在 180 日内汇报谈判结果并评估关税或配额措施。</span>
+        </div>
+        <div class="dl-act">
+          <strong>止损动作：</strong>在 2027 年度对美供货与经销协议中提前写入新增关税分担、调价触发机制与原产地实质性加工留痕条款。
+        </div>
+      </div>
+
+      <div class="dl-row" data-tags="robot iot ai">
+        <div>
+          <span class="dl-date">2027-12 至 2028-08</span>
+          <span class="dl-jur">欧盟 AI Act 高风险与 CRA 全量 CE</span>
+        </div>
+        <div class="dl-what">
+          <strong>欧盟独立高风险 AI（2027-12-02）、CRA 全量网安 CE（2027-12-11）与嵌入式安全组件 AI（2028-08-02）</strong>
+          <span>经 2026 Omnibus（EU 2026/1744）确认的分阶段大限（注：职场/校园情绪识别禁令与 Art.50 生成内容透明标识现已生效，违规最高罚 3,500 万欧元或全球年营收 7%）。</span>
+        </div>
+        <div class="dl-act">
+          <strong>止损动作：</strong>在下一代赴欧产品研发立项阶段即将 SBOM 自动生成、算法训练数据集留痕与机械法规认证合并设计，避免 2027 年底被迫停售改版。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ACT 4 · CONTRACT & OPEN-SOURCE DEFENSE WORKBENCH ==================== -->
+<section class="tile-white" id="contracts">
+  <div class="container">
+    <div class="sec-head">
+      <h2>面对欧美大客户的英文合同与开源审厂，我们怎么帮您既拿下订单、又锁住风险</h2>
+      <p class="sec-lead">硬科技涉外谈判最忌讳两件事：一是怕丢单什么霸王条款都敢签，二是找不懂业务的外部律师把合同改得面目全非导致谈判破裂。以下是我们在四类核心谈判战场上的微创实战改法：</p>
+    </div>
+
+    <div class="tab-bar" role="tablist" aria-label="涉外合同与开源实战场景">
+      <button class="tab-btn active" type="button" data-tab="t-msa">1. 软硬件销售与算法 SDK（锁赔偿、保底层 IP）</button>
+      <button class="tab-btn" type="button" data-tab="t-poc">2. 海外 POC 样机试用（隔离场地、拿回遥测权）</button>
+      <button class="tab-btn" type="button" data-tab="t-sanction">3. 制裁冲突与国际仲裁（双向安全港、防泄密禁令）</button>
+      <button class="tab-btn" type="button" data-tab="t-oss">4. 固件开源与大模型权重（18 类协议审厂清障）</button>
+    </div>
+
+    <!-- PANEL 1 -->
+    <div class="tab-panel active" id="t-msa">
+      <div class="clause-col">
+        <div class="clause-col-head">
+          <h3>算法概率属性、12 个月赔偿封顶与反模型蒸馏条款</h3>
+          <div class="lang-switch">
+            <button class="lang-btn active" type="button" data-pane="msa-cn">微创修订对照（中）</button>
+            <button class="lang-btn" type="button" data-pane="msa-en">可直接替换英文条款</button>
+          </div>
+        </div>
+        <div class="lang-pane active" id="msa-cn">
+          <p><strong>赔偿上限微创改法：</strong><del>供应商应赔偿买方因产品故障或迟延交付遭受的全部直接损失、产线停工损失及商业利润损失，且不设赔偿限额。</del> <ins>任一方均不对利润损失、产线中断或间接损害承担责任；供应商在本协议项下（含违约、侵权或产品责任）的累计赔偿总额，以索赔事由发生前 12 个月买方就涉案产品实际支付的价款总额为上限（适用强制法禁止限制人身伤亡或故意、重大过失责任的除外）。</ins></p>
+          <p><strong>底层 IP 与反蒸馏保护：</strong><del>履行本协议过程中产生之定制功能、参数调优及衍生模型知识产权归买方所有。</del> <ins>履行过程中对供应商通用底盘、核心关节、基础算法模型与 SDK 所作的任何改进、参数优化及衍生权重归供应商独占所有；买方不得对固件与模型进行反编译、权重提取，亦不得利用系统输出开展提示词蒸馏（Model Distillation）训练竞争性模型。</ins></p>
+          <p><strong>算法概率运行与现场安全：</strong><ins>买方知悉视觉感知与自主导航系基于概率统计模型运行，除技术规格书明示指标外不作零误差默示保证；买方须按《安全操作手册》保留急停与人工监督，不得擅自关闭限速、碰撞检测或地理围栏。</ins></p>
+        </div>
+        <div class="lang-pane" id="msa-en">
+          <p><strong>Limitation of Liability:</strong> To the maximum extent permitted by applicable law, neither Party shall be liable for any lost profits, business interruption, or indirect or consequential damages. Supplier's aggregate cumulative liability arising out of or relating to this Agreement shall not exceed the total fees actually paid by Customer for the affected Product during the twelve (12) months immediately preceding the event giving rise to liability, except where mandatory law prohibits limitation for personal injury, death, fraud, or willful misconduct.</p>
+          <p><strong>Foreground IP &amp; Anti-Distillation:</strong> Any enhancements, derivative model weights, or improvements to Supplier's chassis, core actuators, foundational AI models, or SDKs conceived during performance shall vest exclusively in Supplier. Customer shall not reverse engineer, extract model weights, or conduct systematic output distillation to train competing models.</p>
+        </div>
+      </div>
+      <div class="tactic-col">
+        <div class="tactic-item">
+          <h4>为什么欧美大客户愿意接受这套改法？</h4>
+          我们不硬删客户关心的“人身伤亡与故意重大过失例外”（保留该法定例外符合欧美商业惯例，外方法务不会抵触），从而顺利换取对方同意排除产线停工间接损失并将常规商业索赔封顶在 12 个月实付订单额内。
+        </div>
+        <div class="tactic-item">
+          <h4>定制开发怎么防止把看家本领卖断？</h4>
+          采用“底层平台与上层应用二分法”：明确只有完全脱离供应商核心控制栈、专属于买方特定业务流程的外观或脚本才归买方，凡涉及底盘、关节控制与基础模型的优化一律归我方，保住向全球其他客户继续销售的自由。
+        </div>
+        <div class="tactic-item">
+          <h4>交付给销售的是什么？</h4>
+          一份直接在客户英文原稿上生成 Word 原生修订痕迹（署名 <code>锦天城</code>）的回传件，外加一页中文《必争条款与可让步幅度说明》。
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 2 -->
+    <div class="tab-panel" id="t-poc">
+      <div class="clause-col">
+        <div class="clause-col-head">
+          <h3>海外现场试点（POC 样机）风险隔离与工况遥测回流条款</h3>
+          <div class="lang-switch">
+            <button class="lang-btn active" type="button" data-pane="poc-cn">微创修订对照（中）</button>
+            <button class="lang-btn" type="button" data-pane="poc-en">可直接替换英文条款</button>
+          </div>
+        </div>
+        <div class="lang-pane active" id="poc-cn">
+          <p><strong>按现状试用与公众隔离：</strong><ins>POC 测试样机所有权归供应商所有，按“现状（AS-IS）”提供且仅限买方在指定封闭测试区开展非商业内部评估，不适用量产级可用性（SLA）承诺。跨境发运以办妥出口许可及 ATA 单证册暂进手续为前提；尚未取得目标国全部量产准入认证的样机须由受训人员全程监护，严禁投入商业运营或向社会公众开放接触。</ins></p>
+          <p><strong>匿名工程遥测回流授权：</strong><del>测试期间设备生成的全部日志与数据归买方所有，试用结束后供应商须销毁一切记录且不得用于其他目的。</del> <ins>买方保留其业务数据及可识别个人数据的所有权；买方不可撤销地授权供应商采集并永久使用经不可逆匿名化处理的关节功耗、故障码、温度与避障统计遥测数据（不含任何个人数据或买方商业秘密），用于产品安全维护与基础运控算法优化，据此形成的模型参数归供应商独占。</ins></p>
+          <p><strong>现场视觉采集责任划分：</strong><ins>样机含摄像头或拾音模块的，买方作为测试现场数据控制者负责张贴醒目监控告知标识并取得现场员工与访客在 GDPR、美国伊利诺伊 BIPA 或当地隐私法下的合法授权。</ins></p>
+        </div>
+        <div class="lang-pane" id="poc-en">
+          <p><strong>AS-IS Evaluation &amp; Zero Public Exposure:</strong> Title to Evaluation Units remains exclusively with Supplier. Units are provided strictly "AS-IS" for internal, non-commercial evaluation at the Designated Test Site. Where an Evaluation Unit is pre-certification, Customer undertakes to operate it solely within controlled industrial/laboratory areas under trained supervision with zero public exposure.</p>
+          <p><strong>Anonymized Telemetry License:</strong> Customer retains ownership of Customer Data, while granting Supplier a perpetual, irrevocable, royalty-free right to use irreversibly anonymized actuator telemetry, fault diagnostics, and statistical performance metrics to maintain safety and improve foundational algorithms. Acting as local Data Controller, Customer is responsible for on-site privacy signage and valid legal bases for site personnel.</p>
+        </div>
+      </div>
+      <div class="tactic-col">
+        <div class="tactic-item">
+          <h4>破解“不拿数据无法修 Bug，拿了数据被诉侵权”</h4>
+          把数据一分为二：含人脸、声纹和客户产线机密的“客户数据”严格走 DPA 留在本地；去除了身份特征的电机电流、故障码和避障统计定义为“匿名工程遥测”，光明正大拿回永久算法优化权。
+        </div>
+        <div class="tactic-item">
+          <h4>防住美国 BIPA 集体诉讼飞来横祸</h4>
+          带视觉传感器的机器人进入美国仓库或医院试点时，若未提前签书面同意采集人脸/步态，在伊利诺伊州每次违规可面临 1,000～5,000 美元法定索赔；合同明定买方作为现场控制者履行告知同意，切断连带追责。
+        </div>
+        <div class="tactic-item">
+          <h4>避免工程样机沦为“免费长工”</h4>
+          同步设定测试软件到期自动锁机条款，期满 10 个工作日内买方要么转签正式采购订单，要么按原包装退机并书面确认销毁测试固件。
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 3 -->
+    <div class="tab-panel" id="t-sanction">
+      <div class="clause-col">
+        <div class="clause-col-head">
+          <h3>双向出口管制先决条件、强制法安全港与国际仲裁条款</h3>
+          <div class="lang-switch">
+            <button class="lang-btn active" type="button" data-pane="san-cn">微创修订对照（中）</button>
+            <button class="lang-btn" type="button" data-pane="san-en">可直接替换英文条款</button>
+          </div>
+        </div>
+        <div class="lang-pane active" id="san-cn">
+          <p><strong>出口许可交货先决条件：</strong><ins>本协议项下硬件、核心零部件、软件及技术资料的跨境交付，以依法取得中华人民共和国及其他具合法管辖权政府部门的出口许可或完成出口前登记为先决条件；因政府审批周期或管制清单调整导致延期或无法交付的，不构成供应商违约。</ins></p>
+          <p><strong>强制法冲突双向安全港：</strong><del>供应商保证全面遵守买方注册国及第三国发布的一切单边制裁与禁运指令，否则买方有权立即索赔解约。</del> <ins>本协议任何合规条款的解释与履行，均不得要求任一方违反其注册地、主要营业地或货物原产地具有强制效力的法律（含《中华人民共和国反外国制裁法》及阻断办法）；如不同法域强制性规定发生直接冲突经 30 日诚信协商仍无法履行的，任一方可书面终止受影响订单且互不承担违约赔偿责任。</ins></p>
+          <p><strong>衔接 2026 新仲裁法与紧急禁令：</strong><ins>根据《联合国国际货物销售合同公约》（CISG）第六条明确排除该公约适用；争议提交香港国际仲裁中心（HKIAC）或新加坡国际仲裁中心（SIAC）仲裁，明确指定仲裁地（Seat of Arbitration）为香港或新加坡，并保留任一方向有管辖权法院申请知识产权与商业秘密临时禁令的权利。</ins></p>
+        </div>
+        <div class="lang-pane" id="san-en">
+          <p><strong>Export Authorization Condition Precedent:</strong> Where governmental export license or pre-export registration is required under PRC or other lawfully applicable export control laws, Supplier's delivery obligation is strictly conditioned upon receipt of such authorization, and governmental review delays or policy changes shall not constitute a breach.</p>
+          <p><strong>Mandatory Law Conflict Safe Harbor:</strong> Nothing in this Agreement shall require either Party to act in violation of mandatory laws of its jurisdiction of incorporation, principal place of business, or origin of Contract Items (including the PRC Anti-Foreign Sanctions Law). Upon direct conflict of mandatory laws failing good-faith resolution within thirty (30) days, either Party may terminate the affected order without breach liability.</p>
+        </div>
+      </div>
+      <div class="tactic-col">
+        <div class="tactic-item">
+          <h4>化解中外制裁条款“两头受气”难题</h4>
+          欧洲与跨国买方常要求签署单边制裁兜底条款，照签违反国内《反外国制裁法》第十二条，硬拒又拿不到订单。改用国际通行的“强制法冲突安全港”中性表述，法理对等、外方合规部门普遍认可。
+        </div>
+        <div class="tactic-item">
+          <h4>堵住海外合同常见的三个争议漏洞</h4>
+          ① 依据 2026 年 3 月施行的新修订《仲裁法》第 81 条，写清“仲裁地（Seat）”防止管辖扯皮；② 显式排除 CISG 公约防意外适用；③ 保留法院临时禁令救济，海外一旦发生代码或图纸泄密可第一时间向当地法院申请禁令止损。
+        </div>
+        <div class="tactic-item">
+          <h4>同步防范海外渠道反垄断与代理赔偿</h4>
+          欧盟经销合同严防固定最低转售价（RPM）触犯 VBER 反垄断重罚；德、法、印尼合同明示独立买断转售而非商业代理，避免解约时被索要高额代理商誉补偿。
+        </div>
+      </div>
+    </div>
+
+    <!-- PANEL 4 -->
+    <div class="tab-panel" id="t-oss">
+      <div class="clause-col">
+        <div class="clause-col-head">
+          <h3>18 类开源代码、学术数据集与大模型权重审厂清理清单</h3>
+        </div>
+        <div class="lang-pane active">
+          <p><strong>第一级 · 严禁直接混用（6 类高危协议，大客户审厂与融资尽调必查）：</strong><br>
+          ① <code>GPL-3.0 / GPL-2.0</code>：与闭源运动控制固件或 SDK 紧耦合分发将触发衍生源码公开义务，且 GPL-3.0 反硬件锁定条款与欧盟 CRA 安全启动机制直接冲突；<br>
+          ② <code>AGPL-3.0 / SSPL-1.0</code>：云端 SaaS 与远程机器人云控平台头号隐患——即使不向客户发安装包，仅通过网络交互提供服务即触发服务端全栈代码开源义务；<br>
+          ③ <code>CC-BY-NC-4.0</code> 与 <code>无 LICENSE 仓库</code>：研发用非商用学术视觉/遥操作数据集训练商用模型，或直接拷贝 GitHub/HuggingFace 无许可证代码（法律默认保留全部著作权），直接导致整代模型权属受污染。</p>
+          <p><strong>第二级 · 严守隔离与下游传递（7 类有条件商用协议）：</strong><br>
+          <code>LGPL-2.1/3.0</code>（嵌入式固件须采用动态链接，静态编译未留可重链接文件即违约）、<code>Llama 社区许可</code>（核对 7 亿月活、Built with Llama 署名、禁止蒸馏训练非 Llama 模型及欧盟多模态限制条款）、<code>DeepSeek / Gemma 模型许可</code>（向客户再分发权重或微调模型须同步传递禁止用途附件）、<code>BSL-1.1</code>（转换日前禁用于竞争性生产托管）。</p>
+          <p><strong>第三级 · 商用友好与随货 SBOM 留痕（5 类白名单协议）：</strong><br>
+          <code>Apache-2.0</code>、<code>MIT</code>、<code>BSD-3-Clause</code>（ROS/ROS2 核心常用，须全量扫描第三方功能包依赖树防夹带 GPL，且禁止借原科研机构名义背书宣传）、<code>Qwen（Apache-2.0 版）</code>（严格区分可商用 Apache 版与禁止商用的 Research 版）。</p>
+        </div>
+      </div>
+      <div class="tactic-col">
+        <div class="tactic-item">
+          <h4>不用推翻重写代码，给研发可落地的微创隔离方案</h4>
+          查出 GPL 或 LGPL 依赖并非只能全部重写——我们配合研发架构师通过独立进程标准通信（IPC / Socket）物理隔离进程调用、替换 MIT/Apache 等效库或评估商业双许可采购，以最小研发改动解除传染风险。
+        </div>
+        <div class="tactic-item">
+          <h4>直接产出跨国大客户审厂要的两份台账</h4>
+          帮企业建好标准化的<strong>《软件物料清单（SBOM）》</strong>与<strong>《AI 训练数据来源合规台账》</strong>，既满足欧盟 CRA 法定随货义务，又能在欧美车厂采购合规审查与股权融资尽调时直接交卷。
+        </div>
+        <div class="tactic-item">
+          <h4>研发实况与商务合同承诺严格匹配</h4>
+          把研发真实的开源清理结果与对外销售合同中的“开源无传染保证条款”精准挂钩，绝不让销售对外签下研发做不到的盲目保证。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ACT 5 · DARK TILE: 10-COUNTRY PLAYBOOK & FEE CUTTING ==================== -->
+<section class="tile-dark" id="global-pmo">
+  <div class="container">
+    <div class="sec-head">
+      <h2>十国落地关键暗礁一张表看透，并由中国律师帮您把海外律所费用砍掉一半</h2>
+      <p class="sec-lead">无论主力市场在北美、欧洲还是东南亚五国，先把准入持证人、数据红线、外资股比和劳动解雇代价摸清，再用标准化招标锁定当地持牌律所的封顶价格。</p>
+    </div>
+
+    <div class="bi-strip">
+      <div class="dark-sheet">
+        <h3>中国出口侧与美国市场四项实操红线</h3>
+        <ul class="dark-list">
+          <li><strong>中国两用物项与 AI 技术登记：</strong>除 2026 年第 63 号腿式机器人外，2025 年第 18 号（含镝/铽重稀土永磁）持续有效，2026 年第 48 号要求 23 项前沿 AI 等技术出口前经商务部平台临时登记；最终用户核查档案须留存满 5 年。</li>
+          <li><strong>美国 EAR、关联方规则与 232 调查：</strong>核查美源受控芯片占比（15 CFR 734.4）及 2027-01-10 暂停届满的 BIS 50% 关联方规则；紧盯第 11077 号公告机器人 232 调查 180 日谈判期。</li>
+          <li><strong>美国安规与激光雷达通关误区：</strong>工业与商用机器人对标 UL 1740 / UL 3300；带激光雷达须按 FDA 21 CFR 1040.10 提交报告获取 Accession Number（此编号为通关必备回执，严禁对外虚假宣传为“获 FDA 批准认证”以防 FTC 重罚）。</li>
+          <li><strong>美国生物识别与州级 AI 执法：</strong>严防伊利诺伊 BIPA 人脸/声纹集体诉讼（P.A. 103-0769 修法后按人头计仍极具杀伤力），落实加州 CCPA 与科罗拉多 SB 26-189 告知退出机制。</li>
+        </ul>
+      </div>
+
+      <div class="dark-sheet">
+        <h3>欧盟、英国与加拿大落地四项必办工作</h3>
+        <ul class="dark-list">
+          <li><strong>欧盟 AI 法案与新机械法规双轨并进：</strong>清除职场/校园情绪识别禁区，补齐 Art.50 生成内容标识；将 2027-01-20 强制实施的新机械法规评审与高风险 AI 安全组件文档统筹准备，避免两次花钱认证。</li>
+          <li><strong>欧盟双代表委任与 24h 漏洞响应：</strong>非欧盟联网硬件销欧须依法委任欧盟授权代表、GDPR 第 27 条数据代表及 Data Act 法定代表人，并建立 CRA 24 小时早期预警通报机制。</li>
+          <li><strong>英国 PSTI 联网安全与反贿赂抗辩：</strong>销英消费类联网硬件须随附 PSTI 合规声明并公示最短安全更新支持期；按英国《反贿赂法》第 7 条建立商业组织“充分合规程序”抗辩制度。</li>
+          <li><strong>加拿大双语硬门槛与魁北克 PIA：</strong>安规须带小写 c 标识（cULus / cETLus），无线标签须英法双语；进入魁北克须符合 Bill 96 法语视觉优先级不低于英语的强制要求，以及 Law 25 数据出境前书面隐私影响评估。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sea-wrap">
+      <table class="sea-tbl">
+        <thead>
+          <tr>
+            <th style="width:12%;">东南亚国家</th>
+            <th style="width:28%;">无线与安全准入（均须当地主体持证）</th>
+            <th style="width:29%;">个人数据新法与数字监管</th>
+            <th style="width:31%;">设立公司、外资股比与用工致命暗礁</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>新加坡</strong><br><span style="font-size:12px;color:#a1a1a6;">区域控股与结算</span></td>
+            <td><strong>IMDA</strong> 无线登记（须新加坡持牌交易商申办，3～6 周）；<strong>CPSR</strong> 安全标；工业机器人适用 WSH 安全评估。</td>
+            <td><strong>PDPA</strong>：强制设 DPO，重大泄露 <strong>3 自然日</strong>通报，最高罚当地营收 10% 或 100 万新元；年底前停用 NRIC 认证。</td>
+            <td><strong>Pte. Ltd.</strong> 首选区域控股、IP 持有与 <strong>SIAC 仲裁地</strong>；须至少 1 名常驻董事；严守新加坡战略物资转运许可管制。</td>
+          </tr>
+          <tr>
+            <td><strong>马来西亚</strong><br><span style="font-size:12px;color:#a1a1a6;">研发与供应链</span></td>
+            <td><strong>MCMC / SIRIM</strong> 射频认证（本地注册主体持证贴标）；<strong>ST 能源委员会</strong>电源适配器 COA（6～10 周）。</td>
+            <td><strong>PDPA 2024 修法（Sec. 12B 已生效）</strong>：云端/运维数据处理者首次直接担责；强制 DPO；超千人泄露 <strong>72 小时</strong>通报。</td>
+            <td><strong>MACC 第 17A 条</strong>规定商业组织反贿赂严格责任；<strong>劳动法严禁无正当理由解雇</strong>，违者面临复职或最高 24 个月回溯薪资赔偿。</td>
+          </tr>
+          <tr>
+            <td><strong>泰国</strong><br><span style="font-size:12px;color:#a1a1a6;">制造与 BOI 免税</span></td>
+            <td><strong>NBTC</strong> 无线认证（本地持证商）；<strong>TISI</strong> 强制电气与电池标准（部分涉审厂，周期 6～14 周）。</td>
+            <td><strong>泰国 PDPA</strong>：类 GDPR 架构，泄露 <strong>72 小时</strong>通报，跨境传输适用东盟标准合同条款或适配协议。</td>
+            <td>服务与贸易原则限外资 49%，<strong>科技与高端制造优先申办 BOI 拿 100% 外资持股与免税优惠</strong>；法定遣散费最高达 400 天工资。</td>
+          </tr>
+          <tr>
+            <td><strong>越南</strong><br><span style="font-size:12px;color:#a1a1a6;">代工制造与本地化</span></td>
+            <td><strong>科技部 MOST</strong>（已合并原 MIC）统一归口 <strong>CR 标志</strong>（废除旧 ICT 标）；带摄像头硬件关注 <strong>QCVN 135</strong> 网安国标。</td>
+            <td><strong>2026-01-01 新《个人数据保护法》（91/2025）与 356 号令</strong>：取代旧 13 号令，须向公安部报备 DPIA 与跨境评估档案。</td>
+            <td>设立 LLC 先办 IRC 再办 ERC；<strong>劳务派遣实行持牌准入，严防误用无资质名义雇主（EOR）</strong>；在越代工转口欧美须留足实质加工凭据。</td>
+          </tr>
+          <tr>
+            <td><strong>印尼</strong><br><span style="font-size:12px;color:#a1a1a6;">大型终端与政企市场</span></td>
+            <td><strong>KOMDIGI 下属 DJID</strong>（原 SDPPI，境外实验室过渡期 2026-12-31 届满）；<strong>SNI</strong> 安规；政企招标常设 <strong>TKDN</strong> 本地含率。</td>
+            <td><strong>PDP Law（27/2022）</strong>：72 小时通报、最高罚年营收 2% 并设刑责；境外云控与 App 须办 <strong>私有 PSE 登记</strong>防封网。</td>
+            <td>外资 <strong>PT PMA</strong> 每类 5 位行业码须承诺超 100 亿印尼盾投资计划；<strong>与印尼主体签约必须备印尼语版本</strong>（双语约定英文优先），否则面临合同无效风险。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pmo-grid">
+      <div class="pmo-item">
+        <h4><span>01</span>专利 FTO 前置收敛</h4>
+        正式不侵权意见书须由目标国持牌专利律师签发（抗辩美国故意侵权三倍赔偿的关键护盾），但先由中国律师与研发拆出丝杠、灵巧手、SLAM 等高危模块编好《FTO 范围书》，拒绝按小时盲查通用零件。
+      </div>
+      <div class="pmo-item">
+        <h4><span>02</span>双语 RFP 多所封顶比价</h4>
+        拒绝依赖单一高价外所。按“重大诉讼选综合大所、日常认证与用工选当地精品所”原则，向 2～3 家候选所同步发标，强制要求提供分阶段固定总价或封顶报价。
+      </div>
+      <div class="pmo-item">
+        <h4><span>03</span>两页英文指令书卡住工时</h4>
+        绝不把杂乱中文资料直接丢给老外。由中国律师先把商业背景与初筛事实浓缩为 2～3 页英文指令书，精确限定仅回答关键当地法问题，把好钢花在刀刃上。
+      </div>
+      <div class="pmo-item">
+        <h4><span>04</span>账单挤水分 ＋ 72h 应急</h4>
+        逐单剔除未经批准的多人旁听参会与初级律师学习工时，并把英文意见转化为中文拍板方案；遇海外警告函、德国展会禁令（提前备保护函）或美国 337 调查，72 小时内启动证据保全与应诉统筹。
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ACT 6 · TANGIBLE DELIVERABLES BY ROLE ==================== -->
+<section class="tile-parchment" id="deliverables">
+  <div class="container">
+    <div class="sec-head">
+      <h2>拒绝束之高阁的法条汇编，合作后四个部门直接上手的实战工具</h2>
+      <p class="sec-lead">每一份交付文件都按收件人的日常工作场景定制，拿过去当天就能排期、改合同、过审厂、报海关。</p>
+    </div>
+
+    <div class="role-grid">
+      <div class="role-card">
+        <div class="role-who">交付给 CEO 与业务负责人</div>
+        <h3>《全球出海合规体检与 90 / 180 / 365 天落地方案报告》</h3>
+        <p>开篇一页决策速览直接回答“哪款产品现在能发、哪款必须先办证或调参数、今年合规预算先花在哪三件事上”；正文完整覆盖目标市场准入、数据路径、双向出口管制与阶段路线图，待公司拍板或需东道国律师确认事项全部清晰标出。</p>
+      </div>
+
+      <div class="role-card">
+        <div class="role-who">交付给海外销售与商务团队</div>
+        <h3>Word 原生修订留痕英文合同 ＋ 八组中英双语防御条款库</h3>
+        <p>覆盖软硬件销售 MSA、海外 POC 试点、算法 SDK 授权、云端 SaaS、海外代工联合研发及渠道经销六类主力海外交易。直接在客户原稿上生成可外发的微创修订版（统一署名 <code>锦天城</code>），并配套中文风险分级与谈判退让口径。</p>
+      </div>
+
+      <div class="role-card">
+        <div class="role-who">交付给研发、算法与认证工程师</div>
+        <h3>两用物项参数核销表 ＋ 开源与模型清理单 ＋ 随货 SBOM 模板</h3>
+        <p>把抽象的出口管制公告和欧盟 CRA 法规翻译成工程师一眼能测的数值表格与 18 类开源协议处置清单（哪几个库做进程隔离、哪套非商用数据集须剥离、哪些保留 NOTICE 声明），一次建好应对欧美大客户审厂的技术合规档案。</p>
+      </div>
+
+      <div class="role-card">
+        <div class="role-who">交付给法务、关务与财务团队</div>
+        <h3>7-Sheet 全球出海总控管理台账 ＋ 海外律所招标函与季度内训</h3>
+        <p>一张七页签联动 Excel 管住全局（高管看板、监管时间窗倒计时、十国准入与 ODI 任务、开源核销、合同台账、海外律所四维比价预算审核表、以及逐条列明官方公报核验状态与原文链接的法规台账），配套双语海外律所 RFP、FTO 范围书及研发/销售季度合规内训。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ACT 7 · THREE COOPERATION TIERS ==================== -->
+<section class="tile-white" id="packages">
+  <div class="container">
+    <div class="sec-head">
+      <h2>三种阶梯合作方案，先花两周低门槛摸清风险家底再按需长年护航</h2>
+      <p class="sec-lead">无论贵司正准备发运第一批海外测试样机，还是已经在欧美与东南亚铺开销售团队，都可以按当前最紧迫的需求灵活起步。</p>
+    </div>
+
+    <div class="tier-grid">
+      <!-- Tier 1 -->
+      <div class="tier-card">
+        <div>
+          <div class="tier-label">方案一 · 1～2 周快速交付（固定总价）</div>
+          <h3>出海前哨合规诊断与跨年窗口核查</h3>
+          <div class="tier-fit">适合即将发运海外 POC 样机、准备赴欧美参展，或希望先用低门槛预算摸清产品与合同隐患的企业。</div>
+          <ul class="tier-items">
+            <li><strong>主力产品十国风险摸底：</strong>核查中美出口管制（含 12 月 29 日机器人新规）、目标国认证周期与数据合规红线。</li>
+            <li><strong>开源与大模型高危扫描：</strong>排查固件 GPL/AGPL 传染隐患与非商用训练数据集瑕疵。</li>
+            <li><strong>全套决策报告与七表台账：</strong>交付《全球出海合规体检与体系方案报告》及 7-Sheet 整改与法规核验台账。</li>
+            <li><strong>管理层闭门汇报答疑：</strong>1 场面向创始团队、研发与销售负责人的线上或现场诊断汇报会。</li>
+          </ul>
+        </div>
+        <div class="tier-foot"><strong>费用抵扣机制：</strong>诊断满意后升级签约年度常年法律顾问，本项诊断费用可按约定比例直接抵扣年度顾问费。</div>
+      </div>
+
+      <!-- Tier 2 (Recommended Dark Card) -->
+      <div class="tier-card recommended">
+        <div>
+          <div class="tier-label">方案二 · 最受成长期硬科技企业欢迎</div>
+          <h3>“出海虚拟总法务官”年度常年法律顾问</h3>
+          <div class="tier-fit">对标替代 110～150 万元自招法务专家预算（设基础、标准、尊享三档），全年充当企业的外部出海总法务部。</div>
+          <ul class="tier-items">
+            <li><strong>日常涉外英文/双语合同微创审改：</strong>快速响应海外大客户采购、POC、SDK 授权与渠道协议修订及谈判支持。</li>
+            <li><strong>新品出运前常态化快筛：</strong>每款新机型或新版本出货前，完成中国出口管制参数核对与欧美包装文档合规快筛。</li>
+            <li><strong>全球监管月度预警与季度内训：</strong>按月推送与贵司产品强相关的十国新规简报；每季度开展 1 场研发、销售或供应链专项培训。</li>
+            <li><strong>全年海外本地律所砍价统筹（PMO）：</strong>免费出具海外所双语招标函（RFP）、锁定封顶报价、签发英文指令书并审核核减境外账单。</li>
+          </ul>
+        </div>
+        <div class="tier-foot"><strong>核心回报：</strong>用不到单名高管法务一半的确定性预算，换取多专业律师团队全年护航与大幅压降的境外律所账单。</div>
+      </div>
+
+      <!-- Tier 3 -->
+      <div class="tier-card">
+        <div>
+          <div class="tier-label">方案三 · 按重大商业节点独立启动</div>
+          <h3>四项纵深里程碑法律专项</h3>
+          <div class="tier-fit">适合进入海外实体落户、大批量欧美认证上市、核心产品专利防御或突发监管稽查阶段的企业。</div>
+          <ul class="tier-items">
+            <li><strong>专项 A · 全球合规体系 0 到 1 建制：</strong>定制出口管制、反商业贿赂、反垄断、商业秘密等 6 套内控制度及 6 类双语标准合同母版库。</li>
+            <li><strong>专项 B · ODI 备案与海外设司统筹：</strong>办理发改委 49 号令等境内全套 ODI 登记，统筹新加坡控股及美、欧、东南亚子公司设立与用工架构。</li>
+            <li><strong>专项 C · 欧美产品文档逐行审校与数据出境：</strong>发厂印刷前逐行审改欧美英加说明书、铭牌与彩盒，办理中国个人信息/重要数据出境合规手续。</li>
+            <li><strong>专项 D · 专利 FTO 统筹与 72h 争议应急：</strong>核心模块收敛与美欧专利所 FTO 比价管理，海外侵权警告函、展会禁令与 337 调查应急处置。</li>
+          </ul>
+        </div>
+        <div class="tier-foot"><strong>计费方式：</strong>按里程碑阶段明确固定报价或封顶预算；所有境外律所、专利所及检测机构第三方费用由客户直付、本所把关。</div>
+      </div>
+    </div>
+
+    <p class="fine-note">
+      <strong>跨法域执业协作说明：</strong>上海市锦天城（深圳）律师事务所为中国内地执业律师机构。本方案涉及欧美英加及东南亚五国之内容属前置合规架构规划、风险筛查与跨境项目统筹；产品物理安规与射频符合性以认可检测实验室实测报告为准，目标国当地法律终局意见及正式专利 FTO 不侵权法律意见书由本所协助遴选的东道国持牌律师或专利代理师确认出具。
+    </p>
+  </div>
+</section>
+
+<!-- ==================== INLINE WECHAT CONVERSION BLOCK ==================== -->
+<section class="tile-black wechat-contact" id="contact">
+  <div class="container">
+    <div class="cta-wrap">
+      <div>
+        <h2>发运下一台海外样机或签下一份英文大单前，先和李成律师聊 15 分钟</h2>
+        <p>不用先准备复杂的尽调表格。您只需要把一款主力出海产品的规格简介（或官网链接）、拟开拓的目标国家，或者手头正在谈的一份英文商务合同发过来，我们就能先帮您点出最紧迫的合规盲区与最省钱的解决路径。</p>
+        <div class="cta-steps">
+          <div><strong>第一步</strong>微信扫码添加李成律师，备注「硬科技出海 ＋ 企业简称」</div>
+          <div><strong>第二步</strong>开展 15～30 分钟线上业务快诊，明确跨年窗口风险与合同核心漏洞</div>
+          <div><strong>第三步</strong>按贵司实际出海节奏，定制两周前哨诊断或年度“出海虚拟总法务官”顾问方案</div>
+        </div>
+      </div>
+
+      <div class="qr-panel">
+        <div class="qr-frame">
+          <img src="/wechat-li-cheng.jpg" alt="扫码添加李成律师微信">
+        </div>
+        <div class="qr-title">联系李成律师</div>
+        <div class="qr-sub">扫码添加微信（备注「硬科技出海」）<br>上海市锦天城（深圳）律师事务所</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== QUICK WECHAT MODAL (FOR STICKY NAV & HERO CTA) ==================== -->
+<div class="modal" id="wechatModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="预约硬科技出海合规诊断">
+  <div class="modal-box">
+    <div class="modal-top">
+      <span>1 对 1 出海业务快诊预约</span>
+      <button class="modal-close" id="closeModalBtn" type="button">关闭</button>
     </div>
     <h3>联系李成律师</h3>
-    <p>微信扫码添加好友，备注「硬科技出海 FDE」即可预约出海合规诊断、涉外商事合同审查或出海虚拟总法务官年度顾问方案沟通。</p>
-    <div class="wechat-qr-wrap">
+    <p>微信扫码添加好友，备注「硬科技出海」，可发送 1 款拟出海产品简介或 1 份在谈英文合同预约针对性诊断与合作方案沟通。</p>
+    <div class="qr-frame" style="border:1px solid rgba(0,0,0,0.08);">
       <img src="/wechat-li-cheng.jpg" alt="李成律师微信二维码">
     </div>
-    <p class="wechat-note">上海市锦天城（深圳）律师事务所 · 李成律师法律AI工作站</p>
+    <p style="margin:8px 0 0;font-size:12.5px;color:var(--subtle);">上海市锦天城（深圳）律师事务所 · 李成律师法律AI工作站</p>
   </div>
 </div>
 
 <script>
 (() => {
-  const STAGE_W = 1600, STAGE_H = 900;
-  const stage = document.getElementById('stage');
-  const viewport = document.getElementById('viewport');
-  const slides = Array.from(document.querySelectorAll('.slide'));
-  const total = slides.length;
-  let current = 0;
-
-  const progressFill = document.getElementById('progressFill');
-  const counterBtn = document.getElementById('counterBtn');
-  const prevBtn = document.getElementById('prevBtn');
-  const nextBtn = document.getElementById('nextBtn');
-  const overview = document.getElementById('overview');
-  const ovGrid = document.getElementById('ovGrid');
+  /* ===== Theme Toggle (Synced with VitePress Appearance) ===== */
   const themeBtn = document.getElementById('themeBtn');
-  const wechatModal = document.getElementById('wechatModal');
-
-  function fitStage() {
-    if (window.innerWidth <= 720) {
-      stage.style.transform = 'none';
-      return;
-    }
-    const scale = Math.min(window.innerWidth / STAGE_W, window.innerHeight / STAGE_H);
-    stage.style.transform = `scale(${scale})`;
-  }
-  window.addEventListener('resize', fitStage);
-  document.addEventListener('fullscreenchange', () => setTimeout(fitStage, 60));
-  fitStage();
-
-  const pad = (n) => String(n).padStart(2, '0');
-
-  /* ===== Theme Toggle ===== */
   function syncThemeLabel() {
     themeBtn.textContent = document.documentElement.classList.contains('dark') ? '浅色' : '深色';
   }
-  const savedTheme = localStorage.getItem('vitepress-theme-appearance');
-  if (savedTheme === 'dark') document.documentElement.classList.add('dark');
+  try {
+    if (localStorage.getItem('vitepress-theme-appearance') === 'dark') {
+      document.documentElement.classList.add('dark');
+    }
+  } catch {}
   syncThemeLabel();
 
   themeBtn.addEventListener('click', () => {
@@ -2997,141 +1841,66 @@
     syncThemeLabel();
   });
 
-  /* ===== Overview Grid & Slide Navigation ===== */
-  function renderOverview() {
-    ovGrid.innerHTML = '';
-    slides.forEach((s, idx) => {
-      const btn = document.createElement('button');
-      btn.className = 'ov-item' + (idx === current ? ' current' : '');
-      btn.innerHTML = `<div class="ov-num">SLIDE ${pad(idx + 1)}</div><div class="ov-name">${s.dataset.title || ''}</div>`;
-      btn.addEventListener('click', () => {
-        goTo(idx);
-        overview.classList.remove('open');
+  /* ===== Product-Type Regulatory Countdown Filter ===== */
+  const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+  const dlRows = Array.from(document.querySelectorAll('.dl-row'));
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const f = btn.dataset.filter;
+      filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
+      dlRows.forEach((row) => {
+        if (f === 'all') {
+          row.classList.remove('is-hidden');
+        } else {
+          const tags = (row.dataset.tags || '').split(/\s+/);
+          row.classList.toggle('is-hidden', !tags.includes(f));
+        }
       });
-      ovGrid.appendChild(btn);
     });
-  }
+  });
 
-  function goTo(index) {
-    if (index < 0 || index >= total) return;
-    current = index;
-    slides.forEach((s, idx) => {
-      s.classList.toggle('active', idx === current);
+  /* ===== Contract & Open-Source 4-Tab Workbench ===== */
+  const tabBtns = Array.from(document.querySelectorAll('.tab-btn'));
+  const tabPanels = Array.from(document.querySelectorAll('.tab-panel'));
+  tabBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const targetId = btn.dataset.tab;
+      tabBtns.forEach((b) => b.classList.toggle('active', b === btn));
+      tabPanels.forEach((p) => p.classList.toggle('active', p.id === targetId));
     });
-    const isCover = slides[current].dataset.cover === '1';
-    viewport.classList.toggle('is-cover', isCover);
-    document.body.classList.toggle('on-dark-slide', isCover);
-    progressFill.style.width = `${((current + 1) / total) * 100}%`;
-    counterBtn.textContent = `${pad(current + 1)} / ${pad(total)}`;
-    prevBtn.disabled = current === 0;
-    nextBtn.disabled = current === total - 1;
-    if (window.innerWidth <= 720) viewport.scrollTop = 0;
-    history.replaceState(null, '', `#slide-${current + 1}`);
-  }
-
-  prevBtn.addEventListener('click', () => goTo(current - 1));
-  nextBtn.addEventListener('click', () => goTo(current + 1));
-
-  counterBtn.addEventListener('click', () => {
-    renderOverview();
-    overview.classList.add('open');
-  });
-  document.getElementById('ovClose').addEventListener('click', () => overview.classList.remove('open'));
-  overview.addEventListener('click', (e) => { if (e.target === overview) overview.classList.remove('open'); });
-
-  const openWechat = () => {
-    wechatModal.classList.add('open');
-    wechatModal.setAttribute('aria-hidden', 'false');
-  };
-  const closeWechat = () => {
-    wechatModal.classList.remove('open');
-    wechatModal.setAttribute('aria-hidden', 'true');
-  };
-  document.getElementById('contactBtn')?.addEventListener('click', openWechat);
-  document.getElementById('closingContactBtn')?.addEventListener('click', openWechat);
-  document.getElementById('closeWechatBtn')?.addEventListener('click', closeWechat);
-  wechatModal?.addEventListener('click', (e) => { if (e.target === wechatModal) closeWechat(); });
-
-  document.getElementById('fsBtn').addEventListener('click', () => {
-    if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
-    else document.exitFullscreen?.();
   });
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      if (wechatModal.classList.contains('open')) { closeWechat(); return; }
-      overview.classList.remove('open');
-      return;
-    }
-    if (wechatModal.classList.contains('open')) return;
-    if (e.key === 'g' || e.key === 'G') {
-      if (overview.classList.contains('open')) overview.classList.remove('open');
-      else { renderOverview(); overview.classList.add('open'); }
-      return;
-    }
-    if (overview.classList.contains('open')) return;
-    if (e.key === 'f' || e.key === 'F') document.getElementById('fsBtn').click();
-    else if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); goTo(current + 1); }
-    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); goTo(current - 1); }
-    else if (e.key === 'Home') goTo(0);
-    else if (e.key === 'End') goTo(total - 1);
-  });
-
-  let touchX = null;
-  document.addEventListener('touchstart', (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
-  document.addEventListener('touchend', (e) => {
-    if (touchX === null) return;
-    const dx = e.changedTouches[0].clientX - touchX;
-    if (Math.abs(dx) > 55) { if (dx < 0) goTo(current + 1); else goTo(current - 1); }
-    touchX = null;
-  }, { passive: true });
-
-  /* ===== Slide 06 Master-Detail Domain Switcher ===== */
-  const spotBtns = Array.from(document.querySelectorAll('[data-spot]'));
-  const inspPanes = Array.from(document.querySelectorAll('[data-insp]'));
-  function selectSpot(id) {
-    spotBtns.forEach((b) => b.classList.toggle('active', b.dataset.spot === id));
-    inspPanes.forEach((p) => p.classList.toggle('active', p.dataset.insp === id));
-  }
-  spotBtns.forEach((btn) => btn.addEventListener('click', () => selectSpot(btn.dataset.spot)));
-
-  /* ===== Slide 09 Bilingual Clause Switcher & Sub-Tabs ===== */
-  document.querySelectorAll('.mode-switch').forEach((sw) => {
-    const btns = sw.querySelectorAll('.mode-btn');
-    const st = sw.closest('.doc-stage');
+  /* ===== Bilingual Clause Language Switcher ===== */
+  document.querySelectorAll('.lang-switch').forEach((sw) => {
+    const btns = Array.from(sw.querySelectorAll('.lang-btn'));
+    const col = sw.closest('.clause-col');
     btns.forEach((btn) => {
       btn.addEventListener('click', () => {
-        btns.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        st.querySelectorAll('.clause-view').forEach((v) => v.classList.remove('active'));
-        const t = document.getElementById(btn.dataset.target);
-        if (t) t.classList.add('active');
+        btns.forEach((b) => b.classList.toggle('active', b === btn));
+        col.querySelectorAll('.lang-pane').forEach((p) => {
+          p.classList.toggle('active', p.id === btn.dataset.pane);
+        });
       });
     });
   });
 
-  document.querySelectorAll('.sub-tab').forEach((tab) => {
-    tab.addEventListener('click', () => {
-      const parent = tab.closest('.s-body');
-      parent.querySelectorAll('.sub-tab').forEach((t) => t.classList.remove('active'));
-      parent.querySelectorAll('.sub-pane').forEach((p) => p.classList.remove('active'));
-      tab.classList.add('active');
-      const target = document.getElementById(tab.dataset.sub);
-      if (target) target.classList.add('active');
-    });
+  /* ===== WeChat Modal Trigger ===== */
+  const modal = document.getElementById('wechatModal');
+  const openModal = () => {
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+  };
+  const closeModal = () => {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+  };
+  document.getElementById('navCtaBtn')?.addEventListener('click', openModal);
+  document.getElementById('heroCtaBtn')?.addEventListener('click', openModal);
+  document.getElementById('closeModalBtn')?.addEventListener('click', closeModal);
+  modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
   });
-
-  function syncFromHash() {
-    const m = location.hash.match(/^#slide-(\d+)$/);
-    if (m) {
-      const n = parseInt(m[1], 10) - 1;
-      goTo(n >= 0 && n < total ? n : 0);
-    } else {
-      goTo(0);
-    }
-  }
-  window.addEventListener('hashchange', syncFromHash);
-  syncFromHash();
 })();
 </script>
 </body>

@@ -224,6 +224,21 @@ for (const file of htmlFiles) {
   if ((isImmersive || isPrivateUtility) && !/<meta name="robots" content="noindex/.test(html)) {
     fail(`${route}: private or immersive page must be noindex`)
   }
+  const legacyFdeDecks = new Set(['/fde/contract-review/', '/fde/product-compliance/', '/fde/export-control/'])
+  if (route.startsWith('/fde/') && route !== '/fde/' && !legacyFdeDecks.has(route)) {
+    const radialCount = (html.match(/radial-gradient\(/gi) || []).length
+    if (radialCount > 2) fail(`${route}: decorative radial-gradient count (${radialCount}) exceeds anti-slop limit (<= 2)`)
+    if (/console-dots/i.test(html)) fail(`${route}: fake window .console-dots prohibited by anti-slop policy`)
+    const codeTagCount = (html.match(/class="[^"]*\bcode-tag\b[^"]*"/gi) || []).length
+    if (codeTagCount > 6) fail(`${route}: badge pill .code-tag count (${codeTagCount}) exceeds anti-slop limit (<= 6)`)
+    if (/独立担责/.test(html)) fail(`${route}: self-binding liability badge '独立担责' prohibited on public brochures`)
+    if (/单一事实源|传参载荷|画像隔离校验|双样本回归|docx_geo_check|0禁用词/.test(html)) {
+      fail(`${route}: internal AI script jargon must not appear on client-facing brochures`)
+    }
+    if (/linear-gradient\([^)]*(?:#8b5cf6|#7c3aed|#6366f1|#a855f7|#9333ea)/i.test(html)) {
+      fail(`${route}: purple/indigo AI gradient prohibited by anti-slop policy`)
+    }
+  }
   if (isImmersive) {
     for (const image of html.matchAll(/<img\b([^>]*)>/gi)) {
       const attributes = image[1]
