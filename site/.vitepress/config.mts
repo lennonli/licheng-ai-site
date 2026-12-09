@@ -138,6 +138,7 @@ export default defineConfig({
         { text: 'AI驱动的定制化合同审查系统', link: '/fde/contract-review/', target: '_self' },
         { text: '欧美英跨境产品合规审查系统', link: '/fde/product-compliance/', target: '_self' },
         { text: '中国境内出口管制合规筛查系统', link: '/fde/export-control/', target: '_self' },
+        { text: '硬科技与智能硬件全球出海合规系统', link: '/fde/tech-outbound/', target: '_self' },
         { text: '法律尽调报告专项', link: '/legal-dd-report/' }
       ] },
       { text: '实用工具', items: [
