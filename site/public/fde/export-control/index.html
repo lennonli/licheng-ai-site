@@ -1,0 +1,3743 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中国境内出口管制合规筛查系统 | 李成律师法律AI工作站</title>
+<meta name="description" content="面向中国出海制造企业、硬件科技公司与外贸合规团队，依托本地固化的十板块现行官方法规库、2026最新两用物项清单与209家官方实体名单，结合实物铭牌视觉核查、确定性引擎初筛与执业律师实质研判，在接单排产与报关出运前拦下无证出口、扣关与合规风险。">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://ai.licheng.uk/fde/export-control/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="中国境内出口管制合规筛查系统 | 李成律师法律AI工作站">
+<meta property="og:description" content="本地固化198份十板块现行官方法规与2026最新两用物项清单，结合视觉铭牌核查、确定性引擎与执业律师研判，在出运报关前拦下无证出口与扣关风险。">
+<meta property="og:url" content="https://ai.licheng.uk/fde/export-control/">
+<meta property="og:image" content="https://ai.licheng.uk/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="中国境内出口管制合规筛查系统 | 李成律师法律AI工作站">
+<meta name="twitter:image" content="https://ai.licheng.uk/og-image.jpg">
+<style>
+  /* ============================================================
+     Apple Design System + Apple Liquid Glass (iOS 26 / macOS 26 Tahoe)
+     Aligned with ai.licheng.uk DESIGN.md & Anti-Slop Visual Discipline
+     ============================================================ */
+  :root {
+    --bg: #f5f5f7;
+    --surface: #ffffff;
+    --surface-subtle: #fbfbfd;
+    --surface-recessed: #ededf0;
+    --ink: #1d1d1f;
+    --body: #333336;
+    --muted: #6e6e73;
+    --subtle: #86868b;
+    --blue: #0071e3;
+    --blue-link: #0066cc;
+    --blue-hover: #0077ed;
+    --blue-soft: rgba(0, 113, 227, 0.10);
+    --line: rgba(0, 0, 0, 0.08);
+    --line-strong: rgba(0, 0, 0, 0.14);
+
+    /* Semantic risk palette (Apple HIG) */
+    --err: #d70015;
+    --err-soft: rgba(255, 59, 48, 0.10);
+    --err-bg: #fff5f5;
+    --warn: #b25000;
+    --warn-soft: rgba(255, 149, 0, 0.13);
+    --warn-bg: #fffaf0;
+    --ok: #127038;
+    --ok-soft: rgba(52, 199, 89, 0.14);
+    --ok-bg: #f2fbf5;
+
+    /* Liquid Glass Light Tokens */
+    --lg-bg: rgba(255, 255, 255, 0.62);
+    --lg-bg-hover: rgba(255, 255, 255, 0.84);
+    --lg-bg-sheet: rgba(255, 255, 255, 0.82);
+    --lg-within: rgba(0, 0, 0, 0.055);
+    --lg-within-hover: rgba(0, 0, 0, 0.095);
+    --lg-shadow: 0 14px 38px rgba(0, 0, 0, 0.09), 0 2px 8px rgba(0, 0, 0, 0.045);
+    --lg-shadow-sheet: 0 32px 88px rgba(0, 0, 0, 0.24), 0 6px 20px rgba(0, 0, 0, 0.08);
+    --card-shadow: 0 2px 12px rgba(0, 0, 0, 0.035);
+    --spring: cubic-bezier(0.32, 0.72, 0, 1);
+
+    /* Blueprint surface tokens */
+    --bp-bg: #fafafc;
+    --bp-grid: rgba(0, 0, 0, 0.045);
+    --bp-stroke: rgba(29, 29, 31, 0.24);
+    --bp-panel: #ffffff;
+
+    --display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    --sans: "SF Pro Text", -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    --mono: "SF Mono", SFMono-Regular, ui-monospace, Menlo, Monaco, Consolas, monospace;
+  }
+
+  html.dark {
+    --bg: #000000;
+    --surface: #161618;
+    --surface-subtle: #1c1c1e;
+    --surface-recessed: #111113;
+    --ink: #f5f5f7;
+    --body: #d2d2d7;
+    --muted: #a1a1a6;
+    --subtle: #86868b;
+    --blue: #2997ff;
+    --blue-link: #47a8ff;
+    --blue-hover: #47a8ff;
+    --blue-soft: rgba(41, 151, 255, 0.16);
+    --line: rgba(255, 255, 255, 0.11);
+    --line-strong: rgba(255, 255, 255, 0.20);
+
+    --err: #ff6961;
+    --err-soft: rgba(255, 69, 58, 0.18);
+    --err-bg: rgba(255, 69, 58, 0.10);
+    --warn: #ffb340;
+    --warn-soft: rgba(255, 159, 10, 0.18);
+    --warn-bg: rgba(255, 159, 10, 0.10);
+    --ok: #30d158;
+    --ok-soft: rgba(48, 209, 88, 0.18);
+    --ok-bg: rgba(48, 209, 88, 0.10);
+
+    --lg-bg: rgba(32, 32, 36, 0.62);
+    --lg-bg-hover: rgba(54, 54, 60, 0.72);
+    --lg-bg-sheet: rgba(26, 26, 30, 0.84);
+    --lg-within: rgba(255, 255, 255, 0.10);
+    --lg-within-hover: rgba(255, 255, 255, 0.17);
+    --lg-shadow: 0 18px 46px rgba(0, 0, 0, 0.52), 0 2px 10px rgba(0, 0, 0, 0.30);
+    --lg-shadow-sheet: 0 36px 96px rgba(0, 0, 0, 0.68), 0 6px 24px rgba(0, 0, 0, 0.36);
+    --card-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
+
+    --bp-bg: #121214;
+    --bp-grid: rgba(255, 255, 255, 0.05);
+    --bp-stroke: rgba(245, 245, 247, 0.24);
+    --bp-panel: #1b1b1e;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: var(--bg);
+    color: var(--body);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 260ms ease, color 260ms ease;
+  }
+
+  /* ===== Shared Liquid Glass Primitives ===== */
+  [data-lg] {
+    position: relative;
+    isolation: isolate;
+  }
+
+  [data-lg]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 3;
+    background-image: var(--lc-lg-rim, none);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+
+  [data-lg]:not([data-lc-rim-ready])::before {
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.45),
+      inset 0 -0.5px 0.5px rgba(255, 255, 255, 0.14),
+      inset 0 0 0 0.5px var(--line-strong);
+  }
+
+  [data-lg-interactive]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 2;
+    background: radial-gradient(
+      circle 200px at var(--lg-x, 50%) var(--lg-y, 50%),
+      rgba(255, 255, 255, 0.22),
+      rgba(255, 255, 255, 0.04) 50%,
+      transparent 75%
+    );
+    opacity: 0;
+    transition: opacity 200ms ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    [data-lg-interactive]:hover::after { opacity: 1; }
+  }
+
+  /* ===== Top Progress Hairline ===== */
+  .progress-track {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: rgba(128, 128, 134, 0.14);
+    z-index: 100;
+  }
+
+  .progress-fill {
+    height: 100%;
+    width: 10%;
+    background: linear-gradient(90deg, #0071e3 0%, #38bdf8 100%);
+    transition: width 320ms var(--spring);
+  }
+
+  /* ===== Fullscreen Viewport + 1600x900 Proportional Stage ===== */
+  .viewport {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+    overflow: hidden;
+    transition: background-color 160ms ease;
+  }
+
+  .viewport.is-cover {
+    background:
+      radial-gradient(ellipse 68% 66% at 76% 52%, rgba(41, 151, 255, 0.16) 0%, rgba(56, 189, 248, 0.05) 45%, transparent 74%),
+      radial-gradient(ellipse 46% 50% at 18% 88%, rgba(0, 113, 227, 0.11) 0%, transparent 68%),
+      #000000;
+  }
+
+  .stage {
+    position: relative;
+    width: 1600px;
+    height: 900px;
+    flex-shrink: 0;
+    transform-origin: center center;
+  }
+
+  /* ===== Slides Inside 1600x900 Stage ===== */
+  .slide {
+    position: absolute;
+    inset: 0;
+    width: 1600px;
+    height: 900px;
+    padding: 48px 72px 84px;
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(36px);
+    transition: opacity 260ms ease, transform 320ms var(--spring);
+  }
+
+  .slide.prev { transform: translateX(-36px); }
+
+  .slide.active {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateX(0);
+    z-index: 5;
+  }
+
+  /* Slide Header */
+  .s-head {
+    flex-shrink: 0;
+    margin-bottom: 24px;
+  }
+
+  .s-meta-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 13px;
+    color: var(--subtle);
+    font-weight: 400;
+  }
+
+  .s-meta-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: -0.005em;
+  }
+
+  .s-meta-brand img {
+    width: 18px;
+    height: 18px;
+    border-radius: 5px;
+    display: block;
+  }
+
+  .s-meta-num {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .s-title {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    color: var(--ink);
+  }
+
+  .s-sub {
+    margin: 8px 0 0;
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  .s-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 0;
+    gap: 20px;
+  }
+
+  /* ============================================================
+     SLIDE 01 · Apple Keynote Obsidian Cover + Liquid Glass Console
+     ============================================================ */
+  .slide[data-cover="1"] {
+    color: #f5f5f7;
+    padding: 56px 76px 90px;
+  }
+
+  .cover-wrap {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.02fr 0.98fr;
+    gap: 54px;
+    align-items: center;
+  }
+
+  .cover-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #a1a1a6;
+    letter-spacing: 0.01em;
+  }
+
+  .cover-brand img {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    box-shadow: 0 0 0 0.75px rgba(255, 255, 255, 0.24);
+  }
+
+  .cover-h1 {
+    margin: 0 0 14px;
+    font-family: var(--display);
+    font-size: 52px;
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    color: #ffffff;
+  }
+
+  .cover-h2 {
+    margin: 0 0 24px;
+    font-family: var(--display);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.32;
+    letter-spacing: -0.018em;
+    color: #a1a1a6;
+  }
+
+  .cover-h2 .hl {
+    color: #2997ff;
+  }
+
+  .cover-lead {
+    margin: 0 0 30px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: #d2d2d7;
+    max-width: 660px;
+  }
+
+  .cover-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 34px;
+  }
+
+  .cover-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 18px;
+    border-radius: 9999px;
+    font-size: 14.5px;
+    font-weight: 400;
+    color: #f5f5f7;
+    background: rgba(255, 255, 255, 0.075);
+    -webkit-backdrop-filter: blur(14px) saturate(180%);
+    backdrop-filter: blur(14px) saturate(180%);
+    overflow: hidden;
+  }
+
+  .cover-meta {
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 14.5px;
+    color: #86868b;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 28px;
+  }
+
+  .cover-meta strong {
+    color: #f5f5f7;
+    font-weight: 600;
+  }
+
+  .console-card {
+    border-radius: 26px;
+    background-color: rgba(28, 28, 32, 0.64);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.10) 0%,
+      rgba(255, 255, 255, 0.02) 52%,
+      rgba(255, 255, 255, 0.04) 100%
+    );
+    -webkit-backdrop-filter: blur(22px) saturate(190%) brightness(1.06);
+    backdrop-filter: blur(22px) saturate(190%) brightness(1.06);
+    box-shadow:
+      0 28px 72px rgba(0, 0, 0, 0.56),
+      0 4px 16px rgba(0, 0, 0, 0.34);
+    overflow: hidden;
+  }
+
+  .console-bar {
+    padding: 15px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+    font-size: 13px;
+    font-weight: 400;
+    color: #a1a1a6;
+  }
+
+  .console-dots {
+    display: flex;
+    gap: 8px;
+  }
+
+  .console-dots span {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+  }
+  .console-dots span:nth-child(1) { background: #ff5f57; }
+  .console-dots span:nth-child(2) { background: #febc2e; }
+  .console-dots span:nth-child(3) { background: #28c840; }
+
+  .console-body {
+    padding: 20px 24px 22px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .console-file {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 16px;
+    margin-bottom: 14px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    font-size: 14.5px;
+    color: #f5f5f7;
+  }
+
+  .console-time {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 600;
+    color: #30d158;
+    background: rgba(48, 209, 88, 0.16);
+    padding: 4px 11px;
+    border-radius: 9999px;
+    flex-shrink: 0;
+  }
+
+  .console-card .alert-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .console-card .alert-row {
+    border-radius: 15px;
+    padding: 13px 16px;
+    font-size: 14px;
+    line-height: 1.54;
+    color: #d2d2d7;
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: none;
+  }
+
+  .console-card .alert-head {
+    color: #ffffff;
+    font-size: 14.5px;
+    margin-bottom: 4px;
+  }
+
+  .console-card .code-err { background: rgba(255, 69, 58, 0.22); color: #ff7b73; }
+  .console-card .code-warn { background: rgba(255, 159, 10, 0.22); color: #ffb84d; }
+  .console-card .code-ok { background: rgba(48, 209, 88, 0.20); color: #4cd964; }
+
+  /* ============================================================
+     Shared Cards & Grids (Clean Apple Surfaces, No Side Stripes)
+     ============================================================ */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 28px 30px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .card-tag {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blue-link);
+    margin-bottom: 8px;
+    letter-spacing: 0.01em;
+  }
+
+  .card h3 {
+    margin: 0 0 10px;
+    font-family: var(--display);
+    font-size: 21.5px;
+    font-weight: 600;
+    line-height: 1.34;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .card p {
+    margin: 0;
+    font-size: 16.5px;
+    line-height: 1.68;
+    color: var(--body);
+  }
+
+  .card-foot {
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.54;
+    font-weight: 600;
+    color: var(--blue-link);
+  }
+
+  /* ============================================================
+     SLIDE 03 · Asymmetric 3-Way Comparison
+     ============================================================ */
+  .compare-grid {
+    display: grid;
+    grid-template-columns: 0.95fr 0.95fr 1.14fr;
+    gap: 20px;
+    align-items: stretch;
+  }
+
+  .compare-col {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 28px 28px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .compare-col.muted-col {
+    background: var(--surface-subtle);
+  }
+
+  .compare-col h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .col-sub {
+    margin: -4px 0 4px;
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--muted);
+  }
+
+  .check-list {
+    list-style: none;
+    padding: 0;
+    margin: 4px 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    font-size: 15.5px;
+  }
+
+  .check-list li {
+    position: relative;
+    padding-left: 20px;
+    line-height: 1.6;
+    color: var(--body);
+  }
+
+  .check-list li::before {
+    content: "·";
+    position: absolute;
+    left: 4px;
+    top: -1px;
+    font-size: 20px;
+    color: var(--subtle);
+    font-weight: 700;
+  }
+
+  .check-list strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .compare-col.featured {
+    background:
+      radial-gradient(ellipse 85% 60% at 80% 100%, rgba(41, 151, 255, 0.24) 0%, transparent 70%),
+      radial-gradient(ellipse 60% 45% at 15% 0%, rgba(56, 189, 248, 0.14) 0%, transparent 65%),
+      #111114;
+    border: none;
+    color: #f5f5f7;
+    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.22);
+    overflow: hidden;
+  }
+
+  .compare-col.featured > * {
+    position: relative;
+    z-index: 4;
+  }
+
+  .compare-col.featured h3 { color: #ffffff; }
+  .compare-col.featured .col-sub { color: #2997ff; }
+  .compare-col.featured .check-list li { color: #d2d2d7; }
+  .compare-col.featured .check-list strong { color: #ffffff; }
+  .compare-col.featured .check-list li::before {
+    content: "✓";
+    left: 0;
+    top: 0;
+    font-size: 14px;
+    color: #2997ff;
+  }
+
+  .takeaway-strip {
+    padding: 16px 28px;
+    border-radius: 18px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    text-align: center;
+    font-family: var(--display);
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+
+  /* ============================================================
+     SLIDE 04 · 4-Tier Horizontal Architecture Bands (Distinct Layout)
+     ============================================================ */
+  .layer-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .layer-band {
+    display: grid;
+    grid-template-columns: 270px 1fr 290px;
+    gap: 24px;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 22px 28px;
+    box-shadow: var(--card-shadow);
+  }
+
+  .layer-band.highlight-band {
+    background:
+      radial-gradient(ellipse 60% 100% at 95% 50%, rgba(41, 151, 255, 0.16) 0%, transparent 72%),
+      #111114;
+    border: none;
+    color: #f5f5f7;
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+  }
+
+  .layer-band.highlight-band > * {
+    position: relative;
+    z-index: 4;
+  }
+
+  .layer-label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border-right: 1px solid var(--line);
+    padding-right: 20px;
+  }
+
+  .layer-band.highlight-band .layer-label {
+    border-right-color: rgba(255, 255, 255, 0.14);
+  }
+
+  .layer-code {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--blue-link);
+    letter-spacing: 0.03em;
+  }
+
+  .layer-band.highlight-band .layer-code { color: #2997ff; }
+
+  .layer-name {
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }
+
+  .layer-band.highlight-band .layer-name { color: #ffffff; }
+
+  .layer-detail {
+    font-size: 15.5px;
+    line-height: 1.62;
+    color: var(--body);
+  }
+
+  .layer-detail strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .layer-band.highlight-band .layer-detail { color: #d2d2d7; }
+  .layer-band.highlight-band .layer-detail strong { color: #ffffff; }
+
+  .layer-tool {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 16px;
+    border-radius: 14px;
+    background: var(--bg);
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+
+  .layer-tool b {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .layer-band.highlight-band .layer-tool {
+    background: rgba(255, 255, 255, 0.08);
+    color: #d2d2d7;
+  }
+
+  .layer-band.highlight-band .layer-tool b { color: #ffffff; }
+
+  /* ============================================================
+     SLIDE 05 · KPI Ribbon + 3-Tier Triage
+     ============================================================ */
+  .kpi-ribbon {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 26px 12px;
+    box-shadow: var(--card-shadow);
+  }
+
+  .kpi-cell {
+    padding: 4px 26px;
+    border-right: 1px solid var(--line);
+  }
+
+  .kpi-cell:last-child { border-right: none; }
+
+  .kpi-num {
+    font-family: var(--display);
+    font-size: 44px;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    line-height: 1.08;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .kpi-cell:last-child .kpi-num { color: var(--blue); }
+
+  .kpi-lbl {
+    margin-top: 8px;
+    font-size: 17.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .kpi-desc {
+    margin-top: 6px;
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.56;
+  }
+
+  .triage-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .triage-box {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 24px 26px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .tier-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+
+  .tier-pill.t1 { background: var(--blue-soft); color: var(--blue-link); }
+  .tier-pill.t2 { background: var(--warn-soft); color: var(--warn); }
+  .tier-pill.t3 { background: var(--err-soft); color: var(--err); }
+
+  .triage-box h4 {
+    margin: 0 0 10px;
+    font-family: var(--display);
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .triage-box p {
+    margin: 0;
+    font-size: 15.5px;
+    color: var(--body);
+    line-height: 1.66;
+  }
+
+  .triage-act {
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: var(--bg);
+    font-size: 14.5px;
+    line-height: 1.58;
+    color: var(--ink);
+  }
+
+  /* ============================================================
+     SLIDE 06 · Interactive Visual Red-Box Annotation Workbench
+     ============================================================ */
+  .visual-split {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 22px;
+    align-items: stretch;
+  }
+
+  .bp-stage {
+    background: var(--bp-bg);
+    /* clean solid blueprint surface (no decorative grid lines) */
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 20px 22px 18px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+  }
+
+  .bp-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .bp-topbar strong {
+    font-family: var(--display);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .bp-sheets {
+    display: grid;
+    grid-template-columns: 1.32fr 0.68fr;
+    gap: 16px;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .bp-sheet {
+    position: relative;
+    background: var(--bp-panel);
+    border: 1px dashed var(--bp-stroke);
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .bp-sheet-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--subtle);
+    letter-spacing: 0.02em;
+  }
+
+  .bp-box-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .bp-brand-mock {
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+
+  .bp-brand-sub {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .bp-kettle-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 0;
+  }
+
+  .bp-kettle-svg {
+    width: 140px;
+    height: 104px;
+    color: var(--ink);
+    opacity: 0.82;
+  }
+
+  .bp-pdp-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+  }
+
+  .bp-flap-row {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 10px;
+  }
+
+  .bp-carton-table {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    color: var(--body);
+  }
+
+  .bp-carton-line {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .bp-carton-line:last-child { border-bottom: none; padding-bottom: 0; }
+
+  /* Interactive Red-Box Hotspot Buttons */
+  .rb-spot {
+    position: relative;
+    border: 2px solid var(--err);
+    background: var(--err-soft);
+    border-radius: 10px;
+    padding: 8px 10px;
+    text-align: left;
+    cursor: pointer;
+    font-family: var(--sans);
+    color: var(--ink);
+    transition: transform 160ms var(--spring), box-shadow 160ms ease, background-color 160ms ease;
+  }
+
+  .rb-spot:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(215, 0, 21, 0.16);
+  }
+
+  .rb-spot.active {
+    background: rgba(215, 0, 21, 0.16);
+    box-shadow: 0 0 0 3px rgba(215, 0, 21, 0.22);
+  }
+
+  html.dark .rb-spot.active {
+    background: rgba(255, 69, 58, 0.24);
+    box-shadow: 0 0 0 3px rgba(255, 69, 58, 0.28);
+  }
+
+  .rb-pin {
+    position: absolute;
+    top: -10px;
+    right: -8px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--err);
+    color: #ffffff;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 6px rgba(215, 0, 21, 0.34);
+  }
+
+  .rb-mock-flag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .rb-mock-faint {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--subtle);
+    opacity: 0.65;
+    letter-spacing: 0.02em;
+  }
+
+  .rb-mock-sub {
+    display: block;
+    font-size: 11px;
+    color: var(--err);
+    font-weight: 600;
+    margin-top: 3px;
+  }
+
+  .bp-banner {
+    padding: 9px 14px;
+    border-radius: 12px;
+    background: var(--err-bg);
+    border: 1px solid rgba(215, 0, 21, 0.24);
+    color: var(--err);
+    font-size: 12.5px;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  /* Right Inspector Panel */
+  .inspector-col {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 24px 26px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .spot-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .spot-pill {
+    border: 1px solid var(--line-strong);
+    background: var(--surface-subtle);
+    color: var(--muted);
+    border-radius: 9999px;
+    padding: 6px 13px;
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+  }
+
+  .spot-pill:hover { color: var(--ink); }
+
+  .spot-pill.active {
+    background: var(--err);
+    border-color: var(--err);
+    color: #ffffff;
+  }
+
+  .insp-pane {
+    display: none;
+    flex: 1;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+  }
+
+  .insp-pane.active { display: flex; }
+
+  .insp-title {
+    margin: 6px 0 0;
+    font-family: var(--display);
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.32;
+  }
+
+  .insp-fix {
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: var(--ok-bg);
+    border: 1px solid rgba(18, 112, 56, 0.20);
+    font-size: 14.5px;
+    line-height: 1.58;
+    color: var(--ink);
+  }
+
+  .insp-fix strong {
+    display: block;
+    color: var(--ok);
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+
+  /* ============================================================
+     SLIDE 07 · Interactive Statutory Redline Switcher
+     ============================================================ */
+  .doc-stage {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 24px 28px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .doc-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .doc-title {
+    font-family: var(--display);
+    font-size: 17.5px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  .mode-switch {
+    display: inline-flex;
+    align-items: center;
+    background: var(--lg-within);
+    padding: 4px;
+    border-radius: 9999px;
+    gap: 2px;
+    flex-shrink: 0;
+  }
+
+  .mode-btn {
+    border: 0;
+    background: transparent;
+    padding: 6px 14px;
+    border-radius: 9999px;
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--muted);
+    cursor: pointer;
+    transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+  }
+
+  .mode-btn.active {
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.09);
+  }
+
+  .clause-view {
+    display: none;
+    font-size: 15.5px;
+    line-height: 1.72;
+    color: var(--ink);
+  }
+
+  .clause-view.active { display: block; }
+
+  .clause-view p { margin: 0 0 11px; }
+  .clause-view p:last-child { margin-bottom: 0; }
+
+  .clause-view del {
+    background: var(--err-soft);
+    color: var(--err);
+    text-decoration: line-through;
+    padding: 1px 5px;
+    border-radius: 5px;
+  }
+
+  .clause-view ins {
+    background: var(--ok-soft);
+    color: var(--ok);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 1px 5px;
+    border-radius: 5px;
+  }
+
+  .clause-tip {
+    padding: 13px 16px;
+    background: var(--bg);
+    border-radius: 14px;
+    font-size: 14.5px;
+    color: var(--body);
+    line-height: 1.58;
+  }
+
+  .clause-tip strong { color: var(--ink); }
+
+  .right-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+  }
+
+  .alert-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .alert-row {
+    border-radius: 18px;
+    padding: 16px 20px;
+    font-size: 15px;
+    line-height: 1.58;
+    color: var(--body);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    box-shadow: var(--card-shadow);
+  }
+
+  .alert-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 5px;
+    font-size: 15.5px;
+  }
+
+  .code-tag {
+    display: inline-flex;
+    align-items: center;
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 3px 9px;
+    border-radius: 9999px;
+    flex-shrink: 0;
+  }
+
+  .code-err { background: var(--err-soft); color: var(--err); }
+  .code-warn { background: var(--warn-soft); color: var(--warn); }
+  .code-ok { background: var(--ok-soft); color: var(--ok); }
+
+  .ladder-card {
+    flex: 1;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 18px 22px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .ladder-hdr {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blue-link);
+    letter-spacing: 0.02em;
+    margin-bottom: 8px;
+  }
+
+  .ladder-row {
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    gap: 12px;
+    font-size: 14.5px;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--line);
+    line-height: 1.56;
+    color: var(--body);
+  }
+
+  .ladder-row:last-child { border-bottom: 0; padding-bottom: 0; }
+  .ladder-k { font-weight: 600; color: var(--ink); }
+
+  .sub-tabs {
+    display: inline-flex;
+    align-self: flex-start;
+    gap: 6px;
+    padding: 5px;
+    border-radius: 9999px;
+    background: var(--lg-bg);
+    -webkit-backdrop-filter: blur(14px) saturate(185%);
+    backdrop-filter: blur(14px) saturate(185%);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.055);
+    overflow: hidden;
+  }
+
+  .sub-tab {
+    position: relative;
+    z-index: 4;
+    border: 0;
+    background: transparent;
+    border-radius: 9999px;
+    padding: 8px 20px;
+    font-family: var(--sans);
+    font-size: 14.5px;
+    font-weight: 400;
+    color: var(--muted);
+    cursor: pointer;
+    transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+  }
+
+  .sub-tab:hover { color: var(--ink); }
+
+  .sub-tab.active {
+    background: linear-gradient(180deg, rgba(22, 134, 255, 0.96) 0%, rgba(0, 113, 227, 0.96) 100%);
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.44),
+      0 4px 14px rgba(0, 113, 227, 0.28);
+  }
+
+  .sub-pane { display: none; }
+  .sub-pane.active {
+    display: grid;
+    grid-template-columns: 1.06fr 0.94fr;
+    gap: 22px;
+    align-items: stretch;
+  }
+
+  /* ============================================================
+     SLIDE 08 · Deliverables Spec Showcase (Asymmetric 3+1 Split)
+     ============================================================ */
+  .deliv-split {
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 24px;
+    align-items: stretch;
+  }
+
+  .deliv-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .deliv-row {
+    flex: 1;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 22px 26px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .deliv-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .deliv-row h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }
+
+  .deliv-fmt {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--blue-link);
+    background: var(--blue-soft);
+    padding: 3px 10px;
+    border-radius: 9999px;
+    flex-shrink: 0;
+  }
+
+  .deliv-row p {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.62;
+    color: var(--body);
+  }
+
+  .deliv-optional {
+    background:
+      radial-gradient(ellipse 80% 55% at 80% 100%, rgba(41, 151, 255, 0.22) 0%, transparent 70%),
+      #111114;
+    border-radius: 24px;
+    padding: 26px 28px;
+    color: #f5f5f7;
+    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.20);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    overflow: hidden;
+  }
+
+  .deliv-optional > * {
+    position: relative;
+    z-index: 4;
+  }
+
+  .opt-pill {
+    display: inline-flex;
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    background: rgba(255, 159, 10, 0.22);
+    color: #ffb84d;
+  }
+
+  .deliv-optional h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 24px;
+    font-weight: 600;
+    color: #ffffff;
+    letter-spacing: -0.015em;
+  }
+
+  .deliv-optional p {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.64;
+    color: #d2d2d7;
+  }
+
+  .pdf-mini {
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .pdf-mini-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .pdf-mini-art {
+    border: 1px dashed rgba(255, 255, 255, 0.24);
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .pdf-mini-redbox {
+    border: 1.5px solid #ff6961;
+    background: rgba(255, 69, 58, 0.18);
+    border-radius: 6px;
+    padding: 6px 8px;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: #ff9f99;
+  }
+
+  .pdf-mini-notes {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 12px;
+    color: #d2d2d7;
+    line-height: 1.48;
+  }
+
+  .pdf-mini-notes span {
+    padding: 7px 10px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.07);
+  }
+
+  .pdf-mini-footer {
+    border-radius: 8px;
+    background: rgba(255, 69, 58, 0.22);
+    border: 1px solid rgba(255, 105, 97, 0.45);
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffd1ce;
+    text-align: center;
+  }
+
+  .opt-note {
+    font-size: 14px;
+    line-height: 1.56;
+    color: #a1a1a6;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 12px;
+  }
+
+  /* ============================================================
+     SLIDE 09 · Sequential 4-Step Process + Obsidian Governance Band
+     ============================================================ */
+  .process-track {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    position: relative;
+    padding: 6px 4px 4px;
+  }
+
+  .process-step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .process-step-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .process-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blue-link);
+    background: var(--blue-soft);
+    flex-shrink: 0;
+  }
+
+  .process-line {
+    flex: 1;
+    height: 1px;
+    background: var(--line-strong);
+  }
+
+  .process-step:last-child .process-line { display: none; }
+
+  .process-step h3 {
+    margin: 4px 0 0;
+    font-family: var(--display);
+    font-size: 19.5px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .process-step p {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.66;
+    color: var(--muted);
+  }
+
+  .dark-band {
+    border-radius: 26px;
+    padding: 28px 32px 30px;
+    background:
+      radial-gradient(ellipse 72% 72% at 50% 105%, rgba(41, 151, 255, 0.22) 0%, rgba(56, 189, 248, 0.06) 44%, transparent 74%),
+      #0a0a0c;
+    color: #f5f5f7;
+    box-shadow: 0 22px 54px rgba(0, 0, 0, 0.18);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .dark-band h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 19.5px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: #ffffff;
+  }
+
+  .dark-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .dark-item {
+    border-radius: 20px;
+    padding: 22px 24px;
+    background-color: rgba(255, 255, 255, 0.065);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.10) 0%,
+      rgba(255, 255, 255, 0.02) 56%,
+      rgba(255, 255, 255, 0.04) 100%
+    );
+    -webkit-backdrop-filter: blur(14px) saturate(185%);
+    backdrop-filter: blur(14px) saturate(185%);
+    font-size: 15.5px;
+    line-height: 1.66;
+    color: #d2d2d7;
+    overflow: hidden;
+  }
+
+  .dark-item > * {
+    position: relative;
+    z-index: 4;
+  }
+
+  .dark-item strong {
+    display: block;
+    margin-bottom: 8px;
+    font-family: var(--display);
+    font-size: 18.5px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  /* ============================================================
+     SLIDE 10 · 3-Phase Roadmap + Obsidian Closing Card
+     ============================================================ */
+  .roadmap-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .roadmap-tag {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    background: var(--blue-soft);
+    color: var(--blue-link);
+    margin-bottom: 10px;
+  }
+
+  .closing-box {
+    border-radius: 28px;
+    padding: 34px 42px;
+    background:
+      radial-gradient(ellipse 68% 82% at 86% 100%, rgba(41, 151, 255, 0.26) 0%, rgba(56, 189, 248, 0.08) 44%, transparent 74%),
+      radial-gradient(ellipse 46% 58% at 12% 0%, rgba(0, 113, 227, 0.16) 0%, transparent 66%),
+      #0a0a0c;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 38px;
+    box-shadow: 0 26px 64px rgba(0, 0, 0, 0.22);
+    overflow: hidden;
+  }
+
+  .closing-left {
+    max-width: 760px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .closing-box h2 {
+    margin: 0 0 12px;
+    font-family: var(--display);
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.26;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+  }
+
+  .closing-box p {
+    margin: 0 0 22px;
+    font-size: 17px;
+    color: #a1a1a6;
+    line-height: 1.64;
+  }
+
+  .closing-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 24px;
+    border-radius: 9999px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: linear-gradient(180deg, rgba(22, 134, 255, 0.96) 0%, rgba(0, 113, 227, 0.96) 100%);
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.48),
+      0 8px 24px rgba(0, 113, 227, 0.36);
+    color: #ffffff;
+    font-family: var(--sans);
+    font-size: 15.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 180ms var(--spring), filter 180ms ease;
+  }
+
+  .closing-cta-btn:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+  }
+
+  .closing-cta-btn:active { transform: scale(0.96); }
+
+  .closing-right {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    min-width: 390px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .step-chip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 18px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.08);
+    -webkit-backdrop-filter: blur(14px) saturate(185%);
+    backdrop-filter: blur(14px) saturate(185%);
+    font-size: 15px;
+    font-weight: 400;
+    color: #f5f5f7;
+    overflow: hidden;
+  }
+
+  .step-chip b {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #2997ff;
+    flex-shrink: 0;
+  }
+
+  /* ============================================================
+     Floating Bottom macOS Tahoe Liquid Glass HUD
+     ============================================================ */
+  .hud {
+    position: fixed;
+    bottom: 16px;
+    left: 24px;
+    right: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 80;
+    pointer-events: none;
+  }
+
+  .hud-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .hud-home,
+  .hud-hint,
+  .hud-controls {
+    pointer-events: auto;
+    border-radius: 9999px;
+    background-color: var(--lg-bg);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.28) 0%,
+      rgba(255, 255, 255, 0.05) 55%,
+      rgba(255, 255, 255, 0.14) 100%
+    );
+    -webkit-backdrop-filter: blur(16px) saturate(190%) brightness(1.04);
+    backdrop-filter: blur(16px) saturate(190%) brightness(1.04);
+    box-shadow: var(--lg-shadow);
+    overflow: hidden;
+    transition: background-color 240ms ease, color 240ms ease, box-shadow 240ms ease, transform 180ms var(--spring);
+  }
+
+  .hud-home[data-lc-refract-ready],
+  .hud-controls[data-lc-refract-ready] {
+    backdrop-filter: blur(8px) var(--lc-lg-refract) saturate(195%) brightness(1.04);
+  }
+
+  html.dark .hud-home,
+  html.dark .hud-hint,
+  html.dark .hud-controls,
+  body.on-dark-slide .hud-home,
+  body.on-dark-slide .hud-hint,
+  body.on-dark-slide .hud-controls {
+    background-color: rgba(34, 34, 38, 0.58);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.11) 0%,
+      rgba(255, 255, 255, 0.02) 55%,
+      rgba(255, 255, 255, 0.05) 100%
+    );
+    box-shadow: 0 18px 46px rgba(0, 0, 0, 0.52), 0 2px 10px rgba(0, 0, 0, 0.28);
+  }
+
+  .hud-home {
+    display: inline-flex;
+    align-items: center;
+    padding: 9px 16px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .hud-home:hover {
+    background-color: var(--lg-bg-hover);
+    color: var(--blue-link);
+  }
+
+  .hud-hint {
+    padding: 9px 15px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  .hud-controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px 6px;
+  }
+
+  .hud-btn,
+  .hud-counter {
+    position: relative;
+    z-index: 4;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    padding: 7px 13px;
+    border-radius: 9999px;
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background-color 150ms ease, color 150ms ease, transform 140ms var(--spring);
+  }
+
+  .hud-btn:hover { background: var(--lg-within-hover); }
+  .hud-btn:active { transform: scale(0.96); }
+  .hud-btn:disabled { opacity: 0.42; cursor: not-allowed; }
+  .hud-btn:disabled:hover { background: transparent; }
+
+  .hud-btn.primary {
+    background: linear-gradient(180deg, rgba(22, 134, 255, 0.96) 0%, rgba(0, 113, 227, 0.96) 100%);
+    color: #ffffff;
+    font-weight: 600;
+    box-shadow:
+      inset 0 1px 0.5px rgba(255, 255, 255, 0.44),
+      0 4px 12px rgba(0, 113, 227, 0.30);
+  }
+
+  .hud-btn.primary:hover {
+    filter: brightness(1.07);
+    color: #ffffff;
+  }
+
+  .hud-btn.primary:disabled,
+  .hud-btn.primary:disabled:hover {
+    background: var(--lg-within);
+    color: var(--muted);
+    box-shadow: none;
+    filter: none;
+    opacity: 0.65;
+  }
+
+  .hud-counter {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--lg-within);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .hud-counter:hover {
+    background: var(--lg-within-hover);
+    color: var(--blue-link);
+  }
+
+  body.on-dark-slide .hud-home,
+  body.on-dark-slide .hud-btn:not(.primary),
+  body.on-dark-slide .hud-counter {
+    color: #f5f5f7;
+  }
+
+  body.on-dark-slide .hud-hint { color: #a1a1a6; }
+
+  body.on-dark-slide .hud-home:hover,
+  body.on-dark-slide .hud-btn:not(.primary):hover,
+  body.on-dark-slide .hud-counter:hover {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+  }
+
+  body.on-dark-slide .hud-counter {
+    background: rgba(255, 255, 255, 0.10);
+  }
+
+  /* ============================================================
+     Liquid Glass Modals (Slide Overview + WeChat Contact)
+     ============================================================ */
+  .overview,
+  .modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.44);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    z-index: 200;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 28px;
+  }
+
+  .overview.open,
+  .modal.open {
+    display: flex;
+  }
+
+  .ov-box,
+  .modal-box {
+    width: 100%;
+    border-radius: 26px;
+    background-color: var(--lg-bg-sheet);
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.24) 0%,
+      rgba(255, 255, 255, 0.04) 100%
+    );
+    -webkit-backdrop-filter: blur(28px) saturate(195%) brightness(1.04);
+    backdrop-filter: blur(28px) saturate(195%) brightness(1.04);
+    box-shadow: var(--lg-shadow-sheet);
+    overflow: hidden;
+  }
+
+  html.dark .ov-box,
+  html.dark .modal-box {
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.08) 0%,
+      rgba(255, 255, 255, 0.015) 100%
+    );
+  }
+
+  .ov-box {
+    max-width: 1080px;
+    padding: 28px 32px 32px;
+  }
+
+  .ov-head,
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .ov-head h3 {
+    margin: 0;
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .ov-close {
+    border: 0;
+    background: var(--lg-within);
+    color: var(--ink);
+    border-radius: 9999px;
+    padding: 7px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 150ms ease;
+  }
+
+  .ov-close:hover { background: var(--lg-within-hover); }
+
+  .ov-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    position: relative;
+    z-index: 4;
+  }
+
+  .ov-item {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px;
+    cursor: pointer;
+    transition: transform 160ms var(--spring), border-color 160ms ease, box-shadow 160ms ease;
+    text-align: left;
+  }
+
+  .ov-item:hover,
+  .ov-item.current {
+    border-color: var(--blue);
+    box-shadow: 0 8px 24px rgba(0, 113, 227, 0.14);
+    transform: translateY(-2px);
+  }
+
+  .ov-num {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--blue-link);
+    margin-bottom: 6px;
+  }
+
+  .ov-name {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.44;
+  }
+
+  /* WeChat Contact Modal */
+  .wechat-box {
+    max-width: 420px;
+    text-align: center;
+    padding: 24px 30px 30px;
+  }
+
+  .wechat-box h3 {
+    margin: 0 0 8px;
+    font-family: var(--display);
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--ink);
+    position: relative;
+    z-index: 4;
+  }
+
+  .wechat-box p {
+    margin: 0 0 18px;
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.65;
+    position: relative;
+    z-index: 4;
+  }
+
+  .wechat-qr-wrap {
+    display: inline-block;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 18px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+    position: relative;
+    z-index: 4;
+  }
+
+  .wechat-qr-wrap img {
+    display: block;
+    width: 220px;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .wechat-note {
+    margin: 14px 0 0 !important;
+    font-size: 12.5px !important;
+    color: var(--subtle) !important;
+  }
+
+  /* ===== Responsive HUD & Mobile Flow ===== */
+  @media (max-width: 1080px) {
+    .hud-hint { display: none; }
+    .ov-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  @media (max-width: 720px) {
+    html, body { overflow: hidden; }
+    .viewport {
+      display: block;
+      overflow-y: auto;
+      overflow-x: hidden;
+      -webkit-overflow-scrolling: touch;
+    }
+    .stage {
+      width: 100% !important;
+      height: auto !important;
+      transform: none !important;
+    }
+    .slide {
+      position: fixed;
+      width: 100%;
+      height: auto;
+      min-height: 100dvh;
+      padding: 24px 18px 92px;
+      transform: none;
+    }
+    .slide.prev { transform: none; }
+    .slide.active {
+      position: relative;
+      transform: none;
+    }
+    .slide[data-cover="1"] { padding: 28px 18px 92px; }
+    .cover-wrap,
+    .grid-2,
+    .compare-grid,
+    .layer-band,
+    .kpi-ribbon,
+    .triage-strip,
+    .visual-split,
+    .bp-sheets,
+    .bp-flap-row,
+    .sub-pane.active,
+    .deliv-split,
+    .pdf-mini-grid,
+    .process-track,
+    .dark-grid,
+    .roadmap-grid {
+      grid-template-columns: 1fr !important;
+      gap: 14px;
+    }
+    .layer-label {
+      border-right: none;
+      border-bottom: 1px solid var(--line);
+      padding-right: 0;
+      padding-bottom: 10px;
+    }
+    .layer-band.highlight-band .layer-label {
+      border-bottom-color: rgba(255, 255, 255, 0.14);
+    }
+    .cover-h1 { font-size: 31px; }
+    .cover-h2 { font-size: 20px; margin-bottom: 16px; }
+    .cover-lead { font-size: 15px; margin-bottom: 18px; }
+    .cover-chips { gap: 8px; margin-bottom: 18px; }
+    .cover-chip { font-size: 13px; padding: 7px 14px; }
+    .cover-meta { font-size: 13px; gap: 6px 16px; }
+    .s-head { margin-bottom: 16px; }
+    .s-title { font-size: 24px; line-height: 1.26; }
+    .s-sub { font-size: 14px; }
+    .s-body { justify-content: flex-start; gap: 14px; }
+    .card, .compare-col, .layer-band, .triage-box, .bp-stage, .inspector-col, .doc-stage, .ladder-card, .deliv-row, .deliv-optional, .dark-band, .closing-box {
+      padding: 18px;
+      border-radius: 18px;
+    }
+    .card h3, .compare-col h3, .triage-box h4, .deliv-row h3 { font-size: 18px; }
+    .card p, .check-list, .layer-detail, .triage-box p, .clause-view, .alert-row, .ladder-row, .deliv-row p, .dark-item, .closing-box p {
+      font-size: 14.5px;
+      line-height: 1.62;
+    }
+    .kpi-ribbon { padding: 14px 18px; }
+    .kpi-cell {
+      padding: 12px 0;
+      border-right: none;
+      border-bottom: 1px solid var(--line);
+    }
+    .kpi-cell:last-child { border-bottom: none; }
+    .kpi-num { font-size: 32px; }
+    .doc-head { flex-direction: column; align-items: flex-start; gap: 10px; }
+    .sub-tabs { display: flex; flex-direction: column; width: 100%; border-radius: 18px; }
+    .sub-tab { width: 100%; text-align: left; font-size: 13.5px; padding: 9px 14px; }
+    .process-line { display: none; }
+    .closing-box { flex-direction: column; align-items: flex-start; gap: 20px; }
+    .closing-box h2 { font-size: 22px; }
+    .closing-right { min-width: 0; width: 100%; }
+    .console-card { border-radius: 20px; }
+    .console-body { padding: 16px; }
+    .console-file { font-size: 13px; flex-wrap: wrap; gap: 8px; }
+    .hud {
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      justify-content: center;
+      gap: 6px;
+    }
+    .hud-left { display: none; }
+    .hud-controls {
+      max-width: 100%;
+      padding: 4px 5px;
+      gap: 2px;
+    }
+    .hud-btn, .hud-counter {
+      padding: 6px 9px;
+      font-size: 12px;
+    }
+    #fsBtn, #printBtn { display: none; }
+    .ov-box { padding: 20px; max-height: 85dvh; overflow-y: auto; }
+    .ov-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ===== Accessibility Fallbacks ===== */
+  @media (prefers-reduced-transparency: reduce) {
+    .hud-home, .hud-hint, .hud-controls, .ov-box, .modal-box, .sub-tabs, .console-card, .dark-item, .cover-chip, .step-chip {
+      -webkit-backdrop-filter: none !important;
+      backdrop-filter: none !important;
+    }
+    .hud-home, .hud-hint, .hud-controls, .ov-box, .modal-box, .sub-tabs {
+      background: var(--surface) !important;
+      border: 1px solid var(--line-strong) !important;
+    }
+    body.on-dark-slide .hud-home,
+    body.on-dark-slide .hud-hint,
+    body.on-dark-slide .hud-controls,
+    .console-card,
+    .dark-item {
+      background: #1d1d1f !important;
+      border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    }
+    [data-lg]::before, [data-lg-interactive]::after { display: none !important; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+    [data-lg-interactive]::after { display: none !important; }
+  }
+
+  /* ===== Print / Export One-Slide-Per-Page Landscape PDF ===== */
+  @media print {
+    @page { size: 1600px 900px landscape; margin: 0; }
+    html, body {
+      width: 1600px;
+      height: auto;
+      overflow: visible;
+      background: #f5f5f7;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .progress-track, .hud, .overview, .modal, .mode-switch, .sub-tabs { display: none !important; }
+    .viewport { position: static; display: block; background: transparent !important; }
+    .stage { transform: none !important; width: 1600px; height: auto; }
+    .slide {
+      position: relative !important;
+      opacity: 1 !important;
+      transform: none !important;
+      pointer-events: auto !important;
+      background: var(--bg);
+      page-break-after: always;
+      break-after: page;
+    }
+    .slide[data-cover="1"] { background: #000000 !important; }
+    .sub-pane { display: grid !important; grid-template-columns: 1.06fr 0.94fr; gap: 22px; margin-bottom: 14px; }
+  }
+
+  /* Export-Control Specific Module Workbench & Monochrome Word Preview */
+  .ec-mod-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    justify-content: space-between;
+  }
+  .ec-mod-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 3px;
+  }
+  .ec-mod-name {
+    font-family: var(--display);
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .ec-mod-code {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--muted);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  @media (max-width: 720px) {
+    .bp-topbar { flex-direction: column; align-items: flex-start; gap: 4px; }
+  }
+  .ec-mod-spec {
+    font-size: 11.5px;
+    line-height: 1.45;
+    color: var(--body);
+  }
+  .rb-spot.is-warn {
+    border-color: var(--warn);
+    background: var(--warn-soft);
+  }
+  .rb-spot.is-warn:hover {
+    box-shadow: 0 4px 14px rgba(178, 80, 0, 0.16);
+  }
+  .rb-spot.is-warn.active {
+    background: rgba(255, 149, 0, 0.22);
+    box-shadow: 0 0 0 3px rgba(255, 149, 0, 0.24);
+  }
+  .rb-spot.is-warn .rb-pin {
+    background: var(--warn);
+    box-shadow: 0 2px 6px rgba(178, 80, 0, 0.34);
+  }
+  .rb-spot.is-warn .rb-mock-sub {
+    color: var(--warn);
+  }
+  .word-mono-preview {
+    background: #ffffff;
+    color: #111111;
+    border-radius: 14px;
+    padding: 14px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 11.5px;
+    line-height: 1.48;
+  }
+  .word-mono-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 6px;
+    border-bottom: 1.5px solid #111111;
+    font-weight: 700;
+    font-size: 12px;
+    color: #000000;
+  }
+  .word-mono-tbl {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+  }
+  .word-mono-tbl th, .word-mono-tbl td {
+    border: 0.75px solid #222222;
+    padding: 4px 7px;
+    text-align: left;
+    color: #111111;
+  }
+  .word-mono-tbl th {
+    background: #f2f2f2;
+    font-weight: 700;
+    width: 30%;
+  }
+  .word-mono-foot {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: #333336;
+    display: flex;
+    justify-content: space-between;
+  }
+</style>
+</head>
+<body class="on-dark-slide">
+
+<div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+
+<div class="viewport is-cover" id="viewport">
+  <main class="stage" id="stage">
+
+    <!-- ==================== SLIDE 01 · COVER (APPLE KEYNOTE OBSIDIAN) ==================== -->
+    <section class="slide active" data-cover="1" data-title="封面：中国境内出口管制合规筛查系统" data-chapter="01">
+      <div class="cover-wrap">
+        <div>
+          <div class="cover-brand">
+            <img src="/logo.svg" alt="李成律师法律AI工作站">
+            <span>李成律师法律AI工作站 · Forward Deployed Engineering</span>
+          </div>
+          <h1 class="cover-h1">中国境内出口管制合规筛查系统</h1>
+          <div class="cover-h2">把无证出口、口岸扣柜与刑事红线，<span class="hl">拦在接单排产与报关出运之前</span></div>
+          <p class="cover-lead">
+            面向中国出海制造企业、硬件科技公司与外贸合规团队，依托本地固化的十板块现行官方法规库、2026 最新两用物项清单与 209 家官方实体名单，结合实物铭牌视觉核查、确定性引擎初筛与执业律师实质研判，输出纯黑白正式 Word 审查报告与 5 表实操台账。
+          </p>
+          <div class="cover-chips">
+            <span class="cover-chip" data-lg="pill" data-lg-dark="1">本地固化 198 份十板块现行法规</span>
+            <span class="cover-chip" data-lg="pill" data-lg-dark="1">实物铭牌核查与隐蔽物料穿透</span>
+            <span class="cover-chip" data-lg="pill" data-lg-dark="1">官方法规增量更新与经验升级</span>
+          </div>
+          <div class="cover-meta">
+            <span>主讲机构：<strong>上海市锦天城（深圳）律师事务所</strong></span>
+            <span>主讲人：<strong>李成律师</strong></span>
+            <span>日期：<strong>2026年12月</strong></span>
+          </div>
+        </div>
+
+        <div class="console-card" data-lg="panel" data-lg-dark="1">
+          <div class="console-bar">
+            <div class="console-dots"><span></span><span></span><span></span></div>
+            <span>脱敏实测样本 · 离线十板块初筛</span>
+          </div>
+          <div class="console-body">
+            <div class="console-file">
+              <strong>某出海腿式机器人企业 · 全系公开产品线（2026-12-09 演练）</strong>
+              <span class="console-time">离线 0.4s</span>
+            </div>
+            <div class="alert-stack">
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-err">橙灯 办证</span> 工业及轻型旗舰四足触发 2026 年第 63 号 2B905.a</div>
+                2026-12-29 生效（倒计时 20 日）；轻型机型虽仅重 25～42 kg，但触及 55℃ 含本数高温、20～33 km 续航与 50～80 cm 攀越单票红线。
+              </div>
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-err">橙灯 隔离</span> 双足人形硬件虽获豁免，但 2D905 软件与 2E905 技术不豁免</div>
+                机器人 OS、虚拟仿真、数据采训平台及灵巧手、机械臂技术覆盖所有类型腿式机器人，严禁未经许可随货或云端交付。
+              </div>
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-warn">黄灯 叠加</span> 电机重稀土永磁现行有效，叠加密集国别与暂停窗口</div>
+                2025 年第 18 号（7 种中重稀土）从未暂停；锂电池 ≥300 Wh/kg 暂停窗口至 2027-01-10；对美、对日严守军事用户禁令。
+              </div>
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-ok">READY</span> 交付纯黑白自动目录 Word 报告与 5-Sheet 实操台账</div>
+                内嵌研发技术参数自查表、规范报关备注口径及 209 家官方名单 ICP 留痕表。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 02 · FOUR BLINDSPOTS ==================== -->
+    <section class="slide" data-title="盲区：外贸自查与通用 AI 判出口管制的四类陷阱" data-chapter="02">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">中国境内出口管制合规筛查系统</span>
+          <span class="s-meta-num">02 / 10</span>
+        </div>
+        <h2 class="s-title">仅凭海关编码与通用 AI 查出口管制，四类盲区最容易酿成顶格罚单</h2>
+      </div>
+      <div class="s-body">
+        <div class="grid-2">
+          <div class="card">
+            <div>
+              <div class="card-tag">税号与样机误区</div>
+              <h3>只查 HS 编码或轻信“民用样机、展品与跨境小包不受管制”</h3>
+              <p>企业常以为海关税号未带监管证件代码即可免证出运。实际上参考 HS 编码仅供通关辅助，管制范围一律以清单商品名称与技术指标为准；样机、货样、海外参展展品、C 类快件及跨境电商出口同样受管，且严禁简化报前 4 位税号。</p>
+            </div>
+            <div class="card-foot">FDE 解法：先按产品技术特征核查 228 项两用编码与 719 项 HS 映射，同步核对海关 2026 年第 77/78 号报关新规。</div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-tag">隐蔽物料与软技术穿透</div>
+              <h3>只看整机品名，漏查重稀土永磁、高扭矩关节、锂亚电池与云端软件</h3>
+              <p>整机外观看似纯民用，却常在伺服电机中内置含镝、铽的烧结钕铁硼永磁体，或在智能水表中内置含亚硫酰氯的锂亚电池，或向海外客户开放受控仿真、采训平台与算法源码，构成独立受控物项或视同技术出口。</p>
+            </div>
+            <div class="card-foot">FDE 解法：按整机、核心部件材料、随附软件固件、技术资料、主体目的地五层穿透排查，不放过隐蔽部件。</div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-tag">时间窗口与废止旧法混淆</div>
+              <h3>通用模型错引已废止条例，或把“暂停实施”误报为“永久取消”</h3>
+              <p>2024 年 12 月新《两用物项出口管制条例》已废止四部旧条例；2026 年第 58 号公告仅将 6 项公告暂停至 2027 年 1 月 10 日，从未暂停现行有效的 2025 年第 18 号重稀土管制；而 2026 年第 63 号将于 2026 年 12 月 29 日施行。</p>
+            </div>
+            <div class="card-foot">FDE 解法：本地时间窗口引擎自动对照核验基准日计算生效与届满倒计时，内置废止旧法自动拦截门禁。</div>
+          </div>
+
+          <div class="card">
+            <div>
+              <div class="card-tag">主体名单与涉外核查红线</div>
+              <h3>疏忽终端用户穿透筛查，或擅自承诺接受外国政府现场检查</h3>
+              <p>向美国、日本出口两用物项严禁流向军事用户或提升军事实力用途，买方背后可能关联管控名单或关注名单实体；此外依商务部 2007 年第 60 号公告及条例第四十八条，未经中国商务部同意，严禁擅自接受外国政府现场核查。</p>
+            </div>
+            <div class="card-foot">FDE 解法：本地固化 209 家官方管控、关注、不可靠实体及反制清单毫秒级比对，并生成 5 年 ICP 留痕表。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 03 · ASYMMETRIC 3-WAY COMPARISON ==================== -->
+    <section class="slide" data-title="对比：外贸自查 vs 通用 AI vs FDE 出口管制系统" data-chapter="03">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">中国境内出口管制合规筛查系统</span>
+          <span class="s-meta-num">03 / 10</span>
+        </div>
+        <h2 class="s-title">传统外贸自查、市面通用 AI 与 FDE 出口管制筛查系统的差别</h2>
+      </div>
+      <div class="s-body">
+        <div class="compare-grid">
+          <div class="compare-col muted-col">
+            <h3>传统货代与外贸自查</h3>
+            <div class="col-sub">只看 10 位税号，缺技术阈值判断</div>
+            <ul class="check-list">
+              <li><strong>依赖经验易漏隐蔽项：</strong>通常仅凭品名查海关监管条件，难识别 55℃ 含本数、15 km 续航、300 Wh/kg 或 1 kg 亚硫酰氯等专业阈值。</li>
+              <li><strong>公告高频变动难追齐：</strong>2025～2026 年两用清单、腿式机器人、无人机、稀土与国别名单密集发布，极易沿用过时口径。</li>
+              <li><strong>忽视软件与视同出口：</strong>只管物理装箱报关，漏查邮件发图纸、云端开放训练平台及外籍研发接触受控技术。</li>
+              <li><strong>口岸被质疑手足无措：</strong>报关单漏填规范备注易引发扣柜，且不了解 2026 年第 52 号质疑鉴别 15 工作日与同票拆分新规。</li>
+            </ul>
+          </div>
+
+          <div class="compare-col muted-col">
+            <h3>市面通用大模型问答</h3>
+            <div class="col-sub">靠记忆拼凑条文，存在致命幻觉</div>
+            <ul class="check-list">
+              <li><strong>高频编造编码与旧法：</strong>常张冠李戴 5 位两用编码，或把已废止的旧核、旧导弹、旧敏感物项登记办法当作现行依据。</li>
+              <li><strong>看不懂铭牌与 BOM 细节：</strong>无法系统核验照片里的电池化学体系、制冷剂牌号、激光等级、电机永磁材料与关节扭矩密度。</li>
+              <li><strong>泛泛而谈无实操口径：</strong>只输出“建议提前核查并申请许可”式空话，缺少研发可直接测填的参数表与报关备注原文。</li>
+              <li><strong>无法沉淀与跨单复核：</strong>未内置 209 家官方实体名单，也无法按企业主力产品线持续升级专属排查规则。</li>
+            </ul>
+          </div>
+
+          <div class="compare-col featured" data-lg="panel" data-lg-dark="1">
+            <h3>FDE 中国出口管制筛查系统</h3>
+            <div class="col-sub">本地十板块法规库、确定性引擎与律师研判合一</div>
+            <ul class="check-list">
+              <li><strong>完整法规本地离线固化：</strong>内置 198 份中国出口管制十板块官方法规全文、228 项两用编码、719 项 HS 与 209 家实体名单，日常零下载。</li>
+              <li><strong>铭牌审图与五层物料穿透：</strong>支持输入产品品名、实物铭牌照片、规格书 PDF 或 BOM，逐层排查隐蔽材料与软技术边界。</li>
+              <li><strong>直接输出客户级可用文档：</strong>生成纯黑白自动目录 Word 审查报告（表格化研判）与 5-Sheet Excel 台账，直接交老板、研发与关务落地。</li>
+              <li><strong>双轨自我更新与受控进化：</strong>支持直连商务部官网增量同步新公告；律师修订与口岸实务反馈经人工审批后持续升级规则库。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="takeaway-strip">日常筛查零重复联网下载，毫秒级跑遍中国出口管制全部十大板块，把抽象法条门槛翻译成研发可测数值与关务可填备注</div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 04 · 4-LAYER ARCHITECTURE STACK ==================== -->
+    <section class="slide" data-title="架构：本地十板块法规底座与双核自更新引擎" data-chapter="04">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">中国境内出口管制合规筛查系统</span>
+          <span class="s-meta-num">04 / 10</span>
+        </div>
+        <h2 class="s-title">本地固化 198 份十板块现行官方法规：一次建库、离线秒筛、动态自更新</h2>
+      </div>
+      <div class="s-body">
+        <div class="layer-stack">
+          <div class="layer-band">
+            <div class="layer-label">
+              <span class="layer-code">第一层</span>
+              <span class="layer-name">视觉铭牌与五层穿透</span>
+            </div>
+            <div class="layer-detail">
+              对客户提供的产品实物照片、铭牌特写、电商详情页长图与 PDF 规格书执行高清切片与本地 OCR 识字，自动提取<strong>温域、扭矩、电池体系、制冷剂、激光等级与通信模块</strong>线索，展开整机至主体目的地五层排查。
+            </div>
+            <div class="layer-tool">
+              <b>visual_intake_prep.py</b>
+              <span>高清切片渲染＋本机铭牌 OCR</span>
+            </div>
+          </div>
+
+          <div class="layer-band highlight-band" data-lg="panel" data-lg-dark="1">
+            <div class="layer-label">
+              <span class="layer-code">第二层</span>
+              <span class="layer-name">十板块本地法规底座</span>
+            </div>
+            <div class="layer-detail">
+              全量固化 <strong>198 份官方法规全文</strong>：上位法与刑责（2025 修订对外贸易法）、2026-11-18 两用物项清单（<strong>228 项编码 / 719 项 HS</strong>）、2024～2026 动态国别公告、军品、核清单、监控/易制毒与锂亚电池 1 kg 新规、技术出口与 2026/48 AI 临时登记、<strong>209 家实体名单</strong>、43 类普通许可证/HFCs/CITES 及 40 篇官方问答与执法案例。
+            </div>
+            <div class="layer-tool">
+              <b>control_list_engine.py</b>
+              <span>离线毫秒级全板块核查＋窗口倒计时</span>
+            </div>
+          </div>
+
+          <div class="layer-band">
+            <div class="layer-label">
+              <span class="layer-code">第三层</span>
+              <span class="layer-name">实质规则与 L0 硬红线</span>
+            </div>
+            <div class="layer-detail">
+              运行 13 项十二要素 FDE 实质规则库，刚性锁定 <strong>L0 不可突破红线</strong>（严禁建议瞒报拆分/绕道转口、严禁擅自接受外国政府现场核查、严禁误报暂停公告为永久取消、涉军品须交专营公司），输出红、橙、黄、绿四级决策评级。
+            </div>
+            <div class="layer-tool">
+              <b>fde_rulebank_engine.py</b>
+              <span>四档初判＋强制合规红线拦截</span>
+            </div>
+          </div>
+
+          <div class="layer-band">
+            <div class="layer-label">
+              <span class="layer-code">第四层</span>
+              <span class="layer-name">官方法规与经验自升级</span>
+            </div>
+            <div class="layer-detail">
+              日常筛查零下载；需要更新时直连<strong>商务部中国出口管制信息网</strong>增量比对新公告，经律师确认后自动重建索引；实战修订与海关鉴别反馈走 G1～G5 人工审批与脱敏门禁受控升级，并支持常法客户隔离配置。
+            </div>
+            <div class="layer-tool">
+              <b>law_updater / self_evolve</b>
+              <span>官网增量同步＋G1～G5 受控进化</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 05 · ANONYMIZED CASE KPI + 3-TIER TRIAGE ==================== -->
+    <section class="slide" data-title="实测：脱敏具身智能与腿式机器人全系产品初筛" data-chapter="05">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">中国境内出口管制合规筛查系统</span>
+          <span class="s-meta-num">05 / 10</span>
+        </div>
+        <h2 class="s-title">脱敏实测：某出海腿式机器人企业公开产品线，新规生效前 20 日完成分级排雷</h2>
+      </div>
+      <div class="s-body">
+        <div class="kpi-ribbon">
+          <div class="kpi-cell">
+            <div class="kpi-num">198 份</div>
+            <div class="kpi-lbl">本地十板块现行官方法规</div>
+            <div class="kpi-desc">直接调取本地固化的 2026 年第 63 号公告原文与两用物项清单，零联网误差。</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num">12 类</div>
+            <div class="kpi-lbl">全系整机、关节与隐蔽物料</div>
+            <div class="kpi-desc">覆盖工业/轻型/消费四足轮足、变形机甲、双足人形、高扭矩关节、软件与永磁电机。</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num">3 处</div>
+            <div class="kpi-lbl">极易被低估的隐蔽触线风险</div>
+            <div class="kpi-desc">揪出轻型四足 55℃/续航踩线、双足软技术不豁免及重稀土永磁现行有效三大雷区。</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num">0 报错</div>
+            <div class="kpi-lbl">去 AI 味与几何排版双重门禁</div>
+            <div class="kpi-desc">交付纯黑白自动目录 13 页报告，去 AI 味 0 禁用词，PDF 几何核验 0 ERROR 0 WARN。</div>
+          </div>
+        </div>
+
+        <div class="triage-strip">
+          <div class="triage-box">
+            <div>
+              <span class="tier-pill t3">橙灯 · 强制办证与物理隔离（7 类）</span>
+              <h4>2026-12-29 起禁止无证出口或云端交付</h4>
+              <p>工业四足/轮足、轻型旗舰四足（隐蔽触及 55℃/续航/攀越）、500 kg 载人变形机甲（可切四足构型）、360 N·m 高扭矩一体化关节备件，以及全部 2D905 软件与 2E905 核心技术。</p>
+            </div>
+            <div class="triage-act">处置口径：立即启动单项许可并筹建 ICP 冲刺 3 年通用许可；受控软件与硬件出货物理隔离。</div>
+          </div>
+
+          <div class="triage-box">
+            <div>
+              <span class="tier-pill t2">黄灯 · 实测核销与规范备注（4 类）</span>
+              <h4>核销低于门槛后按新规备注放行</h4>
+              <p>纯双足不可拼接人形硬件本体（豁免 2B905.a 整机但须隔离 2D905 软件）、消费级四足（48 小时核销长续航里程、极限跳跃与电台选配）及伺服电机内置含镝/铽钕铁硼永磁体。</p>
+            </div>
+            <div class="triage-act">处置口径：报关单备注“不属于管制物项”及关键实测指标；单出磁钢或高稀土电机须查 2025/18 号。</div>
+          </div>
+
+          <div class="triage-box">
+            <div>
+              <span class="tier-pill t1">绿灯 · 常规申报与窗口追踪（1 类）</span>
+              <h4>常规民用申报，紧盯跨年窗口节点</h4>
+              <p>Class 1 低功率 4D 激光雷达硬件按常规民用申报（不附带受控源码或外挂热像仪）；配套锂电池包核销重量能量密度低于 300 Wh/kg，并持续跟踪 2026 年第 58 号暂停窗口。</p>
+            </div>
+            <div class="triage-act">处置口径：留存电芯能量密度声明与 UN38.3 报告，跨 2027-01-10 订单提前复核政策续期。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 06 · INTERACTIVE DEMO ①: 5-MODULE THRESHOLD INSPECTOR ==================== -->
+    <section class="slide" data-title="演练 ①：五类机器人模块与 2026/63 号门槛交互核查" data-chapter="06">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">中国境内出口管制合规筛查系统</span>
+          <span class="s-meta-num">06 / 10</span>
+        </div>
+        <h2 class="s-title">实战演练 ①：对照 2026 年第 63 号原文，交互查看五类模块如何触发或豁免</h2>
+        <p class="s-sub">以下基于公开产品技术参数脱敏模拟；点击左侧模块卡片或右侧标签，查看法定门槛、隐蔽雷区与实操指令</p>
+      </div>
+      <div class="s-body">
+        <div class="visual-split">
+          <div class="bp-stage">
+            <div class="bp-topbar">
+              <strong>脱敏产品线五层核查台 · 腿式机器人全系（基准日：2026-12-09）</strong>
+              <span>点击编号查看法条与应对</span>
+            </div>
+
+            <div class="bp-sheets">
+              <!-- Left Column: Whole Machine & Software -->
+              <div class="bp-sheet">
+                <div class="bp-sheet-label">LAYER 1 &amp; 3 · 整机硬件与配套软件/技术</div>
+                <div class="ec-mod-stack">
+                  <button class="rb-spot active" type="button" data-spot="1" aria-label="查看1号模块：轻型行业四足隐蔽触线">
+                    <span class="rb-pin">1</span>
+                    <div class="ec-mod-row">
+                      <span class="ec-mod-name">轻型行业/旗舰四足（自重 25～42 kg）</span>
+                      <span class="ec-mod-code">2B905.a.1</span>
+                    </div>
+                    <div class="ec-mod-spec">工作温域 -20～55℃ ｜ 空载续航 20～33 km ｜ 翻越 50～80 cm</div>
+                    <span class="rb-mock-sub">隐蔽命中：虽远轻于 80 kg，但触及 55℃ 含本数、&gt;15 km 与 &gt;30 cm 红线</span>
+                  </button>
+
+                  <button class="rb-spot" type="button" data-spot="2" aria-label="查看2号模块：纯双足人形与采训软件">
+                    <span class="rb-pin">2</span>
+                    <div class="ec-mod-row">
+                      <span class="ec-mod-name">纯双足人形整机 ＋ 仿真与数据采训系统</span>
+                      <span class="ec-mod-code">2D905 / 2E905</span>
+                    </div>
+                    <div class="ec-mod-spec">纯双足不可拼接本体 ｜ 配套 OS、虚拟仿真、采训平台与灵巧手技术</div>
+                    <span class="rb-mock-sub">硬件豁免、软技术不豁免：2D905/2E905 管辖所有类型腿式机器人</span>
+                  </button>
+
+                  <button class="rb-spot is-warn" type="button" data-spot="4" aria-label="查看4号模块：消费级四足临近核销">
+                    <span class="rb-pin">4</span>
+                    <div class="ec-mod-row">
+                      <span class="ec-mod-name">消费级四足（15 kg · 15,000 mAh 长续航版）</span>
+                      <span class="ec-mod-code">临近核销</span>
+                    </div>
+                    <div class="ec-mod-spec">标称 5～35℃、攀爬 16 cm ｜ 满电折算里程、跳跃与定制电台待实测</div>
+                    <span class="rb-mock-sub">黄灯核销：确认低于门槛后，报关单强制备注“不属于管制物项”及实测值</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Right Column: Core Components & Hidden Materials -->
+              <div class="bp-sheet">
+                <div class="bp-sheet-label">LAYER 2 · 核心关节与隐蔽材料</div>
+                <div class="ec-mod-stack">
+                  <button class="rb-spot" type="button" data-spot="3" aria-label="查看3号模块：高扭矩一体化关节">
+                    <span class="rb-pin">3</span>
+                    <div class="ec-mod-row">
+                      <span class="ec-mod-name">高扭矩一体化关节</span>
+                      <span class="ec-mod-code">2B905.b</span>
+                    </div>
+                    <div class="ec-mod-spec">峰值扭矩 360 N·m（门槛 &gt;200）<br>扭矩密度 189 N·m/kg（门槛 &gt;100）</div>
+                    <span class="rb-mock-sub">双指标超标：跨机型通用备件极易触发口岸质疑</span>
+                  </button>
+
+                  <button class="rb-spot is-warn" type="button" data-spot="5" aria-label="查看5号模块：稀土永磁与大容量锂电池">
+                    <span class="rb-pin">5</span>
+                    <div class="ec-mod-row">
+                      <span class="ec-mod-name">永磁电机与锂电池</span>
+                      <span class="ec-mod-code">2025/18</span>
+                    </div>
+                    <div class="ec-mod-spec">烧结钕铁硼含镝/铽永磁体<br>大容量锂电池包（864～2,250 Wh）</div>
+                    <span class="rb-mock-sub">双轨叠加：2025/18 现行有效；电池窗口至 2027-01-10</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="bp-banner">2026 年第 63 号公告将于 2026 年 12 月 29 日正式实施：样机、货样与海外参展展品均无自动豁免</div>
+          </div>
+
+          <div class="inspector-col">
+            <div>
+              <div class="spot-pills" role="tablist" aria-label="切换核查模块">
+                <button class="spot-pill active" type="button" data-spot="1">1 轻型四足</button>
+                <button class="spot-pill" type="button" data-spot="2">2 双足软技术</button>
+                <button class="spot-pill" type="button" data-spot="3">3 高扭矩关节</button>
+                <button class="spot-pill" type="button" data-spot="4">4 消费级核销</button>
+                <button class="spot-pill" type="button" data-spot="5">5 稀土与电池</button>
+              </div>
+            </div>
+
+            <!-- Inspector Pane 1 -->
+            <div class="insp-pane active" data-insp="1">
+              <div>
+                <span class="code-tag code-err">橙灯 · 2B905.a.1 隐蔽触线</span>
+                <h3 class="insp-title">轻型四足仅重 25～42 kg，却因温域与续航落管</h3>
+              </div>
+              <div>
+                <div class="ladder-row"><div class="ladder-k">为何误判</div><div>许多团队只盯着“含电池总重 ≥ 80 kg”门槛，误以为轻型四足全部免管，忽略了 2026 年第 63 号 7 项指标属“任一满足即触发”并列关系。</div></div>
+                <div class="ladder-row"><div class="ladder-k">法定依据</div><div><strong>商务部、海关总署公告 2026 年第 63 号</strong>第一条（参考 HS <code>8479897010</code>）：稳定工作温度 ≥ 55℃（含本数）、最大续航 ≥ 15 km 或最大攀越 ≥ 30 cm，满足其一即属受控两用物项。</div></div>
+              </div>
+              <div class="insp-fix">
+                <strong>合规与研发实操指令</strong>
+                立即经 <code>ecomp.mofcom.gov.cn</code> 为跨 12 月 29 日订单申领单项许可并筹建 ICP 冲刺 3 年通用许可；如拟推非受控民用出口版，须通过软硬件实测锁定温域低于 55℃、续航低于 15 km、攀越低于 30 cm 并留存第三方报告。
+              </div>
+            </div>
+
+            <!-- Inspector Pane 2 -->
+            <div class="insp-pane" data-insp="2">
+              <div>
+                <span class="code-tag code-err">橙灯 · 2D905 / 2E905 全链穿透</span>
+                <h3 class="insp-title">纯双足硬件获豁免，但配套采训软件与灵巧手技术无双足豁免</h3>
+              </div>
+              <div>
+                <div class="ladder-row"><div class="ladder-k">为何误判</div><div>看到公告说明“不能拼接成 2B905.a 的单足或双足机器人不在 2B905.a 范围”，便误以为双足机器人整套软硬件、SDK 与技术合作全面免管。</div></div>
+                <div class="ladder-row"><div class="ladder-k">法定依据</div><div><strong>2026 年第 63 号</strong>第三条（<code>2D905</code> 软件）与第四条（<code>2E905</code> 技术）明确面向“所有类型的腿式机器人”，直指机器人 OS、虚拟仿真、云边端平台、数据采集与模型训练系统及灵巧手、机械臂、运控技术（基础研究除外），另衔接 <strong>2026 年第 48 号</strong> AI 临时登记。</div></div>
+              </div>
+              <div class="insp-fix">
+                <strong>产品与软件隔离指令</strong>
+                建立“硬件出货与软技术交付物理隔离”：海外发运双足硬件仅预装固化基础运行固件，不在无证状态下经云端或代码库交付受控 2D905/2E905 软件包与设计资料。
+              </div>
+            </div>
+
+            <!-- Inspector Pane 3 -->
+            <div class="insp-pane" data-insp="3">
+              <div>
+                <span class="code-tag code-err">橙灯 · 2B905.b 备件与争议点</span>
+                <h3 class="insp-title">高扭矩一体化关节双超标，跨机型通用备件单出必防口岸扣留</h3>
+              </div>
+              <div>
+                <div class="ladder-row"><div class="ladder-k">为何误判</div><div>企业常将售后维修关节按普通伺服电机或机械零件寄出，未核对峰值扭矩与扭矩密度是否同时越线，也未界定是否专用于受控四足。</div></div>
+                <div class="ladder-row"><div class="ladder-k">法定依据</div><div><strong>2026 年第 63 号</strong>第二条（<code>2B905.b</code>，参考 HS <code>8479909040</code>）：专门设计用于 2B905.a 受控物项，且同时满足最大扭矩 &gt; 200 N·m 与最大扭矩密度 &gt; 100 N·m/kg 的一体化关节受控。</div></div>
+              </div>
+              <div class="insp-fix">
+                <strong>售后备件与确权指令</strong>
+                专供受控四足的高扭矩关节单出必办许可；如在硬件上同时通用于受控四足与豁免双足，出运前应通过商务部业务咨询通道书面确认属性，避免口岸扣柜。
+              </div>
+            </div>
+
+            <!-- Inspector Pane 4 -->
+            <div class="insp-pane" data-insp="4">
+              <div>
+                <span class="code-tag code-warn">黄灯 · 临近参数核销与强制备注</span>
+                <h3 class="insp-title">消费级四足虽多低于红线，须 48 小时核销三项临界值并规范备注</h3>
+              </div>
+              <div>
+                <div class="ladder-row"><div class="ladder-k">为何误判</div><div>消费级官网常仅标称续航“2～4 小时”，未折算满电行走公里数（km）或极限跳跃长度（cm），且行业教育定制版可能应客户要求加装电台模块。</div></div>
+                <div class="ladder-row"><div class="ladder-k">法定依据</div><div><strong>2026 年第 63 号</strong>强制备注条款：出口不属于管制物项但参数、指标、性能接近的，须在报关单备注栏注明“不属于管制物项”并填写具体参数、指标。</div></div>
+              </div>
+              <div class="insp-fix">
+                <strong>研发与关务联动指令</strong>
+                48 小时内由研发书面核销长续航里程（&lt;15 km）、最大跳跃（&lt;60 cm）与无电台卫星模块；关务自 12 月 29 日起逐票按规范备注栏填报实测值并附技术说明。
+              </div>
+            </div>
+
+            <!-- Inspector Pane 5 -->
+            <div class="insp-pane" data-insp="5">
+              <div>
+                <span class="code-tag code-warn">黄灯 · 跨板块隐蔽物料与窗口期</span>
+                <h3 class="insp-title">重稀土永磁受现行 2025/18 号约束，锂电池紧盯 2027-01-10 窗口</h3>
+              </div>
+              <div>
+                <div class="ladder-row"><div class="ladder-k">为何误判</div><div>业界常把 2026 年第 58 号的暂停公告泛化为“稀土和电池全都不管了”，忽略 2025 年第 18 号 7 种中重稀土从未暂停，且暂停窗口有明确届满日。</div></div>
+                <div class="ladder-row"><div class="ladder-k">法定依据</div><div><strong>2025 年第 18 号</strong>（钐、钆、铽、镝、镥、钪、钇，现行有效）；<strong>2026 年第 58 号</strong>（延续暂停 2025 年第 55～58/61/62 号至 <code>2027-01-10</code>）；<strong>2024 年第 46 号</strong>（对美）与 <strong>2026 年第 1 号</strong>（对日）。</div></div>
+              </div>
+              <div class="insp-fix">
+                <strong>供应链与国别风控指令</strong>
+                收集电机厂永磁体不可拆移与稀土成分声明（单出磁钢立即核证）；收集电池厂能量密度（&lt;300 Wh/kg）声明；对美、日订单逐单过 209 家官方名单并收齐签章版 EUS。
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 07 · INTERACTIVE DEMO ②: CUSTOMS REMARKS & TIME WINDOWS ==================== -->
+    <section class="slide" data-title="演练 ②：规范报关备注口径与双时间窗口实操对照" data-chapter="07">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">中国境内出口管制合规筛查系统</span>
+          <span class="s-meta-num">07 / 10</span>
+        </div>
+        <h2 class="s-title">实战演练 ②：受控与非受控报关单备注口径对照，及跨年双窗口排雷</h2>
+      </div>
+      <div class="s-body">
+        <div class="sub-tabs" data-lg="bar" role="tablist">
+          <button class="sub-tab active" type="button" data-sub="tab-customs">场景 A · 受控 vs 临近不落管报关单备注与质疑应对</button>
+          <button class="sub-tab" type="button" data-sub="tab-windows">场景 B · 2026-12-29 与 2027-01-10 双窗口及美日红线</button>
+        </div>
+
+        <!-- TAB A -->
+        <div class="sub-pane active" id="tab-customs">
+          <div class="doc-stage">
+            <div>
+              <div class="doc-head">
+                <div class="doc-title">报关单备注栏规范填报口径 · 正反对照</div>
+                <div class="mode-switch">
+                  <button class="mode-btn active" type="button" data-target="c-good">规范填报口径</button>
+                  <button class="mode-btn" type="button" data-target="c-bad">常见高危误报</button>
+                </div>
+              </div>
+
+              <div class="clause-view active" id="c-good">
+                <p><strong>受控整机／关节（获证后）：</strong><del>仅填品名“电动机械装置”且留空备注栏</del><ins>备注栏注明：“属于两用物项，两用物项出口管制编码：2B905.a.1（或 2B905.a.2 / 2B905.b）”；境外收发货人填完整英文全称，随附电子许可证、合同及技术参数表。</ins></p>
+                <p><strong>临近不落管机型（纯双足硬件／核销消费四足）：</strong><del>不填任何参数说明直接按玩具或普通电子件走简化报关</del><ins>备注栏注明：“不属于管制物项；含电总重 15 kg、工作温度 5～35℃、无电台卫星通讯、最大速度 13.3 km/h、实测续航 X km、跳跃 X cm、攀越 16 cm（或：纯双足不可拼接人形机器人硬件本体，不含 2D905 受控软件）”。</ins></p>
+                <p><strong>口岸遇海关质疑（2026 年第 52 号）：</strong><ins>7 个工作日内提交完整检测与技术资料申请鉴别（常规 15 个工作日办结），并立即就同票报关单中无关联的其他合规货物申请拆分先行通关。</ins></p>
+              </div>
+
+              <div class="clause-view" id="c-bad">
+                <p><strong>高危误报 1（简化与模糊申报）：</strong>跨境快件或跨境电商零售出口仅填前 4 位 HS 编码，或将工业四足机器人泛报为“智能玩具／工业机械配件”规避查验。</p>
+                <p><strong>高危误报 2（漏填不落管备注与指标）：</strong>出口消费级四足或纯双足硬件本体时，认为“既然不管制就不用备注”，结果触发口岸布控质疑扣柜，整票货柜滞港。</p>
+                <p><strong>高危误报 3（拆散零部件逃证）：</strong>试图把受控整机拆成机架、高扭矩关节与电池分票发往境外组装，直接触及拆散规避与 2B905.b 独立部件管制红线。</p>
+              </div>
+            </div>
+
+            <div class="clause-tip">
+              <strong>实务要点：</strong>海关 2026 年第 52 号与第 63 号叠加后，“不属于管制物项＋实测指标”的规范备注已成为消费级同类机电产品防扣柜的标准动作。
+            </div>
+          </div>
+
+          <div class="right-col">
+            <div class="alert-stack">
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-err">顶格罚则</span> 无证出口或伪报品名的行政与刑事责任</div>
+                依《出口管制法》第三十四条，无证出口可处违法经营额五倍以上十倍以下罚款（不足五十万元处五十万至五百万元），并可吊销经营资格；瞒报伪报情节严重的，依《刑法》第一百五十一条追究走私刑事责任。
+              </div>
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-ok">便利通道</span> 长期稳定出海企业的三种官方提效路径</div>
+                ① 建立符合商务部 2021 年第 10 号公告的内部合规制度（ICP）申请 3 年期通用许可；② 赴海外参展且展后即刻复运进境样机评估适用条例第十六条登记凭证；③ 遇质疑用 2026 年第 52 号同票拆分降损。
+              </div>
+            </div>
+
+            <div class="ladder-card">
+              <div class="ladder-hdr">许可证办理法定节奏（商务部统一平台）</div>
+              <div class="ladder-row"><div class="ladder-k">申报入口</div><div>登陆 <code>ecomp.mofcom.gov.cn</code>，经省级商务主管部门初审报商务部。</div></div>
+              <div class="ladder-row"><div class="ladder-k">预留周期</div><div>法定审查 45 个工作日，建议提前 60～75 个自然日准备合同、EUS 与技术资料。</div></div>
+              <div class="ladder-row"><div class="ladder-k">档案留存</div><div>最终用户核查底稿、报关单与许可证按条例要求保存不少于 5 年。</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB B -->
+        <div class="sub-pane" id="tab-windows">
+          <div class="doc-stage">
+            <div>
+              <div class="doc-head">
+                <div class="doc-title">2026～2027 关键时间窗口与定向国别政策核验</div>
+                <div class="mode-switch">
+                  <button class="mode-btn active" type="button" data-target="w-good">现行有效口径</button>
+                  <button class="mode-btn" type="button" data-target="w-bad">常见误读陷阱</button>
+                </div>
+              </div>
+
+              <div class="clause-view active" id="w-good">
+                <p><strong>2026 年 12 月 29 日生效（2026 年第 63 号）：</strong><ins>腿式及轮足机器人（2B905.a）、高扭矩一体化关节（2B905.b）、专用软件（2D905）与十类核心技术（2E905）正式实施两用物项出口管制。</ins></p>
+                <p><strong>现行有效、从未暂停（2025 年第 18 号）：</strong><ins>钐、钆、铽、镝、镥、钪、钇 7 种中重稀土相关物项持续实施出口管制，单出含镝/铽烧结钕铁硼磁钢须依法核证。</ins></p>
+                <p><strong>暂停窗口至 2027 年 1 月 10 日（2026 年第 58 号）：</strong><ins>高能量密度锂电池（≥300 Wh/kg）、人造石墨负极、超硬材料及稀土扩项等 6 项公告暂缓实施至 2027-01-10，跨年大宗订单须提前预留复核机制。</ins></p>
+              </div>
+
+              <div class="clause-view" id="w-bad">
+                <p><strong>误读 1：</strong>以为 2026 年第 58 号暂停公告把 2025 年 4 月的第 18 号（7 种中重稀土）也一并暂停了，导致未经许可直接出口含镝/铽永磁钢备件。</p>
+                <p><strong>误读 2：</strong>以为 2026 年第 58 号是“永久取消”锂电池与人造石墨出口管制，未在 2027 年跨年长协订单中约定政策恢复免责条款。</p>
+                <p><strong>误读 3：</strong>以为只卖给欧美日民用代理商就不用做最终用户穿透，疏忽 2024 年第 46 号对美禁令与 2026 年对日多批管控及关注名单。</p>
+              </div>
+            </div>
+
+            <div class="clause-tip">
+              <strong>动态机制：</strong>本系统内置时间窗口日历，凡临近生效或届满前 30 日自动亮灯提示，可一键运行官网增量巡检核对商务部最新公告。
+            </div>
+          </div>
+
+          <div class="right-col">
+            <div class="alert-stack">
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-err">国别红线</span> 美国（2024/46）与日本（2026/1 及实体清单）</div>
+                向美国出口严禁两用物项流向军事用户/用途，镓、锗、锑、超硬材料原则不予许可；向日本出口严防军事及提升军事实力用途，并逐单核查 2026 年多批管控名单与关注名单。
+              </div>
+              <div class="alert-row">
+                <div class="alert-head"><span class="code-tag code-warn">技术登记</span> 2026 年第 48 号人工智能/光伏/生物医药临时登记</div>
+                向境外转移附件 1 所列前沿 AI、具身智能算法、光伏或生物医药技术，须同步核查出口前临时登记义务，避免只看传统货物清单而遗漏技术出海通道。
+              </div>
+            </div>
+
+            <div class="ladder-card">
+              <div class="ladder-hdr">本地 209 家官方实体清单差异化处置</div>
+              <div class="ladder-row"><div class="ladder-k">管控名单</div><div>严禁向所列实体出口两用物项，正在开展的相关出口活动立即停止。</div></div>
+              <div class="ladder-row"><div class="ladder-k">关注名单</div><div>不得申请通用许可或登记填报凭证，申请单项许可须提交书面风险评估报告。</div></div>
+              <div class="ladder-row"><div class="ladder-k">域外核查</div><div>遇外国政府提出出口管制现场访问或审查请求，须第一时间上报商务部，严禁擅自同意。</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 08 · DELIVERABLES SPEC SHOWCASE ==================== -->
+    <section class="slide" data-title="交付：纯黑白正式 Word 报告与 5-Sheet 实操台账" data-chapter="08">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">中国境内出口管制合规筛查系统</span>
+          <span class="s-meta-num">08 / 10</span>
+        </div>
+        <h2 class="s-title">一次筛查交付两件可直接落地的标准成果，老板、研发、关务各取所需</h2>
+      </div>
+      <div class="s-body">
+        <div class="deliv-split">
+          <div class="deliv-list">
+            <div class="deliv-row">
+              <div class="deliv-head">
+                <h3>中国出口管制合规风险初筛与实操建议报告</h3>
+                <span class="deliv-fmt">DOCX · 纯黑白律所版式</span>
+              </div>
+              <p>采用锦天城官方信头、纯黑字体与浅灰表头黑白表格（零彩色底纹）、原生 <code>Heading 1～3</code> 独立自动更新目录页（零空白过渡页）；核心风险逐项研判全部表格化呈现，不确定事项仅以真实 Word 批注精准锚定正文，正文零内联方括号、默认零个人律师名。</p>
+            </div>
+
+            <div class="deliv-row">
+              <div class="deliv-head">
+                <h3>5-Sheet 中国出口管制筛查与自查台账</h3>
+                <span class="deliv-fmt">XLSX · 五表联动</span>
+              </div>
+              <p>内含总览看板、物料与管制编码核查表、研发与工厂技术参数自查确认表（含实测填报栏与下拉结论）、关务申报与办证待办（含时限与进度下拉）及交易对手与目的国 ICP 筛查留痕表（满足 5 年法定保存要求）。</p>
+            </div>
+
+            <div class="deliv-row">
+              <div class="deliv-head">
+                <h3>高管 30 秒速览结论与按需扩展模块</h3>
+                <span class="deliv-fmt">按需选配 · 不堆砌冗余</span>
+              </div>
+              <p>随报告同步提供 ≤500 字可直接转发高管的微信/邮件速览结论；报告默认保持精炼六章结构不附加无关冗长附页，仅在客户明确委托时按需增补外贸合同出口管制与反外国制裁双向安全港条款或带签字页正式法律意见书。</p>
+            </div>
+          </div>
+
+          <div class="deliv-optional" data-lg="panel" data-lg-dark="1">
+            <div>
+              <span class="opt-pill">V1.1.0 律所正式版式 · 四重自动化硬门禁</span>
+              <h3 style="margin-top:12px;">纯黑白表格化交付 ＋ 零 AI 味零几何报错</h3>
+              <p style="margin-top:8px;">严格按红圈律所正式对外成文标准打磨：告别花哨彩色表格、告别冗长堆字与 AI 生造词，每一份报告交付前均须通过自动目录、去 AI 味黑名单与 LibreOffice PDF 几何核验。</p>
+            </div>
+
+            <div class="word-mono-preview">
+              <div class="word-mono-head">
+                <span>四、核心出口管制风险逐项研判（纯黑白表格化）</span>
+                <span>目录自动更新</span>
+              </div>
+              <table class="word-mono-tbl">
+                <tr><th>法规与清单依据</th><td>《出口管制法》第 12 条；2026 年第 63 号公告（2B905.a.1）</td></tr>
+                <tr><th>事实核查与合规分析</th><td>轻型机型虽仅重 25～42 kg，但触及 55℃ 含本数与 &gt;15 km 单票红线</td></tr>
+                <tr><th>违规法律后果</th><td>无证出口可处违法经营额 5～10 倍罚款，情节严重触及走私刑责</td></tr>
+                <tr><th>实操应对建议</th><td>经 ecomp 申领单项/通用许可，报关注明编码；或实测锁低出口版参数</td></tr>
+              </table>
+              <div class="word-mono-foot">
+                <span>deai-check: 0 禁用词 PASS</span>
+                <span>docx_geo_check: 0 ERROR 0 WARN</span>
+              </div>
+            </div>
+
+            <div class="opt-note">
+              <strong>跨软件兼容：</strong>内置 <code>TOC w:dirty="true"</code>、<code>settings.xml updateFields</code> 与表格段间距锁定，WPS、Microsoft Word 打开即刷新准确页码且封面后无空白页。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 09 · WORKFLOW & GOVERNANCE ==================== -->
+    <section class="slide" data-title="机制：四步离线排查与官方法规、经验双轨升级" data-chapter="09">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">中国境内出口管制合规筛查系统</span>
+          <span class="s-meta-num">09 / 10</span>
+        </div>
+        <h2 class="s-title">四步离线排查 ＋ 官方法规自我更新 ＋ G1～G5 受控经验升级机制</h2>
+      </div>
+      <div class="s-body">
+        <div class="process-track">
+          <div class="process-step">
+            <div class="process-step-head">
+              <span class="process-badge">01</span>
+              <div class="process-line"></div>
+            </div>
+            <h3>建档与视觉铭牌提取</h3>
+            <p>接收产品名称、实物铭牌照片、规格书或 BOM，自动切片 OCR 识字并展开五层隐蔽物料与软件技术排查。</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-head">
+              <span class="process-badge">02</span>
+              <div class="process-line"></div>
+            </div>
+            <h3>本地十板块毫秒初筛</h3>
+            <p>离线跑遍 198 份官方法规、228 项两用编码、719 项 HS、209 家官方名单与时间窗口日历，零重复下载。</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-head">
+              <span class="process-badge">03</span>
+              <div class="process-line"></div>
+            </div>
+            <h3>执业律师实质研判</h3>
+            <p>结合 L0 冻结红线与实务先例完成四色评级，输出研发可测参数表、规范报关备注口径与许可申请路径。</p>
+          </div>
+
+          <div class="process-step">
+            <div class="process-step-head">
+              <span class="process-badge">04</span>
+              <div class="process-line"></div>
+            </div>
+            <h3>硬门禁交付与双轨升级</h3>
+            <p>强过 0 禁用词与 0 几何错误门禁交付；后续支持官网增量更新法规，并经人工审批沉淀律师实战规则。</p>
+          </div>
+        </div>
+
+        <div class="dark-band">
+          <h3>企业法务与出海负责人最关心的三个问题</h3>
+          <div class="dark-grid">
+            <div class="dark-item" data-lg="panel" data-lg-dark="1">
+              <strong>本地固化的法规库过几个月会过期吗？</strong>
+              日常全离线运行确保速度与稳定；内置增量更新脚本可随时直连商务部中国出口管制信息网拉取新公告与问答，生成变更对比经律师审核后自动重建索引并通过 14 项回归测试。
+            </div>
+            <div class="dark-item" data-lg="panel" data-lg-dark="1">
+              <strong>系统如何越用越贴合本企业产品线？</strong>
+              遵循 G1 人工审批与 G2 红线脱敏门禁：律师每次修订反馈或海关鉴别实务口径均可受控升级进通用规则库；常法客户还可建立物理隔离的专属产品 Overlay，绝不跨客户串用。
+            </div>
+            <div class="dark-item" data-lg="panel" data-lg-dark="1">
+              <strong>未公开 BOM、参数图纸与客户名单如何保密？</strong>
+              全部铭牌识别、清单筛查与主体比对均在律师本地私有环境离线执行，不向外部公共模型上传未公开 BOM 与境外最终用户名单，严守律师执业保密红线。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 10 · 3-PHASE ONBOARDING + CLOSING CTA ==================== -->
+    <section class="slide" data-title="落地：三阶段接入与预约出口管制体检" data-chapter="10">
+      <div class="s-head">
+        <div class="s-meta-row">
+          <span class="s-meta-brand"><img src="/logo.svg" alt="">中国境内出口管制合规筛查系统</span>
+          <span class="s-meta-num">10 / 10</span>
+        </div>
+        <h2 class="s-title">接单与出运前即可接入，三阶段帮出海制造企业搭起出口管制防火墙</h2>
+      </div>
+      <div class="s-body">
+        <div class="roadmap-grid">
+          <div class="card">
+            <div>
+              <span class="roadmap-tag">阶段 1 · 1～2 天</span>
+              <h3>主力产品线快速初筛体检</h3>
+              <p>发来 1 款或 1 条主力出海产品线的名称、铭牌照片或规格书，快速交付纯黑白 Word 审查报告、5 表实操台账与研发自查表，先摸清触线边界。</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="roadmap-tag">阶段 2 · 1～2 周</span>
+              <h3>固化企业专属 BOM 与 ICP 规则</h3>
+              <p>结合贵司电机、电池、传感、算法与海外渠道实况，建立专属产品白名单/灰名单 Overlay、规范报关备注模板与 209 家名单出货前核查流程。</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="roadmap-tag">阶段 3 · 持续跟进</span>
+              <h3>紧跟商务部新公告与许可办理</h3>
+              <p>围绕 2026-12-29 腿式机器人、2027-01-10 锂电池与稀土窗口及后续新规动态增量更新，同步协助单项许可、ICP 通用许可建设与口岸质疑应对。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="closing-box" data-lg="panel" data-lg-dark="1">
+          <div class="closing-left">
+            <h2>报关出运前，先拿一款主力出海产品做一次实测</h2>
+            <p>无需整理复杂表格，只需发来一款在售或拟出海产品的名称、铭牌照片或技术规格书，即可直观看到这套中国出口管制 FDE 系统如何跑遍十板块法规并产出可直接落地的审查报告与自查台账。</p>
+            <button class="closing-cta-btn" type="button" id="closingContactBtn">扫码预约出口管制合规体检</button>
+          </div>
+          <div class="closing-right">
+            <div class="step-chip" data-lg="panel" data-lg-dark="1"><b>第一步</b> 发送 1 款出海产品名称、铭牌照片或规格书</div>
+            <div class="step-chip" data-lg="panel" data-lg-dark="1"><b>第二步</b> 获取纯黑白自动目录 Word 报告与 5 表实操台账</div>
+            <div class="step-chip" data-lg="panel" data-lg-dark="1"><b>第三步</b> 联动研发核销临界参数，或定制专属 ICP 规则库</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- Floating Bottom macOS Tahoe Liquid Glass HUD -->
+<div class="hud" role="navigation" aria-label="演示导航">
+  <div class="hud-left">
+    <a class="hud-home" href="/fde/" data-lg="bar" data-lg-refract="1" data-lg-interactive>← 返回 FDE 目录</a>
+    <div class="hud-hint" data-lg="bar">方向键 ← / → 或空格翻页 · G 总览 · F 全屏</div>
+  </div>
+  <div class="hud-controls" data-lg="bar" data-lg-refract="1">
+    <button class="hud-btn" id="prevBtn" type="button">上一页</button>
+    <button class="hud-counter" id="counterBtn" type="button" title="点击查看全部页面">01 / 10</button>
+    <button class="hud-btn primary" id="nextBtn" type="button">下一页</button>
+    <button class="hud-btn" id="contactBtn" type="button">预约沟通</button>
+    <button class="hud-btn" id="themeBtn" type="button" title="切换浅色或深色外观">深色</button>
+    <button class="hud-btn" id="fsBtn" type="button">全屏</button>
+    <button class="hud-btn" id="printBtn" type="button" onclick="window.print()">导出 PDF</button>
+  </div>
+</div>
+
+<!-- Slide Overview Modal -->
+<div class="overview" id="overview" role="dialog" aria-modal="true" aria-label="演示页面总览">
+  <div class="ov-box" data-lg="panel">
+    <div class="ov-head">
+      <h3>演示页面总览（共 10 页，点击快速跳转）</h3>
+      <button class="ov-close" id="ovClose" type="button">关闭 (Esc)</button>
+    </div>
+    <div class="ov-grid" id="ovGrid"></div>
+  </div>
+</div>
+
+<!-- WeChat Contact Modal -->
+<div class="modal wechat-contact" id="wechatModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="联系李成律师">
+  <div class="modal-box wechat-box" data-lg="panel">
+    <div class="modal-head">
+      <span style="font-size:13px;font-weight:600;color:var(--blue-link);">预约出口管制合规体检</span>
+      <button class="ov-close" id="closeWechatBtn" type="button">关闭</button>
+    </div>
+    <h3>联系李成律师</h3>
+    <p>微信扫码添加好友，备注「出口管制 FDE」即可预约主力出海产品初筛体检或企业专属 ICP 规则库定制沟通。</p>
+    <div class="wechat-qr-wrap">
+      <img src="/wechat-li-cheng.jpg" alt="李成律师微信二维码">
+    </div>
+    <p class="wechat-note">上海市锦天城（深圳）律师事务所 · 李成律师法律AI工作站</p>
+  </div>
+</div>
+
+<script>
+(() => {
+  const STAGE_W = 1600, STAGE_H = 900;
+  const stage = document.getElementById('stage');
+  const viewport = document.getElementById('viewport');
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const total = slides.length;
+  let current = 0;
+
+  const progressFill = document.getElementById('progressFill');
+  const counterBtn = document.getElementById('counterBtn');
+  const prevBtn = document.getElementById('prevBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const overview = document.getElementById('overview');
+  const ovGrid = document.getElementById('ovGrid');
+  const themeBtn = document.getElementById('themeBtn');
+  const wechatModal = document.getElementById('wechatModal');
+
+  function fitStage() {
+    if (window.innerWidth <= 720) {
+      stage.style.transform = 'none';
+      return;
+    }
+    const scale = Math.min(window.innerWidth / STAGE_W, window.innerHeight / STAGE_H);
+    stage.style.transform = `scale(${scale})`;
+  }
+  window.addEventListener('resize', fitStage);
+  document.addEventListener('fullscreenchange', () => setTimeout(fitStage, 60));
+  fitStage();
+
+  const pad = (n) => String(n).padStart(2, '0');
+
+  /* ===== Embedded Apple Liquid Glass Optical Engine (Snell Refraction + Retina Specular Rim) ===== */
+  const SVG_NS = 'http://www.w3.org/2000/svg';
+  const isChromium = /Chrom(?:e|ium)\//i.test(navigator.userAgent) && !/Firefox\//i.test(navigator.userAgent);
+  const reducedTransparency = () => window.matchMedia?.('(prefers-reduced-transparency: reduce)').matches;
+  const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
+
+  let svgDefs = null;
+  const filterCache = new Map();
+  const rimCache = new Map();
+  let filterIdx = 0;
+
+  function getDefs() {
+    if (svgDefs && svgDefs.isConnected) return svgDefs;
+    const svg = document.createElementNS(SVG_NS, 'svg');
+    svg.setAttribute('width', '0');
+    svg.setAttribute('height', '0');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.style.cssText = 'position:fixed;width:0;height:0;overflow:hidden;pointer-events:none;z-index:-1;';
+    svgDefs = document.createElementNS(SVG_NS, 'defs');
+    svg.appendChild(svgDefs);
+    document.body.appendChild(svg);
+    return svgDefs;
+  }
+
+  function svgEl(tag, attrs) {
+    const el = document.createElementNS(SVG_NS, tag);
+    for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, String(v));
+    return el;
+  }
+
+  function roundedRectEdge(x, y, hw, hh, r, out) {
+    const qx = Math.abs(x) - (hw - r);
+    const qy = Math.abs(y) - (hh - r);
+    const sx = x < 0 ? -1 : 1;
+    const sy = y < 0 ? -1 : 1;
+    if (qx > 0 && qy > 0) {
+      const len = Math.hypot(qx, qy);
+      const inv = len > 1e-6 ? 1 / len : 0;
+      out.distance = len - r;
+      out.nx = sx * qx * inv;
+      out.ny = sy * qy * inv;
+      return;
+    }
+    if (qx > qy) { out.distance = qx - r; out.nx = sx; out.ny = 0; return; }
+    out.distance = qy - r; out.nx = 0; out.ny = sy;
+  }
+
+  function buildRim(w, h, r, isBar, dark) {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const key = `${w}x${h}r${r}|${isBar ? 'a' : 'd'}|${dark ? '1' : '0'}|${dpr}`;
+    if (rimCache.has(key)) return rimCache.get(key);
+
+    const cols = Math.max(1, Math.round(w * dpr));
+    const rows = Math.max(1, Math.round(h * dpr));
+    const canvas = document.createElement('canvas');
+    canvas.width = cols;
+    canvas.height = rows;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return null;
+
+    const img = ctx.createImageData(cols, rows);
+    const data = img.data;
+    const hw = w / 2, hh = h / 2;
+    const halfPx = 0.5 / dpr;
+    const edge = { distance: 0, nx: 0, ny: 0 };
+    const shine = isBar ? (dark ? 0.42 : 0.72) : (dark ? 0.38 : 0.62);
+    const edgeRgb = dark ? [255, 255, 255] : [0, 0, 0];
+    const edgeAlpha = dark ? 0.14 : 0.085;
+    const band = (isBar ? 7.5 : 3.6) + 2 / dpr;
+
+    for (let row = 0; row < rows; row++) {
+      const py = ((row + 0.5) / rows) * h - hh;
+      const distY = hh - Math.abs(py);
+      const innerX = distY > band ? hw - Math.max(band, distY < r ? r : 0) : 0;
+      const skipFrom = innerX > 0 ? Math.ceil(((hw - innerX) / w) * cols) : cols;
+      const skipTo = cols - skipFrom;
+      for (let col = 0; col < cols; col++) {
+        if (col === skipFrom && skipTo > skipFrom) col = skipTo;
+        const px = ((col + 0.5) / cols) * w - hw;
+        roundedRectEdge(px, py, hw, hh, r, edge);
+        const depth = -edge.distance;
+        if (depth < -halfPx || depth > band) continue;
+
+        const cover = clamp((depth + halfPx) * dpr, 0, 1);
+        const lined = clamp((Math.min(0.6, depth + halfPx) - Math.max(0, depth - halfPx)) * dpr, 0, 1);
+        const inside = Math.max(0, depth);
+        let light = 0;
+        if (isBar) {
+          const vert = Math.abs(edge.ny);
+          const dk = Math.max(0, -(edge.nx + edge.ny) * Math.SQRT1_2);
+          const df = Math.max(0, (edge.nx + edge.ny) * Math.SQRT1_2);
+          const dir = Math.max(Math.pow(vert, 2.2), 0.72 * Math.pow(dk, 1.6), 0.45 * Math.pow(df, 1.8));
+          const line = inside < 1.35 ? 1 - Math.pow(inside / 1.35, 1.5) : 0;
+          const glow = 0.28 * Math.exp(-inside / 2.2) * Math.max(0, 1 - inside / 7.5);
+          light = shine * dir * Math.max(line, glow) * cover;
+        } else {
+          const dk = Math.max(0, -(edge.nx + edge.ny) * Math.SQRT1_2);
+          const df = Math.max(0, (edge.nx + edge.ny) * Math.SQRT1_2);
+          const dir = Math.min(1.25, 0.22 + 0.92 * Math.pow(dk, 1.35) + 0.52 * Math.pow(df, 1.6));
+          const rw = 1.35 * (1 + 0.35 * Math.max(dk, df));
+          const line = inside < rw ? 1 - Math.pow(inside / rw, 1.45) : 0;
+          const glow = 0.16 * Math.exp(-inside / 2.0) * Math.max(0, 1 - inside / 5.5);
+          light = shine * dir * Math.max(line, glow) * cover;
+        }
+        const la = edgeAlpha * lined * (1 - clamp(light, 0, 1));
+        const ta = clamp(light + la, 0, 1);
+        if (ta <= 0.002) continue;
+        const i = (row * cols + col) * 4;
+        data[i] = Math.round((255 * light + edgeRgb[0] * la) / ta);
+        data[i + 1] = Math.round((255 * light + edgeRgb[1] * la) / ta);
+        data[i + 2] = Math.round((255 * light + edgeRgb[2] * la) / ta);
+        data[i + 3] = Math.round(ta * 255);
+      }
+    }
+    ctx.putImageData(img, 0, 0);
+    const url = canvas.toDataURL('image/png');
+    rimCache.set(key, url);
+    return url;
+  }
+
+  function buildRefractFilter(w, h, r) {
+    if (!isChromium || w * h > 96000) return null;
+    const key = `${w}x${h}r${r}`;
+    if (filterCache.has(key)) return filterCache.get(key);
+
+    const minSide = Math.min(w, h);
+    const bezel = clamp(minSide * 0.32, 8, 16);
+    const thickness = clamp(minSide * 0.28, 10, 18);
+    const samples = new Float32Array(128);
+    let maxS = 1e-4;
+    for (let i = 0; i < 128; i++) {
+      const t = Math.max(0.002, i / 127);
+      const surf = Math.pow(1 - Math.pow(1 - t, 4), 0.25);
+      const inc = Math.atan(Math.pow(1 - t, 3) / Math.max(Math.pow(surf, 3), 1e-4));
+      const refr = Math.asin(clamp(Math.sin(inc) / 1.5, -0.999, 0.999));
+      const s = Math.tan(inc - refr) * (thickness + surf * bezel);
+      samples[i] = s;
+      if (s > maxS) maxS = s;
+    }
+
+    const canvas = document.createElement('canvas');
+    canvas.width = w;
+    canvas.height = h;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return null;
+    const img = ctx.createImageData(w, h);
+    new Uint32Array(img.data.buffer).fill(0xff808080);
+    const data = img.data;
+    const hw = w / 2, hh = h / 2;
+    const edge = { distance: 0, nx: 0, ny: 0 };
+    const skipBand = bezel + 2;
+
+    for (let row = 0; row < h; row++) {
+      const py = row + 0.5 - hh;
+      const distY = hh - Math.abs(py);
+      const innerX = distY > skipBand ? hw - Math.max(skipBand, distY < r ? r : 0) : 0;
+      const skipFrom = innerX > 0 ? Math.ceil(hw - innerX) : w;
+      const skipTo = w - skipFrom;
+      for (let col = 0; col < w; col++) {
+        if (col === skipFrom && skipTo > skipFrom) col = skipTo;
+        const px = col + 0.5 - hw;
+        roundedRectEdge(px, py, hw, hh, r, edge);
+        const depth = -edge.distance;
+        if (depth < 0 || depth >= bezel) continue;
+        const pos = (depth / bezel) * 127;
+        const idx = Math.floor(pos);
+        const shift = samples[idx] + (samples[Math.min(idx + 1, 127)] - samples[idx]) * (pos - idx);
+        const norm = shift / maxS;
+        const o = (row * w + col) * 4;
+        data[o] = Math.round(clamp(127.5 + edge.nx * norm * 127.5, 0, 255));
+        data[o + 1] = Math.round(clamp(127.5 + edge.ny * norm * 127.5, 0, 255));
+        data[o + 2] = 128;
+        data[o + 3] = 255;
+      }
+    }
+    ctx.putImageData(img, 0, 0);
+    const url = canvas.toDataURL('image/png');
+    const id = `lc-ec-lg-${++filterIdx}`;
+    const scale = clamp(maxS * 0.7, 5, 16);
+    const box = { x: 0, y: 0, width: w, height: h };
+    const f = svgEl('filter', {
+      id, ...box,
+      filterUnits: 'userSpaceOnUse',
+      primitiveUnits: 'userSpaceOnUse',
+      'color-interpolation-filters': 'sRGB'
+    });
+    f.appendChild(svgEl('feImage', { href: url, ...box, preserveAspectRatio: 'none', result: 'field' }));
+    const ch = [
+      ['r', 1.05, '1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0'],
+      ['g', 1.0,  '0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0'],
+      ['b', 0.95, '0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0']
+    ];
+    for (const [n, k, m] of ch) {
+      f.appendChild(svgEl('feDisplacementMap', {
+        in: 'SourceGraphic', in2: 'field', scale: (scale * k).toFixed(2),
+        xChannelSelector: 'R', yChannelSelector: 'G', result: `${n}d`
+      }));
+      f.appendChild(svgEl('feColorMatrix', { in: `${n}d`, type: 'matrix', values: m, result: n }));
+    }
+    f.appendChild(svgEl('feComposite', { in: 'r', in2: 'g', operator: 'arithmetic', k2: 1, k3: 1, result: 'rg' }));
+    f.appendChild(svgEl('feComposite', { in: 'rg', in2: 'b', operator: 'arithmetic', k2: 1, k3: 1 }));
+    getDefs().appendChild(f);
+    filterCache.set(key, id);
+    return id;
+  }
+
+  function refreshGlass() {
+    if (reducedTransparency()) return;
+    const isDarkPage = document.documentElement.classList.contains('dark');
+    const isCoverSlide = document.body.classList.contains('on-dark-slide');
+
+    document.querySelectorAll('[data-lg]').forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      const insideStage = stage.contains(el);
+      const rawW = insideStage ? el.offsetWidth : rect.width;
+      const rawH = insideStage ? el.offsetHeight : rect.height;
+      const w = Math.max(16, Math.round(rawW / 2) * 2);
+      const h = Math.max(16, Math.round(rawH / 2) * 2);
+      if (rawW < 12 || rawH < 12) return;
+
+      const cs = getComputedStyle(el);
+      const r = clamp(Math.round((parseFloat(cs.borderTopLeftRadius) || 0) / 2) * 2, 0, Math.min(w, h) / 2);
+      const kind = el.dataset.lg;
+      const isHud = Boolean(el.closest('.hud'));
+      const darkRim = isDarkPage || el.dataset.lgDark === '1' || (isHud && isCoverSlide);
+
+      const rimUrl = buildRim(w, h, r, kind === 'bar', darkRim);
+      if (rimUrl) {
+        el.style.setProperty('--lc-lg-rim', `url("${rimUrl}")`);
+        el.setAttribute('data-lc-rim-ready', '');
+      }
+
+      if (el.dataset.lgRefract === '1' && !insideStage) {
+        const fid = buildRefractFilter(w, h, r);
+        if (fid) {
+          el.style.setProperty('--lc-lg-refract', `url("#${fid}")`);
+          el.setAttribute('data-lc-refract-ready', '');
+        }
+      }
+    });
+  }
+
+  if (!reducedMotion()) {
+    document.querySelectorAll('[data-lg-interactive]').forEach((el) => {
+      el.addEventListener('pointermove', (e) => {
+        const rect = el.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        el.style.setProperty('--lg-x', `${(((e.clientX - rect.left) / rect.width) * 100).toFixed(1)}%`);
+        el.style.setProperty('--lg-y', `${(((e.clientY - rect.top) / rect.height) * 100).toFixed(1)}%`);
+      }, { passive: true });
+    });
+  }
+
+  /* ===== Theme Toggle ===== */
+  function syncThemeLabel() {
+    themeBtn.textContent = document.documentElement.classList.contains('dark') ? '浅色' : '深色';
+  }
+  const savedTheme = localStorage.getItem('vitepress-theme-appearance');
+  if (savedTheme === 'dark') document.documentElement.classList.add('dark');
+  syncThemeLabel();
+
+  themeBtn.addEventListener('click', () => {
+    const nextDark = !document.documentElement.classList.contains('dark');
+    document.documentElement.classList.toggle('dark', nextDark);
+    try { localStorage.setItem('vitepress-theme-appearance', nextDark ? 'dark' : 'light'); } catch {}
+    syncThemeLabel();
+    requestAnimationFrame(refreshGlass);
+  });
+
+  /* ===== Overview Grid & Slide Navigation ===== */
+  function renderOverview() {
+    ovGrid.innerHTML = '';
+    slides.forEach((s, idx) => {
+      const btn = document.createElement('button');
+      btn.className = 'ov-item' + (idx === current ? ' current' : '');
+      btn.innerHTML = `<div class="ov-num">SLIDE ${pad(idx + 1)}</div><div class="ov-name">${s.dataset.title || ''}</div>`;
+      btn.addEventListener('click', () => {
+        goTo(idx);
+        overview.classList.remove('open');
+      });
+      ovGrid.appendChild(btn);
+    });
+  }
+
+  function goTo(index) {
+    if (index < 0 || index >= total) return;
+    current = index;
+    slides.forEach((s, idx) => {
+      s.classList.remove('active', 'prev');
+      if (idx === current) s.classList.add('active');
+      else if (idx < current) s.classList.add('prev');
+    });
+    const isCover = slides[current].dataset.cover === '1';
+    viewport.classList.toggle('is-cover', isCover);
+    document.body.classList.toggle('on-dark-slide', isCover);
+    progressFill.style.width = `${((current + 1) / total) * 100}%`;
+    counterBtn.textContent = `${pad(current + 1)} / ${pad(total)}`;
+    prevBtn.disabled = current === 0;
+    nextBtn.disabled = current === total - 1;
+    if (window.innerWidth <= 720) viewport.scrollTop = 0;
+    history.replaceState(null, '', `#slide-${current + 1}`);
+    requestAnimationFrame(refreshGlass);
+  }
+
+  prevBtn.addEventListener('click', () => goTo(current - 1));
+  nextBtn.addEventListener('click', () => goTo(current + 1));
+
+  counterBtn.addEventListener('click', () => {
+    renderOverview();
+    overview.classList.add('open');
+    requestAnimationFrame(refreshGlass);
+  });
+  document.getElementById('ovClose').addEventListener('click', () => overview.classList.remove('open'));
+  overview.addEventListener('click', (e) => { if (e.target === overview) overview.classList.remove('open'); });
+
+  const openWechat = () => {
+    wechatModal.classList.add('open');
+    wechatModal.setAttribute('aria-hidden', 'false');
+    requestAnimationFrame(refreshGlass);
+  };
+  const closeWechat = () => {
+    wechatModal.classList.remove('open');
+    wechatModal.setAttribute('aria-hidden', 'true');
+  };
+  document.getElementById('contactBtn')?.addEventListener('click', openWechat);
+  document.getElementById('closingContactBtn')?.addEventListener('click', openWechat);
+  document.getElementById('closeWechatBtn')?.addEventListener('click', closeWechat);
+  wechatModal?.addEventListener('click', (e) => { if (e.target === wechatModal) closeWechat(); });
+
+  document.getElementById('fsBtn').addEventListener('click', () => {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+    else document.exitFullscreen?.();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      if (wechatModal.classList.contains('open')) { closeWechat(); return; }
+      overview.classList.remove('open');
+      return;
+    }
+    if (wechatModal.classList.contains('open')) return;
+    if (e.key === 'g' || e.key === 'G') {
+      if (overview.classList.contains('open')) overview.classList.remove('open');
+      else { renderOverview(); overview.classList.add('open'); requestAnimationFrame(refreshGlass); }
+      return;
+    }
+    if (overview.classList.contains('open')) return;
+    if (e.key === 'f' || e.key === 'F') document.getElementById('fsBtn').click();
+    else if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); goTo(current + 1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); goTo(current - 1); }
+    else if (e.key === 'Home') goTo(0);
+    else if (e.key === 'End') goTo(total - 1);
+  });
+
+  let touchX = null;
+  document.addEventListener('touchstart', (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
+  document.addEventListener('touchend', (e) => {
+    if (touchX === null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    if (Math.abs(dx) > 55) { if (dx < 0) goTo(current + 1); else goTo(current - 1); }
+    touchX = null;
+  }, { passive: true });
+
+  /* ===== Slide 06 Interactive Red-Box Synchronizer ===== */
+  const spotBtns = Array.from(document.querySelectorAll('[data-spot]'));
+  const inspPanes = Array.from(document.querySelectorAll('[data-insp]'));
+  function selectSpot(id) {
+    spotBtns.forEach((b) => b.classList.toggle('active', b.dataset.spot === id));
+    inspPanes.forEach((p) => p.classList.toggle('active', p.dataset.insp === id));
+  }
+  spotBtns.forEach((btn) => btn.addEventListener('click', () => selectSpot(btn.dataset.spot)));
+
+  /* ===== Slide 07 Redline Mode Switch & Sub-Tabs ===== */
+  document.querySelectorAll('.mode-switch').forEach((sw) => {
+    const btns = sw.querySelectorAll('.mode-btn');
+    const st = sw.closest('.doc-stage');
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        btns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        st.querySelectorAll('.clause-view').forEach((v) => v.classList.remove('active'));
+        const t = document.getElementById(btn.dataset.target);
+        if (t) t.classList.add('active');
+      });
+    });
+  });
+
+  document.querySelectorAll('.sub-tab').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      const parent = tab.closest('.s-body');
+      parent.querySelectorAll('.sub-tab').forEach((t) => t.classList.remove('active'));
+      parent.querySelectorAll('.sub-pane').forEach((p) => p.classList.remove('active'));
+      tab.classList.add('active');
+      const target = document.getElementById(tab.dataset.sub);
+      if (target) target.classList.add('active');
+    });
+  });
+
+  let resizeTimer = 0;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(refreshGlass, 80);
+  });
+
+  function syncFromHash() {
+    const m = location.hash.match(/^#slide-(\d+)$/);
+    if (m) {
+      const n = parseInt(m[1], 10) - 1;
+      goTo(n >= 0 && n < total ? n : 0);
+    } else {
+      goTo(0);
+    }
+  }
+  window.addEventListener('hashchange', syncFromHash);
+  syncFromHash();
+  window.addEventListener('load', refreshGlass);
+})();
+</script>
+</body>
+</html>

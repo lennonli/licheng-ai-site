@@ -18,4 +18,8 @@ description: 前线部署工程（Forward Deployed Engineering）在法律实务
     <span class="index-card-title">02 · 欧美英跨境产品合规审查系统</span>
     <span class="index-card-desc">面向出海硬件与消费品企业，将高清视觉审图、确定性预检脚本、欧美英最新强制法规与四层审查结合起来，在彩盒、外箱与说明书发厂印刷前拦截扣关、下架与诉讼风险的翻页演示方案。</span>
   </a>
+  <a class="index-card" href="/fde/export-control/" target="_self">
+    <span class="index-card-title">03 · 中国境内出口管制合规筛查系统</span>
+    <span class="index-card-desc">面向中国出海制造与硬件科技企业，依托本地固化的十板块现行官方法规、2026最新两用物项清单与209家官方实体名单，结合实物铭牌核查、确定性引擎与执业律师实质研判，在接单出运前拦截无证出口与扣关风险的翻页演示方案。</span>
+  </a>
 </div>
