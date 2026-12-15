@@ -66,6 +66,12 @@ const sources = [
     localRepo: path.resolve(root, '..', 'licheng-AI-tutorials')
   },
   {
+    key: 'articles',
+    name: '法律实务文章',
+    repo: 'https://github.com/lennonli/licheng-legal-articles.git',
+    localRepo: path.resolve(root, '..', 'licheng-legal-articles')
+  },
+  {
     key: 'kbmono',
     name: 'IPO 问询案例库（2023-2026）',
     repo: 'https://github.com/lennonli/ipo-inquiry-kb.git',
@@ -107,6 +113,7 @@ const sourceWebUrls = {
   agents: 'https://github.com/lennonli/licheng-AGENTS.md',
   skills: 'https://github.com/lennonli/licheng-skills',
   tutorials: 'https://github.com/lennonli/licheng-AI-tutorials',
+  articles: 'https://github.com/lennonli/licheng-legal-articles',
   kb: 'https://github.com/lennonli/ipo-inquiry-kb',
   kb2025: 'https://github.com/lennonli/ipo-inquiry-kb',
   kb2024: 'https://github.com/lennonli/ipo-inquiry-kb',
@@ -638,6 +645,11 @@ function writeGeneratedSidebar() {
       destDir: tutorialsDest
     }),
     ...buildSectionSidebar({
+      section: 'articles',
+      indexText: '法律实务文章',
+      destDir: articlesDest
+    }),
+    ...buildSectionSidebar({
       section: 'kb',
       indexText: 'IPO与挂牌问询案例库·2026',
       destDir: kbDest
@@ -733,7 +745,7 @@ for (const source of sources) {
 }
 
 // 同步前清空由本脚本生成的板块目录，避免上游已删除的案例页残留在站点里
-for (const dir of ['agents', 'skills', 'tutorials', 'kb', 'kb2025', 'ma2026', 'ma2025', 'ma2024', 'ma2023', 'kb2024', 'kb2023', 'refi2025', 'refi2024', 'refi2023', 'refi2026', 'assets']) {
+for (const dir of ['agents', 'skills', 'tutorials', 'articles', 'kb', 'kb2025', 'ma2026', 'ma2025', 'ma2024', 'ma2023', 'kb2024', 'kb2023', 'refi2025', 'refi2024', 'refi2023', 'refi2026', 'assets']) {
   rmSync(path.join(siteDir, dir), { recursive: true, force: true })
 }
 rmSync(path.join(siteDir, 'series'), { recursive: true, force: true })
@@ -1123,6 +1135,73 @@ for (const name of readDirSafe(tutorialsDest).sort()) {
 }
 tutorialsIndex += indexCardList(tutorialItems)
 writeFileSync(path.join(tutorialsDest, 'index.md'), tutorialsIndex)
+
+const articlesSrc = path.join(cacheDir, 'articles')
+const articlesDest = path.join(siteDir, 'articles')
+ensureDir(articlesDest)
+const articleItems = []
+const articleGroups = new Map()
+const articlesDocsSrc = path.join(articlesSrc, 'docs')
+if (existsSync(articlesDocsSrc)) {
+  copyMarkdownFiles(articlesDocsSrc, articlesDest)
+  if (existsSync(path.join(articlesDocsSrc, 'assets'))) {
+    cpSync(path.join(articlesDocsSrc, 'assets'), path.join(articlesDest, 'assets'), { recursive: true })
+  }
+  for (const name of readDirSafe(articlesDest).sort().reverse()) {
+    if (!name.endsWith('.md') || name === 'index.md') continue
+    const file = path.join(articlesDest, name)
+    const raw = readFileSync(file, 'utf8')
+    const fmMatch = raw.match(/^---\n([\s\S]*?)\n---\n+/)
+    const fmText = fmMatch ? fmMatch[1] : ''
+    const fmDate = fmText.match(/^date:\s*(.+)$/m)?.[1]?.trim()
+    const fmCategory = fmText.match(/^category:\s*(.+)$/m)?.[1]?.trim() || '法律实务'
+    const relativePath = path.join('docs', name)
+    const updatedAt = fmDate ? `${fmDate}T00:00:00+08:00` : gitLastUpdated(articlesSrc, relativePath)
+    const key = `articles/${name}`
+    const title = displayTitle(key, name, raw)
+    const summary = summarizeMarkdown(key, raw)
+    const copyUrl = writeCopySource(articlesSrc, relativePath, 'articles', name.replace(/\.md$/, ''))
+    writeFileSync(
+      file,
+      withArticleChrome(
+        withSeoFrontmatter(raw, summary, updatedAt),
+        '/articles/',
+        githubBlobUrl(sourceWebUrls.articles, relativePath),
+        updatedAt,
+        '',
+        copyUrl
+      )
+    )
+    const item = {
+      href: `/articles/${name.replace(/\.md$/, '')}`,
+      title,
+      summary
+    }
+    articleItems.push(item)
+    if (!articleGroups.has(fmCategory)) articleGroups.set(fmCategory, [])
+    articleGroups.get(fmCategory).push(item)
+    latestArticles.push({
+      href: item.href,
+      title,
+      summary,
+      section: '实务文章',
+      updatedAt
+    })
+  }
+  enrichMarkdownImages(articlesDest)
+}
+
+let articlesIndex = `${backButton('/')}# 法律实务文章
+
+<p class="section-lead">同步自「李成律师」微信公众号的资本市场、并购重组、公司治理与 AI 合规深度实务文章（共 ${articleItems.length} 篇），支持全站检索与原文复制。</p>
+
+<p class="source-link">来源仓库：<a href="https://github.com/lennonli/licheng-legal-articles" target="_blank" rel="noreferrer">lennonli/licheng-legal-articles</a></p>
+
+`
+for (const [category, items] of articleGroups) {
+  articlesIndex += `## ${category}（${items.length}）\n\n${indexCardList(items)}\n\n`
+}
+writeFileSync(path.join(articlesDest, 'index.md'), articlesIndex)
 
 // 系列文章页：数据来自 content/series.json，篇目标题与摘要复用 tutorialItems
 const seriesConfigPath = path.join(root, 'content', 'series.json')

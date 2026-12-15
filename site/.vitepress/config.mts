@@ -120,6 +120,7 @@ export default defineConfig({
       { text: '首页', link: '/' },
       { text: '培训课程表', link: '/training/' },
       { text: '最新文章', link: '/latest/' },
+      { text: '实务文章', link: '/articles/' },
       { text: '指令与技能', items: [
         { text: 'AGENTS 指令', link: '/agents/' },
         { text: '法律业务技能', link: '/skills/' },
