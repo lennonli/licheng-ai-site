@@ -1385,7 +1385,7 @@ function buildKbYear({ key, base, title, lead, entries, annualFile, annualTitle,
       if (normalized !== markdown) writeFileSync(file, normalized)
     }
   }
-  if (key === 'kb' || key === 'kb2023' || key.startsWith('refi')) {
+  if (key === 'kb' || key === 'kb2023' || key.startsWith('refi') || key.startsWith('ma')) {
     for (const name of readDirSafe(dest).filter((entry) => entry.endsWith('.md'))) {
       const file = path.join(dest, name)
       const markdown = readFileSync(file, 'utf8')
