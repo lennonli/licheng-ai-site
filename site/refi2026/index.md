@@ -6,7 +6,7 @@
 
 <nav aria-label="案例库年度"><a href="/refi2025/">再融资 2025 年</a> · <a href="/refi2024/">再融资 2024 年</a> · <a href="/refi2023/">再融资 2023 年</a> · <a href="/refi2026/" aria-current="page">再融资 2026 年</a></nav>
 
-<p class="source-link">来源仓库：lennonli/ipo-inquiry-kb（共 250 份案例）｜<a href="/refi2026/2026年度总结">📊 2026 年度总结报告</a></p>
+<p class="source-link">来源仓库：lennonli/ipo-inquiry-kb（共 290 份案例）｜<a href="/refi2026/2026年度总结">📊 2026 年度总结报告</a></p>
 
 [安装知识库技能与 MCP 使用教程](/kbskill/)
 
@@ -14,7 +14,7 @@
 
 <div class="case-directory">
 
-## 北交所（3）
+## 北交所（6）
 
 <div class="index-card-list">
   <a class="index-card" href="/refi2026/920879-基康技术">
@@ -29,9 +29,21 @@
     <span class="index-card-title">湖北戈碧迦光电科技股份有限公司（920438）</span>
     <span class="index-card-desc">定向增发｜募资上限 待核验（前次发行募资23,000万元） 万元｜审核中｜北京市竞天公诚律师事务所</span>
   </a>
+  <a class="index-card" href="/refi2026/920174-五新智能">
+    <span class="index-card-title">湖南五新智能装备集团股份有限公司（920174）</span>
+    <span class="index-card-desc">募集配套资金｜募资上限 8409.99 万元｜新增股份上市｜湖南启元律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/920493-并行科技">
+    <span class="index-card-title">北京并行科技股份有限公司（920493）</span>
+    <span class="index-card-desc">定增｜募资上限 48000.00 万元｜审核中｜北京国枫律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/920571-国航远洋">
+    <span class="index-card-title">福建国航远洋运输（集团）股份有限公司（920571）</span>
+    <span class="index-card-desc">定增｜募资上限 待核验 万元｜审核中｜待核验</span>
+  </a>
 </div>
 
-## 科创板（40）
+## 科创板（51）
 
 <div class="index-card-list">
   <a class="index-card" href="/refi2026/688047-龙芯中科">
@@ -194,9 +206,53 @@
     <span class="index-card-title">杭州美迪凯光电科技股份有限公司（688079）</span>
     <span class="index-card-desc">定向增发｜募资上限 待核验 万元｜审核中｜待核验</span>
   </a>
+  <a class="index-card" href="/refi2026/688530-欧莱新材">
+    <span class="index-card-title">广东欧莱高新材料股份有限公司（688530）</span>
+    <span class="index-card-desc">定增｜募资上限 50000.00 万元｜注册生效｜待核验</span>
+  </a>
+  <a class="index-card" href="/refi2026/688584-上海合晶">
+    <span class="index-card-title">上海合晶硅材料股份有限公司（688584）</span>
+    <span class="index-card-desc">定增｜募资上限 70000.00 万元｜审核中｜北京市金杜律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/688702-盛科通信">
+    <span class="index-card-title">苏州盛科通信股份有限公司（688702）</span>
+    <span class="index-card-desc">定增｜募资上限 480506.90 万元｜审核中｜北京金杜（成都）律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/688191-智洋创新">
+    <span class="index-card-title">智洋创新科技股份有限公司（688191）</span>
+    <span class="index-card-desc">定增｜募资上限 74664.21 万元｜审核中｜北京德和衡律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/688683-莱尔科技">
+    <span class="index-card-title">广东莱尔新材料科技股份有限公司（688683）</span>
+    <span class="index-card-desc">定增｜募资上限 116963.02 万元｜审核中｜广东信达律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/688523-航天环宇">
+    <span class="index-card-title">湖南航天环宇通信科技股份有限公司（688523）</span>
+    <span class="index-card-desc">定增｜募资上限 155000.00 万元｜审核中｜待核验（本回复未设律师核查项）</span>
+  </a>
+  <a class="index-card" href="/refi2026/688167-炬光科技">
+    <span class="index-card-title">西安炬光科技股份有限公司（688167）</span>
+    <span class="index-card-desc">定增｜募资上限 102114.95 万元｜审核中｜北京市中伦律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/688182-灿勤科技">
+    <span class="index-card-title">江苏灿勤科技股份有限公司（688182）</span>
+    <span class="index-card-desc">定增｜募资上限 85100.00 万元｜审核中｜待核验（本回复核查主体为保荐机构及会计师）</span>
+  </a>
+  <a class="index-card" href="/refi2026/688313-仕佳光子">
+    <span class="index-card-title">河南仕佳光子科技股份有限公司（688313）</span>
+    <span class="index-card-desc">定增｜募资上限 350000.00 万元｜审核中｜待核验（落实函回复核查主体为保荐机构及会计师）</span>
+  </a>
+  <a class="index-card" href="/refi2026/688147-微导纳米">
+    <span class="index-card-title">江苏微导纳米科技股份有限公司（688147）</span>
+    <span class="index-card-desc">定增｜募资上限 494375.26 万元｜审核中｜北京德恒律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/688488-艾迪药业">
+    <span class="index-card-title">江苏艾迪药业集团股份有限公司（688488）</span>
+    <span class="index-card-desc">定增｜募资上限 87898.32 万元｜审核中｜江苏世纪同仁律师事务所</span>
+  </a>
 </div>
 
-## 深市创业板（77）
+## 深市创业板（84）
 
 <div class="index-card-list">
   <a class="index-card" href="/refi2026/300005-探路者">
@@ -507,9 +563,37 @@
     <span class="index-card-title">浙江美力科技股份有限公司（300611）</span>
     <span class="index-card-desc">定向增发｜募资上限 58500 万元｜审核中｜北京德恒律师事务所</span>
   </a>
+  <a class="index-card" href="/refi2026/300769-德方纳米">
+    <span class="index-card-title">深圳市德方纳米科技股份有限公司（300769）</span>
+    <span class="index-card-desc">定增｜募资上限 290000.00 万元｜审核中｜北京市中伦律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/300404-博济医药">
+    <span class="index-card-title">博济医药科技股份有限公司（300404）</span>
+    <span class="index-card-desc">定增｜募资上限 44664.06 万元｜审核中｜北京市康达律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/300819-聚杰微纤">
+    <span class="index-card-title">江苏聚杰微纤科技集团股份有限公司（300819）</span>
+    <span class="index-card-desc">定增｜募资上限 110000.00 万元｜审核通过｜江苏世纪同仁律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/300835-龙磁科技">
+    <span class="index-card-title">安徽龙磁科技股份有限公司（300835）</span>
+    <span class="index-card-desc">定增｜募资上限 76000.00 万元｜审核通过｜国浩律师（上海）事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/301116-益客食品">
+    <span class="index-card-title">江苏益客食品集团股份有限公司（301116）</span>
+    <span class="index-card-desc">定增｜募资上限 90000.00 万元｜审核通过｜北京市金杜律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/301128-强瑞技术">
+    <span class="index-card-title">深圳市强瑞精密技术股份有限公司（301128）</span>
+    <span class="index-card-desc">定增｜募资上限 待核验（调减100万元后总额待核验） 万元｜审核中｜北京市金杜律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/300689-澄天伟业">
+    <span class="index-card-title">深圳市澄天伟业科技股份有限公司（300689）</span>
+    <span class="index-card-desc">定增｜募资上限 80000.00 万元｜注册生效｜北京市金杜律师事务所</span>
+  </a>
 </div>
 
-## 沪市主板（58）
+## 沪市主板（65）
 
 <div class="index-card-list">
   <a class="index-card" href="/refi2026/600029-南方航空">
@@ -744,9 +828,37 @@
     <span class="index-card-title">浙江新澳纺织股份有限公司（603889）</span>
     <span class="index-card-desc">定向增发｜募资上限 101875 万元｜审核中｜待核验</span>
   </a>
+  <a class="index-card" href="/refi2026/600746-江苏索普">
+    <span class="index-card-title">江苏索普化工股份有限公司（600746）</span>
+    <span class="index-card-desc">定增｜募资上限 160000.00 万元｜审核中｜国浩律师（南京）事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/603166-福达股份">
+    <span class="index-card-title">桂林福达股份有限公司（603166）</span>
+    <span class="index-card-desc">可转债｜募资上限 100000.00 万元｜审核中｜北京德恒律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/605020-永和股份">
+    <span class="index-card-title">浙江永和制冷股份有限公司（605020）</span>
+    <span class="index-card-desc">可转债｜募资上限 待核验 万元｜审核中｜待核验（回复文件未载明发行人律师，三问均仅要求保荐机构及申报会计师核查）</span>
+  </a>
+  <a class="index-card" href="/refi2026/600578-京能电力">
+    <span class="index-card-title">北京京能电力股份有限公司（600578）</span>
+    <span class="index-card-desc">定增｜募资上限 待核验 万元｜审核中｜北京天达共和律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/603618-杭电股份">
+    <span class="index-card-title">杭州电缆股份有限公司（603618）</span>
+    <span class="index-card-desc">定增｜募资上限 287986.00 万元｜审核中｜浙江天册律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/603538-美诺华">
+    <span class="index-card-title">宁波美诺华药业股份有限公司（603538）</span>
+    <span class="index-card-desc">定增｜募资上限 169700.00 万元｜审核中｜上海市广发律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/603124-江南新材">
+    <span class="index-card-title">江西江南新材料科技股份有限公司（603124）</span>
+    <span class="index-card-desc">定增｜募资上限 27269.38 万元｜审核中｜北京市中伦律师事务所</span>
+  </a>
 </div>
 
-## 深市主板（67）
+## 深市主板（74）
 
 <div class="index-card-list">
   <a class="index-card" href="/refi2026/000829-天音控股">
@@ -1017,9 +1129,37 @@
     <span class="index-card-title">广州广合科技股份有限公司（001389）</span>
     <span class="index-card-desc">可转债｜募资上限 360000.00 万元｜审核中｜上海市锦天城律师事务所</span>
   </a>
+  <a class="index-card" href="/refi2026/002685-华东重机">
+    <span class="index-card-title">无锡华东重型机械股份有限公司（002685）</span>
+    <span class="index-card-desc">定增｜募资上限 29200.00 万元｜注册生效｜待核验</span>
+  </a>
+  <a class="index-card" href="/refi2026/001221-悍高集团">
+    <span class="index-card-title">悍高集团股份有限公司（001221）</span>
+    <span class="index-card-desc">可转债｜募资上限 待核验（修订稿未载明总额） 万元｜审核中｜北京国枫律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/000555-神州信息">
+    <span class="index-card-title">神州数码信息服务集团股份有限公司（000555）</span>
+    <span class="index-card-desc">定增｜募资上限 待核验（回复未载明总额） 万元｜审核中｜北京市金杜律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/001283-豪鹏科技">
+    <span class="index-card-title">深圳市豪鹏科技股份有限公司（001283）</span>
+    <span class="index-card-desc">定增｜募资上限 799999980.24 万元｜新增股份上市｜北京国枫律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/002863-今飞凯达">
+    <span class="index-card-title">浙江今飞凯达轮毂股份有限公司（002863）</span>
+    <span class="index-card-desc">定增（简易程序）｜募资上限 20046.40 万元｜提交注册｜上海市锦天城律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/000973-佛塑科技">
+    <span class="index-card-title">佛山佛塑科技集团股份有限公司（000973）</span>
+    <span class="index-card-desc">定增｜募资上限 400000.00 万元｜审核中｜北京市中伦律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/002902-铭普光磁">
+    <span class="index-card-title">东莞铭普光磁股份有限公司（002902）</span>
+    <span class="index-card-desc">定增｜募资上限 128290.64 万元｜审核中｜广东华商律师事务所</span>
+  </a>
 </div>
 
-## 其他（5）
+## 其他（10）
 
 <div class="index-card-list">
   <a class="index-card" href="/refi2026/300846-首都在线">
@@ -1041,6 +1181,26 @@
   <a class="index-card" href="/refi2026/301392-汇成真空">
     <span class="index-card-title">广东汇成真空科技股份有限公司（301392）</span>
     <span class="index-card-desc">定增｜募资上限 95500.00 万元｜审核中｜广东信达律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/300389-艾比森">
+    <span class="index-card-title">深圳市艾比森光电股份有限公司（300389）</span>
+    <span class="index-card-desc">可转债｜募资上限 81000.00 万元｜审核中｜广东信达律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/300521-爱司凯">
+    <span class="index-card-title">爱司凯科技股份有限公司（300521）</span>
+    <span class="index-card-desc">定增｜募资上限 16500.00 万元｜审核中｜北京市中伦律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/300522-世名科技">
+    <span class="index-card-title">苏州世名科技股份有限公司（300522）</span>
+    <span class="index-card-desc">定增｜募资上限 31000 万元｜注册生效｜上海市锦天城律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/300904-威力传动">
+    <span class="index-card-title">银川威力传动技术股份有限公司（300904）</span>
+    <span class="index-card-desc">定增｜募资上限 60000.00 万元｜注册生效｜北京市中伦律师事务所</span>
+  </a>
+  <a class="index-card" href="/refi2026/301307-美利信">
+    <span class="index-card-title">重庆美利信科技股份有限公司（301307）</span>
+    <span class="index-card-desc">定增｜募资上限 120000.00 万元｜注册生效｜国浩律师（深圳）事务所</span>
   </a>
 </div>
 

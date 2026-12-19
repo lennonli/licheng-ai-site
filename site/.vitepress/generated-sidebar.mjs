@@ -2356,41 +2356,72 @@ export const generatedSidebar = {
       ]
     }
   ],
-  "/skills/cnipa-evidence-archive": [
+  "/skills/cnipa-patent-evidence-archive": [
     {
       "text": "返回栏目列表",
       "link": "/skills/"
     },
     {
-      "text": "CNIPA 知识产权证据归档",
-      "link": "/skills/cnipa-evidence-archive"
+      "text": "cnipa patent evidence archive",
+      "link": "/skills/cnipa-patent-evidence-archive"
     },
     {
       "text": "本页目录",
       "items": [
         {
-          "text": "一、证据红线（每次运行适用，不可删减）",
-          "link": "/skills/cnipa-evidence-archive#一、证据红线-每次运行适用-不可删减"
+          "text": "目标",
+          "link": "/skills/cnipa-patent-evidence-archive#goal"
         },
         {
-          "text": "二、模式路由（先判定，再动手）",
-          "link": "/skills/cnipa-evidence-archive#二、模式路由-先判定-再动手"
+          "text": "输入信息",
+          "link": "/skills/cnipa-patent-evidence-archive#inputs"
         },
         {
-          "text": "三、归档布局与命名（共用规范）",
-          "link": "/skills/cnipa-evidence-archive#三、归档布局与命名-共用规范"
+          "text": "工作流程",
+          "link": "/skills/cnipa-patent-evidence-archive#workflow"
         },
         {
-          "text": "四、验证清单（导出后逐份执行，不验证=未完成）",
-          "link": "/skills/cnipa-evidence-archive#四、验证清单-导出后逐份执行-不验证-未完成"
+          "text": "实务注意事项",
+          "link": "/skills/cnipa-patent-evidence-archive#practical-notes"
+        }
+      ]
+    }
+  ],
+  "/skills/cnipa-trademark-evidence-archive": [
+    {
+      "text": "返回栏目列表",
+      "link": "/skills/"
+    },
+    {
+      "text": "cnipa trademark evidence archive",
+      "link": "/skills/cnipa-trademark-evidence-archive"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "目标",
+          "link": "/skills/cnipa-trademark-evidence-archive#goal"
         },
         {
-          "text": "五、批量纪律",
-          "link": "/skills/cnipa-evidence-archive#五、批量纪律"
+          "text": "输入信息",
+          "link": "/skills/cnipa-trademark-evidence-archive#inputs"
         },
         {
-          "text": "六、脚本用法（A 模式）",
-          "link": "/skills/cnipa-evidence-archive#六、脚本用法-a-模式"
+          "text": "工作流程",
+          "link": "/skills/cnipa-trademark-evidence-archive#workflow"
+        },
+        {
+          "text": "Chrome 自动化路径",
+          "link": "/skills/cnipa-trademark-evidence-archive#scripted-chrome-path"
+        },
+        {
+          "text": "实务注意事项",
+          "link": "/skills/cnipa-trademark-evidence-archive#practical-notes"
+        },
+        {
+          "text": "失败运行经验",
+          "link": "/skills/cnipa-trademark-evidence-archive#lessons-from-failed-runs"
         }
       ]
     }
@@ -2469,28 +2500,24 @@ export const generatedSidebar = {
           "link": "/skills/contract-review#一、合同审查工作流",
           "items": [
             {
-              "text": "（一）先逐份判断文件是否必要、对谁有利",
-              "link": "/skills/contract-review#一-先逐份判断文件是否必要、对谁有利"
+              "text": "（一）先概述协议主要内容",
+              "link": "/skills/contract-review#一-先概述协议主要内容"
             },
             {
-              "text": "（二）先概述协议主要内容",
-              "link": "/skills/contract-review#二-先概述协议主要内容"
+              "text": "（二）再按风险等级进行审查",
+              "link": "/skills/contract-review#二-再按风险等级进行审查"
             },
             {
-              "text": "（三）再按风险等级进行审查",
-              "link": "/skills/contract-review#三-再按风险等级进行审查"
+              "text": "（三）补充缺失条款及完善建议",
+              "link": "/skills/contract-review#三-补充缺失条款及完善建议"
             },
             {
-              "text": "（四）补充缺失条款及完善建议",
-              "link": "/skills/contract-review#四-补充缺失条款及完善建议"
+              "text": "（四）同步进行文字、逻辑、格式及序号校对",
+              "link": "/skills/contract-review#四-同步进行文字、逻辑、格式及序号校对"
             },
             {
-              "text": "（五）同步进行文字、逻辑、格式及序号校对",
-              "link": "/skills/contract-review#五-同步进行文字、逻辑、格式及序号校对"
-            },
-            {
-              "text": "（六）最后提供给客户的简短汇报",
-              "link": "/skills/contract-review#六-最后提供给客户的简短汇报"
+              "text": "（五）最后提供给客户的简短汇报",
+              "link": "/skills/contract-review#五-最后提供给客户的简短汇报"
             }
           ]
         },
@@ -2544,8 +2571,12 @@ export const generatedSidebar = {
           "link": "/skills/ipo-kb#三、跨库检索建议"
         },
         {
-          "text": "四、输出要求与对标提炼基准",
-          "link": "/skills/ipo-kb#四、输出要求与对标提炼基准"
+          "text": "四、输出要求",
+          "link": "/skills/ipo-kb#四、输出要求"
+        },
+        {
+          "text": "五、维护",
+          "link": "/skills/ipo-kb#五、维护"
         }
       ]
     }
@@ -2683,10 +2714,6 @@ export const generatedSidebar = {
         {
           "text": "公众号硬约束（违反会丢样式）",
           "link": "/skills/wechat-gzh-format#公众号硬约束-违反会丢样式"
-        },
-        {
-          "text": "导流合规红线（2026-11-18 起，违反会被限流/处罚）",
-          "link": "/skills/wechat-gzh-format#导流合规红线-2026-11-18-起-违反会被限流-处罚"
         }
       ]
     }
@@ -7630,6 +7657,41 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/tutorials/ai-auto-file-organizer-prompt": [
+    {
+      "text": "返回栏目列表",
+      "link": "/tutorials/"
+    },
+    {
+      "text": "告别手动建文件夹：让 AI 自动整理全部文件并规范编号（跨电脑可复用提示词）",
+      "link": "/tutorials/ai-auto-file-organizer-prompt"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、为什么传统文件夹管理在 AI 时代会失控？",
+          "link": "/tutorials/ai-auto-file-organizer-prompt#一、为什么传统文件夹管理在-ai-时代会失控"
+        },
+        {
+          "text": "二、整套方案的三层结构",
+          "link": "/tutorials/ai-auto-file-organizer-prompt#二、整套方案的三层结构"
+        },
+        {
+          "text": "三、跨电脑一键复用主提示词（完整可复制）",
+          "link": "/tutorials/ai-auto-file-organizer-prompt#三、跨电脑一键复用主提示词-完整可复制"
+        },
+        {
+          "text": "四、这套提示词里的 5 个关键避坑点",
+          "link": "/tutorials/ai-auto-file-organizer-prompt#四、这套提示词里的-5-个关键避坑点"
+        },
+        {
+          "text": "五、配置完成后，日常只需要记住这 3 件事",
+          "link": "/tutorials/ai-auto-file-organizer-prompt#五、配置完成后-日常只需要记住这-3-件事"
+        }
+      ]
+    }
+  ],
   "/tutorials/ai-basics-01-what-is-ai": [
     {
       "text": "返回栏目列表",
@@ -10472,6 +10534,51 @@ export const generatedSidebar = {
         {
           "text": "七、未来真正稀缺的，可能不是执行能力",
           "link": "/tutorials/ai-workflow-5-90-5#七、未来真正稀缺的-可能不是执行能力"
+        }
+      ]
+    }
+  ],
+  "/tutorials/anti-slop-design-and-ppt": [
+    {
+      "text": "返回栏目列表",
+      "link": "/tutorials/"
+    },
+    {
+      "text": "视觉设计与 PPT 反 AI 味（Anti-Slop）规范",
+      "link": "/tutorials/anti-slop-design-and-ppt"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、第一铁律：先锁定真实参考或 DESIGN.md ，严禁闭门自由发挥",
+          "link": "/tutorials/anti-slop-design-and-ppt#一、第一铁律-先锁定真实参考或-design-md-严禁闭门自由发挥"
+        },
+        {
+          "text": "二、网页 / UI / HTML 演示反 AI 味硬红线（【禁止】列表）",
+          "link": "/tutorials/anti-slop-design-and-ppt#二、网页-ui-html-演示反-ai-味硬红线-【禁止】列表",
+          "items": [
+            {
+              "text": "1. 配色与光效禁忌（同时拦截第一代与第二代 AI 味）",
+              "link": "/tutorials/anti-slop-design-and-ppt#_1-配色与光效禁忌-同时拦截第一代与第二代-ai-味"
+            },
+            {
+              "text": "2. 容器、边框与布局禁忌",
+              "link": "/tutorials/anti-slop-design-and-ppt#_2-容器、边框与布局禁忌"
+            },
+            {
+              "text": "3. 排版、图标与微交互禁忌",
+              "link": "/tutorials/anti-slop-design-and-ppt#_3-排版、图标与微交互禁忌"
+            }
+          ]
+        },
+        {
+          "text": "三、PPT / 演示文稿（ .pptx 与 HTML Slides）反 AI 味硬红线（【禁止】列表）",
+          "link": "/tutorials/anti-slop-design-and-ppt#三、ppt-演示文稿-pptx-与-html-slides-反-ai-味硬红线-【禁止】列表"
+        },
+        {
+          "text": "四、正向替代原则与交付前视觉门禁（【必须】执行）",
+          "link": "/tutorials/anti-slop-design-and-ppt#四、正向替代原则与交付前视觉门禁-【必须】执行"
         }
       ]
     }
@@ -14287,6 +14394,2459 @@ export const generatedSidebar = {
       "link": "/tutorials/"
     }
   ],
+  "/articles/20261121-acting-in-concert-reduction-liability": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "一致行动人单方违规减持的责任区分与免责隔离实务",
+      "link": "/articles/20261121-acting-in-concert-reduction-liability"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "——2026年12月减持处罚新规下的协议与应对",
+          "link": "/articles/20261121-acting-in-concert-reduction-liability#——2026年12月减持处罚新规下的协议与应对"
+        },
+        {
+          "text": "1 新规下违规转让证券的量罚体系与一致行动人追责规则",
+          "link": "/articles/20261121-acting-in-concert-reduction-liability#_1-新规下违规转让证券的量罚体系与一致行动人追责规则",
+          "items": [
+            {
+              "text": "1.1 四类违规行为与双指标量罚梯度",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_1-1-四类违规行为与双指标量罚梯度"
+            },
+            {
+              "text": "1.2 一致行动人责任认定的两层判断规则",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_1-2-一致行动人责任认定的两层判断规则"
+            },
+            {
+              "text": "1.3 未按规定暂停交易与信息披露违法的分别并罚规则",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_1-3-未按规定暂停交易与信息披露违法的分别并罚规则"
+            }
+          ]
+        },
+        {
+          "text": "2 一致行动人违规减持的执法与司法实证考察",
+          "link": "/articles/20261121-acting-in-concert-reduction-liability#_2-一致行动人违规减持的执法与司法实证考察",
+          "items": [
+            {
+              "text": "2.1 监管实践中的单方精准追责样本",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_2-1-监管实践中的单方精准追责样本"
+            },
+            {
+              "text": "2.2 多名一致行动人共同被追责的典型情形",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_2-2-多名一致行动人共同被追责的典型情形"
+            },
+            {
+              "text": "2.3 事后单方发函解除一致行动关系的司法审查立场",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_2-3-事后单方发函解除一致行动关系的司法审查立场"
+            }
+          ]
+        },
+        {
+          "text": "3 其余一致行动人在新规下仍面临的四重连带风险",
+          "link": "/articles/20261121-acting-in-concert-reduction-liability#_3-其余一致行动人在新规下仍面临的四重连带风险",
+          "items": [
+            {
+              "text": "3.1 合并计算引发的交叉超限与过错举证倒置风险",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_3-1-合并计算引发的交叉超限与过错举证倒置风险"
+            },
+            {
+              "text": "3.2 信息披露违法并罚与实际控制人隐瞒报告风险",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_3-2-信息披露违法并罚与实际控制人隐瞒报告风险"
+            },
+            {
+              "text": "3.3 合并额度耗尽、行政监管措施与禁止减持牵连",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_3-3-合并额度耗尽、行政监管措施与禁止减持牵连"
+            },
+            {
+              "text": "3.4 持股比例滑落触发控制权变更从重情节",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_3-4-持股比例滑落触发控制权变更从重情节"
+            }
+          ]
+        },
+        {
+          "text": "4 一致行动协议的内部减持报备与免责隔离条款设计",
+          "link": "/articles/20261121-acting-in-concert-reduction-liability#_4-一致行动协议的内部减持报备与免责隔离条款设计",
+          "items": [
+            {
+              "text": "4.1 股份变动事前书面报备与反向核查条款",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_4-1-股份变动事前书面报备与反向核查条款"
+            },
+            {
+              "text": "4.2 合并减持额度内部分配与被动减持预警条款",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_4-2-合并减持额度内部分配与被动减持预警条款"
+            },
+            {
+              "text": "4.3 账户独立声明、禁止抽屉安排与违约单方解除条款",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_4-3-账户独立声明、禁止抽屉安排与违约单方解除条款"
+            },
+            {
+              "text": "4.4 违约追责、主动购回义务与内部损失追偿条款",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_4-4-违约追责、主动购回义务与内部损失追偿条款"
+            }
+          ]
+        },
+        {
+          "text": "5 遭遇单方违规减持后的应急留痕与自证无过错操作指引",
+          "link": "/articles/20261121-acting-in-concert-reduction-liability#_5-遭遇单方违规减持后的应急留痕与自证无过错操作指引",
+          "items": [
+            {
+              "text": "5.1 知情后24小时内的四步紧急阻断流程",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_5-1-知情后24小时内的四步紧急阻断流程"
+            },
+            {
+              "text": "5.2 围绕无共同违法与无主观过错固定四类证明材料",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_5-2-围绕无共同违法与无主观过错固定四类证明材料"
+            },
+            {
+              "text": "5.3 调查询问与听证申辩阶段的抗辩策略",
+              "link": "/articles/20261121-acting-in-concert-reduction-liability#_5-3-调查询问与听证申辩阶段的抗辩策略"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261121-acting-in-concert-reduction-liability#结语"
+        },
+        {
+          "text": "脚注",
+          "link": "/articles/20261121-acting-in-concert-reduction-liability#脚注"
+        },
+        {
+          "text": "参考文献",
+          "link": "/articles/20261121-acting-in-concert-reduction-liability#参考文献"
+        }
+      ]
+    }
+  ],
+  "/articles/20261202-former-employee-trade-secret-liability": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "离职员工隐名设立公司侵害经营秘密的追责实务",
+      "link": "/articles/20261202-former-employee-trade-secret-liability"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "——2025～2026年商业秘密新规下的密点界定与诉讼策略",
+          "link": "/articles/20261202-former-employee-trade-secret-liability#——2025-2026年商业秘密新规下的密点界定与诉讼策略"
+        },
+        {
+          "text": "1 客户与销售类经营秘密的密点界定与司法认定标准",
+          "link": "/articles/20261202-former-employee-trade-secret-liability#_1-客户与销售类经营秘密的密点界定与司法认定标准",
+          "items": [
+            {
+              "text": "1.1 深度交易数据与一般管理信息的司法认定差异",
+              "link": "/articles/20261202-former-employee-trade-secret-liability#_1-1-深度交易数据与一般管理信息的司法认定差异"
+            },
+            {
+              "text": "1.2 密点清单的梳理取舍与两类常见抗辩回应",
+              "link": "/articles/20261202-former-employee-trade-secret-liability#_1-2-密点清单的梳理取舍与两类常见抗辩回应"
+            }
+          ]
+        },
+        {
+          "text": "2 举证责任转移适用与隐名设立公司的连带追责",
+          "link": "/articles/20261202-former-employee-trade-secret-liability#_2-举证责任转移适用与隐名设立公司的连带追责",
+          "items": [
+            {
+              "text": "2.1 职务接触下私自转存与举证责任转移的适用",
+              "link": "/articles/20261202-former-employee-trade-secret-liability#_2-1-职务接触下私自转存与举证责任转移的适用"
+            },
+            {
+              "text": "2.2 隐名持股与他人挂名情形下的共同侵权证据组织",
+              "link": "/articles/20261202-former-employee-trade-secret-liability#_2-2-隐名持股与他人挂名情形下的共同侵权证据组织"
+            }
+          ]
+        },
+        {
+          "text": "3 停止侵害诉请的合理范围与市场自由竞争",
+          "link": "/articles/20261202-former-employee-trade-secret-liability#_3-停止侵害诉请的合理范围与市场自由竞争",
+          "items": [
+            {
+              "text": "3.1 停止获取与返还私人载体诉请被驳回的原因",
+              "link": "/articles/20261202-former-employee-trade-secret-liability#_3-1-停止获取与返还私人载体诉请被驳回的原因"
+            },
+            {
+              "text": "3.2 禁止接触客户诉请的范围限制与客户自愿选择规则",
+              "link": "/articles/20261202-former-employee-trade-secret-liability#_3-2-禁止接触客户诉请的范围限制与客户自愿选择规则"
+            }
+          ]
+        },
+        {
+          "text": "4 损害赔偿认定、惩罚性赔偿适用与多程序衔接",
+          "link": "/articles/20261202-former-employee-trade-secret-liability#_4-损害赔偿认定、惩罚性赔偿适用与多程序衔接",
+          "items": [
+            {
+              "text": "4.1 法定赔偿酌定、账簿提交令与约定违约金的参考作用",
+              "link": "/articles/20261202-former-employee-trade-secret-liability#_4-1-法定赔偿酌定、账簿提交令与约定违约金的参考作用"
+            },
+            {
+              "text": "4.2 惩罚性赔偿新规的基数门槛与请求权基础选择",
+              "link": "/articles/20261202-former-employee-trade-secret-liability#_4-2-惩罚性赔偿新规的基数门槛与请求权基础选择"
+            },
+            {
+              "text": "4.3 民事侵权与劳动仲裁、刑事控告程序的并行衔接",
+              "link": "/articles/20261202-former-employee-trade-secret-liability#_4-3-民事侵权与劳动仲裁、刑事控告程序的并行衔接"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261202-former-employee-trade-secret-liability#结语"
+        },
+        {
+          "text": "脚注",
+          "link": "/articles/20261202-former-employee-trade-secret-liability#脚注"
+        },
+        {
+          "text": "参考文献",
+          "link": "/articles/20261202-former-employee-trade-secret-liability#参考文献"
+        }
+      ]
+    }
+  ],
+  "/articles/20261204-major-shareholding-suspension-and-reduction": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "大额持股变动未按期暂停交易，绕道减持如何适用梯度处罚",
+      "link": "/articles/20261204-major-shareholding-suspension-and-reduction"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "——从新规施行首周德力股份及焦作万方立案切入",
+          "link": "/articles/20261204-major-shareholding-suspension-and-reduction#——从新规施行首周德力股份及焦作万方立案切入"
+        },
+        {
+          "text": "1 触及大额持股刻度何时必须停手，未暂停交易如何分流追责",
+          "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_1-触及大额持股刻度何时必须停手-未暂停交易如何分流追责",
+          "items": [
+            {
+              "text": "1.1 持股变动统一按刻度核算后，四项暂停交易规则如何起算",
+              "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_1-1-持股变动统一按刻度核算后-四项暂停交易规则如何起算"
+            },
+            {
+              "text": "1.2 越线买入何以区别于卖出，情节严重门槛及信披双罚如何把握",
+              "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_1-2-越线买入何以区别于卖出-情节严重门槛及信披双罚如何把握"
+            }
+          ]
+        },
+        {
+          "text": "2 违规比例叠加金额门槛如何分档，第十一条封顶条款怎样联动",
+          "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_2-违规比例叠加金额门槛如何分档-第十一条封顶条款怎样联动",
+          "items": [
+            {
+              "text": "2.1 从轻从重门槛不对称时，大盘股及小盘股为何落入缓冲区间",
+              "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_2-1-从轻从重门槛不对称时-大盘股及小盘股为何落入缓冲区间"
+            },
+            {
+              "text": "2.2 拟制成本法下有无违法所得，第十一条如何触发第十条封顶",
+              "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_2-2-拟制成本法下有无违法所得-第十一条如何触发第十条封顶"
+            }
+          ]
+        },
+        {
+          "text": "3 哪些绕道减持会招致监管穿透，触发第十四条从重提档",
+          "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_3-哪些绕道减持会招致监管穿透-触发第十四条从重提档",
+          "items": [
+            {
+              "text": "3.1 借场外衍生品及转融通融券变现限售股如何被穿透追责",
+              "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_3-1-借场外衍生品及转融通融券变现限售股如何被穿透追责"
+            },
+            {
+              "text": "3.2 质押强平及司法拍卖不能自动免责，何种情形滑向绕道从重",
+              "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_3-2-质押强平及司法拍卖不能自动免责-何种情形滑向绕道从重"
+            },
+            {
+              "text": "3.3 借用他人账户或家族信托隐名持股，为何普遍招致两项独立罚款",
+              "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_3-3-借用他人账户或家族信托隐名持股-为何普遍招致两项独立罚款"
+            }
+          ]
+        },
+        {
+          "text": "4 减持前如何防范误越刻度，触线后怎样争取主动购回降档窗口",
+          "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_4-减持前如何防范误越刻度-触线后怎样争取主动购回降档窗口",
+          "items": [
+            {
+              "text": "4.1 减持及权益变动下单前，大股东须核对哪些关键参数",
+              "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_4-1-减持及权益变动下单前-大股东须核对哪些关键参数"
+            },
+            {
+              "text": "4.2 处罚作出前主动购回为何能降档，实操中须跨过哪四道关口",
+              "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_4-2-处罚作出前主动购回为何能降档-实操中须跨过哪四道关口"
+            },
+            {
+              "text": "4.3 违规交易发生后，五步应急补救及陈述申辩如何落地",
+              "link": "/articles/20261204-major-shareholding-suspension-and-reduction#_4-3-违规交易发生后-五步应急补救及陈述申辩如何落地"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261204-major-shareholding-suspension-and-reduction#结语"
+        },
+        {
+          "text": "脚注",
+          "link": "/articles/20261204-major-shareholding-suspension-and-reduction#脚注"
+        },
+        {
+          "text": "参考文献",
+          "link": "/articles/20261204-major-shareholding-suspension-and-reduction#参考文献"
+        }
+      ]
+    }
+  ],
+  "/articles/20261209-malicious-ip-litigation-ipo-response": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "上市22天起诉同行，两起专利诉讼终审被认定为恶意诉讼",
+      "link": "/articles/20261209-malicious-ip-litigation-ipo-response"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "前言",
+          "link": "/articles/20261209-malicious-ip-litigation-ipo-response#前言"
+        },
+        {
+          "text": "一、案件事实与争议",
+          "link": "/articles/20261209-malicious-ip-litigation-ipo-response#一、案件事实与争议",
+          "items": [
+            {
+              "text": "（一）当事人与涉诉产品",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#一-当事人与涉诉产品"
+            },
+            {
+              "text": "（二）系列诉讼的提起与程序进展",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#二-系列诉讼的提起与程序进展"
+            },
+            {
+              "text": "（三）终审结果及其范围",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#三-终审结果及其范围"
+            }
+          ]
+        },
+        {
+          "text": "二、侵权争议的审查路径",
+          "link": "/articles/20261209-malicious-ip-litigation-ipo-response#二、侵权争议的审查路径",
+          "items": [
+            {
+              "text": "（一）权利有效性核查",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#一-权利有效性核查"
+            },
+            {
+              "text": "（二）先用权与现有技术抗辩",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#二-先用权与现有技术抗辩"
+            },
+            {
+              "text": "（三）布图设计保护范围与独立创作抗辩",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#三-布图设计保护范围与独立创作抗辩"
+            }
+          ]
+        },
+        {
+          "text": "三、恶意诉讼的认定",
+          "link": "/articles/20261209-malicious-ip-litigation-ipo-response#三、恶意诉讼的认定",
+          "items": [
+            {
+              "text": "（一）规范依据与裁判规则",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#一-规范依据与裁判规则"
+            },
+            {
+              "text": "（二）构成要件与审查层次",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#二-构成要件与审查层次"
+            },
+            {
+              "text": "（三）与正常维权的界限",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#三-与正常维权的界限"
+            },
+            {
+              "text": "（四）举证责任的分配",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#四-举证责任的分配"
+            }
+          ]
+        },
+        {
+          "text": "四、拟上市企业的应对",
+          "link": "/articles/20261209-malicious-ip-litigation-ipo-response#四、拟上市企业的应对",
+          "items": [
+            {
+              "text": "（一）上市前的知识产权排查",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#一-上市前的知识产权排查"
+            },
+            {
+              "text": "（二）诉讼发生后的程序应对",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#二-诉讼发生后的程序应对"
+            },
+            {
+              "text": "（三）针对恶意诉讼的反制",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#三-针对恶意诉讼的反制"
+            },
+            {
+              "text": "（四）损失举证与信息披露",
+              "link": "/articles/20261209-malicious-ip-litigation-ipo-response#四-损失举证与信息披露"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261209-malicious-ip-litigation-ipo-response#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261212-ma-restructuring-30-cases-analysis": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "上市公司并购重组交易是怎么做成的",
+      "link": "/articles/20261212-ma-restructuring-30-cases-analysis"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "——30个典型案例逐案解析",
+          "link": "/articles/20261212-ma-restructuring-30-cases-analysis#——30个典型案例逐案解析"
+        },
+        {
+          "text": "写在前面",
+          "link": "/articles/20261212-ma-restructuring-30-cases-analysis#写在前面"
+        },
+        {
+          "text": "一、控制权收购与要约",
+          "link": "/articles/20261212-ma-restructuring-30-cases-analysis#一、控制权收购与要约",
+          "items": [
+            {
+              "text": "（一）案例02 华润集团协议受让长电科技控制权与大基金协议退出设计",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#一-案例02-华润集团协议受让长电科技控制权与大基金协议退出设计"
+            },
+            {
+              "text": "（二）案例15 紫金矿业137.29亿元协议收购藏格矿业控制权与表决权放弃设计",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二-案例15-紫金矿业137-29亿元协议收购藏格矿业控制权与表决权放弃设计"
+            },
+            {
+              "text": "（三）案例28 奥瑞金60.66亿港元竞争性全面要约收购暨私有化中粮包装",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#三-案例28-奥瑞金60-66亿港元竞争性全面要约收购暨私有化中粮包装"
+            },
+            {
+              "text": "（四）案例29 中国生物制药协议受让结合部分要约分步收购浩欧博控制权",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#四-案例29-中国生物制药协议受让结合部分要约分步收购浩欧博控制权"
+            },
+            {
+              "text": "（五）案例30 伊泰B股115.85亿元竞争性部分要约收购新潮能源控制权",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#五-案例30-伊泰b股115-85亿元竞争性部分要约收购新潮能源控制权"
+            }
+          ]
+        },
+        {
+          "text": "二、跨界转型与规模跨越式并购",
+          "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二、跨界转型与规模跨越式并购",
+          "items": [
+            {
+              "text": "（六）案例04 松发股份80.06亿元跨界置换置入恒力重工化解退市风险与主动业绩承诺设计",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#六-案例04-松发股份80-06亿元跨界置换置入恒力重工化解退市风险与主动业绩承诺设计"
+            },
+            {
+              "text": "（七）案例05 安孚科技以控股平台分三步跨界收购南孚电池与多层架构整合设计",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#七-案例05-安孚科技以控股平台分三步跨界收购南孚电池与多层架构整合设计"
+            },
+            {
+              "text": "（八）案例06 格力地产双向资产置换剥离地产业务转型免税主业的非发股重组设计",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#八-案例06-格力地产双向资产置换剥离地产业务转型免税主业的非发股重组设计"
+            },
+            {
+              "text": "（九）案例07 旭杰科技4,787.42万元现金增持控股中新旭德构成北交所重大资产重组解析",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#九-案例07-旭杰科技4-787-42万元现金增持控股中新旭德构成北交所重大资产重组解析"
+            },
+            {
+              "text": "（十）案例09 佛塑科技50.8亿元并购亏损隔膜企业金力股份的控股权巩固与百名股东差异化定价",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#十-案例09-佛塑科技50-8亿元并购亏损隔膜企业金力股份的控股权巩固与百名股东差异化定价"
+            }
+          ]
+        },
+        {
+          "text": "三、产业整合、少数股权收购与资产注入",
+          "link": "/articles/20261212-ma-restructuring-30-cases-analysis#三、产业整合、少数股权收购与资产注入",
+          "items": [
+            {
+              "text": "（十一）案例01 沪硅产业70.4亿元收购三家硅片子公司少数股权与大基金二期科创板重组退出",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#十一-案例01-沪硅产业70-4亿元收购三家硅片子公司少数股权与大基金二期科创板重组退出"
+            },
+            {
+              "text": "（十二）案例03 TCL科技115.62亿元收购深圳华星半导体少数股权与国有引导基金市场化退出",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#十二-案例03-tcl科技115-62亿元收购深圳华星半导体少数股权与国有引导基金市场化退出"
+            },
+            {
+              "text": "（十三）案例08 芯联集成58.97亿元收购未盈利晶圆产线芯联越州少数股权与估值锁定设计",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#十三-案例08-芯联集成58-97亿元收购未盈利晶圆产线芯联越州少数股权与估值锁定设计"
+            },
+            {
+              "text": "（十四）案例10 大唐电信纯现金购买大唐微电子股权暨剥离六家非主业企业与债务重组",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#十四-案例10-大唐电信纯现金购买大唐微电子股权暨剥离六家非主业企业与债务重组"
+            },
+            {
+              "text": "（十五）案例11 中钨高新51.95亿元收购柿竹园钨矿资产与深交所快速审核首单实践",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#十五-案例11-中钨高新51-95亿元收购柿竹园钨矿资产与深交所快速审核首单实践"
+            },
+            {
+              "text": "（十六）案例13 电投产融553.94亿元重大资产置换及发行股份购买核电资产与核电平台专业化整合",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#十六-案例13-电投产融553-94亿元重大资产置换及发行股份购买核电资产与核电平台专业化整合"
+            },
+            {
+              "text": "（十七）案例14 赛力斯81.64亿元发行股份购买龙盛新能源股权实现核心生产基地自主持有",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#十七-案例14-赛力斯81-64亿元发行股份购买龙盛新能源股权实现核心生产基地自主持有"
+            },
+            {
+              "text": "（十八）案例16 甘肃能源76.28亿元收购常乐公司66%股权与调峰火电资产高效过会实践",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#十八-案例16-甘肃能源76-28亿元收购常乐公司66-股权与调峰火电资产高效过会实践"
+            },
+            {
+              "text": "（十九）案例17 华电国际71.67亿元差异化收购8家火电资产与A+H架构下分步履行同业竞争承诺",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#十九-案例17-华电国际71-67亿元差异化收购8家火电资产与a-h架构下分步履行同业竞争承诺"
+            },
+            {
+              "text": "（二十）案例18 内蒙华电53.36亿元收购风电资产暨国企每股净资产定价约束与溢价配套融资",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二十-案例18-内蒙华电53-36亿元收购风电资产暨国企每股净资产定价约束与溢价配套融资"
+            },
+            {
+              "text": "（二十一）案例26 远达环保271.8亿元收购五凌电力与长洲水电暨红筹控A央企水电平台整合",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二十一-案例26-远达环保271-8亿元收购五凌电力与长洲水电暨红筹控a央企水电平台整合"
+            }
+          ]
+        },
+        {
+          "text": "四、金融机构整合、吸收合并与B股改革",
+          "link": "/articles/20261212-ma-restructuring-30-cases-analysis#四、金融机构整合、吸收合并与b股改革",
+          "items": [
+            {
+              "text": "（二十二）案例12 中国船舶1,151.5亿元换股吸收合并中国重工暨央企船舶总装整合",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二十二-案例12-中国船舶1-151-5亿元换股吸收合并中国重工暨央企船舶总装整合"
+            },
+            {
+              "text": "（二十三）案例19 国联证券294.92亿元发行股份购买民生证券99.26%股份并募集配套资金",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二十三-案例19-国联证券294-92亿元发行股份购买民生证券99-26-股份并募集配套资金"
+            },
+            {
+              "text": "（二十四）案例20 国泰君安换股吸收合并海通证券暨A+H双重上市头部券商整合",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二十四-案例20-国泰君安换股吸收合并海通证券暨a-h双重上市头部券商整合"
+            },
+            {
+              "text": "（二十五）案例25 海联讯换股吸收合并杭汽轮B解决B股历史遗留问题暨创业板重组上市",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二十五-案例25-海联讯换股吸收合并杭汽轮b解决b股历史遗留问题暨创业板重组上市"
+            }
+          ]
+        },
+        {
+          "text": "五、支付工具与跨境创新",
+          "link": "/articles/20261212-ma-restructuring-30-cases-analysis#五、支付工具与跨境创新",
+          "items": [
+            {
+              "text": "（二十六）案例21 奥浦迈14.51亿元收购澎立生物股份分期发行与私募锁定期反向挂钩设计",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二十六-案例21-奥浦迈14-51亿元收购澎立生物股份分期发行与私募锁定期反向挂钩设计"
+            },
+            {
+              "text": "（二十七）案例22 富乐德65.5亿元收购富乐华股份与定向可转债复合支付设计",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二十七-案例22-富乐德65-5亿元收购富乐华股份与定向可转债复合支付设计"
+            },
+            {
+              "text": "（二十八）案例23 至正股份30.69亿元资产置换与跨境换股收购AAMI及战略投资合规设计",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二十八-案例23-至正股份30-69亿元资产置换与跨境换股收购aami及战略投资合规设计"
+            },
+            {
+              "text": "（二十九）案例24 罗博特科10.12亿元跨境分步收购德国ficonTEC与暂缓审议合规整改",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#二十九-案例24-罗博特科10-12亿元跨境分步收购德国ficontec与暂缓审议合规整改"
+            },
+            {
+              "text": "（三十）案例27 宏创控股635.18亿元发行股份收购宏拓实业与港股龙头核心铝业回A合规设计",
+              "link": "/articles/20261212-ma-restructuring-30-cases-analysis#三十-案例27-宏创控股635-18亿元发行股份收购宏拓实业与港股龙头核心铝业回a合规设计"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-adas-marketing-compliance-and-data-access": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "智能辅助驾驶宣传失实引发事故，车企责任划分及数据如何调取",
+      "link": "/articles/20261213-adas-marketing-compliance-and-data-access"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、宣传话术如何滑向消费欺诈，法院重点核查哪些告知证据",
+          "link": "/articles/20261213-adas-marketing-compliance-and-data-access#一、宣传话术如何滑向消费欺诈-法院重点核查哪些告知证据",
+          "items": [
+            {
+              "text": "1.1 组合驾驶辅助宣传强监管落地后的合规标尺",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_1-1-组合驾驶辅助宣传强监管落地后的合规标尺"
+            },
+            {
+              "text": "1.2 两起驳回欺诈索赔判例揭示的举证构造",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_1-2-两起驳回欺诈索赔判例揭示的举证构造"
+            },
+            {
+              "text": "1.3 从合法预期陈述滑向民事赔偿的四类触发情形",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_1-3-从合法预期陈述滑向民事赔偿的四类触发情形"
+            }
+          ]
+        },
+        {
+          "text": "二、辅助驾驶事故发生后，驾驶人过错如何同车辆算法缺陷划分责任",
+          "link": "/articles/20261213-adas-marketing-compliance-and-data-access#二、辅助驾驶事故发生后-驾驶人过错如何同车辆算法缺陷划分责任",
+          "items": [
+            {
+              "text": "2.1 开启辅助驾驶为何无法减轻驾驶人的法定注意义务",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_2-1-开启辅助驾驶为何无法减轻驾驶人的法定注意义务"
+            },
+            {
+              "text": "2.2 实物载体人工智能产品缺陷的司法认定标准",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_2-2-实物载体人工智能产品缺陷的司法认定标准"
+            },
+            {
+              "text": "2.3 车辆缺陷并发驾驶人过错时的共同责任分配及保险追偿",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_2-3-车辆缺陷并发驾驶人过错时的共同责任分配及保险追偿"
+            }
+          ]
+        },
+        {
+          "text": "三、打破车企后台数据黑箱，事件记录如何保全、调取及质证",
+          "link": "/articles/20261213-adas-marketing-compliance-and-data-access#三、打破车企后台数据黑箱-事件记录如何保全、调取及质证",
+          "items": [
+            {
+              "text": "3.1 涉智驾事故中决定胜负的三层数据载体",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_3-1-涉智驾事故中决定胜负的三层数据载体"
+            },
+            {
+              "text": "3.2 综合运用证据保全、法院调取及提出命令打破数据垄断",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_3-2-综合运用证据保全、法院调取及提出命令打破数据垄断"
+            },
+            {
+              "text": "3.3 后台数据如何开展真实性质证并触发拒交不利推定",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_3-3-后台数据如何开展真实性质证并触发拒交不利推定"
+            }
+          ]
+        },
+        {
+          "text": "四、私装配件逃避接管监测，驾驶人刑民风险及车企免责抗辩如何处理",
+          "link": "/articles/20261213-adas-marketing-compliance-and-data-access#四、私装配件逃避接管监测-驾驶人刑民风险及车企免责抗辩如何处理",
+          "items": [
+            {
+              "text": "4.1 最高法指导案例确立的脱手驾驶刑事归责尺度",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_4-1-最高法指导案例确立的脱手驾驶刑事归责尺度"
+            },
+            {
+              "text": "4.2 驾驶人规避监测后，车企是否可以主张免责抗辩",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_4-2-驾驶人规避监测后-车企是否可以主张免责抗辩"
+            }
+          ]
+        },
+        {
+          "text": "五、车企防诉合规审查及事故数据调取落地指引",
+          "link": "/articles/20261213-adas-marketing-compliance-and-data-access#五、车企防诉合规审查及事故数据调取落地指引",
+          "items": [
+            {
+              "text": "5.1 智能辅助驾驶营销宣传及远程升级合规审查清单",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_5-1-智能辅助驾驶营销宣传及远程升级合规审查清单"
+            },
+            {
+              "text": "5.2 涉智驾交通事故后台数据调取及质证操作指引",
+              "link": "/articles/20261213-adas-marketing-compliance-and-data-access#_5-2-涉智驾交通事故后台数据调取及质证操作指引"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-adas-marketing-compliance-and-data-access#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "智算中心算力租赁遇芯片断供或伪算力，法院如何认定解约违约",
+      "link": "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、算力租赁为何难以直接套用传统机柜模板",
+          "link": "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu#一、算力租赁为何难以直接套用传统机柜模板"
+        },
+        {
+          "text": "二、芯片断供及境外算力管制下，情势变更解约须过哪几道关口",
+          "link": "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu#二、芯片断供及境外算力管制下-情势变更解约须过哪几道关口"
+        },
+        {
+          "text": "三、验收单倒签及短期默示合格条款为何让采购方陷入被动",
+          "link": "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu#三、验收单倒签及短期默示合格条款为何让采购方陷入被动"
+        },
+        {
+          "text": "四、名为算力租赁实为挖矿或资金空转时，法院如何否定效力并清算",
+          "link": "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu#四、名为算力租赁实为挖矿或资金空转时-法院如何否定效力并清算"
+        },
+        {
+          "text": "五、签约阶段如何设计核心风控条款，履约期间如何固定关键证据",
+          "link": "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu#五、签约阶段如何设计核心风控条款-履约期间如何固定关键证据",
+          "items": [
+            {
+              "text": "1. 应对芯片及云算力管制的分级响应机制",
+              "link": "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu#_1-应对芯片及云算力管制的分级响应机制"
+            },
+            {
+              "text": "2. 取消短期默示合格的分阶段满载压测条款",
+              "link": "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu#_2-取消短期默示合格的分阶段满载压测条款"
+            },
+            {
+              "text": "3. 核验开户授权并约定异常监测熔断的反挖矿条款",
+              "link": "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu#_3-核验开户授权并约定异常监测熔断的反挖矿条款"
+            },
+            {
+              "text": "4. 变更合作主体时同步了结原合同的三方清算条款",
+              "link": "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu#_4-变更合作主体时同步了结原合同的三方清算条款"
+            },
+            {
+              "text": "5. 应对断供、压测争议及无效清算的五类履约证据",
+              "link": "/articles/20261213-ai-compute-leasing-breach-and-fake-gpu#_5-应对断供、压测争议及无效清算的五类履约证据"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-ai-developer-non-infringement-burden": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "涉人工智能侵权案开发者如何自证清白，算力项目尽调该查什么",
+      "link": "/articles/20261213-ai-developer-non-infringement-burden"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、四份生效判例如何划定人工智能开发者的归责尺度",
+          "link": "/articles/20261213-ai-developer-non-infringement-burden#一、四份生效判例如何划定人工智能开发者的归责尺度",
+          "items": [
+            {
+              "text": "1. 通用对话模型出现幻觉为何能凭技术留痕免责",
+              "link": "/articles/20261213-ai-developer-non-infringement-burden#_1-通用对话模型出现幻觉为何能凭技术留痕免责"
+            },
+            {
+              "text": "2. 开源微调平台训练从宽而发布从严的裁判逻辑",
+              "link": "/articles/20261213-ai-developer-non-infringement-burden#_2-开源微调平台训练从宽而发布从严的裁判逻辑"
+            },
+            {
+              "text": "3. 定向商业场景应用为何难以适用技术中立抗辩",
+              "link": "/articles/20261213-ai-developer-non-infringement-burden#_3-定向商业场景应用为何难以适用技术中立抗辩"
+            },
+            {
+              "text": "4. 无法自证训练来源又引发商业混淆的双重失分",
+              "link": "/articles/20261213-ai-developer-non-infringement-burden#_4-无法自证训练来源又引发商业混淆的双重失分"
+            }
+          ]
+        },
+        {
+          "text": "二、最高法新规为何将举证重心引向研发后台",
+          "link": "/articles/20261213-ai-developer-non-infringement-burden#二、最高法新规为何将举证重心引向研发后台",
+          "items": [
+            {
+              "text": "1. 不侵权举证指令叠加拒交不利推定的硬约束",
+              "link": "/articles/20261213-ai-developer-non-infringement-burden#_1-不侵权举证指令叠加拒交不利推定的硬约束"
+            },
+            {
+              "text": "2. 司法电子证据核查怎样衔接行政留痕规范",
+              "link": "/articles/20261213-ai-developer-non-infringement-burden#_2-司法电子证据核查怎样衔接行政留痕规范"
+            },
+            {
+              "text": "3. 新规为合规留痕主体预留的三项抗辩及确权空间",
+              "link": "/articles/20261213-ai-developer-non-infringement-burden#_3-新规为合规留痕主体预留的三项抗辩及确权空间"
+            }
+          ]
+        },
+        {
+          "text": "三、算力产业链分层监管下项目尽调该查什么",
+          "link": "/articles/20261213-ai-developer-non-infringement-burden#三、算力产业链分层监管下项目尽调该查什么",
+          "items": [
+            {
+              "text": "1. 从近期审核回复看算力业务的三层监管差异",
+              "link": "/articles/20261213-ai-developer-non-infringement-burden#_1-从近期审核回复看算力业务的三层监管差异"
+            },
+            {
+              "text": "2. 涉人工智能及算力项目的五项法律尽调核查清单",
+              "link": "/articles/20261213-ai-developer-non-infringement-burden#_2-涉人工智能及算力项目的五项法律尽调核查清单"
+            }
+          ]
+        },
+        {
+          "text": "四、投融资交易中如何拟定技术合规陈述保证条款",
+          "link": "/articles/20261213-ai-developer-non-infringement-burden#四、投融资交易中如何拟定技术合规陈述保证条款"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-ai-hallucinated-evidence-judicial-sanction": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "诉讼中诱导大模型编造虚假证据，法院如何适用司法惩戒规则",
+      "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "——从上海青浦法院十万元罚款案及最高法新规谈起",
+          "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#——从上海青浦法院十万元罚款案及最高法新规谈起"
+        },
+        {
+          "text": "一、上海青浦十万元罚款案如何将人为诱导污染从随机幻觉中剥离出来",
+          "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#一、上海青浦十万元罚款案如何将人为诱导污染从随机幻觉中剥离出来",
+          "items": [
+            {
+              "text": "1. 后台服务器日志如何戳穿青浦案的侵权取证假象",
+              "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#_1-后台服务器日志如何戳穿青浦案的侵权取证假象"
+            },
+            {
+              "text": "2. 算法运行机理下，随机幻觉何以区别于人为诱导污染",
+              "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#_2-算法运行机理下-随机幻觉何以区别于人为诱导污染"
+            }
+          ]
+        },
+        {
+          "text": "二、面对算法维权诉讼，被诉企业如何完成四步反证并推动追责",
+          "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#二、面对算法维权诉讼-被诉企业如何完成四步反证并推动追责"
+        },
+        {
+          "text": "三、最高法新规出台后，涉人工智能证据质证及四阶惩戒如何衔接",
+          "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#三、最高法新规出台后-涉人工智能证据质证及四阶惩戒如何衔接",
+          "items": [
+            {
+              "text": "1. 不同形态技术证据的差异化质证审查要点",
+              "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#_1-不同形态技术证据的差异化质证审查要点"
+            },
+            {
+              "text": "2. 四类人为干扰手段如何对接内容标识监管规范",
+              "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#_2-四类人为干扰手段如何对接内容标识监管规范"
+            },
+            {
+              "text": "3. 从程序否定到刑事追责的四阶司法惩戒体系",
+              "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#_3-从程序否定到刑事追责的四阶司法惩戒体系"
+            }
+          ]
+        },
+        {
+          "text": "四、代理律师提交模型编造的虚假案例如何担责，内控核验怎样落地",
+          "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#四、代理律师提交模型编造的虚假案例如何担责-内控核验怎样落地",
+          "items": [
+            {
+              "text": "1. 北京通州入库案例及湖北宜昌训诫案释放的执业警示",
+              "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#_1-北京通州入库案例及湖北宜昌训诫案释放的执业警示"
+            },
+            {
+              "text": "2. 新规增设的事前核验及法庭说明双重刚性义务",
+              "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#_2-新规增设的事前核验及法庭说明双重刚性义务"
+            },
+            {
+              "text": "3. 律所及企业法务可落地的三项前置内控流程",
+              "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#_3-律所及企业法务可落地的三项前置内控流程"
+            },
+            {
+              "text": "诉讼文书人工智能辅助使用情况说明示范文本",
+              "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#诉讼文书人工智能辅助使用情况说明示范文本"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-ai-hallucinated-evidence-judicial-sanction#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-criminal-main-contract-guarantor-liability": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "主合同涉嫌刑事犯罪进入刑民并行，商事担保人如何行使撤销权",
+      "link": "/articles/20261213-criminal-main-contract-guarantor-liability"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、刑民并行落地后，担保人为何难以再靠刑事程序拖延诉讼",
+          "link": "/articles/20261213-criminal-main-contract-guarantor-liability#一、刑民并行落地后-担保人为何难以再靠刑事程序拖延诉讼",
+          "items": [
+            {
+              "text": "（一）主合同涉刑划归关联事实后，担保追索不再因刑事立案停摆",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#一-主合同涉刑划归关联事实后-担保追索不再因刑事立案停摆"
+            },
+            {
+              "text": "（二）仅凭刑事受案回执申请中止不予支持，移送抗辩须过实质审查关",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#二-仅凭刑事受案回执申请中止不予支持-移送抗辩须过实质审查关"
+            },
+            {
+              "text": "（三）刑事卷宗非定案材料开放民事质证，证据攻防提前进入并行轨道",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#三-刑事卷宗非定案材料开放民事质证-证据攻防提前进入并行轨道"
+            }
+          ]
+        },
+        {
+          "text": "二、主合同涉刑不再当然无效，法定代表人恶意串通犯罪呈现不同裁判路径",
+          "link": "/articles/20261213-criminal-main-contract-guarantor-liability#二、主合同涉刑不再当然无效-法定代表人恶意串通犯罪呈现不同裁判路径",
+          "items": [
+            {
+              "text": "（一）涉刑合同效力独立评判，单方诈骗为何大多止步于可撤销",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#一-涉刑合同效力独立评判-单方诈骗为何大多止步于可撤销"
+            },
+            {
+              "text": "（二）法定代表人或代理人与相对人恶意串通犯罪，何以改判对法人不生效",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#二-法定代表人或代理人与相对人恶意串通犯罪-何以改判对法人不生效"
+            }
+          ]
+        },
+        {
+          "text": "三、主合同有效前提下，商事担保人如何逐层开展实体攻防",
+          "link": "/articles/20261213-criminal-main-contract-guarantor-liability#三、主合同有效前提下-商事担保人如何逐层开展实体攻防",
+          "items": [
+            {
+              "text": "（一）商事担保人请求撤销担保合同，必须跨过哪四类法定门槛",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#一-商事担保人请求撤销担保合同-必须跨过哪四类法定门槛"
+            },
+            {
+              "text": "（二）除斥期间不中止不中断，起算点及行权方式为何常成败局诱因",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#二-除斥期间不中止不中断-起算点及行权方式为何常成败局诱因"
+            },
+            {
+              "text": "（三）担保合同无效或者被撤销后，赔偿比例如何按身份及认知拉开梯度",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#三-担保合同无效或者被撤销后-赔偿比例如何按身份及认知拉开梯度"
+            },
+            {
+              "text": "（四）担保合同继续有效时，债权人未尽合理审查义务成为独立法定减责依据",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#四-担保合同继续有效时-债权人未尽合理审查义务成为独立法定减责依据"
+            },
+            {
+              "text": "（五）刑事追缴退赔如何扣减，中止诉讼期间的高额利息能否调低",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#五-刑事追缴退赔如何扣减-中止诉讼期间的高额利息能否调低"
+            }
+          ]
+        },
+        {
+          "text": "四、签约尽调如何留痕防撤销，涉刑担保人应按什么顺序应对诉讼",
+          "link": "/articles/20261213-criminal-main-contract-guarantor-liability#四、签约尽调如何留痕防撤销-涉刑担保人应按什么顺序应对诉讼",
+          "items": [
+            {
+              "text": "（一）银行及商事债权人签约审查须留下哪些关键底稿",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#一-银行及商事债权人签约审查须留下哪些关键底稿"
+            },
+            {
+              "text": "（二）获悉债务人涉刑后，商事担保人如何分步开展诉讼抗辩",
+              "link": "/articles/20261213-criminal-main-contract-guarantor-liability#二-获悉债务人涉刑后-商事担保人如何分步开展诉讼抗辩"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-criminal-main-contract-guarantor-liability#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-cross-app-ai-agent-unfair-competition": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "跨应用人工智能智能体代操作触发行为保全，双重授权如何落实",
+      "link": "/articles/20261213-cross-app-ai-agent-unfair-competition"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、为何用户单方授权挡不住跨应用代操作的侵权定性",
+          "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#一、为何用户单方授权挡不住跨应用代操作的侵权定性",
+          "items": [
+            {
+              "text": "1. 图形界面代操作如何依托无障碍权限绕过平台风控",
+              "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#_1-图形界面代操作如何依托无障碍权限绕过平台风控"
+            },
+            {
+              "text": "2. 用户账号权益为何不能覆盖平台的技术管理权",
+              "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#_2-用户账号权益为何不能覆盖平台的技术管理权"
+            }
+          ]
+        },
+        {
+          "text": "二、中美法院审查跨应用智能体访问权为何先分叉又交汇",
+          "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#二、中美法院审查跨应用智能体访问权为何先分叉又交汇",
+          "items": [
+            {
+              "text": "1. 广州互联网法院为何在实体宣判前果断签发行为保全禁令",
+              "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#_1-广州互联网法院为何在实体宣判前果断签发行为保全禁令"
+            },
+            {
+              "text": "2. 亚马逊诉 Perplexity AI 案三轮裁定怎样区分本地运行及云端中转",
+              "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#_2-亚马逊诉-perplexity-ai-案三轮裁定怎样区分本地运行及云端中转"
+            },
+            {
+              "text": "3. 从制度差异透视两地司法裁判的三处实质交汇",
+              "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#_3-从制度差异透视两地司法裁判的三处实质交汇"
+            }
+          ]
+        },
+        {
+          "text": "三、免费开源抗辩为何失灵，双重授权机制如何落地",
+          "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#三、免费开源抗辩为何失灵-双重授权机制如何落地",
+          "items": [
+            {
+              "text": "1. 免费开源外壳为何挡不住规避风控的侵权追责",
+              "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#_1-免费开源外壳为何挡不住规避风控的侵权追责"
+            },
+            {
+              "text": "2. 三部门新政怎样将双重授权落细为权限分级及行为围栏",
+              "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#_2-三部门新政怎样将双重授权落细为权限分级及行为围栏"
+            }
+          ]
+        },
+        {
+          "text": "四、开发商如何开展架构自查，被调用平台怎样固定保全证据",
+          "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#四、开发商如何开展架构自查-被调用平台怎样固定保全证据",
+          "items": [
+            {
+              "text": "1. 智能体开发商排查产品架构隐患的五个关键环节",
+              "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#_1-智能体开发商排查产品架构隐患的五个关键环节"
+            },
+            {
+              "text": "2. 被调用平台推进诉前防御及申请行为保全的取证路径",
+              "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#_2-被调用平台推进诉前防御及申请行为保全的取证路径"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-cross-app-ai-agent-unfair-competition#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-cross-border-repurchase-arbitration-set-aside": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "跨境股权回购仲裁裁决触及公共利益，法院撤裁审查尺度解析",
+      "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、开曼架构叠加商事仲裁，为何拦不住公共利益穿透撤裁",
+          "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#一、开曼架构叠加商事仲裁-为何拦不住公共利益穿透撤裁",
+          "items": [
+            {
+              "text": "1. 北京四中院撤销三千万元涉外回购裁决的交易始末",
+              "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#_1-北京四中院撤销三千万元涉外回购裁决的交易始末"
+            },
+            {
+              "text": "2. 法院穿透股权转让外观的三步实质审查逻辑",
+              "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#_2-法院穿透股权转让外观的三步实质审查逻辑"
+            },
+            {
+              "text": "3. 从虚拟货币案到跨境代孕回购案，公共利益撤裁的两条主线",
+              "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#_3-从虚拟货币案到跨境代孕回购案-公共利益撤裁的两条主线"
+            }
+          ]
+        },
+        {
+          "text": "二、新修订的仲裁法施行后，涉外及国内撤裁尺度如何衔接",
+          "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#二、新修订的仲裁法施行后-涉外及国内撤裁尺度如何衔接",
+          "items": [
+            {
+              "text": "1. 涉外撤裁取消转引体例，公共利益条款独立成款且期限减半",
+              "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#_1-涉外撤裁取消转引体例-公共利益条款独立成款且期限减半"
+            },
+            {
+              "text": "2. 新旧法跨期衔接下，仲裁地规则如何配合两级报核把关",
+              "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#_2-新旧法跨期衔接下-仲裁地规则如何配合两级报核把关"
+            }
+          ]
+        },
+        {
+          "text": "三、实体公共利益之外，程序合意瑕疵叠加多合同冲突更易触发撤裁",
+          "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#三、实体公共利益之外-程序合意瑕疵叠加多合同冲突更易触发撤裁",
+          "items": [
+            {
+              "text": "1. 依托应用程序升级弹窗强推仲裁条款，法院为何否定形式勾选",
+              "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#_1-依托应用程序升级弹窗强推仲裁条款-法院为何否定形式勾选"
+            },
+            {
+              "text": "2. 多层跨境股权交易文件出现管辖冲突，司法审查遵循哪三条规则",
+              "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#_2-多层跨境股权交易文件出现管辖冲突-司法审查遵循哪三条规则"
+            }
+          ]
+        },
+        {
+          "text": "四、跨境股权投融资如何前置排查撤裁风险并完善协议条款",
+          "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#四、跨境股权投融资如何前置排查撤裁风险并完善协议条款",
+          "items": [
+            {
+              "text": "1. 投前围绕中国内地强制性规定完成底层业务合规尽调",
+              "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#_1-投前围绕中国内地强制性规定完成底层业务合规尽调"
+            },
+            {
+              "text": "2. 通过先决条件、主体隔离及执行落点安排降低撤裁传导风险",
+              "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#_2-通过先决条件、主体隔离及执行落点安排降低撤裁传导风险"
+            },
+            {
+              "text": "3. 多层跨境交易文件争议解决条款协调指引及示范文本",
+              "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#_3-多层跨境交易文件争议解决条款协调指引及示范文本"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-cross-border-repurchase-arbitration-set-aside#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-employee-external-llm-dismissal-governance": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "员工私用外部大模型被解雇判赔，企业如何建立智能体治理规则",
+      "link": "/articles/20261213-employee-external-llm-dismissal-governance"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、套用旧保密条款解雇私用大模型的员工为何在法庭败诉",
+          "link": "/articles/20261213-employee-external-llm-dismissal-governance#一、套用旧保密条款解雇私用大模型的员工为何在法庭败诉",
+          "items": [
+            {
+              "text": "1.1 民主程序空缺碰上管理层口头推荐，制度合理性如何失守",
+              "link": "/articles/20261213-employee-external-llm-dismissal-governance#_1-1-民主程序空缺碰上管理层口头推荐-制度合理性如何失守"
+            },
+            {
+              "text": "1.2 从主观故意要件到损害举证，为何平台留存条款无法推定违纪",
+              "link": "/articles/20261213-employee-external-llm-dismissal-governance#_1-2-从主观故意要件到损害举证-为何平台留存条款无法推定违纪"
+            },
+            {
+              "text": "1.3 败诉后为何往往绕不开恢复原岗并补发期间工资",
+              "link": "/articles/20261213-employee-external-llm-dismissal-governance#_1-3-败诉后为何往往绕不开恢复原岗并补发期间工资"
+            }
+          ]
+        },
+        {
+          "text": "二、步入自主智能体办公阶段，企业面临哪些跨法域归责风险",
+          "link": "/articles/20261213-employee-external-llm-dismissal-governance#二、步入自主智能体办公阶段-企业面临哪些跨法域归责风险",
+          "items": [
+            {
+              "text": "2.1 放任员工向外部模型输入内部资料，如何动摇商业秘密保护根基",
+              "link": "/articles/20261213-employee-external-llm-dismissal-governance#_2-1-放任员工向外部模型输入内部资料-如何动摇商业秘密保护根基"
+            },
+            {
+              "text": "2.2 自主智能体沿用高权限账号，为何会加重侵权过错认定",
+              "link": "/articles/20261213-employee-external-llm-dismissal-governance#_2-2-自主智能体沿用高权限账号-为何会加重侵权过错认定"
+            },
+            {
+              "text": "2.3 跨应用抓取数据或草率生成法律文件，怎样触发多重法律责任",
+              "link": "/articles/20261213-employee-external-llm-dismissal-governance#_2-3-跨应用抓取数据或草率生成法律文件-怎样触发多重法律责任"
+            }
+          ]
+        },
+        {
+          "text": "三、借力保密护栏检测动态，如何搭建可验证的四层技术防线",
+          "link": "/articles/20261213-employee-external-llm-dismissal-governance#三、借力保密护栏检测动态-如何搭建可验证的四层技术防线"
+        },
+        {
+          "text": "四、如何把技术护栏转化为劳动法认可的规章制度及留痕体系",
+          "link": "/articles/20261213-employee-external-llm-dismissal-governance#四、如何把技术护栏转化为劳动法认可的规章制度及留痕体系",
+          "items": [
+            {
+              "text": "4.1 可直接增补进员工手册的四项核心管理条款",
+              "link": "/articles/20261213-employee-external-llm-dismissal-governance#_4-1-可直接增补进员工手册的四项核心管理条款"
+            },
+            {
+              "text": "4.2 覆盖公开信息到智能体写操作的五级权限日志核查表",
+              "link": "/articles/20261213-employee-external-llm-dismissal-governance#_4-2-覆盖公开信息到智能体写操作的五级权限日志核查表"
+            },
+            {
+              "text": "4.3 防范口头默许引发争议的合规培训告知书签署要点",
+              "link": "/articles/20261213-employee-external-llm-dismissal-governance#_4-3-防范口头默许引发争议的合规培训告知书签署要点"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-employee-external-llm-dismissal-governance#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-executive-pay-clawback-and-board-secretary": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "上市公司启动高管绩效薪酬止付追索，董秘专职整改如何落地",
+      "link": "/articles/20261213-executive-pay-clawback-and-board-secretary"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、证监会治理专项行动释放了哪些实质检验信号",
+          "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#一、证监会治理专项行动释放了哪些实质检验信号",
+          "items": [
+            {
+              "text": "（一）半年通报数据背后的内部追责转向",
+              "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#一-半年通报数据背后的内部追责转向"
+            },
+            {
+              "text": "（二）近期上市公司密集修订薪酬制度呈现哪些分化",
+              "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#二-近期上市公司密集修订薪酬制度呈现哪些分化"
+            }
+          ]
+        },
+        {
+          "text": "二、上市公司启动高管薪酬止付追索面临哪些法律障碍",
+          "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#二、上市公司启动高管薪酬止付追索面临哪些法律障碍",
+          "items": [
+            {
+              "text": "（一）仅靠董事会决议修订薪酬制度为何难过劳动法关",
+              "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#一-仅靠董事会决议修订薪酬制度为何难过劳动法关"
+            },
+            {
+              "text": "（二）两份生效二审判例揭示哪些仲裁时效及举证障碍",
+              "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#二-两份生效二审判例揭示哪些仲裁时效及举证障碍"
+            },
+            {
+              "text": "（三）跨年度已税绩效追回如何化解税前税后核算僵局",
+              "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#三-跨年度已税绩效追回如何化解税前税后核算僵局"
+            },
+            {
+              "text": "（四）实际控制人主导违规时如何实现差异化追责",
+              "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#四-实际控制人主导违规时如何实现差异化追责"
+            }
+          ]
+        },
+        {
+          "text": "三、495家公司整改后，董秘专职化还要跨过哪些关口",
+          "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#三、495家公司整改后-董秘专职化还要跨过哪些关口",
+          "items": [
+            {
+              "text": "（一）内外双重兼职禁令下如何防范形式拆岗",
+              "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#一-内外双重兼职禁令下如何防范形式拆岗"
+            },
+            {
+              "text": "（二）董秘空缺后超期代行职责会触发哪些监管追责",
+              "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#二-董秘空缺后超期代行职责会触发哪些监管追责"
+            },
+            {
+              "text": "（三）剥离经营职务后如何保障知情渠道并固定免责证据",
+              "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#三-剥离经营职务后如何保障知情渠道并固定免责证据"
+            }
+          ]
+        },
+        {
+          "text": "四、上市公司完善薪酬追索制度及董办自查的实操方案",
+          "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#四、上市公司完善薪酬追索制度及董办自查的实操方案",
+          "items": [
+            {
+              "text": "（一）高管薪酬止付追索如何同步写入治理制度及聘任合同",
+              "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#一-高管薪酬止付追索如何同步写入治理制度及聘任合同"
+            },
+            {
+              "text": "（二）董办推进专职整改应当建立哪些合规留痕台账",
+              "link": "/articles/20261213-executive-pay-clawback-and-board-secretary#二-董办推进专职整改应当建立哪些合规留痕台账"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-fraudulent-issuance-intermediary-advance-pay": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "晶华微欺诈发行面临强制退市，三家中介联合先行赔付如何运作",
+      "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、晶华微案为何成为三家中介联合先行赔付的新样本",
+          "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#一、晶华微案为何成为三家中介联合先行赔付的新样本",
+          "items": [
+            {
+              "text": "（一）跨越发行前后的造假事实如何触发强制退市红线",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#一-跨越发行前后的造假事实如何触发强制退市红线"
+            },
+            {
+              "text": "（二）从保荐人单方垫付到三家中介共同出资的演进脉络",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#二-从保荐人单方垫付到三家中介共同出资的演进脉络"
+            }
+          ]
+        },
+        {
+          "text": "二、会计师事务所和律所自愿参与如何界定非承认过错立场",
+          "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#二、会计师事务所和律所自愿参与如何界定非承认过错立场",
+          "items": [
+            {
+              "text": "（一）法定主体范围之外的参与依据及其证据法隐忧",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#一-法定主体范围之外的参与依据及其证据法隐忧"
+            },
+            {
+              "text": "（二）起草非承认过错声明的三层防线及现实局限",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#二-起草非承认过错声明的三层防线及现实局限"
+            }
+          ]
+        },
+        {
+          "text": "三、过错比例未定前如何安排出资分担及多程序衔接",
+          "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#三、过错比例未定前如何安排出资分担及多程序衔接",
+          "items": [
+            {
+              "text": "（一）将临时垫付比例同终局责任结算分层剥离",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#一-将临时垫付比例同终局责任结算分层剥离"
+            },
+            {
+              "text": "（二）先行赔付怎样对接行政处罚从轻裁量及当事人承诺",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#二-先行赔付怎样对接行政处罚从轻裁量及当事人承诺"
+            },
+            {
+              "text": "（三）防范未接受和解投资者发起平行诉讼及代表人诉讼",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#三-防范未接受和解投资者发起平行诉讼及代表人诉讼"
+            }
+          ]
+        },
+        {
+          "text": "四、发行人面临罚款冻结及涉刑移送时追偿权如何避免落空",
+          "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#四、发行人面临罚款冻结及涉刑移送时追偿权如何避免落空",
+          "items": [
+            {
+              "text": "（一）区分法定追偿权及服务协议约定补偿条款的司法效力",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#一-区分法定追偿权及服务协议约定补偿条款的司法效力"
+            },
+            {
+              "text": "（二）行政罚款、账户冻结及刑事追缴交织下的清偿顺位博弈",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#二-行政罚款、账户冻结及刑事追缴交织下的清偿顺位博弈"
+            },
+            {
+              "text": "（三）通过财产保全及扩大被告范围提升追偿回款率",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#三-通过财产保全及扩大被告范围提升追偿回款率"
+            }
+          ]
+        },
+        {
+          "text": "五、三家中介如何设计内部出资协议并推进应急核查",
+          "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#五、三家中介如何设计内部出资协议并推进应急核查",
+          "items": [
+            {
+              "text": "（一）中介机构联合先行赔付内部出资协议核心条款清单",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#一-中介机构联合先行赔付内部出资协议核心条款清单"
+            },
+            {
+              "text": "（二）涉欺诈发行先行赔付四阶段应急处置核查表",
+              "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#二-涉欺诈发行先行赔付四阶段应急处置核查表"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-fraudulent-issuance-intermediary-advance-pay#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-insider-trading-penalty-and-criminal-link": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "内幕及趋同交易行政处罚如何定档量罚，行刑移送门槛在哪",
+      "link": "/articles/20261213-insider-trading-penalty-and-criminal-link"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、内幕信息何以向自愿披露延伸，被动获知为何不再免责",
+          "link": "/articles/20261213-insider-trading-penalty-and-criminal-link#一、内幕信息何以向自愿披露延伸-被动获知为何不再免责"
+        },
+        {
+          "text": "二、趋同交易如何突破持牌名义，量化参数为何纳入监管",
+          "link": "/articles/20261213-insider-trading-penalty-and-criminal-link#二、趋同交易如何突破持牌名义-量化参数为何纳入监管"
+        },
+        {
+          "text": "三、违法所得如何核算，三档罚款阶梯怎样换算落地",
+          "link": "/articles/20261213-insider-trading-penalty-and-criminal-link#三、违法所得如何核算-三档罚款阶梯怎样换算落地"
+        },
+        {
+          "text": "四、行政定档怎样对接刑事追诉，两类案件移送红线何以错位",
+          "link": "/articles/20261213-insider-trading-penalty-and-criminal-link#四、行政定档怎样对接刑事追诉-两类案件移送红线何以错位"
+        },
+        {
+          "text": "五、上市公司、资管机构如何前移内控，涉案申辩从何切入",
+          "link": "/articles/20261213-insider-trading-penalty-and-criminal-link#五、上市公司、资管机构如何前移内控-涉案申辩从何切入",
+          "items": [
+            {
+              "text": "（一）上市公司董办针对重大项目的前移登记要点",
+              "link": "/articles/20261213-insider-trading-penalty-and-criminal-link#一-上市公司董办针对重大项目的前移登记要点"
+            },
+            {
+              "text": "（二）公私募及资管机构排查趋同风险的核查机制",
+              "link": "/articles/20261213-insider-trading-penalty-and-criminal-link#二-公私募及资管机构排查趋同风险的核查机制"
+            },
+            {
+              "text": "（三）行政立案后的陈述申辩及听证抗辩路径",
+              "link": "/articles/20261213-insider-trading-penalty-and-criminal-link#三-行政立案后的陈述申辩及听证抗辩路径"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-ipo-vam-recovery-state-owned-approval": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "IPO申报前国资卡住对赌恢复条款，如何达成不可恢复清理",
+      "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、科创板审核为何盯紧恢复条款，国资审批僵局从何而来",
+          "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#一、科创板审核为何盯紧恢复条款-国资审批僵局从何而来",
+          "items": [
+            {
+              "text": "（一）从鲁汶仪器到神州股份，三家科创板企业为何走向分化",
+              "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#一-从鲁汶仪器到神州股份-三家科创板企业为何走向分化"
+            },
+            {
+              "text": "（二）国资股东为何迟迟不肯签下无恢复承诺",
+              "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#二-国资股东为何迟迟不肯签下无恢复承诺"
+            }
+          ]
+        },
+        {
+          "text": "二、哪些条款一步不能退让，先厘清三层法律及会计后果",
+          "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#二、哪些条款一步不能退让-先厘清三层法律及会计后果",
+          "items": [
+            {
+              "text": "（一）义务主体不同，决定发行人是否触碰审核红线",
+              "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#一-义务主体不同-决定发行人是否触碰审核红线"
+            },
+            {
+              "text": "（二）签署日期晚于财报出具日，为何会引发金融负债重分类",
+              "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#二-签署日期晚于财报出具日-为何会引发金融负债重分类"
+            },
+            {
+              "text": "（三）实际控制人持股偏低时，远期恢复条款为何动摇控制权",
+              "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#三-实际控制人持股偏低时-远期恢复条款为何动摇控制权"
+            }
+          ]
+        },
+        {
+          "text": "三、把博弈前置到申报前六个月，按三类国资分层推进清理",
+          "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#三、把博弈前置到申报前六个月-按三类国资分层推进清理",
+          "items": [
+            {
+              "text": "（一）面对不同属性国资股东，可以落地的三套分层方案",
+              "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#一-面对不同属性国资股东-可以落地的三套分层方案"
+            },
+            {
+              "text": "（二）进入首轮问询后，底稿核查如何正面回应监管关切",
+              "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#二-进入首轮问询后-底稿核查如何正面回应监管关切"
+            }
+          ]
+        },
+        {
+          "text": "四、申报前六步谈判归档清单，兼附不可恢复清理示范条款",
+          "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#四、申报前六步谈判归档清单-兼附不可恢复清理示范条款",
+          "items": [
+            {
+              "text": "（一）启动清理前如何建台账、备材料、查授权",
+              "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#一-启动清理前如何建台账、备材料、查授权"
+            },
+            {
+              "text": "（二）如何在合法框架内保留国资知情及退出配合条款",
+              "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#二-如何在合法框架内保留国资知情及退出配合条款"
+            }
+          ]
+        },
+        {
+          "text": "五、结语",
+          "link": "/articles/20261213-ipo-vam-recovery-state-owned-approval#五、结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-llm-agent-compute-export-control-guide": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "大模型、智能体及算力集群技术出口临时登记，跨境交易如何应对",
+      "link": "/articles/20261213-llm-agent-compute-export-control-guide"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、为何修订空窗期改由出口前临时登记衔接",
+          "link": "/articles/20261213-llm-agent-compute-export-control-guide#一、为何修订空窗期改由出口前临时登记衔接",
+          "items": [
+            {
+              "text": "（一）传统目录修订的空窗风险何以催生双轨过渡机制",
+              "link": "/articles/20261213-llm-agent-compute-export-control-guide#一-传统目录修订的空窗风险何以催生双轨过渡机制"
+            },
+            {
+              "text": "（二）二十三项人工智能拟列管技术如何覆盖算力底座至智能体",
+              "link": "/articles/20261213-llm-agent-compute-export-control-guide#二-二十三项人工智能拟列管技术如何覆盖算力底座至智能体"
+            }
+          ]
+        },
+        {
+          "text": "二、跨境并购、红筹搭建及境外部署如何触发临时登记",
+          "link": "/articles/20261213-llm-agent-compute-export-control-guide#二、跨境并购、红筹搭建及境外部署如何触发临时登记",
+          "items": [
+            {
+              "text": "（一）外资控股权收购为何在知识产权未移出时即触发登记",
+              "link": "/articles/20261213-llm-agent-compute-export-control-guide#一-外资控股权收购为何在知识产权未移出时即触发登记"
+            },
+            {
+              "text": "（二）红筹架构搭建及集团跨境共享隐藏哪些漏报风险",
+              "link": "/articles/20261213-llm-agent-compute-export-control-guide#二-红筹架构搭建及集团跨境共享隐藏哪些漏报风险"
+            },
+            {
+              "text": "（三）模型出海部署怎样区分接口服务、权重交付及存量在途项目",
+              "link": "/articles/20261213-llm-agent-compute-export-control-guide#三-模型出海部署怎样区分接口服务、权重交付及存量在途项目"
+            }
+          ]
+        },
+        {
+          "text": "三、开源公共领域豁免如何核查及自动许可如何衔接",
+          "link": "/articles/20261213-llm-agent-compute-export-control-guide#三、开源公共领域豁免如何核查及自动许可如何衔接",
+          "items": [
+            {
+              "text": "（一）部分开源或仅公开推理代码能否援引公共领域豁免",
+              "link": "/articles/20261213-llm-agent-compute-export-control-guide#一-部分开源或仅公开推理代码能否援引公共领域豁免"
+            },
+            {
+              "text": "（二）境外算力中心、海外流片及联合研发怎样衔接自动许可",
+              "link": "/articles/20261213-llm-agent-compute-export-control-guide#二-境外算力中心、海外流片及联合研发怎样衔接自动许可"
+            }
+          ]
+        },
+        {
+          "text": "四、人工智能跨境交易合规排查如何落地及合同条款怎样拟定",
+          "link": "/articles/20261213-llm-agent-compute-export-control-guide#四、人工智能跨境交易合规排查如何落地及合同条款怎样拟定",
+          "items": [
+            {
+              "text": "（一）跨境交易及出海项目临时登记五项核心排查动作",
+              "link": "/articles/20261213-llm-agent-compute-export-control-guide#一-跨境交易及出海项目临时登记五项核心排查动作"
+            },
+            {
+              "text": "（二）跨境股权收购及技术许可协议合规条款如何拟定",
+              "link": "/articles/20261213-llm-agent-compute-export-control-guide#二-跨境股权收购及技术许可协议合规条款如何拟定"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-llm-agent-compute-export-control-guide#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-ma-review-extension-termination-exit": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "重大资产重组审核周期拉长或终止，交易退出条款如何设计",
+      "link": "/articles/20261213-ma-review-extension-termination-exit"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、法定三个月审核时限为何频频演变为跨年周期",
+          "link": "/articles/20261213-ma-review-extension-termination-exit#一、法定三个月审核时限为何频频演变为跨年周期",
+          "items": [
+            {
+              "text": "（一）财报及评估有效期循环滚动触发多次中止",
+              "link": "/articles/20261213-ma-review-extension-termination-exit#一-财报及评估有效期循环滚动触发多次中止"
+            },
+            {
+              "text": "（二）多轮问询深挖核查叠加中介变动拖长在审进程",
+              "link": "/articles/20261213-ma-review-extension-termination-exit#二-多轮问询深挖核查叠加中介变动拖长在审进程"
+            },
+            {
+              "text": "（三）固定定价工具缺少调价机制在长周期内放大市场偏离",
+              "link": "/articles/20261213-ma-review-extension-termination-exit#三-固定定价工具缺少调价机制在长周期内放大市场偏离"
+            },
+            {
+              "text": "（四）筹划阶段核心条款分歧演变为多股东退出僵局",
+              "link": "/articles/20261213-ma-review-extension-termination-exit#四-筹划阶段核心条款分歧演变为多股东退出僵局"
+            }
+          ]
+        },
+        {
+          "text": "二、审核跨年如何打破签约时的利益平衡",
+          "link": "/articles/20261213-ma-review-extension-termination-exit#二、审核跨年如何打破签约时的利益平衡",
+          "items": [
+            {
+              "text": "（一）过渡期损益单边归属削弱卖方配合意愿，按日计息推高买方成本",
+              "link": "/articles/20261213-ma-review-extension-termination-exit#一-过渡期损益单边归属削弱卖方配合意愿-按日计息推高买方成本"
+            },
+            {
+              "text": "（二）加期评估减值触碰重大调整门槛，跨年交割动摇三年业绩承诺期",
+              "link": "/articles/20261213-ma-review-extension-termination-exit#二-加期评估减值触碰重大调整门槛-跨年交割动摇三年业绩承诺期"
+            },
+            {
+              "text": "（三）排他期拖累标的公司经营，传统协议普遍缺失退出出口",
+              "link": "/articles/20261213-ma-review-extension-termination-exit#三-排他期拖累标的公司经营-传统协议普遍缺失退出出口"
+            }
+          ]
+        },
+        {
+          "text": "三、防范长周期陷入僵局的四组核心协议条款",
+          "link": "/articles/20261213-ma-review-extension-termination-exit#三、防范长周期陷入僵局的四组核心协议条款",
+          "items": [
+            {
+              "text": "（一）设置两层最迟交割日，配套多数决退出程序",
+              "link": "/articles/20261213-ma-review-extension-termination-exit#一-设置两层最迟交割日-配套多数决退出程序"
+            },
+            {
+              "text": "（二）缓释过渡期单边损益压力，同步附设经营白名单",
+              "link": "/articles/20261213-ma-review-extension-termination-exit#二-缓释过渡期单边损益压力-同步附设经营白名单"
+            },
+            {
+              "text": "（三）按照终止过错分层划分中介费用，审慎设计反向分手费",
+              "link": "/articles/20261213-ma-review-extension-termination-exit#三-按照终止过错分层划分中介费用-审慎设计反向分手费"
+            },
+            {
+              "text": "（四）在终止前预留替代收购协商窗，严守冷静期监管要求",
+              "link": "/articles/20261213-ma-review-extension-termination-exit#四-在终止前预留替代收购协商窗-严守冷静期监管要求"
+            }
+          ]
+        },
+        {
+          "text": "四、长周期审核协议条款核查对照表",
+          "link": "/articles/20261213-ma-review-extension-termination-exit#四、长周期审核协议条款核查对照表"
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-ma-review-extension-termination-exit#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-outbound-anti-bribery-and-blocking-statute": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "跨境反腐立法落地后，中资企业出海如何防范商业贿赂及域外取证",
+      "link": "/articles/20261213-outbound-anti-bribery-and-blocking-statute"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、新法双向管辖如何改写中资出海企业的风险格局",
+          "link": "/articles/20261213-outbound-anti-bribery-and-blocking-statute#一、新法双向管辖如何改写中资出海企业的风险格局"
+        },
+        {
+          "text": "二、海外代理商、返佣及咨询费渠道为何成为廉洁合规重灾区",
+          "link": "/articles/20261213-outbound-anti-bribery-and-blocking-statute#二、海外代理商、返佣及咨询费渠道为何成为廉洁合规重灾区"
+        },
+        {
+          "text": "三、面对域外反腐调查或跨境并购尽调，如何应对境内取证阻断冲突",
+          "link": "/articles/20261213-outbound-anti-bribery-and-blocking-statute#三、面对域外反腐调查或跨境并购尽调-如何应对境内取证阻断冲突"
+        },
+        {
+          "text": "四、拟上市及上市公司开展高比例境外销售需要补齐哪些核查底稿",
+          "link": "/articles/20261213-outbound-anti-bribery-and-blocking-statute#四、拟上市及上市公司开展高比例境外销售需要补齐哪些核查底稿"
+        },
+        {
+          "text": "五、海外经销及代理协议反商业贿赂核心条款如何改造落地",
+          "link": "/articles/20261213-outbound-anti-bribery-and-blocking-statute#五、海外经销及代理协议反商业贿赂核心条款如何改造落地"
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-outbound-anti-bribery-and-blocking-statute#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-outbound-genai-labeling-watermark-compliance": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "出海生成式人工智能内容标识如何应对境内外双重监管规则",
+      "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、欧盟十二月过渡期届满后，域外执法为何直接触及中国出海厂商",
+          "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#一、欧盟十二月过渡期届满后-域外执法为何直接触及中国出海厂商",
+          "items": [
+            {
+              "text": "1.1 两个时间节点如何收紧存量模型的技术宽限",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_1-1-两个时间节点如何收紧存量模型的技术宽限"
+            },
+            {
+              "text": "1.2 输出地在欧盟的管辖规则为何穿透境外服务器",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_1-2-输出地在欧盟的管辖规则为何穿透境外服务器"
+            },
+            {
+              "text": "1.3 国内行政执法及司法惩戒如何联手封堵去标识灰产",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_1-3-国内行政执法及司法惩戒如何联手封堵去标识灰产"
+            }
+          ]
+        },
+        {
+          "text": "二、中欧生成式内容标识制度的四重核心差异在哪里",
+          "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#二、中欧生成式内容标识制度的四重核心差异在哪里",
+          "items": [
+            {
+              "text": "2.1 上游模型提供者如何区别于下游部署及传播平台",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_2-1-上游模型提供者如何区别于下游部署及传播平台"
+            },
+            {
+              "text": "2.2 文件元数据字段规范如何衔接多层抗篡改水印",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_2-2-文件元数据字段规范如何衔接多层抗篡改水印"
+            },
+            {
+              "text": "2.3 欧盟艺术编辑例外为何不同于国内协议免显式标识",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_2-3-欧盟艺术编辑例外为何不同于国内协议免显式标识"
+            },
+            {
+              "text": "2.4 欧盟营业额罚则如何对照国内多部门联动追责",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_2-4-欧盟营业额罚则如何对照国内多部门联动追责"
+            }
+          ]
+        },
+        {
+          "text": "三、出海接口服务及跨境营销采购面临哪些责任混同盲区",
+          "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#三、出海接口服务及跨境营销采购面临哪些责任混同盲区",
+          "items": [
+            {
+              "text": "3.1 向欧洲客户输出接口服务为何容易因下游投放受累",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_3-1-向欧洲客户输出接口服务为何容易因下游投放受累"
+            },
+            {
+              "text": "3.2 跨境电商采购人工智能广告素材为何容易误入去标识禁区",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_3-2-跨境电商采购人工智能广告素材为何容易误入去标识禁区"
+            },
+            {
+              "text": "3.3 平台误判原创内容未标识为何引发新的违约赔偿争议",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_3-3-平台误判原创内容未标识为何引发新的违约赔偿争议"
+            }
+          ]
+        },
+        {
+          "text": "四、出海企业如何落地技术兼容架构及跨境合同责任划分",
+          "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#四、出海企业如何落地技术兼容架构及跨境合同责任划分",
+          "items": [
+            {
+              "text": "4.1 同一技术栈如何兼容中欧标准或实施区域版本隔离",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_4-1-同一技术栈如何兼容中欧标准或实施区域版本隔离"
+            },
+            {
+              "text": "4.2 跨境接口服务协议应当如何划清打标及抗篡改责任",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_4-2-跨境接口服务协议应当如何划清打标及抗篡改责任"
+            },
+            {
+              "text": "4.3 跨境营销素材采购及第三方审核如何建立留痕机制",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_4-3-跨境营销素材采购及第三方审核如何建立留痕机制"
+            },
+            {
+              "text": "4.4 跨境人工智能服务合同标识责任划分示范条款",
+              "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#_4-4-跨境人工智能服务合同标识责任划分示范条款"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-outbound-genai-labeling-watermark-compliance#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-piercing-corporate-veil-excessive-control": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "控股股东过度支配控制子公司，最高法再审何以改判连带清偿",
+      "link": "/articles/20261213-piercing-corporate-veil-excessive-control"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、一审二审驳回之后，最高法再审凭何逆转判令连带清偿",
+          "link": "/articles/20261213-piercing-corporate-veil-excessive-control#一、一审二审驳回之后-最高法再审凭何逆转判令连带清偿",
+          "items": [
+            {
+              "text": "1. 逾亿元工程欠款如何从两审驳回走向再审提审",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_1-逾亿元工程欠款如何从两审驳回走向再审提审"
+            },
+            {
+              "text": "2. 再审锁定的四组事实如何勾勒出过度支配链条",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_2-再审锁定的四组事实如何勾勒出过度支配链条"
+            }
+          ]
+        },
+        {
+          "text": "二、过度支配控制何以跳出传统查账困局，并撬动多股东举证转移",
+          "link": "/articles/20261213-piercing-corporate-veil-excessive-control#二、过度支配控制何以跳出传统查账困局-并撬动多股东举证转移",
+          "items": [
+            {
+              "text": "1. 脱离全面账簿混同之后，过度支配控制如何独立成立",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_1-脱离全面账簿混同之后-过度支配控制如何独立成立"
+            },
+            {
+              "text": "2. 非一人公司不适用法定倒置，举证压力为何仍转向控股股东",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_2-非一人公司不适用法定倒置-举证压力为何仍转向控股股东"
+            }
+          ]
+        },
+        {
+          "text": "三、纵向追责之外，横向连带及破产劣后如何收紧控股股东责任",
+          "link": "/articles/20261213-piercing-corporate-veil-excessive-control#三、纵向追责之外-横向连带及破产劣后如何收紧控股股东责任",
+          "items": [
+            {
+              "text": "1. 横向人格否认正式入法，盈利兄弟公司面临哪些连带风险",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_1-横向人格否认正式入法-盈利兄弟公司面临哪些连带风险"
+            },
+            {
+              "text": "2. 资本明显不足且以借代投，破产程序为何剥夺股东优先权",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_2-资本明显不足且以借代投-破产程序为何剥夺股东优先权"
+            }
+          ]
+        },
+        {
+          "text": "四、集团化日常管控中，哪些惯常做法正在演变为连带偿债隐患",
+          "link": "/articles/20261213-piercing-corporate-veil-excessive-control#四、集团化日常管控中-哪些惯常做法正在演变为连带偿债隐患",
+          "items": [
+            {
+              "text": "1. 资金池无偿归集遇上债务逾期，如何演变为截留资产抵债",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_1-资金池无偿归集遇上债务逾期-如何演变为截留资产抵债"
+            },
+            {
+              "text": "2. 总部越位代签核心合同，为何会让公章集中管理适得其反",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_2-总部越位代签核心合同-为何会让公章集中管理适得其反"
+            },
+            {
+              "text": "3. 统采统销导致盈利归母、负债留子，横向追责如何穿透",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_3-统采统销导致盈利归母、负债留子-横向追责如何穿透"
+            },
+            {
+              "text": "4. 跨主体高管兼职叠加交叉领薪报销，为何成为混同补强证据",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_4-跨主体高管兼职叠加交叉领薪报销-为何成为混同补强证据"
+            }
+          ]
+        },
+        {
+          "text": "五、企业集团如何搭建独立治理防线，债权人又该怎样反向取证",
+          "link": "/articles/20261213-piercing-corporate-veil-excessive-control#五、企业集团如何搭建独立治理防线-债权人又该怎样反向取证",
+          "items": [
+            {
+              "text": "1. 企业集团防范法人人格否认的治理要点及合规自查表",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_1-企业集团防范法人人格否认的治理要点及合规自查表"
+            },
+            {
+              "text": "2. 面对无产可执的项目公司，债权人如何分五步完成反向取证",
+              "link": "/articles/20261213-piercing-corporate-veil-excessive-control#_2-面对无产可执的项目公司-债权人如何分五步完成反向取证"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-post-ma-financial-control-disclaimer-audit": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "并购交割后审计无法表示意见，业绩补偿及尾款抵扣如何裁判",
+      "link": "/articles/20261213-post-ma-financial-control-disclaimer-audit"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "——从广东高院近期股权转让终审判例切入",
+          "link": "/articles/20261213-post-ma-financial-control-disclaimer-audit#——从广东高院近期股权转让终审判例切入",
+          "items": [
+            {
+              "text": "一、交割后财务失控，审计障碍的举证责任如何分配",
+              "link": "/articles/20261213-post-ma-financial-control-disclaimer-audit#一、交割后财务失控-审计障碍的举证责任如何分配"
+            },
+            {
+              "text": "二、为何保住近四千万元利润补偿，却痛失逾亿元减值赔付",
+              "link": "/articles/20261213-post-ma-financial-control-disclaimer-audit#二、为何保住近四千万元利润补偿-却痛失逾亿元减值赔付"
+            },
+            {
+              "text": "三、同样遭遇标的公司失控，买方保住尾款的关键条件在哪",
+              "link": "/articles/20261213-post-ma-financial-control-disclaimer-audit#三、同样遭遇标的公司失控-买方保住尾款的关键条件在哪"
+            },
+            {
+              "text": "四、小股东不知情抗辩及原股东私下转让义务为何难获支持",
+              "link": "/articles/20261213-post-ma-financial-control-disclaimer-audit#四、小股东不知情抗辩及原股东私下转让义务为何难获支持"
+            },
+            {
+              "text": "五、面对审计失灵僵局，签约条款如何兜底、争议初期如何取证",
+              "link": "/articles/20261213-post-ma-financial-control-disclaimer-audit#五、面对审计失灵僵局-签约条款如何兜底、争议初期如何取证"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-pre-bankruptcy-vie-termination-liability": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "企业临近破产解除协议控制转移资产，高管信义义务为何转向",
+      "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、红筹架构陷入债务危机后，解除协议控制为何被判赔偿百万元",
+          "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#一、红筹架构陷入债务危机后-解除协议控制为何被判赔偿百万元",
+          "items": [
+            {
+              "text": "（一）协议控制架构为何在债务危机时频发核心资产剥离",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#一-协议控制架构为何在债务危机时频发核心资产剥离"
+            },
+            {
+              "text": "（二）破产审查期间注销质押并零元转股的诉辩交锋",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#二-破产审查期间注销质押并零元转股的诉辩交锋"
+            },
+            {
+              "text": "（三）以集团整体利益自保为何不再构成正当商业判断",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#三-以集团整体利益自保为何不再构成正当商业判断"
+            }
+          ]
+        },
+        {
+          "text": "二、法院如何通过四项审查标尺认定临近破产特别管理义务",
+          "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#二、法院如何通过四项审查标尺认定临近破产特别管理义务",
+          "items": [
+            {
+              "text": "（一）义务主体突破工商登记外观，以经营决策控制力为准",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#一-义务主体突破工商登记外观-以经营决策控制力为准"
+            },
+            {
+              "text": "（二）临近破产区间结合清偿能力状态综合划定，而非静待受理裁定",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#二-临近破产区间结合清偿能力状态综合划定-而非静待受理裁定"
+            },
+            {
+              "text": "（三）合理措施采取行为导向，重在止损而非事后苛求扭亏结果",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#三-合理措施采取行为导向-重在止损而非事后苛求扭亏结果"
+            },
+            {
+              "text": "（四）信义义务对象向全体债权人倾斜，与正常经营期形成对照",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#四-信义义务对象向全体债权人倾斜-与正常经营期形成对照"
+            }
+          ]
+        },
+        {
+          "text": "三、走出浦东新区之后，全国现行法如何组合追究相关人员赔偿责任",
+          "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#三、走出浦东新区之后-全国现行法如何组合追究相关人员赔偿责任",
+          "items": [
+            {
+              "text": "（一）破产法框架下的财产追回及直接责任人追偿",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#一-破产法框架下的财产追回及直接责任人追偿"
+            },
+            {
+              "text": "（二）公司法规则下的事实董事、指示连带及对外侵权追责",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#二-公司法规则下的事实董事、指示连带及对外侵权追责"
+            },
+            {
+              "text": "（三）新旧法时间效力如何衔接，全国破产修法走向何方",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#三-新旧法时间效力如何衔接-全国破产修法走向何方"
+            },
+            {
+              "text": "（四）面对实际控制人、职业高管及委派董事如何区分担责",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#四-面对实际控制人、职业高管及委派董事如何区分担责"
+            }
+          ]
+        },
+        {
+          "text": "四、困境架构调整如何防控风险，投资机构委派董事怎样留痕免责",
+          "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#四、困境架构调整如何防控风险-投资机构委派董事怎样留痕免责",
+          "items": [
+            {
+              "text": "（一）企业触发临近破产状态的五项预警信号清单",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#一-企业触发临近破产状态的五项预警信号清单"
+            },
+            {
+              "text": "（二）投资机构委派董事危机期间如何履职留痕并把握辞任时机",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#二-投资机构委派董事危机期间如何履职留痕并把握辞任时机"
+            },
+            {
+              "text": "（三）集团调整架构前如何逐项排查破产衍生追责风险",
+              "link": "/articles/20261213-pre-bankruptcy-vie-termination-liability#三-集团调整架构前如何逐项排查破产衍生追责风险"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-private-placement-guarantee-validity": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "定增保底协议在不同板块何以效力分化，无效后损失如何分担",
+      "link": "/articles/20261213-private-placement-guarantee-validity"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、不同板块下的定增保底为何呈现四重效力分化",
+          "link": "/articles/20261213-private-placement-guarantee-validity#一、不同板块下的定增保底为何呈现四重效力分化",
+          "items": [
+            {
+              "text": "（一）上市公司现金定增及配套募资中，保底协议连同独立担保一并无效",
+              "link": "/articles/20261213-private-placement-guarantee-validity#一-上市公司现金定增及配套募资中-保底协议连同独立担保一并无效"
+            },
+            {
+              "text": "（二）发行股份购买资产重组中的股价补差，能否借资产置换脱身",
+              "link": "/articles/20261213-private-placement-guarantee-validity#二-发行股份购买资产重组中的股价补差-能否借资产置换脱身"
+            },
+            {
+              "text": "（三）新三板定向发行并非一律无效，审议公告成为效力分界",
+              "link": "/articles/20261213-private-placement-guarantee-validity#三-新三板定向发行并非一律无效-审议公告成为效力分界"
+            },
+            {
+              "text": "（四）普通非上市公司股权回购不受上市禁令扩张影响",
+              "link": "/articles/20261213-private-placement-guarantee-validity#四-普通非上市公司股权回购不受上市禁令扩张影响"
+            }
+          ]
+        },
+        {
+          "text": "二、保底协议无效后，法院如何清算本金损失及关联担保责任",
+          "link": "/articles/20261213-private-placement-guarantee-validity#二、保底协议无效后-法院如何清算本金损失及关联担保责任",
+          "items": [
+            {
+              "text": "（一）股票尚未清仓前，为何连退市股的损失也难以获赔",
+              "link": "/articles/20261213-private-placement-guarantee-validity#一-股票尚未清仓前-为何连退市股的损失也难以获赔"
+            },
+            {
+              "text": "（二）清仓定损之后，诚信原则如何主导过错分担及已付补差款抵销",
+              "link": "/articles/20261213-private-placement-guarantee-validity#二-清仓定损之后-诚信原则如何主导过错分担及已付补差款抵销"
+            },
+            {
+              "text": "（三）关联方提供抵押或质押担保，责任面临双重三分之一封顶",
+              "link": "/articles/20261213-private-placement-guarantee-validity#三-关联方提供抵押或质押担保-责任面临双重三分之一封顶"
+            }
+          ]
+        },
+        {
+          "text": "三、抽屉保底如何反噬证券虚假陈述索赔的交易因果关系",
+          "link": "/articles/20261213-private-placement-guarantee-validity#三、抽屉保底如何反噬证券虚假陈述索赔的交易因果关系"
+        },
+        {
+          "text": "四、涉诉后如何防范程序踏空，签约前又该如何设计合规替代方案",
+          "link": "/articles/20261213-private-placement-guarantee-validity#四、涉诉后如何防范程序踏空-签约前又该如何设计合规替代方案",
+          "items": [
+            {
+              "text": "（一）拒绝法庭释明引发双败的程序警示",
+              "link": "/articles/20261213-private-placement-guarantee-validity#一-拒绝法庭释明引发双败的程序警示"
+            },
+            {
+              "text": "（二）保底协议纠纷的备位诉请及过错举证清单",
+              "link": "/articles/20261213-private-placement-guarantee-validity#二-保底协议纠纷的备位诉请及过错举证清单"
+            },
+            {
+              "text": "（三）按市场层级设计的三类合规退出替代路径",
+              "link": "/articles/20261213-private-placement-guarantee-validity#三-按市场层级设计的三类合规退出替代路径"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-private-placement-guarantee-validity#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-real-estate-bond-project-financing": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "房企公司债告别借新还旧转向项目融资，律师专项尽调如何核查",
+      "link": "/articles/20261213-real-estate-bond-project-financing"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、政策转向背后，涉房企业如何完成三层分类认定",
+          "link": "/articles/20261213-real-estate-bond-project-financing#一、政策转向背后-涉房企业如何完成三层分类认定",
+          "items": [
+            {
+              "text": "（一）三所通知为何推动发债审查从集团信用转向项目质量",
+              "link": "/articles/20261213-real-estate-bond-project-financing#一-三所通知为何推动发债审查从集团信用转向项目质量"
+            },
+            {
+              "text": "（二）混营企业与合并范围内非房子公司为何容易卡在分类关口",
+              "link": "/articles/20261213-real-estate-bond-project-financing#二-混营企业与合并范围内非房子公司为何容易卡在分类关口"
+            },
+            {
+              "text": "（三）商业、工业及租赁住房房企新增发债适用何种审查尺度",
+              "link": "/articles/20261213-real-estate-bond-project-financing#三-商业、工业及租赁住房房企新增发债适用何种审查尺度"
+            }
+          ]
+        },
+        {
+          "text": "二、住宅房企新增发债披露六项指标时，律师如何核验表外负债",
+          "link": "/articles/20261213-real-estate-bond-project-financing#二、住宅房企新增发债披露六项指标时-律师如何核验表外负债",
+          "items": [
+            {
+              "text": "（一）六项强制披露指标在计算口径上有哪些容易失真之处",
+              "link": "/articles/20261213-real-estate-bond-project-financing#一-六项强制披露指标在计算口径上有哪些容易失真之处"
+            },
+            {
+              "text": "（二）排查明股实债、非标债务及表外担保的四步核对路径",
+              "link": "/articles/20261213-real-estate-bond-project-financing#二-排查明股实债、非标债务及表外担保的四步核对路径"
+            },
+            {
+              "text": "（三）恒大地产行政处罚对财报真实性底稿印证的警示",
+              "link": "/articles/20261213-real-estate-bond-project-financing#三-恒大地产行政处罚对财报真实性底稿印证的警示"
+            }
+          ]
+        },
+        {
+          "text": "三、穿透审查住宅募投项目，律师须逐项把关哪些硬性门槛",
+          "link": "/articles/20261213-real-estate-bond-project-financing#三、穿透审查住宅募投项目-律师须逐项把关哪些硬性门槛",
+          "items": [
+            {
+              "text": "（一）核查项目公司资质等级、注册资本实缴与项目资本金到位",
+              "link": "/articles/20261213-real-estate-bond-project-financing#一-核查项目公司资质等级、注册资本实缴与项目资本金到位"
+            },
+            {
+              "text": "（二）识别四证表象下的土地闲置、在先抵押与预售资金监管冲突",
+              "link": "/articles/20261213-real-estate-bond-project-financing#二-识别四证表象下的土地闲置、在先抵押与预售资金监管冲突"
+            },
+            {
+              "text": "（三）如何论证新国标好房子要求与城市去化周期合理区间",
+              "link": "/articles/20261213-real-estate-bond-project-financing#三-如何论证新国标好房子要求与城市去化周期合理区间"
+            },
+            {
+              "text": "（四）复算项目资金缺口公式并阻断募集资金变相缴付土地出让金",
+              "link": "/articles/20261213-real-estate-bond-project-financing#四-复算项目资金缺口公式并阻断募集资金变相缴付土地出让金"
+            }
+          ]
+        },
+        {
+          "text": "四、分期偿还、增信安排及专户隔离如何落入交易文本",
+          "link": "/articles/20261213-real-estate-bond-project-financing#四、分期偿还、增信安排及专户隔离如何落入交易文本",
+          "items": [
+            {
+              "text": "（一）三年以上债券分期偿还节奏如何衔接项目销售回款周期",
+              "link": "/articles/20261213-real-estate-bond-project-financing#一-三年以上债券分期偿还节奏如何衔接项目销售回款周期"
+            },
+            {
+              "text": "（二）商品房消费者与工程款优先权如何削弱项目抵押增信效力",
+              "link": "/articles/20261213-real-estate-bond-project-financing#二-商品房消费者与工程款优先权如何削弱项目抵押增信效力"
+            },
+            {
+              "text": "（三）从两起交易所纪律处分看母子双层专户隔离条款如何设计",
+              "link": "/articles/20261213-real-estate-bond-project-financing#三-从两起交易所纪律处分看母子双层专户隔离条款如何设计"
+            }
+          ]
+        },
+        {
+          "text": "五、涉房企业发债如何落地专项尽调清单及示范条款",
+          "link": "/articles/20261213-real-estate-bond-project-financing#五、涉房企业发债如何落地专项尽调清单及示范条款",
+          "items": [
+            {
+              "text": "（一）涉房企业发行公司债券律师专项尽调核查清单",
+              "link": "/articles/20261213-real-estate-bond-project-financing#一-涉房企业发行公司债券律师专项尽调核查清单"
+            },
+            {
+              "text": "（二）募集资金用途承诺、专户隔离及分期偿还示范条款",
+              "link": "/articles/20261213-real-estate-bond-project-financing#二-募集资金用途承诺、专户隔离及分期偿还示范条款"
+            }
+          ]
+        },
+        {
+          "text": "结语",
+          "link": "/articles/20261213-real-estate-bond-project-financing#结语"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-refinancing-financial-investment-exemption": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "上市公司再融资核查财务性投资，哪些产业参股及历史项目能豁免",
+      "link": "/articles/20261213-refinancing-financial-investment-exemption"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、全科目穿透排查如何确定财务性投资范围",
+          "link": "/articles/20261213-refinancing-financial-investment-exemption#一、全科目穿透排查如何确定财务性投资范围",
+          "items": [
+            {
+              "text": "（一）资产负债表三类常见易错科目的区分尺度",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#一-资产负债表三类常见易错科目的区分尺度"
+            },
+            {
+              "text": "（二）并表类金融业务为何另行适用收入利润双30%门槛",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#二-并表类金融业务为何另行适用收入利润双30-门槛"
+            }
+          ]
+        },
+        {
+          "text": "二、参股产业链实体或基金如何举证属于产业投资",
+          "link": "/articles/20261213-refinancing-financial-investment-exemption#二、参股产业链实体或基金如何举证属于产业投资",
+          "items": [
+            {
+              "text": "（一）单笔参股超过归母净资产30%，智洋创新如何保住发行资格",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#一-单笔参股超过归母净资产30-智洋创新如何保住发行资格"
+            },
+            {
+              "text": "（二）产业基金原则上推定计入，盛科通信何以凭投决权获准除外",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#二-产业基金原则上推定计入-盛科通信何以凭投决权获准除外"
+            },
+            {
+              "text": "（三）小比例参股看购销流水，缺乏约束的创投为何主动计入",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#三-小比例参股看购销流水-缺乏约束的创投为何主动计入"
+            }
+          ]
+        },
+        {
+          "text": "三、历史遗留参股项目具备哪些要件才能不纳入测算",
+          "link": "/articles/20261213-refinancing-financial-investment-exemption#三、历史遗留参股项目具备哪些要件才能不纳入测算",
+          "items": [
+            {
+              "text": "（一）发起设立民营银行获豁免，永辉超市为何仍须出售云金科技",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#一-发起设立民营银行获豁免-永辉超市为何仍须出售云金科技"
+            },
+            {
+              "text": "（二）重整债转股被动受偿，中科电气如何援引历史豁免",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#二-重整债转股被动受偿-中科电气如何援引历史豁免"
+            },
+            {
+              "text": "（三）早期市场化参股占比较低时，为何审慎计入更为稳妥",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#三-早期市场化参股占比较低时-为何审慎计入更为稳妥"
+            }
+          ]
+        },
+        {
+          "text": "四、前六个月短期交易或认缴未实缴份额该怎样整改",
+          "link": "/articles/20261213-refinancing-financial-investment-exemption#四、前六个月短期交易或认缴未实缴份额该怎样整改",
+          "items": [
+            {
+              "text": "（一）为何期末清仓归零仍须按买入成本扣减募资",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#一-为何期末清仓归零仍须按买入成本扣减募资"
+            },
+            {
+              "text": "（二）同样面对亿元未实缴，美诺华扣减募资而福达股份如何免扣",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#二-同样面对亿元未实缴-美诺华扣减募资而福达股份如何免扣"
+            },
+            {
+              "text": "（三）三种整改方案在融资额度及审核耗时上的权衡",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#三-三种整改方案在融资额度及审核耗时上的权衡"
+            }
+          ]
+        },
+        {
+          "text": "五、预案前六个月怎样开展全科目自查并准备问询答复",
+          "link": "/articles/20261213-refinancing-financial-investment-exemption#五、预案前六个月怎样开展全科目自查并准备问询答复",
+          "items": [
+            {
+              "text": "（一）覆盖七类核心科目的申报前排查台账",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#一-覆盖七类核心科目的申报前排查台账"
+            },
+            {
+              "text": "（二）撰写产业除外或历史豁免答复的论证逻辑",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#二-撰写产业除外或历史豁免答复的论证逻辑"
+            },
+            {
+              "text": "（三）律师核查意见必备的三类书面承诺文件",
+              "link": "/articles/20261213-refinancing-financial-investment-exemption#三-律师核查意见必备的三类书面承诺文件"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-shareholder-subsidiary-inspection-right": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "多层股权架构下母公司股东穿透查阅全资子公司账簿的裁判尺度",
+      "link": "/articles/20261213-shareholder-subsidiary-inspection-right"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、穿透查阅究竟能跨几层股权，为何止步于有限合伙",
+          "link": "/articles/20261213-shareholder-subsidiary-inspection-right#一、穿透查阅究竟能跨几层股权-为何止步于有限合伙"
+        },
+        {
+          "text": "二、临时稀释子公司股权为何挡不住历史期间查账",
+          "link": "/articles/20261213-shareholder-subsidiary-inspection-right#二、临时稀释子公司股权为何挡不住历史期间查账"
+        },
+        {
+          "text": "三、经由有限合伙持股平台间接持股的代位查账例外",
+          "link": "/articles/20261213-shareholder-subsidiary-inspection-right#三、经由有限合伙持股平台间接持股的代位查账例外"
+        },
+        {
+          "text": "四、穿透起诉如何确定适格被告并落实前置送达",
+          "link": "/articles/20261213-shareholder-subsidiary-inspection-right#四、穿透起诉如何确定适格被告并落实前置送达"
+        },
+        {
+          "text": "五、会计凭证仅限查阅的法定范围，不正当目的为何难获采信",
+          "link": "/articles/20261213-shareholder-subsidiary-inspection-right#五、会计凭证仅限查阅的法定范围-不正当目的为何难获采信"
+        },
+        {
+          "text": "六、中小股东穿透查账操作路径及公司治理应对方案",
+          "link": "/articles/20261213-shareholder-subsidiary-inspection-right#六、中小股东穿透查账操作路径及公司治理应对方案"
+        }
+      ]
+    }
+  ],
+  "/articles/20261213-vam-repurchase-capital-reduction-bankruptcy": [
+    {
+      "text": "返回栏目列表",
+      "link": "/articles/"
+    },
+    {
+      "text": "对赌回购判了有效却难获清偿，司法实践中的四道回款关口",
+      "link": "/articles/20261213-vam-repurchase-capital-reduction-bankruptcy"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、标的公司拒绝减资时，诉请强制减资为何屡屡落空",
+          "link": "/articles/20261213-vam-repurchase-capital-reduction-bankruptcy#一、标的公司拒绝减资时-诉请强制减资为何屡屡落空"
+        },
+        {
+          "text": "二、标的公司为股东回购提供担保，法院如何审查程序要件",
+          "link": "/articles/20261213-vam-repurchase-capital-reduction-bankruptcy#二、标的公司为股东回购提供担保-法院如何审查程序要件"
+        },
+        {
+          "text": "三、标的公司进入破产清算后，回购债权何以劣后且抵押权受限",
+          "link": "/articles/20261213-vam-repurchase-capital-reduction-bankruptcy#三、标的公司进入破产清算后-回购债权何以劣后且抵押权受限"
+        },
+        {
+          "text": "四、转向创始股东个人追偿时，为何难以凭流水追及配偶财产",
+          "link": "/articles/20261213-vam-repurchase-capital-reduction-bankruptcy#四、转向创始股东个人追偿时-为何难以凭流水追及配偶财产"
+        },
+        {
+          "text": "五、从争议排查到投前条款修订的实务应对",
+          "link": "/articles/20261213-vam-repurchase-capital-reduction-bankruptcy#五、从争议排查到投前条款修订的实务应对",
+          "items": [
+            {
+              "text": "1. 触发回购后如何分步选定主攻诉讼路径",
+              "link": "/articles/20261213-vam-repurchase-capital-reduction-bankruptcy#_1-触发回购后如何分步选定主攻诉讼路径"
+            },
+            {
+              "text": "2. 增资及股东协议应重点修订的五项核心条款",
+              "link": "/articles/20261213-vam-repurchase-capital-reduction-bankruptcy#_2-增资及股东协议应重点修订的五项核心条款"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "/articles/": [
+    {
+      "text": "法律实务文章",
+      "link": "/articles/"
+    }
+  ],
   "/kb/001220-世盟股份": [
     {
       "text": "返回栏目列表",
@@ -14334,8 +16894,8 @@ export const generatedSidebar = {
           "link": "/kb/001220-世盟股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/001220-世盟股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/001220-世盟股份#五、待补事项"
         }
       ]
     }
@@ -14407,8 +16967,8 @@ export const generatedSidebar = {
           "link": "/kb/001232-嘉立创#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/001232-嘉立创#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/001232-嘉立创#五、待补事项"
         }
       ]
     }
@@ -14472,8 +17032,8 @@ export const generatedSidebar = {
           "link": "/kb/001237-惠康科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/001237-惠康科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/001237-惠康科技#五、待补事项"
         }
       ]
     }
@@ -14533,8 +17093,8 @@ export const generatedSidebar = {
           "link": "/kb/001246-力勤资源#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/001246-力勤资源#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/001246-力勤资源#五、待补事项"
         }
       ]
     }
@@ -14606,8 +17166,8 @@ export const generatedSidebar = {
           "link": "/kb/001248-华润新能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/001248-华润新能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/001248-华润新能#五、待补事项"
         }
       ]
     }
@@ -14667,8 +17227,8 @@ export const generatedSidebar = {
           "link": "/kb/001257-盛龙股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/001257-盛龙股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/001257-盛龙股份#五、待补事项"
         }
       ]
     }
@@ -14724,8 +17284,8 @@ export const generatedSidebar = {
           "link": "/kb/001312-福恩股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/001312-福恩股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/001312-福恩股份#五、待补事项"
         }
       ]
     }
@@ -14785,8 +17345,8 @@ export const generatedSidebar = {
           "link": "/kb/001365-天海电子#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/001365-天海电子#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/001365-天海电子#五、待补事项"
         }
       ]
     }
@@ -14846,8 +17406,8 @@ export const generatedSidebar = {
           "link": "/kb/001381-皇冠新材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/001381-皇冠新材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/001381-皇冠新材#五、待补事项"
         }
       ]
     }
@@ -14899,8 +17459,8 @@ export const generatedSidebar = {
           "link": "/kb/001393-维通利#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/001393-维通利#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/001393-维通利#五、待补事项"
         }
       ]
     }
@@ -14956,8 +17516,8 @@ export const generatedSidebar = {
           "link": "/kb/001399-惠科股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/001399-惠科股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/001399-惠科股份#五、待补事项"
         }
       ]
     }
@@ -16056,8 +18616,8 @@ export const generatedSidebar = {
           "link": "/kb/301513-尚水智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301513-尚水智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301513-尚水智能#五、待补事项"
         }
       ]
     }
@@ -16105,8 +18665,8 @@ export const generatedSidebar = {
           "link": "/kb/301531-春光集团#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301531-春光集团#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301531-春光集团#五、待补事项"
         }
       ]
     }
@@ -16150,8 +18710,8 @@ export const generatedSidebar = {
           "link": "/kb/301569-联亚药业#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301569-联亚药业#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301569-联亚药业#五、待补事项"
         }
       ]
     }
@@ -16207,8 +18767,8 @@ export const generatedSidebar = {
           "link": "/kb/301583-托伦斯#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301583-托伦斯#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301583-托伦斯#五、待补事项"
         }
       ]
     }
@@ -16268,8 +18828,8 @@ export const generatedSidebar = {
           "link": "/kb/301599-理奇智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301599-理奇智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301599-理奇智能#五、待补事项"
         }
       ]
     }
@@ -16313,8 +18873,8 @@ export const generatedSidebar = {
           "link": "/kb/301655-绿控传动#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301655-绿控传动#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301655-绿控传动#五、待补事项"
         }
       ]
     }
@@ -16358,8 +18918,69 @@ export const generatedSidebar = {
           "link": "/kb/301660-粤芯半导体#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301660-粤芯半导体#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301660-粤芯半导体#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/301661-猎奇智能": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "苏州猎奇智能设备股份有限公司（301661·深市创业板）审核问询法律问题回溯",
+      "link": "/kb/301661-猎奇智能"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/301661-猎奇智能#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/kb/301661-猎奇智能#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/301661-猎奇智能#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 2：单一客户依赖（首轮，子问题（3）节录）",
+              "link": "/kb/301661-猎奇智能#问题-2-单一客户依赖-首轮-子问题-3-节录"
+            },
+            {
+              "text": "问题 3：关联交易（首轮）",
+              "link": "/kb/301661-猎奇智能#问题-3-关联交易-首轮"
+            },
+            {
+              "text": "问题 4（首轮）与问题 2（二轮）：未决专利侵权诉讼",
+              "link": "/kb/301661-猎奇智能#问题-4-首轮-与问题-2-二轮-未决专利侵权诉讼"
+            },
+            {
+              "text": "问题 5：股份代持及历史沿革（首轮）",
+              "link": "/kb/301661-猎奇智能#问题-5-股份代持及历史沿革-首轮"
+            },
+            {
+              "text": "问题 7：供应商关联关系（首轮，核查程序节录）",
+              "link": "/kb/301661-猎奇智能#问题-7-供应商关联关系-首轮-核查程序节录"
+            },
+            {
+              "text": "问题 12：募投项目用地（首轮，节录）",
+              "link": "/kb/301661-猎奇智能#问题-12-募投项目用地-首轮-节录"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/301661-猎奇智能#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项（待核验）",
+          "link": "/kb/301661-猎奇智能#五、待补事项-待核验"
         }
       ]
     }
@@ -16403,8 +19024,8 @@ export const generatedSidebar = {
           "link": "/kb/301666-大普微#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301666-大普微#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301666-大普微#五、待补事项"
         }
       ]
     }
@@ -16460,8 +19081,8 @@ export const generatedSidebar = {
           "link": "/kb/301669-高特电子#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301669-高特电子#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301669-高特电子#五、待补事项"
         }
       ]
     }
@@ -16505,8 +19126,8 @@ export const generatedSidebar = {
           "link": "/kb/301677-欣兴工具#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301677-欣兴工具#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301677-欣兴工具#五、待补事项"
         }
       ]
     }
@@ -16546,8 +19167,8 @@ export const generatedSidebar = {
           "link": "/kb/301680-固德电材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301680-固德电材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301680-固德电材#五、待补事项"
         }
       ]
     }
@@ -16591,8 +19212,8 @@ export const generatedSidebar = {
           "link": "/kb/301682-宏明电子#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301682-宏明电子#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301682-宏明电子#五、待补事项"
         }
       ]
     }
@@ -16644,8 +19265,8 @@ export const generatedSidebar = {
           "link": "/kb/301683-慧谷新材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301683-慧谷新材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301683-慧谷新材#五、待补事项"
         }
       ]
     }
@@ -16721,8 +19342,8 @@ export const generatedSidebar = {
           "link": "/kb/301686-中塑股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验待补事项",
-          "link": "/kb/301686-中塑股份#五、待核验待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301686-中塑股份#五、待补事项"
         }
       ]
     }
@@ -16774,8 +19395,8 @@ export const generatedSidebar = {
           "link": "/kb/301689-思仪科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301689-思仪科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301689-思仪科技#五、待补事项"
         }
       ]
     }
@@ -16815,8 +19436,8 @@ export const generatedSidebar = {
           "link": "/kb/301696-三瑞智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301696-三瑞智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301696-三瑞智能#五、待补事项"
         }
       ]
     }
@@ -16860,8 +19481,8 @@ export const generatedSidebar = {
           "link": "/kb/301699-洛轴股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301699-洛轴股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301699-洛轴股份#五、待补事项"
         }
       ]
     }
@@ -16901,8 +19522,8 @@ export const generatedSidebar = {
           "link": "/kb/301707-展芯股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301707-展芯股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301707-展芯股份#五、待补事项"
         }
       ]
     }
@@ -16958,8 +19579,8 @@ export const generatedSidebar = {
           "link": "/kb/301716-鸿富诚#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验待补事项",
-          "link": "/kb/301716-鸿富诚#五、待核验待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301716-鸿富诚#五、待补事项"
         }
       ]
     }
@@ -17007,8 +19628,8 @@ export const generatedSidebar = {
           "link": "/kb/301717-超纯应材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301717-超纯应材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301717-超纯应材#五、待补事项"
         }
       ]
     }
@@ -17052,8 +19673,8 @@ export const generatedSidebar = {
           "link": "/kb/301718-通则康威#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/301718-通则康威#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/301718-通则康威#五、待补事项"
         }
       ]
     }
@@ -17121,8 +19742,8 @@ export const generatedSidebar = {
           "link": "/kb/601091-沈鼓集团#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/601091-沈鼓集团#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/601091-沈鼓集团#五、待补事项"
         }
       ]
     }
@@ -17182,8 +19803,8 @@ export const generatedSidebar = {
           "link": "/kb/601112-振石股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/601112-振石股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/601112-振石股份#五、待补事项"
         }
       ]
     }
@@ -17251,8 +19872,8 @@ export const generatedSidebar = {
           "link": "/kb/601123-马矿股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/601123-马矿股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/601123-马矿股份#五、待补事项"
         }
       ]
     }
@@ -17308,8 +19929,8 @@ export const generatedSidebar = {
           "link": "/kb/603284-林平发展#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/603284-林平发展#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/603284-林平发展#五、待补事项"
         }
       ]
     }
@@ -17357,8 +19978,8 @@ export const generatedSidebar = {
           "link": "/kb/603293-埃泰克#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/603293-埃泰克#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/603293-埃泰克#五、待补事项"
         }
       ]
     }
@@ -17410,8 +20031,8 @@ export const generatedSidebar = {
           "link": "/kb/603352-至信股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/603352-至信股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/603352-至信股份#五、待补事项"
         }
       ]
     }
@@ -17467,8 +20088,8 @@ export const generatedSidebar = {
           "link": "/kb/603402-陕西旅游#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/603402-陕西旅游#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/603402-陕西旅游#五、待补事项"
         }
       ]
     }
@@ -17520,8 +20141,8 @@ export const generatedSidebar = {
           "link": "/kb/603407-长裕集团#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/603407-长裕集团#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/603407-长裕集团#五、待补事项"
         }
       ]
     }
@@ -17573,8 +20194,8 @@ export const generatedSidebar = {
           "link": "/kb/603435-嘉德利#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/603435-嘉德利#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/603435-嘉德利#五、待补事项"
         }
       ]
     }
@@ -17630,8 +20251,8 @@ export const generatedSidebar = {
           "link": "/kb/603448-天博智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/603448-天博智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/603448-天博智能#五、待补事项"
         }
       ]
     }
@@ -17683,8 +20304,8 @@ export const generatedSidebar = {
           "link": "/kb/603459-红板科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/603459-红板科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/603459-红板科技#五、待补事项"
         }
       ]
     }
@@ -17736,8 +20357,8 @@ export const generatedSidebar = {
           "link": "/kb/603468-津富士达#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/603468-津富士达#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/603468-津富士达#五、待补事项"
         }
       ]
     }
@@ -17785,8 +20406,8 @@ export const generatedSidebar = {
           "link": "/kb/688635-长进光子#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688635-长进光子#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688635-长进光子#五、待补事项"
         }
       ]
     }
@@ -17842,8 +20463,8 @@ export const generatedSidebar = {
           "link": "/kb/688712-北芯生命#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688712-北芯生命#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688712-北芯生命#五、待补事项"
         }
       ]
     }
@@ -17899,8 +20520,8 @@ export const generatedSidebar = {
           "link": "/kb/688781-视涯科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688781-视涯科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688781-视涯科技#五、待补事项"
         }
       ]
     }
@@ -17956,8 +20577,8 @@ export const generatedSidebar = {
           "link": "/kb/688785-恒运昌#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688785-恒运昌#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688785-恒运昌#五、待补事项"
         }
       ]
     }
@@ -17997,8 +20618,8 @@ export const generatedSidebar = {
           "link": "/kb/688797-臻宝科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688797-臻宝科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688797-臻宝科技#五、待补事项"
         }
       ]
     }
@@ -18046,8 +20667,8 @@ export const generatedSidebar = {
           "link": "/kb/688801-燧原科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待核补事项",
-          "link": "/kb/688801-燧原科技#五、待核验-待核补事项"
+          "text": "五、素材局限与待补事项",
+          "link": "/kb/688801-燧原科技#五、素材局限与待补事项"
         }
       ]
     }
@@ -18099,8 +20720,8 @@ export const generatedSidebar = {
           "link": "/kb/688806-泰诺麦博#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688806-泰诺麦博#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688806-泰诺麦博#五、待补事项"
         }
       ]
     }
@@ -18160,8 +20781,8 @@ export const generatedSidebar = {
           "link": "/kb/688808-联讯仪器#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688808-联讯仪器#五、待核验-待补事项"
+          "text": "五、素材局限与待补事项",
+          "link": "/kb/688808-联讯仪器#五、素材局限与待补事项"
         }
       ]
     }
@@ -18205,8 +20826,8 @@ export const generatedSidebar = {
           "link": "/kb/688811-有研复材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688811-有研复材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688811-有研复材#五、待补事项"
         }
       ]
     }
@@ -18262,8 +20883,8 @@ export const generatedSidebar = {
           "link": "/kb/688813-泰金新能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688813-泰金新能#五、待核验-待补事项"
+          "text": "五、素材局限与待补事项",
+          "link": "/kb/688813-泰金新能#五、素材局限与待补事项"
         }
       ]
     }
@@ -18315,8 +20936,8 @@ export const generatedSidebar = {
           "link": "/kb/688816-易思维#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688816-易思维#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688816-易思维#五、待补事项"
         }
       ]
     }
@@ -18368,8 +20989,8 @@ export const generatedSidebar = {
           "link": "/kb/688818-电科蓝天#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688818-电科蓝天#五、待核验-待补事项"
+          "text": "五、素材与待补事项",
+          "link": "/kb/688818-电科蓝天#五、素材与待补事项"
         }
       ]
     }
@@ -18421,8 +21042,8 @@ export const generatedSidebar = {
           "link": "/kb/688820-盛合晶微#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688820-盛合晶微#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688820-盛合晶微#五、待补事项"
         }
       ]
     }
@@ -18478,8 +21099,8 @@ export const generatedSidebar = {
           "link": "/kb/688825-长鑫科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688825-长鑫科技#五、待核验-待补事项"
+          "text": "五、素材与待补事项",
+          "link": "/kb/688825-长鑫科技#五、素材与待补事项"
         }
       ]
     }
@@ -18527,8 +21148,8 @@ export const generatedSidebar = {
           "link": "/kb/688826-频准激光#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688826-频准激光#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688826-频准激光#五、待补事项"
         }
       ]
     }
@@ -18596,8 +21217,8 @@ export const generatedSidebar = {
           "link": "/kb/688827-钶锐锶#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688827-钶锐锶#五、待核验-待补事项"
+          "text": "五、素材与待补事项",
+          "link": "/kb/688827-钶锐锶#五、素材与待补事项"
         }
       ]
     }
@@ -18645,8 +21266,8 @@ export const generatedSidebar = {
           "link": "/kb/688828-国仪公司#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688828-国仪公司#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688828-国仪公司#五、待补事项"
         }
       ]
     }
@@ -18702,8 +21323,8 @@ export const generatedSidebar = {
           "link": "/kb/688836-宇树科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688836-宇树科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688836-宇树科技#五、待补事项"
         }
       ]
     }
@@ -18775,8 +21396,85 @@ export const generatedSidebar = {
           "link": "/kb/688837-信诺维#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/688837-信诺维#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/688837-信诺维#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/688845-傲拓科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "傲拓科技股份有限公司（688845·科创板）审核问询法律问题回溯",
+      "link": "/kb/688845-傲拓科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/688845-傲拓科技#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/kb/688845-傲拓科技#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/688845-傲拓科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1.1、关于实际控制人认定（首轮，回复 PDF 页脚 8-1-3 至 8-1-7、8-1-18 至 8-1-20；txt 行 80-273、704-818）",
+              "link": "/kb/688845-傲拓科技#问题-1-1、关于实际控制人认定-首轮-回复-pdf-页脚-8-1-3-至-8-1-7、8-1-18-至-8-1-20-txt-行-80-273、704-818"
+            },
+            {
+              "text": "问题 2、关于实际控制人（二轮，回复 PDF 页脚 8-1-2-20 至 8-1-2-22；txt 行 775-890）",
+              "link": "/kb/688845-傲拓科技#问题-2、关于实际控制人-二轮-回复-pdf-页脚-8-1-2-20-至-8-1-2-22-txt-行-775-890"
+            },
+            {
+              "text": "问题 1.2、关于一致行动人；问题 7、关于一致行动人（首轮及二轮）",
+              "link": "/kb/688845-傲拓科技#问题-1-2、关于一致行动人-问题-7、关于一致行动人-首轮及二轮"
+            },
+            {
+              "text": "问题 1.3、关于实际控制人其他相关情况（首轮，回复 PDF 页脚 8-1-15 至 8-1-20；txt 行 573-818）",
+              "link": "/kb/688845-傲拓科技#问题-1-3、关于实际控制人其他相关情况-首轮-回复-pdf-页脚-8-1-15-至-8-1-20-txt-行-573-818"
+            },
+            {
+              "text": "问题 4、关于股权代持（首轮，回复 PDF 页脚 8-1-92 至 8-1-95；txt 行 3852-4079）",
+              "link": "/kb/688845-傲拓科技#问题-4、关于股权代持-首轮-回复-pdf-页脚-8-1-92-至-8-1-95-txt-行-3852-4079"
+            },
+            {
+              "text": "问题 6.3、关于贸易商——子问题（5）（6）节录；问题 7、关于采购及供应商——子问题（3）节录（首轮）",
+              "link": "/kb/688845-傲拓科技#问题-6-3、关于贸易商——子问题-5-6-节录-问题-7、关于采购及供应商——子问题-3-节录-首轮"
+            },
+            {
+              "text": "问题 13、关于固定资产及在建工程——子问题（2）节录（首轮，回复 PDF 页脚 8-1-260、8-1-263 至 8-1-265、8-1-271 至 8-1-273；txt 行 11185-11219、11315-11423、11717-11789）",
+              "link": "/kb/688845-傲拓科技#问题-13、关于固定资产及在建工程——子问题-2-节录-首轮-回复-pdf-页脚-8-1-260、8-1-263-至-8-1-265、8-1-271-至-8-1-273-txt-行-11185-11219、11315-11423、11717-11789"
+            },
+            {
+              "text": "问题 16、关于信息披露——子问题（3）节录（首轮，回复 PDF 页脚 8-1-293、8-1-295 至 8-1-300；txt 行 12593-12617、12694-12884）",
+              "link": "/kb/688845-傲拓科技#问题-16、关于信息披露——子问题-3-节录-首轮-回复-pdf-页脚-8-1-293、8-1-295-至-8-1-300-txt-行-12593-12617、12694-12884"
+            },
+            {
+              "text": "问题 17.2、关于股份支付（首轮，回复 PDF 页脚 8-1-303 至 8-1-304；txt 行 12976-13047）",
+              "link": "/kb/688845-傲拓科技#问题-17-2、关于股份支付-首轮-回复-pdf-页脚-8-1-303-至-8-1-304-txt-行-12976-13047"
+            },
+            {
+              "text": "问题 8、关于募投项目（二轮，回复 PDF 页脚 8-1-2-63 至 8-1-2-65；txt 行 2475-2592）",
+              "link": "/kb/688845-傲拓科技#问题-8、关于募投项目-二轮-回复-pdf-页脚-8-1-2-63-至-8-1-2-65-txt-行-2475-2592"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/688845-傲拓科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项",
+          "link": "/kb/688845-傲拓科技#五、待补事项"
         }
       ]
     }
@@ -18836,8 +21534,8 @@ export const generatedSidebar = {
           "link": "/kb/874471-七一股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874471-七一股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874471-七一股份#五、待补事项"
         }
       ]
     }
@@ -18885,8 +21583,8 @@ export const generatedSidebar = {
           "link": "/kb/874701-永志股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874701-永志股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874701-永志股份#五、待补事项"
         }
       ]
     }
@@ -18942,8 +21640,8 @@ export const generatedSidebar = {
           "link": "/kb/874706-丰茂供管#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874706-丰茂供管#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874706-丰茂供管#五、待补事项"
         }
       ]
     }
@@ -18999,8 +21697,8 @@ export const generatedSidebar = {
           "link": "/kb/874707-嘉乐智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874707-嘉乐智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874707-嘉乐智能#五、待补事项"
         }
       ]
     }
@@ -19072,8 +21770,8 @@ export const generatedSidebar = {
           "link": "/kb/874712-浙阿波罗#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874712-浙阿波罗#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874712-浙阿波罗#五、待补事项"
         }
       ]
     }
@@ -19137,8 +21835,8 @@ export const generatedSidebar = {
           "link": "/kb/874723-信联电科#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874723-信联电科#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874723-信联电科#五、待补事项"
         }
       ]
     }
@@ -19194,8 +21892,8 @@ export const generatedSidebar = {
           "link": "/kb/874725-花伍科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874725-花伍科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874725-花伍科技#五、待补事项"
         }
       ]
     }
@@ -19247,8 +21945,8 @@ export const generatedSidebar = {
           "link": "/kb/874729-深达威#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874729-深达威#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874729-深达威#五、待补事项"
         }
       ]
     }
@@ -19316,8 +22014,8 @@ export const generatedSidebar = {
           "link": "/kb/874760-锐迈科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874760-锐迈科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874760-锐迈科技#五、待补事项"
         }
       ]
     }
@@ -19369,8 +22067,8 @@ export const generatedSidebar = {
           "link": "/kb/874763-富兰光学#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874763-富兰光学#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874763-富兰光学#五、待补事项"
         }
       ]
     }
@@ -19428,10 +22126,6 @@ export const generatedSidebar = {
         {
           "text": "四、未纳入详述事项",
           "link": "/kb/874781-泰丰智能#四、未纳入详述事项"
-        },
-        {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874781-泰丰智能#五、待核验-待补事项"
         }
       ]
     }
@@ -19483,8 +22177,8 @@ export const generatedSidebar = {
           "link": "/kb/874782-儒海船舶#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874782-儒海船舶#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874782-儒海船舶#五、待补事项"
         }
       ]
     }
@@ -19534,10 +22228,6 @@ export const generatedSidebar = {
         {
           "text": "四、未纳入详述事项",
           "link": "/kb/874802-百通新材#四、未纳入详述事项"
-        },
-        {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874802-百通新材#五、待核验-待补事项"
         }
       ]
     }
@@ -19593,8 +22283,8 @@ export const generatedSidebar = {
           "link": "/kb/874805-森宇股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874805-森宇股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874805-森宇股份#五、待补事项"
         }
       ]
     }
@@ -19652,10 +22342,6 @@ export const generatedSidebar = {
         {
           "text": "四、未纳入详述事项",
           "link": "/kb/874807-汉江检测#四、未纳入详述事项"
-        },
-        {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874807-汉江检测#五、待核验-待补事项"
         }
       ]
     }
@@ -19711,8 +22397,8 @@ export const generatedSidebar = {
           "link": "/kb/874813-擎科生物#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874813-擎科生物#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874813-擎科生物#五、待补事项"
         }
       ]
     }
@@ -19768,8 +22454,8 @@ export const generatedSidebar = {
           "link": "/kb/874823-腾龙健康#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874823-腾龙健康#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874823-腾龙健康#五、待补事项"
         }
       ]
     }
@@ -19821,8 +22507,8 @@ export const generatedSidebar = {
           "link": "/kb/874830-兵设集团#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874830-兵设集团#五、待核验-待补事项"
+          "text": "五、素材未载明事项",
+          "link": "/kb/874830-兵设集团#五、素材未载明事项"
         }
       ]
     }
@@ -19870,8 +22556,8 @@ export const generatedSidebar = {
           "link": "/kb/874844-振森能源#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874844-振森能源#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874844-振森能源#五、待补事项"
         }
       ]
     }
@@ -19917,10 +22603,6 @@ export const generatedSidebar = {
         {
           "text": "四、未纳入详述事项",
           "link": "/kb/874850-伏达半导#四、未纳入详述事项"
-        },
-        {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874850-伏达半导#五、待核验-待补事项"
         }
       ]
     }
@@ -19968,8 +22650,8 @@ export const generatedSidebar = {
           "link": "/kb/874852-橡一科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874852-橡一科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874852-橡一科技#五、待补事项"
         }
       ]
     }
@@ -20025,8 +22707,8 @@ export const generatedSidebar = {
           "link": "/kb/874874-安保医疗#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874874-安保医疗#五、待核验-待补事项"
+          "text": "五、待后续跟踪事项",
+          "link": "/kb/874874-安保医疗#五、待后续跟踪事项"
         }
       ]
     }
@@ -20078,8 +22760,8 @@ export const generatedSidebar = {
           "link": "/kb/874892-迅扬科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874892-迅扬科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874892-迅扬科技#五、待补事项"
         }
       ]
     }
@@ -20143,8 +22825,8 @@ export const generatedSidebar = {
           "link": "/kb/874895-融信云#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874895-融信云#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874895-融信云#五、待补事项"
         }
       ]
     }
@@ -20200,8 +22882,8 @@ export const generatedSidebar = {
           "link": "/kb/874897-天大股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874897-天大股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874897-天大股份#五、待补事项"
         }
       ]
     }
@@ -20257,8 +22939,8 @@ export const generatedSidebar = {
           "link": "/kb/874902-兴隆新材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874902-兴隆新材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874902-兴隆新材#五、待补事项"
         }
       ]
     }
@@ -20310,8 +22992,8 @@ export const generatedSidebar = {
           "link": "/kb/874905-信远科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874905-信远科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874905-信远科技#五、待补事项"
         }
       ]
     }
@@ -20363,8 +23045,8 @@ export const generatedSidebar = {
           "link": "/kb/874906-美兰生物#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874906-美兰生物#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874906-美兰生物#五、待补事项"
         }
       ]
     }
@@ -20420,8 +23102,8 @@ export const generatedSidebar = {
           "link": "/kb/874907-美通香薰#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874907-美通香薰#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874907-美通香薰#五、待补事项"
         }
       ]
     }
@@ -20473,8 +23155,8 @@ export const generatedSidebar = {
           "link": "/kb/874916-科迈捷#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874916-科迈捷#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874916-科迈捷#五、待补事项"
         }
       ]
     }
@@ -20534,8 +23216,8 @@ export const generatedSidebar = {
           "link": "/kb/874917-卡松科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874917-卡松科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874917-卡松科技#五、待补事项"
         }
       ]
     }
@@ -20583,8 +23265,8 @@ export const generatedSidebar = {
           "link": "/kb/874920-纯米科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874920-纯米科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874920-纯米科技#五、待补事项"
         }
       ]
     }
@@ -20632,8 +23314,8 @@ export const generatedSidebar = {
           "link": "/kb/874921-奥飞能源#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874921-奥飞能源#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874921-奥飞能源#五、待补事项"
         }
       ]
     }
@@ -20685,8 +23367,8 @@ export const generatedSidebar = {
           "link": "/kb/874923-和烁丰#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874923-和烁丰#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874923-和烁丰#五、待补事项"
         }
       ]
     }
@@ -20742,8 +23424,8 @@ export const generatedSidebar = {
           "link": "/kb/874925-兴盛德#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874925-兴盛德#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874925-兴盛德#五、待补事项"
         }
       ]
     }
@@ -20829,8 +23511,8 @@ export const generatedSidebar = {
           ]
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874933-台泉科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874933-台泉科技#五、待补事项"
         }
       ]
     }
@@ -20882,8 +23564,8 @@ export const generatedSidebar = {
           "link": "/kb/874935-先普科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874935-先普科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874935-先普科技#五、待补事项"
         }
       ]
     }
@@ -20947,8 +23629,8 @@ export const generatedSidebar = {
           "link": "/kb/874936-海瑞斯#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874936-海瑞斯#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874936-海瑞斯#五、待补事项"
         }
       ]
     }
@@ -21000,8 +23682,8 @@ export const generatedSidebar = {
           "link": "/kb/874937-精诚达#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874937-精诚达#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874937-精诚达#五、待补事项"
         }
       ]
     }
@@ -21057,8 +23739,8 @@ export const generatedSidebar = {
           "link": "/kb/874943-巨联环境#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874943-巨联环境#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874943-巨联环境#五、待补事项"
         }
       ]
     }
@@ -21114,8 +23796,8 @@ export const generatedSidebar = {
           "link": "/kb/874944-欣涛新材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874944-欣涛新材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874944-欣涛新材#五、待补事项"
         }
       ]
     }
@@ -21185,10 +23867,6 @@ export const generatedSidebar = {
         {
           "text": "四、未纳入详述事项",
           "link": "/kb/874950-乐亿通#四、未纳入详述事项"
-        },
-        {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874950-乐亿通#五、待核验-待补事项"
         }
       ]
     }
@@ -21252,8 +23930,8 @@ export const generatedSidebar = {
           "link": "/kb/874955-博测达#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874955-博测达#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874955-博测达#五、待补事项"
         }
       ]
     }
@@ -21311,10 +23989,6 @@ export const generatedSidebar = {
         {
           "text": "四、未纳入详述事项",
           "link": "/kb/874956-磐吉奥#四、未纳入详述事项"
-        },
-        {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874956-磐吉奥#五、待核验-待补事项"
         }
       ]
     }
@@ -21374,8 +24048,8 @@ export const generatedSidebar = {
           "link": "/kb/874959-英谷激光#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874959-英谷激光#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874959-英谷激光#五、待补事项"
         }
       ]
     }
@@ -21421,10 +24095,6 @@ export const generatedSidebar = {
         {
           "text": "四、未纳入详述事项",
           "link": "/kb/874961-弘盛新材#四、未纳入详述事项"
-        },
-        {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874961-弘盛新材#五、待核验-待补事项"
         }
       ]
     }
@@ -21476,8 +24146,8 @@ export const generatedSidebar = {
           "link": "/kb/874962-亿嘉能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874962-亿嘉能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874962-亿嘉能#五、待补事项"
         }
       ]
     }
@@ -21525,8 +24195,8 @@ export const generatedSidebar = {
           "link": "/kb/874963-科工电子#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874963-科工电子#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874963-科工电子#五、待补事项"
         }
       ]
     }
@@ -21578,8 +24248,8 @@ export const generatedSidebar = {
           "link": "/kb/874965-英虎机械#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874965-英虎机械#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874965-英虎机械#五、待补事项"
         }
       ]
     }
@@ -21643,8 +24313,8 @@ export const generatedSidebar = {
           "link": "/kb/874968-热立方#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874968-热立方#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874968-热立方#五、待补事项"
         }
       ]
     }
@@ -21700,8 +24370,8 @@ export const generatedSidebar = {
           "link": "/kb/874975-三绿科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874975-三绿科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874975-三绿科技#五、待补事项"
         }
       ]
     }
@@ -21749,8 +24419,8 @@ export const generatedSidebar = {
           "link": "/kb/874976-澳维科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874976-澳维科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874976-澳维科技#五、待补事项"
         }
       ]
     }
@@ -21798,8 +24468,8 @@ export const generatedSidebar = {
           "link": "/kb/874977-金舜驰#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874977-金舜驰#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874977-金舜驰#五、待补事项"
         }
       ]
     }
@@ -21857,10 +24527,6 @@ export const generatedSidebar = {
         {
           "text": "四、未纳入详述事项",
           "link": "/kb/874981-雅玛西#四、未纳入详述事项"
-        },
-        {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874981-雅玛西#五、待核验-待补事项"
         }
       ]
     }
@@ -21942,8 +24608,8 @@ export const generatedSidebar = {
           ]
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874983-欧思科#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874983-欧思科#五、待补事项"
         }
       ]
     }
@@ -22007,8 +24673,8 @@ export const generatedSidebar = {
           "link": "/kb/874987-科麦特科#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874987-科麦特科#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874987-科麦特科#五、待补事项"
         }
       ]
     }
@@ -22060,8 +24726,8 @@ export const generatedSidebar = {
           "link": "/kb/874990-荆洪科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874990-荆洪科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874990-荆洪科技#五、待补事项"
         }
       ]
     }
@@ -22115,10 +24781,6 @@ export const generatedSidebar = {
         {
           "text": "四、未纳入详述事项",
           "link": "/kb/874991-领图电测#四、未纳入详述事项"
-        },
-        {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874991-领图电测#五、待核验-待补事项"
         }
       ]
     }
@@ -22174,8 +24836,8 @@ export const generatedSidebar = {
           "link": "/kb/874992-维衡股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874992-维衡股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874992-维衡股份#五、待补事项"
         }
       ]
     }
@@ -22227,8 +24889,8 @@ export const generatedSidebar = {
           "link": "/kb/874995-未尔科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874995-未尔科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874995-未尔科技#五、待补事项"
         }
       ]
     }
@@ -22276,8 +24938,8 @@ export const generatedSidebar = {
           "link": "/kb/874996-力氪科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874996-力氪科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874996-力氪科技#五、待补事项"
         }
       ]
     }
@@ -22325,8 +24987,8 @@ export const generatedSidebar = {
           "link": "/kb/874997-创始医疗#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/874997-创始医疗#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/874997-创始医疗#五、待补事项"
         }
       ]
     }
@@ -22378,8 +25040,8 @@ export const generatedSidebar = {
           "link": "/kb/875002-音创股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875002-音创股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875002-音创股份#五、待补事项"
         }
       ]
     }
@@ -22427,8 +25089,8 @@ export const generatedSidebar = {
           "link": "/kb/875005-东博智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875005-东博智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875005-东博智能#五、待补事项"
         }
       ]
     }
@@ -22472,8 +25134,8 @@ export const generatedSidebar = {
           "link": "/kb/875010-回水科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875010-回水科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875010-回水科技#五、待补事项"
         }
       ]
     }
@@ -22533,8 +25195,8 @@ export const generatedSidebar = {
           "link": "/kb/875011-优云科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875011-优云科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875011-优云科技#五、待补事项"
         }
       ]
     }
@@ -22586,8 +25248,8 @@ export const generatedSidebar = {
           "link": "/kb/875013-卡夫特#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875013-卡夫特#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875013-卡夫特#五、待补事项"
         }
       ]
     }
@@ -22655,8 +25317,8 @@ export const generatedSidebar = {
           "link": "/kb/875015-同心智医#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875015-同心智医#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875015-同心智医#五、待补事项"
         }
       ]
     }
@@ -22712,8 +25374,8 @@ export const generatedSidebar = {
           "link": "/kb/875017-泽天春来#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875017-泽天春来#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875017-泽天春来#五、待补事项"
         }
       ]
     }
@@ -22773,8 +25435,8 @@ export const generatedSidebar = {
           "link": "/kb/875020-亨龙智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875020-亨龙智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875020-亨龙智能#五、待补事项"
         }
       ]
     }
@@ -22834,8 +25496,8 @@ export const generatedSidebar = {
           "link": "/kb/875021-海创光电#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875021-海创光电#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875021-海创光电#五、待补事项"
         }
       ]
     }
@@ -22895,8 +25557,8 @@ export const generatedSidebar = {
           "link": "/kb/875022-星邦智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875022-星邦智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875022-星邦智能#五、待补事项"
         }
       ]
     }
@@ -22944,8 +25606,8 @@ export const generatedSidebar = {
           "link": "/kb/875025-天骄生物#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875025-天骄生物#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875025-天骄生物#五、待补事项"
         }
       ]
     }
@@ -23005,8 +25667,8 @@ export const generatedSidebar = {
           "link": "/kb/875029-百图股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875029-百图股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875029-百图股份#五、待补事项"
         }
       ]
     }
@@ -23062,8 +25724,8 @@ export const generatedSidebar = {
           "link": "/kb/875032-埃尔派#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875032-埃尔派#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875032-埃尔派#五、待补事项"
         }
       ]
     }
@@ -23115,8 +25777,8 @@ export const generatedSidebar = {
           "link": "/kb/875036-飞扬骏研#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875036-飞扬骏研#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875036-飞扬骏研#五、待补事项"
         }
       ]
     }
@@ -23172,8 +25834,8 @@ export const generatedSidebar = {
           "link": "/kb/875037-景隆智装#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875037-景隆智装#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875037-景隆智装#五、待补事项"
         }
       ]
     }
@@ -23221,8 +25883,8 @@ export const generatedSidebar = {
           "link": "/kb/875038-明信测试#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875038-明信测试#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875038-明信测试#五、待补事项"
         }
       ]
     }
@@ -23274,8 +25936,130 @@ export const generatedSidebar = {
           "link": "/kb/875039-科佳股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875039-科佳股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875039-科佳股份#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/875046-宝优际": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "苏州宝优际科技股份有限公司（875046·新三板挂牌）审核问询法律问题回溯",
+      "link": "/kb/875046-宝优际"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/875046-宝优际#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/kb/875046-宝优际#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/875046-宝优际#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 4（1）-（3）：历史代持、家族出资与平台借款（首轮，补充意见（一）txt 行 128-556、1042-1137、1179-1284）",
+              "link": "/kb/875046-宝优际#问题-4-1-3-历史代持、家族出资与平台借款-首轮-补充意见-一-txt-行-128-556、1042-1137、1179-1284"
+            },
+            {
+              "text": "问题 4（4）-（7）：一致行动解除、特殊权利清理及二次挂牌（首轮，补充意见（一）txt 行 558-1175）",
+              "link": "/kb/875046-宝优际#问题-4-4-7-一致行动解除、特殊权利清理及二次挂牌-首轮-补充意见-一-txt-行-558-1175"
+            },
+            {
+              "text": "问题 5 及二轮问题 1：挂牌同时定向发行的追问与终止（首轮补充意见（一）txt 行 1794-2031；二轮补充意见（二）txt 行 136-187）",
+              "link": "/kb/875046-宝优际#问题-5-及二轮问题-1-挂牌同时定向发行的追问与终止-首轮补充意见-一-txt-行-1794-2031-二轮补充意见-二-txt-行-136-187"
+            },
+            {
+              "text": "问题 6（1）：金保利二期项目环评未批先建（首轮，补充意见（一）txt 行 2033-2041、2078-2216）",
+              "link": "/kb/875046-宝优际#问题-6-1-金保利二期项目环评未批先建-首轮-补充意见-一-txt-行-2033-2041、2078-2216"
+            },
+            {
+              "text": "问题 6（2）：历史收购筹划与本次挂牌披露差异（首轮，补充意见（一）txt 行 2218-2504）",
+              "link": "/kb/875046-宝优际#问题-6-2-历史收购筹划与本次挂牌披露差异-首轮-补充意见-一-txt-行-2218-2504"
+            },
+            {
+              "text": "问题 6（7）⑥：子公司少数股东与金吉泰代持（首轮，补充意见（一）txt 行 2506-2594）",
+              "link": "/kb/875046-宝优际#问题-6-7-6-子公司少数股东与金吉泰代持-首轮-补充意见-一-txt-行-2506-2594"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/875046-宝优际#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项",
+          "link": "/kb/875046-宝优际#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/875048-华庄科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "广东华庄科技股份有限公司（875048·新三板）审核问询法律问题回溯",
+      "link": "/kb/875048-华庄科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/875048-华庄科技#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/kb/875048-华庄科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/875048-华庄科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "事项 1：历史股权代持解除与股本演变（无问询，法律意见书第四、六、七章，第 3-3-24 至 3-3-36、3-3-44 页）",
+              "link": "/kb/875048-华庄科技#事项-1-历史股权代持解除与股本演变-无问询-法律意见书第四、六、七章-第-3-3-24-至-3-3-36、3-3-44-页"
+            },
+            {
+              "text": "事项 2：家族共同控制与公司独立性（无问询，法律意见书第五、七章，第 3-3-27 至 3-3-28、3-3-45 页）",
+              "link": "/kb/875048-华庄科技#事项-2-家族共同控制与公司独立性-无问询-法律意见书第五、七章-第-3-3-27-至-3-3-28、3-3-45-页"
+            },
+            {
+              "text": "事项 3：关联业务收购、资金往来及同业竞争（无问询，法律意见书第三、十章，第 3-3-12、3-3-56 至 3-3-64 页）",
+              "link": "/kb/875048-华庄科技#事项-3-关联业务收购、资金往来及同业竞争-无问询-法律意见书第三、十章-第-3-3-12、3-3-56-至-3-3-64-页"
+            },
+            {
+              "text": "事项 4：集体厂房权属、规划手续及租赁备案瑕疵（无问询，法律意见书第十一章，第 3-3-70 至 3-3-72 页）",
+              "link": "/kb/875048-华庄科技#事项-4-集体厂房权属、规划手续及租赁备案瑕疵-无问询-法律意见书第十一章-第-3-3-70-至-3-3-72-页"
+            },
+            {
+              "text": "事项 5：海关与越南许可相关行政处罚（无问询，法律意见书第十八、十九章，第 3-3-86 至 3-3-90 页）",
+              "link": "/kb/875048-华庄科技#事项-5-海关与越南许可相关行政处罚-无问询-法律意见书第十八、十九章-第-3-3-86-至-3-3-90-页"
+            },
+            {
+              "text": "事项 6：社保公积金缴纳及超比例劳务派遣整改（无问询，法律意见书第二十章，第 3-3-91 至 3-3-93 页）",
+              "link": "/kb/875048-华庄科技#事项-6-社保公积金缴纳及超比例劳务派遣整改-无问询-法律意见书第二十章-第-3-3-91-至-3-3-93-页"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/875048-华庄科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项",
+          "link": "/kb/875048-华庄科技#五、待补事项"
         }
       ]
     }
@@ -23327,8 +26111,81 @@ export const generatedSidebar = {
           "link": "/kb/875050-澳构科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875050-澳构科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875050-澳构科技#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/875052-大成精密": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "深圳市大成精密设备股份有限公司（875052·新三板挂牌）审核问询法律问题回溯",
+      "link": "/kb/875052-大成精密"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/875052-大成精密#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/kb/875052-大成精密#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/875052-大成精密#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "事项 1：设立、股权权属与员工持股",
+              "link": "/kb/875052-大成精密#事项-1-设立、股权权属与员工持股"
+            },
+            {
+              "text": "事项 2：夫妻共同控制及独立性",
+              "link": "/kb/875052-大成精密#事项-2-夫妻共同控制及独立性"
+            },
+            {
+              "text": "事项 3：关联资金拆借及同业竞争",
+              "link": "/kb/875052-大成精密#事项-3-关联资金拆借及同业竞争"
+            },
+            {
+              "text": "事项 4：特殊权利终止、恢复及回购",
+              "link": "/kb/875052-大成精密#事项-4-特殊权利终止、恢复及回购"
+            },
+            {
+              "text": "事项 5：临时建筑及租赁房产瑕疵",
+              "link": "/kb/875052-大成精密#事项-5-临时建筑及租赁房产瑕疵"
+            },
+            {
+              "text": "事项 6：贷款受托支付与转贷整改",
+              "link": "/kb/875052-大成精密#事项-6-贷款受托支付与转贷整改"
+            },
+            {
+              "text": "事项 7：税务、环保及安全",
+              "link": "/kb/875052-大成精密#事项-7-税务、环保及安全"
+            },
+            {
+              "text": "事项 8：执行中诉讼与匈牙利处罚",
+              "link": "/kb/875052-大成精密#事项-8-执行中诉讼与匈牙利处罚"
+            },
+            {
+              "text": "事项 9：社保、公积金与用工",
+              "link": "/kb/875052-大成精密#事项-9-社保、公积金与用工"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/875052-大成精密#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项（待核验）",
+          "link": "/kb/875052-大成精密#五、待补事项-待核验"
         }
       ]
     }
@@ -23392,8 +26249,8 @@ export const generatedSidebar = {
           "link": "/kb/875055-双阳股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875055-双阳股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875055-双阳股份#五、待补事项"
         }
       ]
     }
@@ -23453,8 +26310,8 @@ export const generatedSidebar = {
           "link": "/kb/875056-巨骐信息#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875056-巨骐信息#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875056-巨骐信息#五、待补事项"
         }
       ]
     }
@@ -23502,8 +26359,8 @@ export const generatedSidebar = {
           "link": "/kb/875057-斯丹姆#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875057-斯丹姆#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875057-斯丹姆#五、待补事项"
         }
       ]
     }
@@ -23563,8 +26420,8 @@ export const generatedSidebar = {
           "link": "/kb/875058-博涛智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875058-博涛智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875058-博涛智能#五、待补事项"
         }
       ]
     }
@@ -23620,8 +26477,8 @@ export const generatedSidebar = {
           "link": "/kb/875059-瑞明药业#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875059-瑞明药业#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875059-瑞明药业#五、待补事项"
         }
       ]
     }
@@ -23673,8 +26530,8 @@ export const generatedSidebar = {
           "link": "/kb/875061-智微电子#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875061-智微电子#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875061-智微电子#五、待补事项"
         }
       ]
     }
@@ -23730,8 +26587,8 @@ export const generatedSidebar = {
           "link": "/kb/875062-优旦科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875062-优旦科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875062-优旦科技#五、待补事项"
         }
       ]
     }
@@ -23783,8 +26640,8 @@ export const generatedSidebar = {
           "link": "/kb/875066-数字冰雹#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875066-数字冰雹#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875066-数字冰雹#五、待补事项"
         }
       ]
     }
@@ -23840,8 +26697,8 @@ export const generatedSidebar = {
           "link": "/kb/875067-海思特#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875067-海思特#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875067-海思特#五、待补事项"
         }
       ]
     }
@@ -23901,8 +26758,8 @@ export const generatedSidebar = {
           "link": "/kb/875068-菲斯罗克#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875068-菲斯罗克#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875068-菲斯罗克#五、待补事项"
         }
       ]
     }
@@ -23958,8 +26815,8 @@ export const generatedSidebar = {
           "link": "/kb/875069-琦星智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875069-琦星智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875069-琦星智能#五、待补事项"
         }
       ]
     }
@@ -24023,8 +26880,8 @@ export const generatedSidebar = {
           "link": "/kb/875070-陌桑高科#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875070-陌桑高科#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875070-陌桑高科#五、待补事项"
         }
       ]
     }
@@ -24080,8 +26937,8 @@ export const generatedSidebar = {
           "link": "/kb/875076-雅港复材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875076-雅港复材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875076-雅港复材#五、待补事项"
         }
       ]
     }
@@ -24129,8 +26986,8 @@ export const generatedSidebar = {
           "link": "/kb/875077-中泽科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875077-中泽科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875077-中泽科技#五、待补事项"
         }
       ]
     }
@@ -24182,8 +27039,8 @@ export const generatedSidebar = {
           "link": "/kb/875078-聚能磁体#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875078-聚能磁体#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875078-聚能磁体#五、待补事项"
         }
       ]
     }
@@ -24247,8 +27104,8 @@ export const generatedSidebar = {
           "link": "/kb/875079-鼎材科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875079-鼎材科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875079-鼎材科技#五、待补事项"
         }
       ]
     }
@@ -24304,8 +27161,8 @@ export const generatedSidebar = {
           "link": "/kb/875080-雷石股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875080-雷石股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875080-雷石股份#五、待补事项"
         }
       ]
     }
@@ -24353,8 +27210,8 @@ export const generatedSidebar = {
           "link": "/kb/875083-林泉股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875083-林泉股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875083-林泉股份#五、待补事项"
         }
       ]
     }
@@ -24414,8 +27271,8 @@ export const generatedSidebar = {
           "link": "/kb/875085-视科新材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875085-视科新材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875085-视科新材#五、待补事项"
         }
       ]
     }
@@ -24471,8 +27328,8 @@ export const generatedSidebar = {
           "link": "/kb/875086-瀚霖科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875086-瀚霖科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875086-瀚霖科技#五、待补事项"
         }
       ]
     }
@@ -24520,8 +27377,8 @@ export const generatedSidebar = {
           "link": "/kb/875087-雷霆重工#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875087-雷霆重工#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875087-雷霆重工#五、待补事项"
         }
       ]
     }
@@ -24573,8 +27430,8 @@ export const generatedSidebar = {
           "link": "/kb/875088-中研磁电#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875088-中研磁电#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875088-中研磁电#五、待补事项"
         }
       ]
     }
@@ -24630,8 +27487,8 @@ export const generatedSidebar = {
           "link": "/kb/875089-宝银特材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875089-宝银特材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875089-宝银特材#五、待补事项"
         }
       ]
     }
@@ -24683,8 +27540,8 @@ export const generatedSidebar = {
           "link": "/kb/875090-澳玛特#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875090-澳玛特#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875090-澳玛特#五、待补事项"
         }
       ]
     }
@@ -24740,8 +27597,8 @@ export const generatedSidebar = {
           "link": "/kb/875095-汉品股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875095-汉品股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875095-汉品股份#五、待补事项"
         }
       ]
     }
@@ -24789,8 +27646,8 @@ export const generatedSidebar = {
           "link": "/kb/875096-川岛装备#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875096-川岛装备#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875096-川岛装备#五、待补事项"
         }
       ]
     }
@@ -24846,8 +27703,8 @@ export const generatedSidebar = {
           "link": "/kb/875097-水艺集团#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875097-水艺集团#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875097-水艺集团#五、待补事项"
         }
       ]
     }
@@ -24895,8 +27752,8 @@ export const generatedSidebar = {
           "link": "/kb/875098-昌力科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875098-昌力科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875098-昌力科技#五、待补事项"
         }
       ]
     }
@@ -24944,8 +27801,8 @@ export const generatedSidebar = {
           "link": "/kb/875099-兆力集团#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875099-兆力集团#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875099-兆力集团#五、待补事项"
         }
       ]
     }
@@ -25013,8 +27870,8 @@ export const generatedSidebar = {
           "link": "/kb/875100-润天化学#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875100-润天化学#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875100-润天化学#五、待补事项"
         }
       ]
     }
@@ -25074,8 +27931,8 @@ export const generatedSidebar = {
           "link": "/kb/875101-信诺技术#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875101-信诺技术#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875101-信诺技术#五、待补事项"
         }
       ]
     }
@@ -25127,8 +27984,8 @@ export const generatedSidebar = {
           "link": "/kb/875106-交大盛阳#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875106-交大盛阳#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875106-交大盛阳#五、待补事项"
         }
       ]
     }
@@ -25176,8 +28033,8 @@ export const generatedSidebar = {
           "link": "/kb/875108-久祥科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875108-久祥科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875108-久祥科技#五、待补事项"
         }
       ]
     }
@@ -25229,8 +28086,8 @@ export const generatedSidebar = {
           "link": "/kb/875109-铭纳阳#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875109-铭纳阳#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875109-铭纳阳#五、待补事项"
         }
       ]
     }
@@ -25282,8 +28139,8 @@ export const generatedSidebar = {
           "link": "/kb/875111-尚能股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875111-尚能股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875111-尚能股份#五、待补事项"
         }
       ]
     }
@@ -25343,8 +28200,8 @@ export const generatedSidebar = {
           "link": "/kb/875115-索英电气#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875115-索英电气#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875115-索英电气#五、待补事项"
         }
       ]
     }
@@ -25408,8 +28265,8 @@ export const generatedSidebar = {
           "link": "/kb/875116-科茂威#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875116-科茂威#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875116-科茂威#五、待补事项"
         }
       ]
     }
@@ -25465,8 +28322,8 @@ export const generatedSidebar = {
           "link": "/kb/875117-北变科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875117-北变科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875117-北变科技#五、待补事项"
         }
       ]
     }
@@ -25522,8 +28379,8 @@ export const generatedSidebar = {
           "link": "/kb/875118-维德动力#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875118-维德动力#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875118-维德动力#五、待补事项"
         }
       ]
     }
@@ -25571,8 +28428,8 @@ export const generatedSidebar = {
           "link": "/kb/875123-星泰股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875123-星泰股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875123-星泰股份#五、待补事项"
         }
       ]
     }
@@ -25624,8 +28481,8 @@ export const generatedSidebar = {
           "link": "/kb/875125-牧镭激光#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875125-牧镭激光#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875125-牧镭激光#五、待补事项"
         }
       ]
     }
@@ -25677,8 +28534,8 @@ export const generatedSidebar = {
           "link": "/kb/875126-中凯智创#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875126-中凯智创#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875126-中凯智创#五、待补事项"
         }
       ]
     }
@@ -25734,8 +28591,8 @@ export const generatedSidebar = {
           "link": "/kb/875127-芯来科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875127-芯来科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875127-芯来科技#五、待补事项"
         }
       ]
     }
@@ -25791,8 +28648,8 @@ export const generatedSidebar = {
           "link": "/kb/875128-隆胜四海#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875128-隆胜四海#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875128-隆胜四海#五、待补事项"
         }
       ]
     }
@@ -25848,8 +28705,8 @@ export const generatedSidebar = {
           "link": "/kb/875132-邦迪智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875132-邦迪智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875132-邦迪智能#五、待补事项"
         }
       ]
     }
@@ -25905,8 +28762,8 @@ export const generatedSidebar = {
           "link": "/kb/875133-创宇科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875133-创宇科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875133-创宇科技#五、待补事项"
         }
       ]
     }
@@ -25958,8 +28815,8 @@ export const generatedSidebar = {
           "link": "/kb/875135-巴德股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875135-巴德股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875135-巴德股份#五、待补事项"
         }
       ]
     }
@@ -26019,8 +28876,8 @@ export const generatedSidebar = {
           "link": "/kb/875136-贝斯科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875136-贝斯科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875136-贝斯科技#五、待补事项"
         }
       ]
     }
@@ -26076,8 +28933,8 @@ export const generatedSidebar = {
           "link": "/kb/875138-凯贤科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875138-凯贤科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875138-凯贤科技#五、待补事项"
         }
       ]
     }
@@ -26133,8 +28990,8 @@ export const generatedSidebar = {
           "link": "/kb/875148-普诺威#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875148-普诺威#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875148-普诺威#五、待补事项"
         }
       ]
     }
@@ -26198,8 +29055,8 @@ export const generatedSidebar = {
           "link": "/kb/875149-海顺创科#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875149-海顺创科#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875149-海顺创科#五、待补事项"
         }
       ]
     }
@@ -26259,8 +29116,8 @@ export const generatedSidebar = {
           "link": "/kb/875151-有车科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875151-有车科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875151-有车科技#五、待补事项"
         }
       ]
     }
@@ -26312,8 +29169,8 @@ export const generatedSidebar = {
           "link": "/kb/875152-都铂股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875152-都铂股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875152-都铂股份#五、待补事项"
         }
       ]
     }
@@ -26373,8 +29230,8 @@ export const generatedSidebar = {
           "link": "/kb/875155-铭赛科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875155-铭赛科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875155-铭赛科技#五、待补事项"
         }
       ]
     }
@@ -26438,8 +29295,8 @@ export const generatedSidebar = {
           "link": "/kb/875156-爱果乐#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875156-爱果乐#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875156-爱果乐#五、待补事项"
         }
       ]
     }
@@ -26499,8 +29356,8 @@ export const generatedSidebar = {
           "link": "/kb/875157-博益鑫成#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875157-博益鑫成#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875157-博益鑫成#五、待补事项"
         }
       ]
     }
@@ -26548,8 +29405,8 @@ export const generatedSidebar = {
           "link": "/kb/875158-应能股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875158-应能股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875158-应能股份#五、待补事项"
         }
       ]
     }
@@ -26605,8 +29462,8 @@ export const generatedSidebar = {
           "link": "/kb/875159-泰克曼#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875159-泰克曼#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875159-泰克曼#五、待补事项"
         }
       ]
     }
@@ -26658,8 +29515,8 @@ export const generatedSidebar = {
           "link": "/kb/875160-广东设计#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875160-广东设计#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875160-广东设计#五、待补事项"
         }
       ]
     }
@@ -26711,8 +29568,8 @@ export const generatedSidebar = {
           "link": "/kb/875166-数码大方#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875166-数码大方#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875166-数码大方#五、待补事项"
         }
       ]
     }
@@ -26764,8 +29621,8 @@ export const generatedSidebar = {
           "link": "/kb/875168-安徽城设#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875168-安徽城设#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875168-安徽城设#五、待补事项"
         }
       ]
     }
@@ -26821,8 +29678,8 @@ export const generatedSidebar = {
           "link": "/kb/875169-世佳科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875169-世佳科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875169-世佳科技#五、待补事项"
         }
       ]
     }
@@ -26878,8 +29735,8 @@ export const generatedSidebar = {
           "link": "/kb/875173-康泰装备#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875173-康泰装备#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875173-康泰装备#五、待补事项"
         }
       ]
     }
@@ -26935,8 +29792,8 @@ export const generatedSidebar = {
           "link": "/kb/875175-宏动科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875175-宏动科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875175-宏动科技#五、待补事项"
         }
       ]
     }
@@ -26992,8 +29849,8 @@ export const generatedSidebar = {
           "link": "/kb/875178-乐捷股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875178-乐捷股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875178-乐捷股份#五、待补事项"
         }
       ]
     }
@@ -27061,8 +29918,8 @@ export const generatedSidebar = {
           "link": "/kb/875179-微感股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875179-微感股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875179-微感股份#五、待补事项"
         }
       ]
     }
@@ -27118,8 +29975,8 @@ export const generatedSidebar = {
           "link": "/kb/875181-焊研智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875181-焊研智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875181-焊研智能#五、待补事项"
         }
       ]
     }
@@ -27183,8 +30040,8 @@ export const generatedSidebar = {
           "link": "/kb/875185-甘露藏药#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875185-甘露藏药#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875185-甘露藏药#五、待补事项"
         }
       ]
     }
@@ -27240,8 +30097,8 @@ export const generatedSidebar = {
           "link": "/kb/875187-德宝股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875187-德宝股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875187-德宝股份#五、待补事项"
         }
       ]
     }
@@ -27319,8 +30176,8 @@ export const generatedSidebar = {
           ]
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875188-华晶股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875188-华晶股份#五、待补事项"
         }
       ]
     }
@@ -27368,8 +30225,77 @@ export const generatedSidebar = {
           "link": "/kb/875189-高光新材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875189-高光新材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875189-高光新材#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/875196-东吉联": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "深圳市东吉联医疗科技股份有限公司（875196·新三板挂牌）审核问询法律问题回溯",
+      "link": "/kb/875196-东吉联"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/875196-东吉联#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/kb/875196-东吉联#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/875196-东吉联#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：线上销售与刷单（首轮，法律子项）",
+              "link": "/kb/875196-东吉联#问题-1-线上销售与刷单-首轮-法律子项"
+            },
+            {
+              "text": "问题 2：境外销售合规（首轮，节录）",
+              "link": "/kb/875196-东吉联#问题-2-境外销售合规-首轮-节录"
+            },
+            {
+              "text": "问题 5：产品分类、刷单及推广（首轮）",
+              "link": "/kb/875196-东吉联#问题-5-产品分类、刷单及推广-首轮"
+            },
+            {
+              "text": "问题 5：社保、公积金及劳务派遣（首轮，相关基础核查）",
+              "link": "/kb/875196-东吉联#问题-5-社保、公积金及劳务派遣-首轮-相关基础核查"
+            },
+            {
+              "text": "问题 6：持股架构与员工激励（首轮）",
+              "link": "/kb/875196-东吉联#问题-6-持股架构与员工激励-首轮"
+            },
+            {
+              "text": "问题 7：实际控制人和关联决策（首轮）",
+              "link": "/kb/875196-东吉联#问题-7-实际控制人和关联决策-首轮"
+            },
+            {
+              "text": "问题 8：境外投资及子公司代持（首轮，子问题（3））",
+              "link": "/kb/875196-东吉联#问题-8-境外投资及子公司代持-首轮-子问题-3"
+            },
+            {
+              "text": "问题 9：提醒事项（首轮）",
+              "link": "/kb/875196-东吉联#问题-9-提醒事项-首轮"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/875196-东吉联#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项（待核验）",
+          "link": "/kb/875196-东吉联#五、待补事项-待核验"
         }
       ]
     }
@@ -27417,8 +30343,8 @@ export const generatedSidebar = {
           "link": "/kb/875198-长春爱康#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875198-长春爱康#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875198-长春爱康#五、待补事项"
         }
       ]
     }
@@ -27470,8 +30396,57 @@ export const generatedSidebar = {
           "link": "/kb/875199-赛诺威盛#四、未纳入详述事项"
         },
         {
+          "text": "五、待补事项",
+          "link": "/kb/875199-赛诺威盛#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/875201-航中天启": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "航中天启（重庆）微电子股份有限公司（875201·新三板挂牌并公开转让）审核问询法律问题回溯",
+      "link": "/kb/875201-航中天启"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/875201-航中天启#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/kb/875201-航中天启#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/875201-航中天启#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：关于关联交易与独立性（首轮，回复第 3-50 页；txt 行 75-2272，律师核查事项 (1)(3)(5)(6)）",
+              "link": "/kb/875201-航中天启#问题-1-关于关联交易与独立性-首轮-回复第-3-50-页-txt-行-75-2272-律师核查事项-1-3-5-6"
+            },
+            {
+              "text": "问题 5：关于历史沿革（首轮，回复第 154-186 页；txt 行 6893-8470）",
+              "link": "/kb/875201-航中天启#问题-5-关于历史沿革-首轮-回复第-154-186-页-txt-行-6893-8470"
+            },
+            {
+              "text": "问题 6：关于特殊投资条款（首轮，回复第 187-197 页；txt 行 8471-8985）",
+              "link": "/kb/875201-航中天启#问题-6-关于特殊投资条款-首轮-回复第-187-197-页-txt-行-8471-8985"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/875201-航中天启#四、未纳入详述事项"
+        },
+        {
           "text": "五、待核验/待补事项",
-          "link": "/kb/875199-赛诺威盛#五、待核验-待补事项"
+          "link": "/kb/875201-航中天启#五、待核验-待补事项"
         }
       ]
     }
@@ -27523,8 +30498,8 @@ export const generatedSidebar = {
           "link": "/kb/875206-中路交科#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875206-中路交科#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875206-中路交科#五、待补事项"
         }
       ]
     }
@@ -27588,8 +30563,61 @@ export const generatedSidebar = {
           "link": "/kb/875208-燎原装备#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875208-燎原装备#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875208-燎原装备#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/875211-迅芯微": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "迅芯微电子（苏州）股份有限公司（875211·新三板）审核问询法律问题回溯",
+      "link": "/kb/875211-迅芯微"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/875211-迅芯微#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/kb/875211-迅芯微#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/875211-迅芯微#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：关于历史沿革（首轮，补充法律意见书（一）第 6-31 页；txt 行 158-1335）",
+              "link": "/kb/875211-迅芯微#问题-1-关于历史沿革-首轮-补充法律意见书-一-第-6-31-页-txt-行-158-1335"
+            },
+            {
+              "text": "问题 2：关于特殊投资条款（首轮，补充法律意见书（一）第 32-50 页；txt 行 1345-2276）",
+              "link": "/kb/875211-迅芯微#问题-2-关于特殊投资条款-首轮-补充法律意见书-一-第-32-50-页-txt-行-1345-2276"
+            },
+            {
+              "text": "问题 3：关于专利技术（首轮，补充法律意见书（一）第 51-68 页；txt 行 2286-3105）",
+              "link": "/kb/875211-迅芯微#问题-3-关于专利技术-首轮-补充法律意见书-一-第-51-68-页-txt-行-2286-3105"
+            },
+            {
+              "text": "问题 7：其他事项（首轮，补充法律意见书（一）第 69-83 页；txt 行 3115-3831）",
+              "link": "/kb/875211-迅芯微#问题-7-其他事项-首轮-补充法律意见书-一-第-69-83-页-txt-行-3115-3831"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/875211-迅芯微#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项",
+          "link": "/kb/875211-迅芯微#五、待补事项"
         }
       ]
     }
@@ -27649,8 +30677,73 @@ export const generatedSidebar = {
           "link": "/kb/875228-贝普医疗#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875228-贝普医疗#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875228-贝普医疗#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/875230-本松新材": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "杭州本松新材料技术股份有限公司（875230·新三板挂牌）审核问询法律问题回溯",
+      "link": "/kb/875230-本松新材"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/875230-本松新材#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/kb/875230-本松新材#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/875230-本松新材#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：历史代持、预留股权及债权增资（首轮）",
+              "link": "/kb/875230-本松新材#问题-1-历史代持、预留股权及债权增资-首轮"
+            },
+            {
+              "text": "问题 1：前次挂牌遗漏披露、财产纠纷及基金期限（首轮）",
+              "link": "/kb/875230-本松新材#问题-1-前次挂牌遗漏披露、财产纠纷及基金期限-首轮"
+            },
+            {
+              "text": "问题 2：环保及生产经营合规（首轮）",
+              "link": "/kb/875230-本松新材#问题-2-环保及生产经营合规-首轮"
+            },
+            {
+              "text": "问题 6（3）：境外子公司（首轮）",
+              "link": "/kb/875230-本松新材#问题-6-3-境外子公司-首轮"
+            },
+            {
+              "text": "问题 6（4）：前次 IPO 与本次挂牌信息差异（首轮）",
+              "link": "/kb/875230-本松新材#问题-6-4-前次-ipo-与本次挂牌信息差异-首轮"
+            },
+            {
+              "text": "问题 6（5）：特殊投资条款（首轮）",
+              "link": "/kb/875230-本松新材#问题-6-5-特殊投资条款-首轮"
+            },
+            {
+              "text": "问题 7：其他重要事项（首轮）",
+              "link": "/kb/875230-本松新材#问题-7-其他重要事项-首轮"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/875230-本松新材#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项（待核验）",
+          "link": "/kb/875230-本松新材#五、待补事项-待核验"
         }
       ]
     }
@@ -27702,8 +30795,8 @@ export const generatedSidebar = {
           "link": "/kb/875231-海德莱特#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875231-海德莱特#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875231-海德莱特#五、待补事项"
         }
       ]
     }
@@ -27763,8 +30856,8 @@ export const generatedSidebar = {
           "link": "/kb/875236-汇联股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875236-汇联股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875236-汇联股份#五、待补事项"
         }
       ]
     }
@@ -27824,8 +30917,8 @@ export const generatedSidebar = {
           "link": "/kb/875238-天圣华#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875238-天圣华#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875238-天圣华#五、待补事项"
         }
       ]
     }
@@ -27881,8 +30974,8 @@ export const generatedSidebar = {
           "link": "/kb/875252-维发股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875252-维发股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875252-维发股份#五、待补事项"
         }
       ]
     }
@@ -27934,8 +31027,8 @@ export const generatedSidebar = {
           "link": "/kb/875263-亮点光电#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875263-亮点光电#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875263-亮点光电#五、待补事项"
         }
       ]
     }
@@ -27995,8 +31088,8 @@ export const generatedSidebar = {
           "link": "/kb/875282-博创智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875282-博创智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875282-博创智能#五、待补事项"
         }
       ]
     }
@@ -28056,8 +31149,8 @@ export const generatedSidebar = {
           "link": "/kb/875288-华维科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875288-华维科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875288-华维科技#五、待补事项"
         }
       ]
     }
@@ -28117,8 +31210,81 @@ export const generatedSidebar = {
           "link": "/kb/875289-银锐智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875289-银锐智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875289-银锐智能#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/875297-海的动力": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "杭州海的动力机械股份有限公司（875297·新三板挂牌）审核问询法律问题回溯",
+      "link": "/kb/875297-海的动力"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/875297-海的动力#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/kb/875297-海的动力#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/875297-海的动力#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：持股平台、国资投资及股权价格（首轮）",
+              "link": "/kb/875297-海的动力#问题-1-持股平台、国资投资及股权价格-首轮"
+            },
+            {
+              "text": "问题 2：特殊投资条款与回购（首轮）",
+              "link": "/kb/875297-海的动力#问题-2-特殊投资条款与回购-首轮"
+            },
+            {
+              "text": "问题 3：境外销售合规（首轮，法律子项）",
+              "link": "/kb/875297-海的动力#问题-3-境外销售合规-首轮-法律子项"
+            },
+            {
+              "text": "问题 4：经销商关联关系与内控（首轮，法律子项）",
+              "link": "/kb/875297-海的动力#问题-4-经销商关联关系与内控-首轮-法律子项"
+            },
+            {
+              "text": "问题 8（1）：家族企业治理（首轮）",
+              "link": "/kb/875297-海的动力#问题-8-1-家族企业治理-首轮"
+            },
+            {
+              "text": "问题 8（2）：境外投资备案（首轮）",
+              "link": "/kb/875297-海的动力#问题-8-2-境外投资备案-首轮"
+            },
+            {
+              "text": "问题 8（3）：二次申报与关联方披露（首轮）",
+              "link": "/kb/875297-海的动力#问题-8-3-二次申报与关联方披露-首轮"
+            },
+            {
+              "text": "问题 8（8）：资金占用（首轮，法律子项）",
+              "link": "/kb/875297-海的动力#问题-8-8-资金占用-首轮-法律子项"
+            },
+            {
+              "text": "基础核查补充：同业竞争、诉讼、社保及房产",
+              "link": "/kb/875297-海的动力#基础核查补充-同业竞争、诉讼、社保及房产"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/875297-海的动力#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项（待核验）",
+          "link": "/kb/875297-海的动力#五、待补事项-待核验"
         }
       ]
     }
@@ -28178,8 +31344,8 @@ export const generatedSidebar = {
           "link": "/kb/875299-笃正新能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875299-笃正新能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875299-笃正新能#五、待补事项"
         }
       ]
     }
@@ -28227,8 +31393,118 @@ export const generatedSidebar = {
           "link": "/kb/875308-中达电机#四、未纳入详述事项"
         },
         {
+          "text": "五、待补事项",
+          "link": "/kb/875308-中达电机#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/875310-泰科贝尔": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "苏州泰科贝尔科技股份有限公司（875310·新三板基础层）挂牌审核问询法律问题回溯",
+      "link": "/kb/875310-泰科贝尔"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/875310-泰科贝尔#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/kb/875310-泰科贝尔#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/875310-泰科贝尔#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 6：关于历史沿革（首轮，回复第 137–164 页；txt 行 5533-6746）",
+              "link": "/kb/875310-泰科贝尔#问题-6-关于历史沿革-首轮-回复第-137–164-页-txt-行-5533-6746"
+            },
+            {
+              "text": "问题 7：关于特殊投资条款（首轮，回复第 165–179 页；txt 行 6747-7457）",
+              "link": "/kb/875310-泰科贝尔#问题-7-关于特殊投资条款-首轮-回复第-165–179-页-txt-行-6747-7457"
+            },
+            {
+              "text": "问题 8（4）：关于子公司（首轮，回复第 180–181、241–243 页；txt 行 7504-7519、10005-10081）",
+              "link": "/kb/875310-泰科贝尔#问题-8-4-关于子公司-首轮-回复第-180–181、241–243-页-txt-行-7504-7519、10005-10081"
+            },
+            {
+              "text": "问题 8（5）：关于经营合规性（首轮，回复第 181–182、243–247 页；txt 行 7520-7522、10082-10312）",
+              "link": "/kb/875310-泰科贝尔#问题-8-5-关于经营合规性-首轮-回复第-181–182、243–247-页-txt-行-7520-7522、10082-10312"
+            },
+            {
+              "text": "问题 8（3）①：合作研发及外包研发成果归属（首轮，回复第 180、231–232 页；txt 行 7483-7501、9550-9613）",
+              "link": "/kb/875310-泰科贝尔#问题-8-3-1-合作研发及外包研发成果归属-首轮-回复第-180、231–232-页-txt-行-7483-7501、9550-9613"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/875310-泰科贝尔#四、未纳入详述事项"
+        },
+        {
           "text": "五、待核验/待补事项",
-          "link": "/kb/875308-中达电机#五、待核验-待补事项"
+          "link": "/kb/875310-泰科贝尔#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/875313-美尔格": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "湖北美尔格电子股份有限公司（875313·新三板基础层）挂牌审核问询法律问题回溯",
+      "link": "/kb/875313-美尔格"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/875313-美尔格#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/kb/875313-美尔格#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/875313-美尔格#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 5：关于业务合规性（首轮，回复第 79–104 页；txt 行 2816-3804）",
+              "link": "/kb/875313-美尔格#问题-5-关于业务合规性-首轮-回复第-79–104-页-txt-行-2816-3804"
+            },
+            {
+              "text": "问题 6：关于公司治理（首轮，回复第 105–111 页；txt 行 3805-4057）",
+              "link": "/kb/875313-美尔格#问题-6-关于公司治理-首轮-回复第-105–111-页-txt-行-3805-4057"
+            },
+            {
+              "text": "问题 7（1）①②：合作研发成果归属与研发依赖（首轮，回复第 112–128 页；txt 行 4058-4069、4710-4745）",
+              "link": "/kb/875313-美尔格#问题-7-1-12-合作研发成果归属与研发依赖-首轮-回复第-112–128-页-txt-行-4058-4069、4710-4745"
+            },
+            {
+              "text": "问题 7（4）⑤：社会保险及住房公积金缴纳（首轮，回复第 165–170 页；txt 行 5960-6147）",
+              "link": "/kb/875313-美尔格#问题-7-4-5-社会保险及住房公积金缴纳-首轮-回复第-165–170-页-txt-行-5960-6147"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/875313-美尔格#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验/待补事项",
+          "link": "/kb/875313-美尔格#五、待核验-待补事项"
         }
       ]
     }
@@ -28292,8 +31568,8 @@ export const generatedSidebar = {
           "link": "/kb/875325-宏冠科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/875325-宏冠科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/875325-宏冠科技#五、待补事项"
         }
       ]
     }
@@ -28353,8 +31629,65 @@ export const generatedSidebar = {
           "link": "/kb/875328-博砚电子#四、未纳入详述事项"
         },
         {
+          "text": "五、待补事项",
+          "link": "/kb/875328-博砚电子#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/875330-华高科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "宁波华高信息科技股份有限公司（875330·新三板挂牌并公开转让）审核问询法律问题回溯",
+      "link": "/kb/875330-华高科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/875330-华高科技#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/kb/875330-华高科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/875330-华高科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：关于历史沿革（首轮，回复第 3-49 页；txt 行 52-2100）",
+              "link": "/kb/875330-华高科技#问题-1-关于历史沿革-首轮-回复第-3-49-页-txt-行-52-2100"
+            },
+            {
+              "text": "问题 2：关于业务合规性（首轮，回复第 50-65 页；txt 行 2100-2792）",
+              "link": "/kb/875330-华高科技#问题-2-关于业务合规性-首轮-回复第-50-65-页-txt-行-2100-2792"
+            },
+            {
+              "text": "问题 3：关于实际控制人认定及同业竞争（首轮，回复第 66-82 页；txt 行 2793-3460）",
+              "link": "/kb/875330-华高科技#问题-3-关于实际控制人认定及同业竞争-首轮-回复第-66-82-页-txt-行-2793-3460"
+            },
+            {
+              "text": "问题 6（部分）：关于委托研发合规性（首轮，回复第 150-156 页；txt 行 6015-6140）",
+              "link": "/kb/875330-华高科技#问题-6-部分-关于委托研发合规性-首轮-回复第-150-156-页-txt-行-6015-6140"
+            },
+            {
+              "text": "二轮问题 1（部分）：关于核心竞争力是否涉及教育/金融内容制作（二轮，回复第 3-21 页；二轮 txt 行 49-760）",
+              "link": "/kb/875330-华高科技#二轮问题-1-部分-关于核心竞争力是否涉及教育-金融内容制作-二轮-回复第-3-21-页-二轮-txt-行-49-760"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/875330-华高科技#四、未纳入详述事项"
+        },
+        {
           "text": "五、待核验/待补事项",
-          "link": "/kb/875328-博砚电子#五、待核验-待补事项"
+          "link": "/kb/875330-华高科技#五、待核验-待补事项"
         }
       ]
     }
@@ -28410,8 +31743,8 @@ export const generatedSidebar = {
           "link": "/kb/920011-晨光电机#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920011-晨光电机#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920011-晨光电机#五、待补事项"
         }
       ]
     }
@@ -28459,8 +31792,8 @@ export const generatedSidebar = {
           "link": "/kb/920012-创达新材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920012-创达新材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920012-创达新材#五、待补事项"
         }
       ]
     }
@@ -28508,8 +31841,8 @@ export const generatedSidebar = {
           "link": "/kb/920028-新恒泰#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920028-新恒泰#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920028-新恒泰#五、待补事项"
         }
       ]
     }
@@ -28557,8 +31890,8 @@ export const generatedSidebar = {
           "link": "/kb/920036-觅睿科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920036-觅睿科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920036-觅睿科技#五、待补事项"
         }
       ]
     }
@@ -28598,8 +31931,8 @@ export const generatedSidebar = {
           "link": "/kb/920038-森合高科#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920038-森合高科#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920038-森合高科#五、待补事项"
         }
       ]
     }
@@ -28655,8 +31988,8 @@ export const generatedSidebar = {
           "link": "/kb/920055-隆源股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920055-隆源股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920055-隆源股份#五、待补事项"
         }
       ]
     }
@@ -28704,8 +32037,8 @@ export const generatedSidebar = {
           "link": "/kb/920059-双英集团#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920059-双英集团#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920059-双英集团#五、待补事项"
         }
       ]
     }
@@ -28765,8 +32098,8 @@ export const generatedSidebar = {
           "link": "/kb/920067-华晟#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920067-华晟#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920067-华晟#五、待补事项"
         }
       ]
     }
@@ -28818,8 +32151,8 @@ export const generatedSidebar = {
           "link": "/kb/920069-普昂医疗#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920069-普昂医疗#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920069-普昂医疗#五、待补事项"
         }
       ]
     }
@@ -28875,8 +32208,8 @@ export const generatedSidebar = {
           "link": "/kb/920071-金钛股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920071-金钛股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920071-金钛股份#五、待补事项"
         }
       ]
     }
@@ -28936,8 +32269,8 @@ export const generatedSidebar = {
           "link": "/kb/920076-国亮新材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920076-国亮新材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920076-国亮新材#五、待补事项"
         }
       ]
     }
@@ -28985,8 +32318,8 @@ export const generatedSidebar = {
           "link": "/kb/920078-族兴新材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920078-族兴新材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920078-族兴新材#五、待补事项"
         }
       ]
     }
@@ -29042,8 +32375,8 @@ export const generatedSidebar = {
           "link": "/kb/920079-乔路铭#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920079-乔路铭#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920079-乔路铭#五、待补事项"
         }
       ]
     }
@@ -29099,8 +32432,8 @@ export const generatedSidebar = {
           "link": "/kb/920081-欧伦电气#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920081-欧伦电气#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920081-欧伦电气#五、待补事项"
         }
       ]
     }
@@ -29152,8 +32485,8 @@ export const generatedSidebar = {
           "link": "/kb/920083-金戈新材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920083-金戈新材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920083-金戈新材#五、待补事项"
         }
       ]
     }
@@ -29213,8 +32546,8 @@ export const generatedSidebar = {
           "link": "/kb/920085-森峰激光#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920085-森峰激光#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920085-森峰激光#五、待补事项"
         }
       ]
     }
@@ -29270,8 +32603,8 @@ export const generatedSidebar = {
           "link": "/kb/920093-信胜科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920093-信胜科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920093-信胜科技#五、待补事项"
         }
       ]
     }
@@ -29319,8 +32652,73 @@ export const generatedSidebar = {
           "link": "/kb/920096-嘉晨智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920096-嘉晨智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920096-嘉晨智能#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/920097-泓毅股份": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "安徽泓毅汽车技术股份有限公司（920097·北交所）审核问询法律问题回溯",
+      "link": "/kb/920097-泓毅股份"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/920097-泓毅股份#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/kb/920097-泓毅股份#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/920097-泓毅股份#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题1（2）⑤：劳务派遣与外包（首轮）",
+              "link": "/kb/920097-泓毅股份#问题1-2-5-劳务派遣与外包-首轮"
+            },
+            {
+              "text": "问题1其他及问题4：奇瑞汽车依赖与独立性（首轮）",
+              "link": "/kb/920097-泓毅股份#问题1其他及问题4-奇瑞汽车依赖与独立性-首轮"
+            },
+            {
+              "text": "问题2：子公司治理、国资沿革与处罚（首轮）",
+              "link": "/kb/920097-泓毅股份#问题2-子公司治理、国资沿革与处罚-首轮"
+            },
+            {
+              "text": "问题3：关联交易及关联方（首轮）；问题4（2）（二轮）",
+              "link": "/kb/920097-泓毅股份#问题3-关联交易及关联方-首轮-问题4-2-二轮"
+            },
+            {
+              "text": "问题10及问题3：同业竞争与约束机制（首轮、二轮）",
+              "link": "/kb/920097-泓毅股份#问题10及问题3-同业竞争与约束机制-首轮、二轮"
+            },
+            {
+              "text": "问题10：瑕疵房产及社保公积金（首轮）",
+              "link": "/kb/920097-泓毅股份#问题10-瑕疵房产及社保公积金-首轮"
+            },
+            {
+              "text": "问题4（7）、（8）：募投资金隔离及搬迁（二轮）",
+              "link": "/kb/920097-泓毅股份#问题4-7-、-8-募投资金隔离及搬迁-二轮"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/920097-泓毅股份#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项（待核验）",
+          "link": "/kb/920097-泓毅股份#五、待补事项-待核验"
         }
       ]
     }
@@ -29364,8 +32762,69 @@ export const generatedSidebar = {
           "link": "/kb/920107-恒兴股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920107-恒兴股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920107-恒兴股份#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/920113-邦泽创科": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "广东邦泽创科电器股份有限公司（920113·北交所）审核问询法律问题回溯",
+      "link": "/kb/920113-邦泽创科"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/920113-邦泽创科#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/kb/920113-邦泽创科#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/920113-邦泽创科#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题1.电商平台销售模式及问题3.境外收入核查充分性——刷单子问（首轮、二轮）",
+              "link": "/kb/920113-邦泽创科#问题1-电商平台销售模式及问题3-境外收入核查充分性——刷单子问-首轮、二轮"
+            },
+            {
+              "text": "问题3.业绩增长真实性及持续性——境外销售与投资子问（首轮）",
+              "link": "/kb/920113-邦泽创科#问题3-业绩增长真实性及持续性——境外销售与投资子问-首轮"
+            },
+            {
+              "text": "问题6.供应商及外协厂商采购价格公允性——关联关系子问（首轮）",
+              "link": "/kb/920113-邦泽创科#问题6-供应商及外协厂商采购价格公允性——关联关系子问-首轮"
+            },
+            {
+              "text": "问题8.其他财务问题——越南工程及内控子问；问题5.（2）越南邦泽及厂房建设（二轮）",
+              "link": "/kb/920113-邦泽创科#问题8-其他财务问题——越南工程及内控子问-问题5-2-越南邦泽及厂房建设-二轮"
+            },
+            {
+              "text": "问题9.募投项目的必要性及合理性（首轮）",
+              "link": "/kb/920113-邦泽创科#问题9-募投项目的必要性及合理性-首轮"
+            },
+            {
+              "text": "问题10.其它问题及两轮末尾对照要求（首轮、二轮）",
+              "link": "/kb/920113-邦泽创科#问题10-其它问题及两轮末尾对照要求-首轮、二轮"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/920113-邦泽创科#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项（待核验）",
+          "link": "/kb/920113-邦泽创科#五、待补事项-待核验"
         }
       ]
     }
@@ -29417,8 +32876,8 @@ export const generatedSidebar = {
           "link": "/kb/920117-龙鑫智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920117-龙鑫智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920117-龙鑫智能#五、待补事项"
         }
       ]
     }
@@ -29474,8 +32933,8 @@ export const generatedSidebar = {
           "link": "/kb/920119-美德乐#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920119-美德乐#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920119-美德乐#五、待补事项"
         }
       ]
     }
@@ -29527,8 +32986,8 @@ export const generatedSidebar = {
           "link": "/kb/920125-鸿仕达#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920125-鸿仕达#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920125-鸿仕达#五、待补事项"
         }
       ]
     }
@@ -29580,8 +33039,8 @@ export const generatedSidebar = {
           "link": "/kb/920136-永励精密#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920136-永励精密#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920136-永励精密#五、待补事项"
         }
       ]
     }
@@ -29633,8 +33092,8 @@ export const generatedSidebar = {
           "link": "/kb/920138-杰理科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920138-杰理科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920138-杰理科技#五、待补事项"
         }
       ]
     }
@@ -29690,8 +33149,8 @@ export const generatedSidebar = {
           "link": "/kb/920156-海昌智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920156-海昌智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920156-海昌智能#五、待补事项"
         }
       ]
     }
@@ -29759,8 +33218,8 @@ export const generatedSidebar = {
           "link": "/kb/920157-宇特光电#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920157-宇特光电#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920157-宇特光电#五、待补事项"
         }
       ]
     }
@@ -29828,8 +33287,8 @@ export const generatedSidebar = {
           "link": "/kb/920159-农大科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920159-农大科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920159-农大科技#五、待补事项"
         }
       ]
     }
@@ -29873,8 +33332,8 @@ export const generatedSidebar = {
           "link": "/kb/920161-龙辰科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920161-龙辰科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920161-龙辰科技#五、待补事项"
         }
       ]
     }
@@ -29926,8 +33385,8 @@ export const generatedSidebar = {
           "link": "/kb/920165-珈凯生物#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920165-珈凯生物#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920165-珈凯生物#五、待补事项"
         }
       ]
     }
@@ -29975,8 +33434,8 @@ export const generatedSidebar = {
           "link": "/kb/920166-海圣医疗#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920166-海圣医疗#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920166-海圣医疗#五、待补事项"
         }
       ]
     }
@@ -30024,8 +33483,8 @@ export const generatedSidebar = {
           "link": "/kb/920168-通宝光电#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920168-通宝光电#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920168-通宝光电#五、待补事项"
         }
       ]
     }
@@ -30073,8 +33532,8 @@ export const generatedSidebar = {
           "link": "/kb/920176-维琪科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920176-维琪科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920176-维琪科技#五、待补事项"
         }
       ]
     }
@@ -30118,8 +33577,8 @@ export const generatedSidebar = {
           "link": "/kb/920177-恒道科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920177-恒道科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920177-恒道科技#五、待补事项"
         }
       ]
     }
@@ -30175,8 +33634,8 @@ export const generatedSidebar = {
           "link": "/kb/920178-锐翔智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920178-锐翔智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920178-锐翔智能#五、待补事项"
         }
       ]
     }
@@ -30228,8 +33687,8 @@ export const generatedSidebar = {
           "link": "/kb/920180-爱得科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920180-爱得科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920180-爱得科技#五、待补事项"
         }
       ]
     }
@@ -30285,8 +33744,8 @@ export const generatedSidebar = {
           "link": "/kb/920181-赛英电子#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920181-赛英电子#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920181-赛英电子#五、待补事项"
         }
       ]
     }
@@ -30342,8 +33801,8 @@ export const generatedSidebar = {
           "link": "/kb/920183-海菲曼#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920183-海菲曼#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920183-海菲曼#五、待补事项"
         }
       ]
     }
@@ -30399,8 +33858,8 @@ export const generatedSidebar = {
           "link": "/kb/920186-中科仪#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920186-中科仪#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920186-中科仪#五、待补事项"
         }
       ]
     }
@@ -30452,8 +33911,8 @@ export const generatedSidebar = {
           "link": "/kb/920187-通领科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920187-通领科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920187-通领科技#五、待补事项"
         }
       ]
     }
@@ -30513,8 +33972,8 @@ export const generatedSidebar = {
           "link": "/kb/920188-悦龙科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920188-悦龙科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920188-悦龙科技#五、待补事项"
         }
       ]
     }
@@ -30562,8 +34021,8 @@ export const generatedSidebar = {
           "link": "/kb/920189-康美特#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920189-康美特#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920189-康美特#五、待补事项"
         }
       ]
     }
@@ -30611,8 +34070,8 @@ export const generatedSidebar = {
           "link": "/kb/920191-瑞尔竞达#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920191-瑞尔竞达#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920191-瑞尔竞达#五、待补事项"
         }
       ]
     }
@@ -30668,8 +34127,8 @@ export const generatedSidebar = {
           "link": "/kb/920193-吉和昌#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920193-吉和昌#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920193-吉和昌#五、待补事项"
         }
       ]
     }
@@ -30729,8 +34188,8 @@ export const generatedSidebar = {
           "link": "/kb/920196-南方乳业#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920196-南方乳业#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920196-南方乳业#五、待补事项"
         }
       ]
     }
@@ -30778,8 +34237,8 @@ export const generatedSidebar = {
           "link": "/kb/920200-振宏股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920200-振宏股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920200-振宏股份#五、待补事项"
         }
       ]
     }
@@ -30831,8 +34290,8 @@ export const generatedSidebar = {
           "link": "/kb/920206-彩客科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920206-彩客科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920206-彩客科技#五、待补事项"
         }
       ]
     }
@@ -30892,8 +34351,8 @@ export const generatedSidebar = {
           "link": "/kb/920211-新睿电子#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920211-新睿电子#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920211-新睿电子#五、待补事项"
         }
       ]
     }
@@ -30949,8 +34408,8 @@ export const generatedSidebar = {
           "link": "/kb/920218-新天力#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920218-新天力#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920218-新天力#五、待补事项"
         }
       ]
     }
@@ -31002,8 +34461,8 @@ export const generatedSidebar = {
           "link": "/kb/920220-朗信电气#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920220-朗信电气#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920220-朗信电气#五、待补事项"
         }
       ]
     }
@@ -31055,8 +34514,8 @@ export const generatedSidebar = {
           "link": "/kb/920222-益坤电气#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920222-益坤电气#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920222-益坤电气#五、待补事项"
         }
       ]
     }
@@ -31100,8 +34559,8 @@ export const generatedSidebar = {
           "link": "/kb/920238-长鹰硬科#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920238-长鹰硬科#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920238-长鹰硬科#五、待补事项"
         }
       ]
     }
@@ -31153,8 +34612,8 @@ export const generatedSidebar = {
           "link": "/kb/920268-百迈科#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待核补事项",
-          "link": "/kb/920268-百迈科#五、待核验-待核补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920268-百迈科#五、待补事项"
         }
       ]
     }
@@ -31202,8 +34661,8 @@ export const generatedSidebar = {
           "link": "/kb/920269-杰锋动力#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920269-杰锋动力#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920269-杰锋动力#五、待补事项"
         }
       ]
     }
@@ -31263,8 +34722,8 @@ export const generatedSidebar = {
           "link": "/kb/920285-远大健科#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920285-远大健科#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920285-远大健科#五、待补事项"
         }
       ]
     }
@@ -31312,8 +34771,8 @@ export const generatedSidebar = {
           "link": "/kb/920288-华大海天#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920288-华大海天#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920288-华大海天#五、待补事项"
         }
       ]
     }
@@ -31369,8 +34828,8 @@ export const generatedSidebar = {
           "link": "/kb/920289-华汇智能#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920289-华汇智能#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920289-华汇智能#五、待补事项"
         }
       ]
     }
@@ -31442,8 +34901,8 @@ export const generatedSidebar = {
           "link": "/kb/920296-文峰光电#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920296-文峰光电#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920296-文峰光电#五、待补事项"
         }
       ]
     }
@@ -31507,8 +34966,8 @@ export const generatedSidebar = {
           "link": "/kb/920298-腾信精密#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920298-腾信精密#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920298-腾信精密#五、待补事项"
         }
       ]
     }
@@ -31572,8 +35031,8 @@ export const generatedSidebar = {
           "link": "/kb/920306-天元重工#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920306-天元重工#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920306-天元重工#五、待补事项"
         }
       ]
     }
@@ -31637,8 +35096,77 @@ export const generatedSidebar = {
           "link": "/kb/920309-菊乐股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/920309-菊乐股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/920309-菊乐股份#五、待补事项"
+        }
+      ]
+    }
+  ],
+  "/kb/920319-天广实": [
+    {
+      "text": "返回栏目列表",
+      "link": "/kb/"
+    },
+    {
+      "text": "北京天广实生物技术股份有限公司（920319·北交所）审核问询法律问题回溯",
+      "link": "/kb/920319-天广实"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、公司与审核概况",
+          "link": "/kb/920319-天广实#一、公司与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/kb/920319-天广实#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/kb/920319-天广实#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1.核心产品 MIL62 的临床进展及商业化前景——子问题节录（首轮，（1）③、（2）④；回复第3—4、8—9、19—22页；txt行63—136、281—370、759—938）",
+              "link": "/kb/920319-天广实#问题-1-核心产品-mil62-的临床进展及商业化前景——子问题节录-首轮-1-3、-2-4-回复第3—4、8—9、19—22页-txt行63—136、281—370、759—938"
+            },
+            {
+              "text": "问题 3.CDMO 业务的开展模式及可持续性、问题 9.服务采购模式及大额预付款的期后结转情况——子问题节录（首轮，问题3（2）（3）、问题9（1）①②及（2）②；回复第40、47—48、59—60、232—235页；txt行1617—1659、1923—1990、2539—2588、10593—10736）",
+              "link": "/kb/920319-天广实#问题-3-cdmo-业务的开展模式及可持续性、问题-9-服务采购模式及大额预付款的期后结转情况——子问题节录-首轮-问题3-2-3-、问题9-1-12及-2-2-回复第40、47—48、59—60、232—235页-txt行1617—1659、1923—1990、2539—2588、10593—10736"
+            },
+            {
+              "text": "问题 5.与关联方贝达药业相关交易的背景及公允性、问题 2.关于与贝达药业的合作关系（首轮问题5（1），回复第80—90页，txt行3299—3767；二轮问题2，回复第28—34页，txt行1069—1358）",
+              "link": "/kb/920319-天广实#问题-5-与关联方贝达药业相关交易的背景及公允性、问题-2-关于与贝达药业的合作关系-首轮问题5-1-回复第80—90页-txt行3299—3767-二轮问题2-回复第28—34页-txt行1069—1358"
+            },
+            {
+              "text": "问题 6.关于独立于海正药业的相关情况（首轮，回复第104—124页；txt行4280—5288）",
+              "link": "/kb/920319-天广实#问题-6-关于独立于海正药业的相关情况-首轮-回复第104—124页-txt行4280—5288"
+            },
+            {
+              "text": "问题 8.股权激励相关会计处理合规性、问题 3.（2）员工持股平台股份支付核算准确性（首轮第175—231页，txt行7550—10592；二轮第35—36、47—50页，txt行1359—1434、1901—2089）",
+              "link": "/kb/920319-天广实#问题-8-股权激励相关会计处理合规性、问题-3-2-员工持股平台股份支付核算准确性-首轮第175—231页-txt行7550—10592-二轮第35—36、47—50页-txt行1359—1434、1901—2089"
+            },
+            {
+              "text": "问题 12.（2）关于特殊投资条款、问题 3.（4）关于特殊投资条款恢复条件（首轮第318—320、328—329页，txt行14679—14825、15135—15213；二轮第55—58页，txt行2247—2414）",
+              "link": "/kb/920319-天广实#问题-12-2-关于特殊投资条款、问题-3-4-关于特殊投资条款恢复条件-首轮第318—320、328—329页-txt行14679—14825、15135—15213-二轮第55—58页-txt行2247—2414"
+            },
+            {
+              "text": "问题 12.（1）（3）（4）其他问题——子问题节录（首轮，回复第312—313、321—329页；txt行14334—14422、14826—15213）",
+              "link": "/kb/920319-天广实#问题-12-1-3-4-其他问题——子问题节录-首轮-回复第312—313、321—329页-txt行14334—14422、14826—15213"
+            },
+            {
+              "text": "问题 11.募投项目合理性、必要性、问题 3.（3）关于募投项目合理性及必要性——子问题节录（首轮第304页，txt行14053—14088；二轮第35—36、55页，txt行1359—1434、2247—2289）",
+              "link": "/kb/920319-天广实#问题-11-募投项目合理性、必要性、问题-3-3-关于募投项目合理性及必要性——子问题节录-首轮第304页-txt行14053—14088-二轮第35—36、55页-txt行1359—1434、2247—2289"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/kb/920319-天广实#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待补事项",
+          "link": "/kb/920319-天广实#五、待补事项"
         }
       ]
     }
@@ -31690,8 +35218,8 @@ export const generatedSidebar = {
           "link": "/kb/千岸科技#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/千岸科技#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/千岸科技#五、待补事项"
         }
       ]
     }
@@ -31747,8 +35275,8 @@ export const generatedSidebar = {
           "link": "/kb/永大股份#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/永大股份#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/永大股份#五、待补事项"
         }
       ]
     }
@@ -31804,8 +35332,8 @@ export const generatedSidebar = {
           "link": "/kb/爱伦医疗#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/爱伦医疗#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/爱伦医疗#五、待补事项"
         }
       ]
     }
@@ -31861,8 +35389,8 @@ export const generatedSidebar = {
           "link": "/kb/科莱瑞迪#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/科莱瑞迪#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/科莱瑞迪#五、待补事项"
         }
       ]
     }
@@ -31918,8 +35446,8 @@ export const generatedSidebar = {
           "link": "/kb/科马材料#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/科马材料#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/科马材料#五、待补事项"
         }
       ]
     }
@@ -31967,8 +35495,8 @@ export const generatedSidebar = {
           "link": "/kb/聚仁新材#四、未纳入详述事项"
         },
         {
-          "text": "五、待核验/待补事项",
-          "link": "/kb/聚仁新材#五、待核验-待补事项"
+          "text": "五、待补事项",
+          "link": "/kb/聚仁新材#五、待补事项"
         }
       ]
     }
@@ -60160,6 +63688,71 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/ma2026/000859-国风新材": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "安徽国风新材料股份有限公司（000859·深市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/000859-国风新材"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/000859-国风新材#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/000859-国风新材#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/000859-国风新材#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/000859-国风新材#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 4：前次申请内控制瑕疵整改与独财顾执业质量（回复第 124–138 页）",
+              "link": "/ma2026/000859-国风新材#问题-4-前次申请内控制瑕疵整改与独财顾执业质量-回复第-124–138-页"
+            },
+            {
+              "text": "问题 5：核心人员稳定与交易后整合管控（回复第 139–159 页；仅展开整合管控部分，技术优势与业绩预测归类见总览表）",
+              "link": "/ma2026/000859-国风新材#问题-5-核心人员稳定与交易后整合管控-回复第-139–159-页-仅展开整合管控部分-技术优势与业绩预测归类见总览表"
+            },
+            {
+              "text": "问题 6：员工持股平台——合伙人变动、价差与库存股注销（回复第 160–175 页）",
+              "link": "/ma2026/000859-国风新材#问题-6-员工持股平台——合伙人变动、价差与库存股注销-回复第-160–175-页"
+            },
+            {
+              "text": "问题 7：特殊股东权利与差异化定价（回复第 176–200 页）",
+              "link": "/ma2026/000859-国风新材#问题-7-特殊股东权利与差异化定价-回复第-176–200-页"
+            },
+            {
+              "text": "问题 8：配套募集资金——控股股东认购、锁定与失败安排（回复第 201–209 页）",
+              "link": "/ma2026/000859-国风新材#问题-8-配套募集资金——控股股东认购、锁定与失败安排-回复第-201–209-页"
+            },
+            {
+              "text": "问题 9：排污许可续期（回复第 210–212 页）",
+              "link": "/ma2026/000859-国风新材#问题-9-排污许可续期-回复第-210–212-页"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入独立详述的事项",
+          "link": "/ma2026/000859-国风新材#四、未纳入独立详述的事项"
+        },
+        {
+          "text": "五、待核验/待补事项",
+          "link": "/ma2026/000859-国风新材#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
   "/ma2026/000905-厦门港务": [
     {
       "text": "返回栏目列表",
@@ -60267,6 +63860,55 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/ma2026/001208-华菱线缆": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "湖南华菱线缆股份有限公司（001208·深市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/001208-华菱线缆"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/001208-华菱线缆#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/001208-华菱线缆#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/001208-华菱线缆#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/001208-华菱线缆#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题四：业绩承诺、考核净利润加回细则与可转债分期解锁（首轮修订，律师核查）",
+              "link": "/ma2026/001208-华菱线缆#问题四-业绩承诺、考核净利润加回细则与可转债分期解锁-首轮修订-律师核查"
+            },
+            {
+              "text": "问题 2：标的资产合规八项（首轮修订，律师详查）",
+              "link": "/ma2026/001208-华菱线缆#问题-2-标的资产合规八项-首轮修订-律师详查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/001208-华菱线缆#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/001208-华菱线缆#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/ma2026/001285-瑞立科密": [
     {
       "text": "返回栏目列表",
@@ -60326,6 +63968,120 @@ export const generatedSidebar = {
         {
           "text": "六、依据文件与定位",
           "link": "/ma2026/001285-瑞立科密#六、依据文件与定位"
+        }
+      ]
+    }
+  ],
+  "/ma2026/001314-亿道信息": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "深圳市亿道信息股份有限公司（001314·深市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/001314-亿道信息"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/001314-亿道信息#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/001314-亿道信息#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/001314-亿道信息#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题一(1)-(3)：业绩补偿体系、奖励基数修订与不可抗力条款的三线设计（律师核查）",
+              "link": "/ma2026/001314-亿道信息#问题一-1-3-业绩补偿体系、奖励基数修订与不可抗力条款的三线设计-律师核查"
+            },
+            {
+              "text": "问题一(4)：标的股改（股份公司→有限责任公司）的交易前置程序（律师核查）",
+              "link": "/ma2026/001314-亿道信息#问题一-4-标的股改-股份公司→有限责任公司-的交易前置程序-律师核查"
+            },
+            {
+              "text": "问题六：持股平台参照穿透锁定与基准日后减资（律师核查）",
+              "link": "/ma2026/001314-亿道信息#问题六-持股平台参照穿透锁定与基准日后减资-律师核查"
+            },
+            {
+              "text": "问题七：SRRC 无证生产销售的免罚路径论证（律师核查）",
+              "link": "/ma2026/001314-亿道信息#问题七-srrc-无证生产销售的免罚路径论证-律师核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/001314-亿道信息#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/001314-亿道信息#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/002064-华峰化学": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "华峰化学股份有限公司（002064·深市主板）发行股份购买资产法律问题回溯",
+      "link": "/ma2026/002064-华峰化学"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/002064-华峰化学#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律意见书重点事项总览",
+          "link": "/ma2026/002064-华峰化学#二、法律意见书重点事项总览"
+        },
+        {
+          "text": "三、法律意见书重点事项详述",
+          "link": "/ma2026/002064-华峰化学#三、法律意见书重点事项详述",
+          "items": [
+            {
+              "text": "事项 1：交易合规性与实质条件",
+              "link": "/ma2026/002064-华峰化学#事项-1-交易合规性与实质条件"
+            },
+            {
+              "text": "事项 2：标的股权权属",
+              "link": "/ma2026/002064-华峰化学#事项-2-标的股权权属"
+            },
+            {
+              "text": "事项 3：关联交易与同业竞争",
+              "link": "/ma2026/002064-华峰化学#事项-3-关联交易与同业竞争"
+            },
+            {
+              "text": "事项 4：批准程序与注册",
+              "link": "/ma2026/002064-华峰化学#事项-4-批准程序与注册"
+            },
+            {
+              "text": "事项 5：业绩承诺、补偿和股份锁定",
+              "link": "/ma2026/002064-华峰化学#事项-5-业绩承诺、补偿和股份锁定"
+            },
+            {
+              "text": "事项 6：简易审核程序",
+              "link": "/ma2026/002064-华峰化学#事项-6-简易审核程序"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/002064-华峰化学#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/002064-华峰化学#五、待核验事项"
         }
       ]
     }
@@ -60684,6 +64440,144 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/ma2026/002185-华天科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "天水华天科技股份有限公司（002185·深市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/002185-华天科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/002185-华天科技#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/002185-华天科技#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/002185-华天科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/002185-华天科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：交易方案——合伙企业穿透、锁定期、业绩承诺与分期支付（回复第 3–160 页）",
+              "link": "/ma2026/002185-华天科技#问题-1-交易方案——合伙企业穿透、锁定期、业绩承诺与分期支付-回复第-3–160-页"
+            },
+            {
+              "text": "问题 2：交易必要性——前次 IPO 撤回、协同效应、整合管控、同业竞争与未办证房产（回复第 161–186 页）",
+              "link": "/ma2026/002185-华天科技#问题-2-交易必要性——前次-ipo-撤回、协同效应、整合管控、同业竞争与未办证房产-回复第-161–186-页"
+            },
+            {
+              "text": "问题 5：标的资产技术实力——降光罩成本工艺、产品对标与核心技术人员（回复第 288–321 页）",
+              "link": "/ma2026/002185-华天科技#问题-5-标的资产技术实力——降光罩成本工艺、产品对标与核心技术人员-回复第-288–321-页"
+            },
+            {
+              "text": "问题 7：标的资产股份支付——股权激励、业绩承诺方与补偿义务主体（回复第 358–378 页）",
+              "link": "/ma2026/002185-华天科技#问题-7-标的资产股份支付——股权激励、业绩承诺方与补偿义务主体-回复第-358–378-页"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入独立详述的事项",
+          "link": "/ma2026/002185-华天科技#四、未纳入独立详述的事项"
+        },
+        {
+          "text": "五、待核验/待补事项",
+          "link": "/ma2026/002185-华天科技#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/002277-友阿股份": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "湖南友谊阿波罗商业股份有限公司（002277·深市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/002277-友阿股份"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/002277-友阿股份#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/002277-友阿股份#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/002277-友阿股份#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/002277-友阿股份#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：交易定价、差异化对价及交易性质（材料重述；S2 重大事项提示、第一章及第十四章；S3、S4 原问题 6；S5 原法律意见第一部分及补充法律意见（一）第 49—56 页；S6 第 4 页）",
+              "link": "/ma2026/002277-友阿股份#问题-1-交易定价、差异化对价及交易性质-材料重述-s2-重大事项提示、第一章及第十四章-s3、s4-原问题-6-s5-原法律意见第一部分及补充法律意见-一-第-49—56-页-s6-第-4-页"
+            },
+            {
+              "text": "问题 2：历史代持、控制权变化与出资真实性（材料重述；S3、S4 原问题 6；S5 补充法律意见（一）第 11—29、54—56 页）",
+              "link": "/ma2026/002277-友阿股份#问题-2-历史代持、控制权变化与出资真实性-材料重述-s3、s4-原问题-6-s5-补充法律意见-一-第-11—29、54—56-页"
+            },
+            {
+              "text": "问题 3：特殊股东权利解除与潜在补偿责任（材料重述；S3、S4 原问题 6；S5 补充法律意见（一）第 30—56 页）",
+              "link": "/ma2026/002277-友阿股份#问题-3-特殊股东权利解除与潜在补偿责任-材料重述-s3、s4-原问题-6-s5-补充法律意见-一-第-30—56-页"
+            },
+            {
+              "text": "问题 4：核心技术来源、知识产权及核心人员变化（材料重述；S3、S4 原问题 3；S5 补充法律意见（一）第 4—11 页）",
+              "link": "/ma2026/002277-友阿股份#问题-4-核心技术来源、知识产权及核心人员变化-材料重述-s3、s4-原问题-3-s5-补充法律意见-一-第-4—11-页"
+            },
+            {
+              "text": "问题 5：员工持股平台性质与离职份额诉讼（材料重述；S3、S4 原问题 7；S5 原问题 6、9；S6 第 5、13 页）",
+              "link": "/ma2026/002277-友阿股份#问题-5-员工持股平台性质与离职份额诉讼-材料重述-s3、s4-原问题-7-s5-原问题-6、9-s6-第-5、13-页"
+            },
+            {
+              "text": "问题 6：未设置业绩补偿、研发承诺及业绩奖励取消（材料重述；S2 第 33—34、53—61 页；S3、S4 原问题 8；S5 补充法律意见（一）第 56—60 页）",
+              "link": "/ma2026/002277-友阿股份#问题-6-未设置业绩补偿、研发承诺及业绩奖励取消-材料重述-s2-第-33—34、53—61-页-s3、s4-原问题-8-s5-补充法律意见-一-第-56—60-页"
+            },
+            {
+              "text": "问题 7：跨行业整合、治理权与核心团队稳定（材料重述；S3、S4 原问题 8；S2 第九章整合管控安排；S6 结论意见）",
+              "link": "/ma2026/002277-友阿股份#问题-7-跨行业整合、治理权与核心团队稳定-材料重述-s3、s4-原问题-8-s2-第九章整合管控安排-s6-结论意见"
+            },
+            {
+              "text": "问题 8：股份锁定、穿透锁定与股东人数（材料重述；S2 第 20—21 页；S3、S4 原问题 9；S5 补充法律意见（一）第 60—70 页）",
+              "link": "/ma2026/002277-友阿股份#问题-8-股份锁定、穿透锁定与股东人数-材料重述-s2-第-20—21-页-s3、s4-原问题-9-s5-补充法律意见-一-第-60—70-页"
+            },
+            {
+              "text": "问题 9：控股股东债务、司法拍卖及控制权稳定（材料重述；S3、S4 原问题 11；S5 补充法律意见（一）第 70—85 页；S2 第 22—29 页；S9）",
+              "link": "/ma2026/002277-友阿股份#问题-9-控股股东债务、司法拍卖及控制权稳定-材料重述-s3、s4-原问题-11-s5-补充法律意见-一-第-70—85-页-s2-第-22—29-页-s9"
+            },
+            {
+              "text": "问题 10：配套资金、现金支付及偿债压力（材料重述；S2 第 21—22、38、375—379 页；S3、S4 原问题 10；S5、S6 交易方案及相关协议部分）",
+              "link": "/ma2026/002277-友阿股份#问题-10-配套资金、现金支付及偿债压力-材料重述-s2-第-21—22、38、375—379-页-s3、s4-原问题-10-s5、s6-交易方案及相关协议部分"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/002277-友阿股份#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验/待补事项",
+          "link": "/ma2026/002277-友阿股份#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
   "/ma2026/002456-欧菲光": [
     {
       "text": "返回栏目列表",
@@ -60765,6 +64659,55 @@ export const generatedSidebar = {
         {
           "text": "六、待核验事项及版本边界",
           "link": "/ma2026/002456-欧菲光#六、待核验事项及版本边界"
+        }
+      ]
+    }
+  ],
+  "/ma2026/002859-洁美科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "浙江洁美电子科技股份有限公司（002859·深市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/002859-洁美科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/002859-洁美科技#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/002859-洁美科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/002859-洁美科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 5：现役军人身份代持的效力与职务发明权属",
+              "link": "/ma2026/002859-洁美科技#问题-5-现役军人身份代持的效力与职务发明权属"
+            },
+            {
+              "text": "问题 6：交易对方穿透人数、专为交易设立与锁定期",
+              "link": "/ma2026/002859-洁美科技#问题-6-交易对方穿透人数、专为交易设立与锁定期"
+            },
+            {
+              "text": "问题 8：高新技术企业认定与披露准确性",
+              "link": "/ma2026/002859-洁美科技#问题-8-高新技术企业认定与披露准确性"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/002859-洁美科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/002859-洁美科技#五、待核验事项"
         }
       ]
     }
@@ -60870,6 +64813,267 @@ export const generatedSidebar = {
               "link": "/ma2026/2026年度总结#_688347-华虹宏力-注册批复-2026-07-06"
             }
           ]
+        }
+      ]
+    }
+  ],
+  "/ma2026/300620-光库科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "珠海光库科技股份有限公司（300620·深市创业板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/300620-光库科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/300620-光库科技#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/300620-光库科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/300620-光库科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题一：减少交易对方及剩余股份安排——是否构成重组方案重大调整",
+              "link": "/ma2026/300620-光库科技#问题一-减少交易对方及剩余股份安排——是否构成重组方案重大调整"
+            },
+            {
+              "text": "问题一：亲属代持及历史股份交易——以资金、税款和权属证据确认清理结果",
+              "link": "/ma2026/300620-光库科技#问题一-亲属代持及历史股份交易——以资金、税款和权属证据确认清理结果"
+            },
+            {
+              "text": "问题一：抵押解除与租赁备案瑕疵——区分权利受限、合同效力和经营稳定性",
+              "link": "/ma2026/300620-光库科技#问题一-抵押解除与租赁备案瑕疵——区分权利受限、合同效力和经营稳定性"
+            },
+            {
+              "text": "问题七：关联购销及代发工资奖金整改——定价核查与独立性保障",
+              "link": "/ma2026/300620-光库科技#问题七-关联购销及代发工资奖金整改——定价核查与独立性保障"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/300620-光库科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/300620-光库科技#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/300688-创业黑马": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "创业黑马科技集团股份有限公司（300688·创业板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/300688-创业黑马"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/300688-创业黑马#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/300688-创业黑马#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/300688-创业黑马#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "首轮问题 1（子项（1））：电子版权认证业务模式、资质与证书效力",
+              "link": "/ma2026/300688-创业黑马#首轮问题-1-子项-1-电子版权认证业务模式、资质与证书效力"
+            },
+            {
+              "text": "首轮问题 5：个人信息收集与数据合规",
+              "link": "/ma2026/300688-创业黑马#首轮问题-5-个人信息收集与数据合规"
+            },
+            {
+              "text": "首轮问题 7：交易对方、持股平台与代持",
+              "link": "/ma2026/300688-创业黑马#首轮问题-7-交易对方、持股平台与代持"
+            },
+            {
+              "text": "二轮问题 1：主营业务合规性与证书公信力",
+              "link": "/ma2026/300688-创业黑马#二轮问题-1-主营业务合规性与证书公信力"
+            },
+            {
+              "text": "落实函问题一：第一大客户北京版荣的关联关系核查",
+              "link": "/ma2026/300688-创业黑马#落实函问题一-第一大客户北京版荣的关联关系核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/300688-创业黑马#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/300688-创业黑马#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/300691-联合光电": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "中山联合光电科技股份有限公司（300691·深市创业板）并购重组审核问询法律问题回溯",
+      "link": "/ma2026/300691-联合光电"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/300691-联合光电#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/300691-联合光电#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/300691-联合光电#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题一：以预测利润为奖励基准，区分业绩补偿、奖励与过渡期亏损补足",
+              "link": "/ma2026/300691-联合光电#问题一-以预测利润为奖励基准-区分业绩补偿、奖励与过渡期亏损补足"
+            },
+            {
+              "text": "问题一：表决权委托改为一致行动，实际控制人认定与关联交易性质",
+              "link": "/ma2026/300691-联合光电#问题一-表决权委托改为一致行动-实际控制人认定与关联交易性质"
+            },
+            {
+              "text": "问题五、六：历史代持还原与现金借款凭证瑕疵下的出资夯实",
+              "link": "/ma2026/300691-联合光电#问题五、六-历史代持还原与现金借款凭证瑕疵下的出资夯实"
+            },
+            {
+              "text": "问题七：超产能整改、集体土地租赁与社保公积金缺口",
+              "link": "/ma2026/300691-联合光电#问题七-超产能整改、集体土地租赁与社保公积金缺口"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/300691-联合光电#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/300691-联合光电#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/300889-爱克股份": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "深圳爱克莱特科技股份有限公司（300889·深市创业板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/300889-爱克股份"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/300889-爱克股份#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/300889-爱克股份#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/300889-爱克股份#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/300889-爱克股份#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 5：交易方案与交易对方——设立、穿透、业绩承诺、质押与特殊权利（回复第 155–187 页）",
+              "link": "/ma2026/300889-爱克股份#问题-5-交易方案与交易对方——设立、穿透、业绩承诺、质押与特殊权利-回复第-155–187-页"
+            },
+            {
+              "text": "问题 6：整合管控——前次收购教训与本次整合安排（回复第 188–204 页；仅展开整合管控与独立性部分，永创翔亿亏损与业绩补偿回收归类见总览表）",
+              "link": "/ma2026/300889-爱克股份#问题-6-整合管控——前次收购教训与本次整合安排-回复第-188–204-页-仅展开整合管控与独立性部分-永创翔亿亏损与业绩补偿回收归类见总览表"
+            },
+            {
+              "text": "问题 7：标的资产租赁房产——集体土地无证租赁的瑕疵与兜底（回复第 205–213 页）",
+              "link": "/ma2026/300889-爱克股份#问题-7-标的资产租赁房产——集体土地无证租赁的瑕疵与兜底-回复第-205–213-页"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入独立详述的事项",
+          "link": "/ma2026/300889-爱克股份#四、未纳入独立详述的事项"
+        },
+        {
+          "text": "五、待核验/待补事项",
+          "link": "/ma2026/300889-爱克股份#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/300943-春晖智控": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "浙江春晖智能控制股份有限公司（300943·深市创业板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/300943-春晖智控"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/300943-春晖智控#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/300943-春晖智控#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/300943-春晖智控#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "业绩承诺期\"三年缩两年\"与协商解除条款删除——不构成重组方案重大调整（2026-11-19 董事会，德恒补六论证）",
+              "link": "/ma2026/300943-春晖智控#业绩承诺期-三年缩两年-与协商解除条款删除——不构成重组方案重大调整-2026-11-19-董事会-德恒补六论证"
+            },
+            {
+              "text": "问题 2：业绩承诺履约保障与股份解锁安排",
+              "link": "/ma2026/300943-春晖智控#问题-2-业绩承诺履约保障与股份解锁安排"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/300943-春晖智控#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/300943-春晖智控#五、待核验事项"
         }
       ]
     }
@@ -61089,6 +65293,218 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/ma2026/301079-邵阳维克液压": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "邵阳维克液压股份有限公司（301079·深市创业板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/301079-邵阳维克液压"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/301079-邵阳维克液压#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/301079-邵阳维克液压#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/301079-邵阳维克液压#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/301079-邵阳维克液压#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：交易对方穿透锁定、私募基金存续期与特殊权利终止（首轮，律师详查 5 个子问题）",
+              "link": "/ma2026/301079-邵阳维克液压#问题-1-交易对方穿透锁定、私募基金存续期与特殊权利终止-首轮-律师详查-5-个子问题"
+            },
+            {
+              "text": "问题 9：军工涉密信息披露豁免（首轮，律师详查）",
+              "link": "/ma2026/301079-邵阳维克液压#问题-9-军工涉密信息披露豁免-首轮-律师详查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/301079-邵阳维克液压#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/301079-邵阳维克液压#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/301099-雅创电子": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "上海雅创电子集团股份有限公司（301099·创业板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/301099-雅创电子"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/301099-雅创电子#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/301099-雅创电子#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/301099-雅创电子#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：创业板定位、同行业与募投场地",
+              "link": "/ma2026/301099-雅创电子#问题-1-创业板定位、同行业与募投场地"
+            },
+            {
+              "text": "问题 2：交易对方、历史代持与虚拟股权",
+              "link": "/ma2026/301099-雅创电子#问题-2-交易对方、历史代持与虚拟股权"
+            },
+            {
+              "text": "问题 3：交易必要性与整合管控",
+              "link": "/ma2026/301099-雅创电子#问题-3-交易必要性与整合管控"
+            },
+            {
+              "text": "问题 4：租赁、专利、资金往来及境外投资",
+              "link": "/ma2026/301099-雅创电子#问题-4-租赁、专利、资金往来及境外投资"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/301099-雅创电子#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/301099-雅创电子#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/301316-慧博云通": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "广州慧博云通科技股份有限公司（301316·深市创业板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/301316-慧博云通"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/301316-慧博云通#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/301316-慧博云通#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/301316-慧博云通#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 2：42 家合伙企业交易对方的穿透锁定与存续期展期（律师详查）",
+              "link": "/ma2026/301316-慧博云通#问题-2-42-家合伙企业交易对方的穿透锁定与存续期展期-律师详查"
+            },
+            {
+              "text": "问题 3：分步收购下免业绩承诺与权利让渡安排（律师核查）",
+              "link": "/ma2026/301316-慧博云通#问题-3-分步收购下免业绩承诺与权利让渡安排-律师核查"
+            },
+            {
+              "text": "问题 5-6：标的\"IPO 辅导转并购\"的历史瑕疵组合与合规切割（律师详查）",
+              "link": "/ma2026/301316-慧博云通#问题-5-6-标的-ipo-辅导转并购-的历史瑕疵组合与合规切割-律师详查"
+            },
+            {
+              "text": "审核中心意见落实函更新（审核中心〔2026〕030014 号，回复 2026-12-01 披露）",
+              "link": "/ma2026/301316-慧博云通#审核中心意见落实函更新-审核中心〔2026〕030014-号-回复-2026-12-01-披露"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/301316-慧博云通#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/301316-慧博云通#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/301323-新莱福": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "广州新莱福新材料股份有限公司（301323·深市创业板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/301323-新莱福"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/301323-新莱福#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/301323-新莱福#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/301323-新莱福#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1(4)-(6)：同行业并购认定、创业板定位与产业政策（律师核查）",
+              "link": "/ma2026/301323-新莱福#问题-1-4-6-同行业并购认定、创业板定位与产业政策-律师核查"
+            },
+            {
+              "text": "问题 5：交易对方——代持、穿透、一致行动与锁定（律师核查）",
+              "link": "/ma2026/301323-新莱福#问题-5-交易对方——代持、穿透、一致行动与锁定-律师核查"
+            },
+            {
+              "text": "问题 6：历史沿革——股权代持还原与钢研所背景（律师核查）",
+              "link": "/ma2026/301323-新莱福#问题-6-历史沿革——股权代持还原与钢研所背景-律师核查"
+            },
+            {
+              "text": "问题 7：未决诉讼与经营合规性——金南金属诉讼调解结案（律师核查）",
+              "link": "/ma2026/301323-新莱福#问题-7-未决诉讼与经营合规性——金南金属诉讼调解结案-律师核查"
+            },
+            {
+              "text": "问题 4(1)(2)：募投项目审批与非资本性支出（律师核查）",
+              "link": "/ma2026/301323-新莱福#问题-4-1-2-募投项目审批与非资本性支出-律师核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/301323-新莱福#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/301323-新莱福#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/ma2026/301613-新铝时代": [
     {
       "text": "返回栏目列表",
@@ -61246,6 +65662,391 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/ma2026/600323-瀚蓝环境": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "瀚蓝环境股份有限公司（600323·沪市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/600323-瀚蓝环境"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/600323-瀚蓝环境#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/600323-瀚蓝环境#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/600323-瀚蓝环境#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1(2)(5)：境外收购程序、交易独立性与股份锁定",
+              "link": "/ma2026/600323-瀚蓝环境#问题-1-2-5-境外收购程序、交易独立性与股份锁定"
+            },
+            {
+              "text": "问题 2：港股私有化、历史沿革与多层持股架构",
+              "link": "/ma2026/600323-瀚蓝环境#问题-2-港股私有化、历史沿革与多层持股架构"
+            },
+            {
+              "text": "问题 5(1)(2)(5)(6)：补贴目录、合规清单与项目资格",
+              "link": "/ma2026/600323-瀚蓝环境#问题-5-1-2-5-6-补贴目录、合规清单与项目资格"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/600323-瀚蓝环境#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/600323-瀚蓝环境#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/600500-中化国际": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "中化国际（控股）股份有限公司（600500·沪市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/600500-中化国际"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/600500-中化国际#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/600500-中化国际#一、交易方案与审核概况",
+          "items": [
+            {
+              "text": "1. 注册稿交易要素",
+              "link": "/ma2026/600500-中化国际#_1-注册稿交易要素"
+            },
+            {
+              "text": "2. 审核历程与中介机构",
+              "link": "/ma2026/600500-中化国际#_2-审核历程与中介机构"
+            }
+          ]
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/600500-中化国际#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/600500-中化国际#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：剩余同业竞争主体未纳入交易的理由及承诺有效性",
+              "link": "/ma2026/600500-中化国际#问题-1-剩余同业竞争主体未纳入交易的理由及承诺有效性"
+            },
+            {
+              "text": "问题 2：关联交易公允性、资金与人员安排的独立性",
+              "link": "/ma2026/600500-中化国际#问题-2-关联交易公允性、资金与人员安排的独立性"
+            },
+            {
+              "text": "问题 13：关联委托贷款、大额应付股利及支付安排",
+              "link": "/ma2026/600500-中化国际#问题-13-关联委托贷款、大额应付股利及支付安排"
+            },
+            {
+              "text": "问题 15：定价基准日调整与临期生产经营资质续期",
+              "link": "/ma2026/600500-中化国际#问题-15-定价基准日调整与临期生产经营资质续期"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入独立详述的事项",
+          "link": "/ma2026/600500-中化国际#四、未纳入独立详述的事项"
+        },
+        {
+          "text": "五、待核验/待补事项",
+          "link": "/ma2026/600500-中化国际#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/600539-狮头股份": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "狮头科技发展股份有限公司（600539·上交所主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/600539-狮头股份"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/600539-狮头股份#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/600539-狮头股份#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/600539-狮头股份#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 2：配募前提、差异化定价、补偿覆盖率与股份质押",
+              "link": "/ma2026/600539-狮头股份#问题-2-配募前提、差异化定价、补偿覆盖率与股份质押"
+            },
+            {
+              "text": "问题 3：创始人退出、未付转让款与股权清晰",
+              "link": "/ma2026/600539-狮头股份#问题-3-创始人退出、未付转让款与股权清晰"
+            },
+            {
+              "text": "问题 12：配套募集资金与现金对价",
+              "link": "/ma2026/600539-狮头股份#问题-12-配套募集资金与现金对价"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/600539-狮头股份#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/600539-狮头股份#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/600958-东方证券": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "东方证券股份有限公司（600958·沪市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/600958-东方证券"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/600958-东方证券#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/600958-东方证券#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/600958-东方证券#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/600958-东方证券#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：交易方案与交易目的（问询函问题 1，共 6 问；律师仅对（2）（3）发表意见）",
+              "link": "/ma2026/600958-东方证券#问题-1-交易方案与交易目的-问询函问题-1-共-6-问-律师仅对-2-3-发表意见"
+            },
+            {
+              "text": "问题 9：标的公司不动产（问询函问题 9，共 3 问；律师对（1）（3）发表意见）",
+              "link": "/ma2026/600958-东方证券#问题-9-标的公司不动产-问询函问题-9-共-3-问-律师对-1-3-发表意见"
+            },
+            {
+              "text": "问题 10 之（3）：标的公司行政处罚（问询函问题 10 之（3）；律师发表意见）",
+              "link": "/ma2026/600958-东方证券#问题-10-之-3-标的公司行政处罚-问询函问题-10-之-3-律师发表意见"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入独立详述的事项",
+          "link": "/ma2026/600958-东方证券#四、未纳入独立详述的事项"
+        },
+        {
+          "text": "五、待核验/待补事项",
+          "link": "/ma2026/600958-东方证券#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/601555-东吴证券": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "东吴证券股份有限公司（601555·沪市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/601555-东吴证券"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/601555-东吴证券#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/601555-东吴证券#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/601555-东吴证券#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/601555-东吴证券#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1(2)-(4)：牌照整合、同业竞争与\"5 年过渡期\"（首轮修订，律师详查）",
+              "link": "/ma2026/601555-东吴证券#问题-1-2-4-牌照整合、同业竞争与-5-年过渡期-首轮修订-律师详查"
+            },
+            {
+              "text": "问题 3：交易对方（首轮修订，律师详查）",
+              "link": "/ma2026/601555-东吴证券#问题-3-交易对方-首轮修订-律师详查"
+            },
+            {
+              "text": "问题 4：表外负债与潜在赔付（要点）",
+              "link": "/ma2026/601555-东吴证券#问题-4-表外负债与潜在赔付-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/601555-东吴证券#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/601555-东吴证券#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/601969-海南矿业": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "海南矿业股份有限公司（601969·沪市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/601969-海南矿业"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/601969-海南矿业#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/601969-海南矿业#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/601969-海南矿业#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/601969-海南矿业#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：增资＋收购分步安排与一揽子交易论证（首轮修订，律师核查）",
+              "link": "/ma2026/601969-海南矿业#问题-1-增资-收购分步安排与一揽子交易论证-首轮修订-律师核查"
+            },
+            {
+              "text": "问题 11：标的历史沿革——亲属代持、国资退出与估值差异（首轮修订，律师详查 5 个子问题）",
+              "link": "/ma2026/601969-海南矿业#问题-11-标的历史沿革——亲属代持、国资退出与估值差异-首轮修订-律师详查-5-个子问题"
+            },
+            {
+              "text": "问题 10 与落实函：矿业合规与估值风险披露（首轮修订＋落实函 2026-11-05）",
+              "link": "/ma2026/601969-海南矿业#问题-10-与落实函-矿业合规与估值风险披露-首轮修订-落实函-2026-11-05"
+            },
+            {
+              "text": "重组委会议意见落实函更新（上证上审（并购重组）〔2026〕98 号，回复 2026-12-02 披露）",
+              "link": "/ma2026/601969-海南矿业#重组委会议意见落实函更新-上证上审-并购重组-〔2026〕98-号-回复-2026-12-02-披露"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/601969-海南矿业#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/601969-海南矿业#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/603933-睿能科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "福建睿能科技股份有限公司（603933·沪市主板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/603933-睿能科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/603933-睿能科技#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/603933-睿能科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/603933-睿能科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1（5）：仅收购 75% 股权与剩余股权选择权安排",
+              "link": "/ma2026/603933-睿能科技#问题-1-5-仅收购-75-股权与剩余股权选择权安排"
+            },
+            {
+              "text": "问题 2：整合管控、治理僵局与服务期竞业安排",
+              "link": "/ma2026/603933-睿能科技#问题-2-整合管控、治理僵局与服务期竞业安排"
+            },
+            {
+              "text": "问题 3（3）：无锡崇纬向 MPC 转让股权的 QFLP 架构调整",
+              "link": "/ma2026/603933-睿能科技#问题-3-3-无锡崇纬向-mpc-转让股权的-qflp-架构调整"
+            },
+            {
+              "text": "问题 11：主要资产担保、租赁瑕疵、超批复生产与内控规范",
+              "link": "/ma2026/603933-睿能科技#问题-11-主要资产担保、租赁瑕疵、超批复生产与内控规范"
+            },
+            {
+              "text": "问题 17（5）（6）：MPC 外国投资者战略投资合规与跨境程序",
+              "link": "/ma2026/603933-睿能科技#问题-17-5-6-mpc-外国投资者战略投资合规与跨境程序"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/603933-睿能科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/603933-睿能科技#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/ma2026/688012-中微半导体设": [
     {
       "text": "返回栏目列表",
@@ -61331,6 +66132,148 @@ export const generatedSidebar = {
         {
           "text": "五、待核验/待补事项",
           "link": "/ma2026/688012-中微半导体设#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/688072-拓荆科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "拓荆科技股份有限公司（688072·科创板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/688072-拓荆科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/688072-拓荆科技#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/688072-拓荆科技#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/688072-拓荆科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/688072-拓荆科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：交易结构、评估定价与混合支付（材料重述；报告书 1-1-18~20、1-1-323~326 页；法律意见书“一、本次交易的方案”）",
+              "link": "/ma2026/688072-拓荆科技#问题-1-交易结构、评估定价与混合支付-材料重述-报告书-1-1-18-20、1-1-323-326-页-法律意见书-一、本次交易的方案"
+            },
+            {
+              "text": "问题 2：标的股权历史沿革、权属清晰与特殊权利解除（材料重述；报告书 1-1-198~199、1-1-220~221 页；法律意见书“五、标的资产”“2. 历史沿革”“（16）股东特殊权利条款及其终止情况”）",
+              "link": "/ma2026/688072-拓荆科技#问题-2-标的股权历史沿革、权属清晰与特殊权利解除-材料重述-报告书-1-1-198-199、1-1-220-221-页-法律意见书-五、标的资产-2-历史沿革-16-股东特殊权利条款及其终止情况"
+            },
+            {
+              "text": "问题 3：业绩承诺与补偿覆盖（材料重述；报告书 1-1-26~30 页；法律意见书“一、本次交易的方案”之“9. 业绩承诺和补偿安排”）",
+              "link": "/ma2026/688072-拓荆科技#问题-3-业绩承诺与补偿覆盖-材料重述-报告书-1-1-26-30-页-法律意见书-一、本次交易的方案-之-9-业绩承诺和补偿安排"
+            },
+            {
+              "text": "问题 4：商誉确认与减值风险（材料重述；报告书 1-1-29~30、1-1-421~422 页）",
+              "link": "/ma2026/688072-拓荆科技#问题-4-商誉确认与减值风险-材料重述-报告书-1-1-29-30、1-1-421-422-页"
+            },
+            {
+              "text": "问题 5：重大资产重组、重组上市与关联交易认定（材料重述；报告书 1-1-47 页；法律意见书“九、实质条件”“十二、结论”；华泰联合专项核查意见）",
+              "link": "/ma2026/688072-拓荆科技#问题-5-重大资产重组、重组上市与关联交易认定-材料重述-报告书-1-1-47-页-法律意见书-九、实质条件-十二、结论-华泰联合专项核查意见"
+            },
+            {
+              "text": "问题 6：上市公司控制权状态、独立性、同业竞争与股东承诺（材料重述；报告书 1-1-23~24、1-1-346、1-1-353 页；法律意见书“六、关联交易及同业竞争”）",
+              "link": "/ma2026/688072-拓荆科技#问题-6-上市公司控制权状态、独立性、同业竞争与股东承诺-材料重述-报告书-1-1-23-24、1-1-346、1-1-353-页-法律意见书-六、关联交易及同业竞争"
+            },
+            {
+              "text": "问题 7：整合管控、核心团队与职工安排（材料重述；报告书 1-1-423~424 页；法律意见书“七、本次交易涉及的债权债务处理和人员安置”）",
+              "link": "/ma2026/688072-拓荆科技#问题-7-整合管控、核心团队与职工安排-材料重述-报告书-1-1-423-424-页-法律意见书-七、本次交易涉及的债权债务处理和人员安置"
+            },
+            {
+              "text": "问题 8：土地房产租赁与知识产权（材料重述；报告书 1-1-226~227 页；法律意见书“五、（一）5. 业务与经营资质”“6. 主要资产”）",
+              "link": "/ma2026/688072-拓荆科技#问题-8-土地房产租赁与知识产权-材料重述-报告书-1-1-226-227-页-法律意见书-五、-一-5-业务与经营资质-6-主要资产"
+            },
+            {
+              "text": "问题 9：资质合规、诉讼仲裁、行政处罚与税务（材料重述；报告书 1-1-421~422 页；法律意见书“五、标的资产”“（一）7. 诉讼、仲裁和行政处罚”）",
+              "link": "/ma2026/688072-拓荆科技#问题-9-资质合规、诉讼仲裁、行政处罚与税务-材料重述-报告书-1-1-421-422-页-法律意见书-五、标的资产-一-7-诉讼、仲裁和行政处罚"
+            },
+            {
+              "text": "问题 10：配套募资与中小投资者保护（材料重述；报告书 1-1-20、1-1-24、1-1-26~29、1-1-46、1-1-353~354 页；法律意见书“一、本次交易的方案”）",
+              "link": "/ma2026/688072-拓荆科技#问题-10-配套募资与中小投资者保护-材料重述-报告书-1-1-20、1-1-24、1-1-26-29、1-1-46、1-1-353-354-页-法律意见书-一、本次交易的方案"
+            },
+            {
+              "text": "问题 11：内幕交易防控、停牌及股价波动（材料重述；报告书 1-1-461~468 页；法律意见书“八、本次交易的信息披露”“十一、本次交易相关当事人证券买卖行为的核查”；补充法律意见书（一）“二、本次交易的信息披露”）",
+              "link": "/ma2026/688072-拓荆科技#问题-11-内幕交易防控、停牌及股价波动-材料重述-报告书-1-1-461-468-页-法律意见书-八、本次交易的信息披露-十一、本次交易相关当事人证券买卖行为的核查-补充法律意见书-一-二、本次交易的信息披露"
+            },
+            {
+              "text": "问题 12：协议生效、批准程序与注册衔接（材料重述；报告书 1-1-323~327、1-1-47 页；法律意见书“三、批准和授权”“四、本次交易的相关协议”；补充法律意见书（一）；审核通过公告）",
+              "link": "/ma2026/688072-拓荆科技#问题-12-协议生效、批准程序与注册衔接-材料重述-报告书-1-1-323-327、1-1-47-页-法律意见书-三、批准和授权-四、本次交易的相关协议-补充法律意见书-一-审核通过公告"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/688072-拓荆科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验/待补事项",
+          "link": "/ma2026/688072-拓荆科技#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/688165-埃夫特": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "埃夫特智能机器人股份有限公司（688165·沪市科创板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/688165-埃夫特"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/688165-埃夫特#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/688165-埃夫特#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/688165-埃夫特#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 4（三）：股东特殊权利（对赌条款）不可撤销终止且视为自始无效",
+              "link": "/ma2026/688165-埃夫特#问题-4-三-股东特殊权利-对赌条款-不可撤销终止且视为自始无效"
+            },
+            {
+              "text": "问题 3（一）：嘉兴蔓月合伙份额代持的形成与解除",
+              "link": "/ma2026/688165-埃夫特#问题-3-一-嘉兴蔓月合伙份额代持的形成与解除"
+            },
+            {
+              "text": "问题 3（三）（四）（五）：一致行动关系认定与持股平台穿透锁定",
+              "link": "/ma2026/688165-埃夫特#问题-3-三-四-五-一致行动关系认定与持股平台穿透锁定"
+            },
+            {
+              "text": "问题 15.3（二）：2023 年\"9·3\"机械伤害致死事故的行政处罚性质认定",
+              "link": "/ma2026/688165-埃夫特#问题-15-3-二-2023-年-9·3-机械伤害致死事故的行政处罚性质认定"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/688165-埃夫特#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/688165-埃夫特#五、待核验事项"
         }
       ]
     }
@@ -61705,6 +66648,157 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/ma2026/688531-日联科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "日联科技集团股份有限公司（688531·科创板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/688531-日联科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/688531-日联科技#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/688531-日联科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/688531-日联科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 2：差异化定价、业绩承诺与锁定安排",
+              "link": "/ma2026/688531-日联科技#问题-2-差异化定价、业绩承诺与锁定安排"
+            },
+            {
+              "text": "问题 4：历史股权变动、持股平台与代持核查",
+              "link": "/ma2026/688531-日联科技#问题-4-历史股权变动、持股平台与代持核查"
+            },
+            {
+              "text": "问题 15.1：张江火炬国有股权进场交易",
+              "link": "/ma2026/688531-日联科技#问题-15-1-张江火炬国有股权进场交易"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/688531-日联科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/688531-日联科技#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/688622-禾信仪器": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "广州禾信仪器股份有限公司（688622·科创板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/688622-禾信仪器"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/688622-禾信仪器#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/688622-禾信仪器#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/688622-禾信仪器#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/688622-禾信仪器#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：交易对上市公司的影响——实控人认定与控制权稳定（首轮，发行人回复修订稿；锦天城补充法律意见（二）第一至三部分）",
+              "link": "/ma2026/688622-禾信仪器#问题-1-交易对上市公司的影响——实控人认定与控制权稳定-首轮-发行人回复修订稿-锦天城补充法律意见-二-第一至三部分"
+            },
+            {
+              "text": "问题 2：交易目的与整合管控——仅购 56% 与现金支付结构（首轮，发行人回复修订稿）",
+              "link": "/ma2026/688622-禾信仪器#问题-2-交易目的与整合管控——仅购-56-与现金支付结构-首轮-发行人回复修订稿"
+            },
+            {
+              "text": "问题 17.4：标的公司未决诉讼（锦天城补充法律意见（二）第四部分更新）",
+              "link": "/ma2026/688622-禾信仪器#问题-17-4-标的公司未决诉讼-锦天城补充法律意见-二-第四部分更新"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/688622-禾信仪器#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/688622-禾信仪器#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/688766-普冉股份": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "普冉半导体（上海）股份有限公司（688766·科创板）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/688766-普冉股份"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "素材范围与定位规则",
+          "link": "/ma2026/688766-普冉股份#素材范围与定位规则"
+        },
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/688766-普冉股份#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/688766-普冉股份#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/688766-普冉股份#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "组合支付工具：股份＋可转债＋现金（首轮，回复整体结构）",
+              "link": "/ma2026/688766-普冉股份#组合支付工具-股份-可转债-现金-首轮-回复整体结构"
+            },
+            {
+              "text": "标的业务互补与产业链定位（问题 4）",
+              "link": "/ma2026/688766-普冉股份#标的业务互补与产业链定位-问题-4"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/688766-普冉股份#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/688766-普冉股份#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/ma2026/688981-中芯国际集成": [
     {
       "text": "返回栏目列表",
@@ -61766,6 +66860,55 @@ export const generatedSidebar = {
         {
           "text": "五、待核验/待补事项",
           "link": "/ma2026/688981-中芯国际集成#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/ma2026/920961-创远信科": [
+    {
+      "text": "返回栏目列表",
+      "link": "/ma2026/"
+    },
+    {
+      "text": "创远信科（上海）技术股份有限公司（920961·北交所）重大资产重组审核问询法律问题回溯",
+      "link": "/ma2026/920961-创远信科"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、交易方案与审核概况",
+          "link": "/ma2026/920961-创远信科#一、交易方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/ma2026/920961-创远信科#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/ma2026/920961-创远信科#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题一(2)：业绩承诺指标、补偿与超额业绩奖励的上市类第 1 号 1-2 合规（律师核查）",
+              "link": "/ma2026/920961-创远信科#问题一-2-业绩承诺指标、补偿与超额业绩奖励的上市类第-1-号-1-2-合规-律师核查"
+            },
+            {
+              "text": "问题二(1)：历史沿革——股权转让定价、代持核查与资金占用整改（律师核查）",
+              "link": "/ma2026/920961-创远信科#问题二-1-历史沿革——股权转让定价、代持核查与资金占用整改-律师核查"
+            },
+            {
+              "text": "问题五(1)：关联交易必要性公允性与《重组管理办法》第四十四条（律师核查）",
+              "link": "/ma2026/920961-创远信科#问题五-1-关联交易必要性公允性与《重组管理办法》第四十四条-律师核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/ma2026/920961-创远信科#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/ma2026/920961-创远信科#五、待核验事项"
         }
       ]
     }
@@ -102421,6 +107564,55 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/000555-神州信息": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "神州数码信息服务集团股份有限公司（000555·深市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/000555-神州信息"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/000555-神州信息#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/000555-神州信息#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/000555-神州信息#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(3)：募投购置房产的产权瑕疵与交付风险安排",
+              "link": "/refi2026/000555-神州信息#问题-3-募投购置房产的产权瑕疵与交付风险安排"
+            },
+            {
+              "text": "问题(8)：无实际控制人治理状态对募投实施的影响",
+              "link": "/refi2026/000555-神州信息#问题-8-无实际控制人治理状态对募投实施的影响"
+            },
+            {
+              "text": "问题(1)：投向主业符合《注册办法》第四十条",
+              "link": "/refi2026/000555-神州信息#问题-1-投向主业符合《注册办法》第四十条"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/000555-神州信息#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/000555-神州信息#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/000600-建投能源": [
     {
       "text": "返回栏目列表",
@@ -103476,6 +108668,47 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/000973-佛塑科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "佛山佛塑科技集团股份有限公司（000973·深市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/000973-佛塑科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/000973-佛塑科技#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/000973-佛塑科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/000973-佛塑科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(1)：高企证书续期与产能合理性（要点）",
+              "link": "/refi2026/000973-佛塑科技#问题-1-高企证书续期与产能合理性-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/000973-佛塑科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/000973-佛塑科技#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/001202-炬申股份": [
     {
       "text": "返回栏目列表",
@@ -103539,6 +108772,59 @@ export const generatedSidebar = {
         {
           "text": "五、待核验事项",
           "link": "/refi2026/001202-炬申股份#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/001221-悍高集团": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "悍高集团股份有限公司（001221·深市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/001221-悍高集团"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/001221-悍高集团#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/001221-悍高集团#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/001221-悍高集团#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1(1)：前募延期与专利商标诉讼排查（律师核查）",
+              "link": "/refi2026/001221-悍高集团#问题-1-1-前募延期与专利商标诉讼排查-律师核查"
+            },
+            {
+              "text": "问题 2(1)：实控人高持股与内控有效性（律师核查）",
+              "link": "/refi2026/001221-悍高集团#问题-2-1-实控人高持股与内控有效性-律师核查"
+            },
+            {
+              "text": "问题 2(2)：经营现金流为负下的可转债发行条件论证",
+              "link": "/refi2026/001221-悍高集团#问题-2-2-经营现金流为负下的可转债发行条件论证"
+            },
+            {
+              "text": "问题 1(3)(4)：研发升级项目\"重复投入\"与营销费用募集资金必要性",
+              "link": "/refi2026/001221-悍高集团#问题-1-3-4-研发升级项目-重复投入-与营销费用募集资金必要性"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/001221-悍高集团#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/001221-悍高集团#五、待核验事项"
         }
       ]
     }
@@ -103862,6 +109148,59 @@ export const generatedSidebar = {
         {
           "text": "五、待核验事项",
           "link": "/refi2026/001282-三联锻造#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/001283-豪鹏科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "深圳市豪鹏科技股份有限公司（001283·深市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/001283-豪鹏科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/001283-豪鹏科技#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/001283-豪鹏科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/001283-豪鹏科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题一（2）：出口退税变化与外销业务持续性",
+              "link": "/refi2026/001283-豪鹏科技#问题一-2-出口退税变化与外销业务持续性"
+            },
+            {
+              "text": "问题一（3）：客户供应商重叠与利益输送核查",
+              "link": "/refi2026/001283-豪鹏科技#问题一-3-客户供应商重叠与利益输送核查"
+            },
+            {
+              "text": "问题二（5）：产能扩张增加废料销售关联交易",
+              "link": "/refi2026/001283-豪鹏科技#问题二-5-产能扩张增加废料销售关联交易"
+            },
+            {
+              "text": "问题二（1）及问题一（7）：投向主业与财务性投资识别",
+              "link": "/refi2026/001283-豪鹏科技#问题二-1-及问题一-7-投向主业与财务性投资识别"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/001283-豪鹏科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/001283-豪鹏科技#五、待核验事项"
         }
       ]
     }
@@ -106325,6 +111664,75 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/002685-华东重机": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "无锡华东重型机械股份有限公司（002685·深市主板）再融资发行方案与法律合规事项回溯",
+      "link": "/refi2026/002685-华东重机"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/002685-华东重机#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/refi2026/002685-华东重机#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/002685-华东重机#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "（一）简易程序适用条件与授权边界",
+              "link": "/refi2026/002685-华东重机#一-简易程序适用条件与授权边界"
+            },
+            {
+              "text": "（二）发行对象、竞价定价及认购协议",
+              "link": "/refi2026/002685-华东重机#二-发行对象、竞价定价及认购协议"
+            },
+            {
+              "text": "（三）发行条件合规与注册后的实施要求",
+              "link": "/refi2026/002685-华东重机#三-发行条件合规与注册后的实施要求"
+            },
+            {
+              "text": "（四）财务性投资扣减与募集资金投入边界",
+              "link": "/refi2026/002685-华东重机#四-财务性投资扣减与募集资金投入边界"
+            },
+            {
+              "text": "（五）募投项目投向主业与备案、环评及用地合规",
+              "link": "/refi2026/002685-华东重机#五-募投项目投向主业与备案、环评及用地合规"
+            },
+            {
+              "text": "（六）前次募集资金使用与本次资金管理",
+              "link": "/refi2026/002685-华东重机#六-前次募集资金使用与本次资金管理"
+            },
+            {
+              "text": "（七）关联关系、拆借款回收及控制权稳定",
+              "link": "/refi2026/002685-华东重机#七-关联关系、拆借款回收及控制权稳定"
+            },
+            {
+              "text": "（八）即期回报填补措施与承诺",
+              "link": "/refi2026/002685-华东重机#八-即期回报填补措施与承诺"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/002685-华东重机#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/002685-华东重机#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/002752-昇兴股份": [
     {
       "text": "返回栏目列表",
@@ -106623,6 +112031,71 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/002863-今飞凯达": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "浙江今飞凯达轮毂股份有限公司（002863·深市主板）再融资法律问题回溯",
+      "link": "/refi2026/002863-今飞凯达"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/002863-今飞凯达#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律核查事项总览",
+          "link": "/refi2026/002863-今飞凯达#二、法律核查事项总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/002863-今飞凯达#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "主体资格、授权与程序进度",
+              "link": "/refi2026/002863-今飞凯达#主体资格、授权与程序进度"
+            },
+            {
+              "text": "简易程序适用条件",
+              "link": "/refi2026/002863-今飞凯达#简易程序适用条件"
+            },
+            {
+              "text": "发行条件与募集资金使用",
+              "link": "/refi2026/002863-今飞凯达#发行条件与募集资金使用"
+            },
+            {
+              "text": "关联交易、同业竞争与信息披露",
+              "link": "/refi2026/002863-今飞凯达#关联交易、同业竞争与信息披露"
+            },
+            {
+              "text": "发行对象、定价及方案上限",
+              "link": "/refi2026/002863-今飞凯达#发行对象、定价及方案上限"
+            },
+            {
+              "text": "项目构成、资金缺口与风险",
+              "link": "/refi2026/002863-今飞凯达#项目构成、资金缺口与风险"
+            },
+            {
+              "text": "募集资金使用和披露责任的衔接",
+              "link": "/refi2026/002863-今飞凯达#募集资金使用和披露责任的衔接"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/002863-今飞凯达#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/002863-今飞凯达#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/002866-传艺科技": [
     {
       "text": "返回栏目列表",
@@ -106866,6 +112339,47 @@ export const generatedSidebar = {
         {
           "text": "五、待核验事项",
           "link": "/refi2026/002892-科力尔#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/002902-铭普光磁": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "东莞铭普光磁股份有限公司（002902·深市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/002902-铭普光磁"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/002902-铭普光磁#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/002902-铭普光磁#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/002902-铭普光磁#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(2)(3)：与前募新增项目的重复建设对比及变更程序回溯（要点）",
+              "link": "/refi2026/002902-铭普光磁#问题-2-3-与前募新增项目的重复建设对比及变更程序回溯-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/002902-铭普光磁#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/002902-铭普光磁#五、待核验事项"
         }
       ]
     }
@@ -109121,6 +114635,55 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/300389-艾比森": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "深圳市艾比森光电股份有限公司（300389·创业板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/300389-艾比森"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/300389-艾比森#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/refi2026/300389-艾比森#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/300389-艾比森#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1（2）：总部研发项目储备及未办证用地的取得进度、用途适配与替代措施（律师核查）",
+              "link": "/refi2026/300389-艾比森#问题-1-2-总部研发项目储备及未办证用地的取得进度、用途适配与替代措施-律师核查"
+            },
+            {
+              "text": "问题 1（6）：市场推广费、预备费等非资本性支出视同补流（保荐人、会计师核查）",
+              "link": "/refi2026/300389-艾比森#问题-1-6-市场推广费、预备费等非资本性支出视同补流-保荐人、会计师核查"
+            },
+            {
+              "text": "问题 1（9）：财务性投资认定、金额门槛及新增投资扣除（保荐人、会计师核查）",
+              "link": "/refi2026/300389-艾比森#问题-1-9-财务性投资认定、金额门槛及新增投资扣除-保荐人、会计师核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/300389-艾比森#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/300389-艾比森#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/300397-天和防务": [
     {
       "text": "返回栏目列表",
@@ -109214,6 +114777,51 @@ export const generatedSidebar = {
         {
           "text": "五、待核验事项",
           "link": "/refi2026/300397-天和防务#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/300404-博济医药": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "博济医药科技股份有限公司（300404·深市创业板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/300404-博济医药"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/300404-博济医药#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/300404-博济医药#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/300404-博济医药#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(12)：募投审批资质全景与《实验动物使用许可证》续期（律师核查）",
+              "link": "/refi2026/300404-博济医药#问题-12-募投审批资质全景与《实验动物使用许可证》续期-律师核查"
+            },
+            {
+              "text": "问题(6)：自研新药募投的研发失败风险与投向主业（律师核查）",
+              "link": "/refi2026/300404-博济医药#问题-6-自研新药募投的研发失败风险与投向主业-律师核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/300404-博济医药#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/300404-博济医药#五、待核验事项"
         }
       ]
     }
@@ -109740,6 +115348,128 @@ export const generatedSidebar = {
         {
           "text": "五、待核验事项",
           "link": "/refi2026/300491-通合科技#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/300521-爱司凯": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "爱司凯科技股份有限公司（300521·创业板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/300521-爱司凯"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/300521-爱司凯#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/refi2026/300521-爱司凯#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/300521-爱司凯#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1（2）：认购资金来源、股份质押与控制权稳定（第 5—13、28—32 页）",
+              "link": "/refi2026/300521-爱司凯#问题-1-2-认购资金来源、股份质押与控制权稳定-第-5—13、28—32-页"
+            },
+            {
+              "text": "问题 1（3）：一致行动续签、限售安排与 30% 要约收购边界（第 13—17 页）",
+              "link": "/refi2026/300521-爱司凯#问题-1-3-一致行动续签、限售安排与-30-要约收购边界-第-13—17-页"
+            },
+            {
+              "text": "问题 1（6）：控制主体关联交易、同业竞争与全额补流的新增交易判断（第 24—28、32 页）",
+              "link": "/refi2026/300521-爱司凯#问题-1-6-控制主体关联交易、同业竞争与全额补流的新增交易判断-第-24—28、32-页"
+            },
+            {
+              "text": "问题 2（2）：亏损关联方销售的商业实质、公允性及发行条件（第 40—55、64—65 页）",
+              "link": "/refi2026/300521-爱司凯#问题-2-2-亏损关联方销售的商业实质、公允性及发行条件-第-40—55、64—65-页"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/300521-爱司凯#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/300521-爱司凯#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/300522-世名科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "苏州世名科技股份有限公司（300522·创业板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/300522-世名科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/300522-世名科技#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/refi2026/300522-世名科技#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/300522-世名科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1（1）：表决权放弃安排与发行后控制权稳定（问询要求律师核查）",
+              "link": "/refi2026/300522-世名科技#问题-1-1-表决权放弃安排与发行后控制权稳定-问询要求律师核查"
+            },
+            {
+              "text": "问题 1（4）：减持核查、现有与认购股份锁定及要约收购（问询要求律师核查）",
+              "link": "/refi2026/300522-世名科技#问题-1-4-减持核查、现有与认购股份锁定及要约收购-问询要求律师核查"
+            },
+            {
+              "text": "问题 1（5）：认购资金来源、资金能力及发行类第 6 号指引 6-9（问询要求律师核查）",
+              "link": "/refi2026/300522-世名科技#问题-1-5-认购资金来源、资金能力及发行类第-6-号指引-6-9-问询要求律师核查"
+            },
+            {
+              "text": "问题 1（6）：现有及新增股份质押与控制权变动风险（问询要求律师核查）",
+              "link": "/refi2026/300522-世名科技#问题-1-6-现有及新增股份质押与控制权变动风险-问询要求律师核查"
+            },
+            {
+              "text": "问题 2（4）：募投审批及危险化学品生产许可（问询要求律师核查）",
+              "link": "/refi2026/300522-世名科技#问题-2-4-募投审批及危险化学品生产许可-问询要求律师核查"
+            },
+            {
+              "text": "问题 1（2）（3）：发行对象穿透资格及最低认购承诺（保荐机构核查）",
+              "link": "/refi2026/300522-世名科技#问题-1-2-3-发行对象穿透资格及最低认购承诺-保荐机构核查"
+            },
+            {
+              "text": "问题 2（8）（9）：财务性投资扣减口径及前募用途变更程序（保荐机构核查）",
+              "link": "/refi2026/300522-世名科技#问题-2-8-9-财务性投资扣减口径及前募用途变更程序-保荐机构核查"
+            },
+            {
+              "text": "其他问题：重大事项提示与实际控制人被留置相关舆情（发行人与保荐人核查）",
+              "link": "/refi2026/300522-世名科技#其他问题-重大事项提示与实际控制人被留置相关舆情-发行人与保荐人核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/300522-世名科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/300522-世名科技#五、待核验事项"
         }
       ]
     }
@@ -110549,6 +116279,55 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/300689-澄天伟业": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "深圳市澄天伟业科技股份有限公司（300689·深市创业板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/300689-澄天伟业"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/300689-澄天伟业#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/300689-澄天伟业#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/300689-澄天伟业#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(4)：租赁实施＋非全资子公司实施的双重安排",
+              "link": "/refi2026/300689-澄天伟业#问题-4-租赁实施-非全资子公司实施的双重安排"
+            },
+            {
+              "text": "问题(7)(8)：审批齐备性、董事会前投入置换与境外敞口",
+              "link": "/refi2026/300689-澄天伟业#问题-7-8-审批齐备性、董事会前投入置换与境外敞口"
+            },
+            {
+              "text": "问题(1)：新产品投向主业与规模匹配",
+              "link": "/refi2026/300689-澄天伟业#问题-1-新产品投向主业与规模匹配"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/300689-澄天伟业#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/300689-澄天伟业#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/300692-中赋科技": [
     {
       "text": "返回栏目列表",
@@ -111121,12 +116900,16 @@ export const generatedSidebar = {
           "link": "/refi2026/300736-百邦科技#三、重点法律问题详述",
           "items": [
             {
-              "text": "发行对象认购资金来源与新实控人入主（首轮，核查程序(1)-(7)及星月商业承诺文件）",
-              "link": "/refi2026/300736-百邦科技#发行对象认购资金来源与新实控人入主-首轮-核查程序-1-7-及星月商业承诺文件"
+              "text": "问题一(1)：发行对象认购资金来源与新实控人入主（首轮）",
+              "link": "/refi2026/300736-百邦科技#问题一-1-发行对象认购资金来源与新实控人入主-首轮"
             },
             {
-              "text": "问题二(2)：财务性投资（首轮，律师核查项）",
-              "link": "/refi2026/300736-百邦科技#问题二-2-财务性投资-首轮-律师核查项"
+              "text": "问题一(2)、问题二(3)(4)：减持与股份锁定、业务合规（首轮，律师核查项）",
+              "link": "/refi2026/300736-百邦科技#问题一-2-、问题二-3-4-减持与股份锁定、业务合规-首轮-律师核查项"
+            },
+            {
+              "text": "问题二(7)：财务性投资（首轮，保荐人、会计师核查项）",
+              "link": "/refi2026/300736-百邦科技#问题二-7-财务性投资-首轮-保荐人、会计师核查项"
             }
           ]
         },
@@ -111364,6 +117147,55 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/300769-德方纳米": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "深圳市德方纳米科技股份有限公司（300769·深市创业板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/300769-德方纳米"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/300769-德方纳米#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/300769-德方纳米#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/300769-德方纳米#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(6)：能评办理、实施主体房产权证与项目合规切割（律师核查）",
+              "link": "/refi2026/300769-德方纳米#问题-6-能评办理、实施主体房产权证与项目合规切割-律师核查"
+            },
+            {
+              "text": "问题(8)：募投实施与实施后的新增关联交易论证（律师核查）",
+              "link": "/refi2026/300769-德方纳米#问题-8-募投实施与实施后的新增关联交易论证-律师核查"
+            },
+            {
+              "text": "问题(1)(3)：前募未达效益背景下的扩产必要性（要点）",
+              "link": "/refi2026/300769-德方纳米#问题-1-3-前募未达效益背景下的扩产必要性-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/300769-德方纳米#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/300769-德方纳米#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/300790-宇瞳光学": [
     {
       "text": "返回栏目列表",
@@ -111577,6 +117409,132 @@ export const generatedSidebar = {
         {
           "text": "五、待核验/待补事项",
           "link": "/refi2026/300815-玉禾田#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/300819-聚杰微纤": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "江苏聚杰微纤科技集团股份有限公司（300819·深市创业板）再融资法律问题回溯",
+      "link": "/refi2026/300819-聚杰微纤"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/300819-聚杰微纤#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/300819-聚杰微纤#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/300819-聚杰微纤#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "新产品、客户认证与投向主业",
+              "link": "/refi2026/300819-聚杰微纤#新产品、客户认证与投向主业"
+            },
+            {
+              "text": "募投规模、效益及财务性投资",
+              "link": "/refi2026/300819-聚杰微纤#募投规模、效益及财务性投资"
+            },
+            {
+              "text": "主要客户依赖与境外业务",
+              "link": "/refi2026/300819-聚杰微纤#主要客户依赖与境外业务"
+            },
+            {
+              "text": "问题一逐项核查路径",
+              "link": "/refi2026/300819-聚杰微纤#问题一逐项核查路径"
+            },
+            {
+              "text": "大客户与境外销售的证据边界",
+              "link": "/refi2026/300819-聚杰微纤#大客户与境外销售的证据边界"
+            },
+            {
+              "text": "设备采购与财务性投资核查结果",
+              "link": "/refi2026/300819-聚杰微纤#设备采购与财务性投资核查结果"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/300819-聚杰微纤#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/300819-聚杰微纤#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/300835-龙磁科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "安徽龙磁科技股份有限公司（300835·深市创业板）再融资法律问题回溯",
+      "link": "/refi2026/300835-龙磁科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/300835-龙磁科技#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/300835-龙磁科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/300835-龙磁科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "越南项目用地、环评与境外投资",
+              "link": "/refi2026/300835-龙磁科技#越南项目用地、环评与境外投资"
+            },
+            {
+              "text": "芯片电感新产品与主业延伸",
+              "link": "/refi2026/300835-龙磁科技#芯片电感新产品与主业延伸"
+            },
+            {
+              "text": "财务性投资与融资安排",
+              "link": "/refi2026/300835-龙磁科技#财务性投资与融资安排"
+            },
+            {
+              "text": "项目预测、风险及报告期数据",
+              "link": "/refi2026/300835-龙磁科技#项目预测、风险及报告期数据"
+            },
+            {
+              "text": "审核子项及核查分工",
+              "link": "/refi2026/300835-龙磁科技#审核子项及核查分工"
+            },
+            {
+              "text": "越南项目的实施顺序与风险提示",
+              "link": "/refi2026/300835-龙磁科技#越南项目的实施顺序与风险提示"
+            },
+            {
+              "text": "募集资金置换与补流的核查边界",
+              "link": "/refi2026/300835-龙磁科技#募集资金置换与补流的核查边界"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/300835-龙磁科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/300835-龙磁科技#五、待核验事项"
         }
       ]
     }
@@ -111917,6 +117875,55 @@ export const generatedSidebar = {
         {
           "text": "四、执业提示",
           "link": "/refi2026/300890-翔丰华#四、执业提示"
+        }
+      ]
+    }
+  ],
+  "/refi2026/300904-威力传动": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "银川威力传动技术股份有限公司（300904·创业板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/300904-威力传动"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/300904-威力传动#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/refi2026/300904-威力传动#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/300904-威力传动#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 2（2）：责令改正、监管谈话及交易所监管函的定性与整改（律师核查）",
+              "link": "/refi2026/300904-威力传动#问题-2-2-责令改正、监管谈话及交易所监管函的定性与整改-律师核查"
+            },
+            {
+              "text": "问题 1（5）：既有关联担保背景下，募投是否新增关联交易（律师核查）",
+              "link": "/refi2026/300904-威力传动#问题-1-5-既有关联担保背景下-募投是否新增关联交易-律师核查"
+            },
+            {
+              "text": "问题 1（7）：融资必要性及非资本性支出 25.00%的合规判断（律师核查）",
+              "link": "/refi2026/300904-威力传动#问题-1-7-融资必要性及非资本性支出-25-00-的合规判断-律师核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/300904-威力传动#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/300904-威力传动#五、待核验事项"
         }
       ]
     }
@@ -112390,6 +118397,112 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/301116-益客食品": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "江苏益客食品集团股份有限公司（301116·深市创业板）再融资法律问题回溯",
+      "link": "/refi2026/301116-益客食品"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/301116-益客食品#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/301116-益客食品#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/301116-益客食品#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "控股股东认购及质押资金",
+              "link": "/refi2026/301116-益客食品#控股股东认购及质押资金"
+            },
+            {
+              "text": "处罚、无证房屋及闲置土地",
+              "link": "/refi2026/301116-益客食品#处罚、无证房屋及闲置土地"
+            },
+            {
+              "text": "募投与前募衔接",
+              "link": "/refi2026/301116-益客食品#募投与前募衔接"
+            },
+            {
+              "text": "房地产业务专项",
+              "link": "/refi2026/301116-益客食品#房地产业务专项"
+            },
+            {
+              "text": "科技谷、研发及数智化投资明细",
+              "link": "/refi2026/301116-益客食品#科技谷、研发及数智化投资明细"
+            },
+            {
+              "text": "前募变更及本次问题二的核查分工",
+              "link": "/refi2026/301116-益客食品#前募变更及本次问题二的核查分工"
+            },
+            {
+              "text": "宠物食品原料及产能核查结论",
+              "link": "/refi2026/301116-益客食品#宠物食品原料及产能核查结论"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/301116-益客食品#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/301116-益客食品#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/301128-强瑞技术": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "深圳市强瑞精密技术股份有限公司（301128·深市创业板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/301128-强瑞技术"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/301128-强瑞技术#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/301128-强瑞技术#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/301128-强瑞技术#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(1)：商业贿赂与主要客户失信的全链路排查（律师核查）",
+              "link": "/refi2026/301128-强瑞技术#问题-1-商业贿赂与主要客户失信的全链路排查-律师核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/301128-强瑞技术#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/301128-强瑞技术#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/301149-隆华新材": [
     {
       "text": "返回栏目列表",
@@ -112696,6 +118809,55 @@ export const generatedSidebar = {
         {
           "text": "五、待核验事项",
           "link": "/refi2026/301305-朗坤科技#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/301307-美利信": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "重庆美利信科技股份有限公司（301307·创业板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/301307-美利信"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/301307-美利信#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/refi2026/301307-美利信#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/301307-美利信#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1（4）：租赁厂房实施募投——正式租赁与意向租赁的进展及运营稳定性（律师核查）",
+              "link": "/refi2026/301307-美利信#问题-1-4-租赁厂房实施募投——正式租赁与意向租赁的进展及运营稳定性-律师核查"
+            },
+            {
+              "text": "问题 1（6）：前募效益核算与节余募集资金永久补流——决策程序及 23.96% 的补流比例（律师核查）",
+              "link": "/refi2026/301307-美利信#问题-1-6-前募效益核算与节余募集资金永久补流——决策程序及-23-96-的补流比例-律师核查"
+            },
+            {
+              "text": "问题 1（8）：财务性投资及类金融业务——最近一期末余额与董事会前六个月扣减核查（律师核查）",
+              "link": "/refi2026/301307-美利信#问题-1-8-财务性投资及类金融业务——最近一期末余额与董事会前六个月扣减核查-律师核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/301307-美利信#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/301307-美利信#五、待核验事项"
         }
       ]
     }
@@ -114330,6 +120492,51 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/600578-京能电力": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "北京京能电力股份有限公司（600578·沪市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/600578-京能电力"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/600578-京能电力#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/600578-京能电力#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/600578-京能电力#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(4)：\"募资收购控股股东资产\"是否构成发行股份购买资产——规避《重组办法》之辩",
+              "link": "/refi2026/600578-京能电力#问题-4-募资收购控股股东资产-是否构成发行股份购买资产——规避《重组办法》之辩"
+            },
+            {
+              "text": "问题(2)(3)(5)：项目核准、用地与非全资子公司出资（要点）",
+              "link": "/refi2026/600578-京能电力#问题-2-3-5-项目核准、用地与非全资子公司出资-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/600578-京能电力#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/600578-京能电力#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/600581-ST八钢": [
     {
       "text": "返回栏目列表",
@@ -114610,6 +120817,59 @@ export const generatedSidebar = {
         {
           "text": "五、待核验事项",
           "link": "/refi2026/600744-华银电力#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/600746-江苏索普": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "江苏索普化工股份有限公司（600746·沪市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/600746-江苏索普"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/600746-江苏索普#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/refi2026/600746-江苏索普#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/600746-江苏索普#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1（4）：建设阶段新增关联采购的公允性、独立性及承诺履行（律师核查）",
+              "link": "/refi2026/600746-江苏索普#问题-1-4-建设阶段新增关联采购的公允性、独立性及承诺履行-律师核查"
+            },
+            {
+              "text": "问题 3.1：3 项安全生产处罚及《注册管理办法》第十一条适用（律师核查）",
+              "link": "/refi2026/600746-江苏索普#问题-3-1-3-项安全生产处罚及《注册管理办法》第十一条适用-律师核查"
+            },
+            {
+              "text": "问题 3.2：撤回后重新申报、募投调整与信息披露一致性（律师核查）",
+              "link": "/refi2026/600746-江苏索普#问题-3-2-撤回后重新申报、募投调整与信息披露一致性-律师核查"
+            },
+            {
+              "text": "问题 1（2）、（5）：项目审批、土地权属与募集资金投入边界（保荐机构核查）",
+              "link": "/refi2026/600746-江苏索普#问题-1-2-、-5-项目审批、土地权属与募集资金投入边界-保荐机构核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/600746-江苏索普#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/600746-江苏索普#五、待核验事项"
         }
       ]
     }
@@ -115372,6 +121632,51 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/603124-江南新材": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "江西江南新材料科技股份有限公司（603124·沪市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/603124-江南新材"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/603124-江南新材#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/603124-江南新材#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/603124-江南新材#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(1)(2)：募投用地落实与前募重复建设排查（要点）",
+              "link": "/refi2026/603124-江南新材#问题-1-2-募投用地落实与前募重复建设排查-要点"
+            },
+            {
+              "text": "问题(4)(5)：小规模募资的理性融资论证（要点）",
+              "link": "/refi2026/603124-江南新材#问题-4-5-小规模募资的理性融资论证-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/603124-江南新材#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/603124-江南新材#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/603125-常青科技": [
     {
       "text": "返回栏目列表",
@@ -115613,6 +121918,63 @@ export const generatedSidebar = {
         {
           "text": "五、待核验/待补事项",
           "link": "/refi2026/603163-圣晖集成#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/603166-福达股份": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "桂林福达股份有限公司（603166·沪市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/603166-福达股份"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/603166-福达股份#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/refi2026/603166-福达股份#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/603166-福达股份#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1（2）（3）：募投产品与现有主业的关系及投向主业要求",
+              "link": "/refi2026/603166-福达股份#问题-1-2-3-募投产品与现有主业的关系及投向主业要求"
+            },
+            {
+              "text": "问题 1（5）：非资本性支出比例、融资规模及融资间隔口径",
+              "link": "/refi2026/603166-福达股份#问题-1-5-非资本性支出比例、融资规模及融资间隔口径"
+            },
+            {
+              "text": "问题 2（1）：业绩持续性与可转债盈利、净资产收益率条件",
+              "link": "/refi2026/603166-福达股份#问题-2-1-业绩持续性与可转债盈利、净资产收益率条件"
+            },
+            {
+              "text": "问题 2（2）：母子公司及对外票据的真实交易背景",
+              "link": "/refi2026/603166-福达股份#问题-2-2-母子公司及对外票据的真实交易背景"
+            },
+            {
+              "text": "问题 2（3）：机器人产业链投资的财务性投资认定及未实缴基金退出",
+              "link": "/refi2026/603166-福达股份#问题-2-3-机器人产业链投资的财务性投资认定及未实缴基金退出"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/603166-福达股份#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/603166-福达股份#五、待核验事项"
         }
       ]
     }
@@ -116136,6 +122498,47 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/603538-美诺华": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "宁波美诺华药业股份有限公司（603538·沪市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/603538-美诺华"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/603538-美诺华#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/603538-美诺华#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/603538-美诺华#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(1)：新设实施主体+前募变更传导+控制权稳定三题并问（要点）",
+              "link": "/refi2026/603538-美诺华#问题-1-新设实施主体-前募变更传导-控制权稳定三题并问-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/603538-美诺华#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/603538-美诺华#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/603565-中谷物流": [
     {
       "text": "返回栏目列表",
@@ -116173,6 +122576,51 @@ export const generatedSidebar = {
         {
           "text": "五、待核验事项",
           "link": "/refi2026/603565-中谷物流#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/603618-杭电股份": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "杭州电缆股份有限公司（603618·沪市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/603618-杭电股份"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/603618-杭电股份#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/603618-杭电股份#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/603618-杭电股份#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "首项：募投用地专项核查（《发行类第 6 号》第 4 条）",
+              "link": "/refi2026/603618-杭电股份#首项-募投用地专项核查-《发行类第-6-号》第-4-条"
+            },
+            {
+              "text": "问题(4)：新增关联交易与控股股东承诺核查（要点）",
+              "link": "/refi2026/603618-杭电股份#问题-4-新增关联交易与控股股东承诺核查-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/603618-杭电股份#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/603618-杭电股份#五、待核验事项"
         }
       ]
     }
@@ -116641,6 +123089,55 @@ export const generatedSidebar = {
         {
           "text": "五、待核验/待补事项",
           "link": "/refi2026/605016-百龙创园#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/605020-永和股份": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "浙江永和制冷股份有限公司（605020·沪市主板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/605020-永和股份"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/605020-永和股份#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/refi2026/605020-永和股份#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/605020-永和股份#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：第三代制冷剂相关产线闲置情况与减值风险（落实函问题 1，保荐人/申报会计师核查，律师未参与）",
+              "link": "/refi2026/605020-永和股份#问题-1-第三代制冷剂相关产线闲置情况与减值风险-落实函问题-1-保荐人-申报会计师核查-律师未参与"
+            },
+            {
+              "text": "问题 2：客户扩产后竞争格局及客户、供应商稳定性（落实函问题 2，保荐人/申报会计师核查，律师未参与）",
+              "link": "/refi2026/605020-永和股份#问题-2-客户扩产后竞争格局及客户、供应商稳定性-落实函问题-2-保荐人-申报会计师核查-律师未参与"
+            },
+            {
+              "text": "问题 3：本次募投项目中烧碱产能消化及效益实现情况（落实函问题 3，保荐人/申报会计师核查，律师未参与）",
+              "link": "/refi2026/605020-永和股份#问题-3-本次募投项目中烧碱产能消化及效益实现情况-落实函问题-3-保荐人-申报会计师核查-律师未参与"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/605020-永和股份#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/605020-永和股份#五、待核验事项"
         }
       ]
     }
@@ -117280,6 +123777,55 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/688147-微导纳米": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "江苏微导纳米科技股份有限公司（688147·科创板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/688147-微导纳米"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/688147-微导纳米#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/688147-微导纳米#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/688147-微导纳米#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题1(6)：前募管理不规范与募集资金内控（律师专项）",
+              "link": "/refi2026/688147-微导纳米#问题1-6-前募管理不规范与募集资金内控-律师专项"
+            },
+            {
+              "text": "问题1(2)：与前次可转债项目的共用资产排查",
+              "link": "/refi2026/688147-微导纳米#问题1-2-与前次可转债项目的共用资产排查"
+            },
+            {
+              "text": "问题1(8)：研发支出费用化与前募资本性认定的政策一致性",
+              "link": "/refi2026/688147-微导纳米#问题1-8-研发支出费用化与前募资本性认定的政策一致性"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/688147-微导纳米#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/688147-微导纳米#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/688150-莱特光电": [
     {
       "text": "返回栏目列表",
@@ -117414,6 +123960,51 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/688167-炬光科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "西安炬光科技股份有限公司（688167·科创板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/688167-炬光科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/688167-炬光科技#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/688167-炬光科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/688167-炬光科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(3)：前募延期/终止/未达效益与重复建设切割",
+              "link": "/refi2026/688167-炬光科技#问题-3-前募延期-终止-未达效益与重复建设切割"
+            },
+            {
+              "text": "问题(5)：并购频发与超募补流背景下的补流正当性",
+              "link": "/refi2026/688167-炬光科技#问题-5-并购频发与超募补流背景下的补流正当性"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/688167-炬光科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/688167-炬光科技#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/688170-德龙激光": [
     {
       "text": "返回栏目列表",
@@ -117463,6 +124054,47 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/688182-灿勤科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "江苏灿勤科技股份有限公司（688182·科创板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/688182-灿勤科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/688182-灿勤科技#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/688182-灿勤科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/688182-灿勤科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(2)：\"重建设轻设备\"募投结构的科技创新属性论证（要点）",
+              "link": "/refi2026/688182-灿勤科技#问题-2-重建设轻设备-募投结构的科技创新属性论证-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/688182-灿勤科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/688182-灿勤科技#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/688183-生益电子": [
     {
       "text": "返回栏目列表",
@@ -117508,6 +124140,67 @@ export const generatedSidebar = {
         {
           "text": "五、待核验/待补事项",
           "link": "/refi2026/688183-生益电子#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/688191-智洋创新": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "智洋创新科技股份有限公司（688191·科创板）再融资法律问题回溯",
+      "link": "/refi2026/688191-智洋创新"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/688191-智洋创新#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/688191-智洋创新#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/688191-智洋创新#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "多主体实施与少数股东安排",
+              "link": "/refi2026/688191-智洋创新#多主体实施与少数股东安排"
+            },
+            {
+              "text": "投向主业与融资规模",
+              "link": "/refi2026/688191-智洋创新#投向主业与融资规模"
+            },
+            {
+              "text": "经营波动与财务性投资",
+              "link": "/refi2026/688191-智洋创新#经营波动与财务性投资"
+            },
+            {
+              "text": "研发内容及投资构成的具体口径",
+              "link": "/refi2026/688191-智洋创新#研发内容及投资构成的具体口径"
+            },
+            {
+              "text": "问询对财务和融资的分项要求",
+              "link": "/refi2026/688191-智洋创新#问询对财务和融资的分项要求"
+            },
+            {
+              "text": "中介机构对研发、测算的独立判断",
+              "link": "/refi2026/688191-智洋创新#中介机构对研发、测算的独立判断"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/688191-智洋创新#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/688191-智洋创新#五、待核验事项"
         }
       ]
     }
@@ -117866,6 +124559,47 @@ export const generatedSidebar = {
         {
           "text": "五、待核验事项",
           "link": "/refi2026/688306-均普智能#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/688313-仕佳光子": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "河南仕佳光子科技股份有限公司（688313·科创板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/688313-仕佳光子"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/688313-仕佳光子#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/688313-仕佳光子#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/688313-仕佳光子#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 1：在手订单的产能覆盖与\"订单约束效力\"审查（要点）",
+              "link": "/refi2026/688313-仕佳光子#问题-1-在手订单的产能覆盖与-订单约束效力-审查-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/688313-仕佳光子#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/688313-仕佳光子#五、待核验事项"
         }
       ]
     }
@@ -118319,6 +125053,55 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/688488-艾迪药业": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "江苏艾迪药业集团股份有限公司（688488·科创板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/688488-艾迪药业"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/688488-艾迪药业#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/688488-艾迪药业#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/688488-艾迪药业#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题1(1)：实控人认购的资金来源承诺与锁定期",
+              "link": "/refi2026/688488-艾迪药业#问题1-1-实控人认购的资金来源承诺与锁定期"
+            },
+            {
+              "text": "问题1(2)(3)：全球临床开发与前募的切割、投向主业",
+              "link": "/refi2026/688488-艾迪药业#问题1-2-3-全球临床开发与前募的切割、投向主业"
+            },
+            {
+              "text": "问题1(6)：临床研发支出全部资本性认定的合理性",
+              "link": "/refi2026/688488-艾迪药业#问题1-6-临床研发支出全部资本性认定的合理性"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/688488-艾迪药业#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/688488-艾迪药业#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/688499-利元亨": [
     {
       "text": "返回栏目列表",
@@ -118521,6 +125304,104 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/688523-航天环宇": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "湖南航天环宇通信科技股份有限公司（688523·科创板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/688523-航天环宇"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/688523-航天环宇#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/688523-航天环宇#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/688523-航天环宇#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(1)：前募多次延期下的投向论证（要点）",
+              "link": "/refi2026/688523-航天环宇#问题-1-前募多次延期下的投向论证-要点"
+            },
+            {
+              "text": "问题(3)：募投实施后的新增关联交易审查（要点）",
+              "link": "/refi2026/688523-航天环宇#问题-3-募投实施后的新增关联交易审查-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/688523-航天环宇#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/688523-航天环宇#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/688530-欧莱新材": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "广东欧莱高新材料股份有限公司（688530·科创板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/688530-欧莱新材"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/688530-欧莱新材#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览表",
+          "link": "/refi2026/688530-欧莱新材#二、法律问题总览表"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/688530-欧莱新材#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题1（1）：投向主业、科创板定位与前募未达效益背景下的再投资（保荐机构核查）",
+              "link": "/refi2026/688530-欧莱新材#问题1-1-投向主业、科创板定位与前募未达效益背景下的再投资-保荐机构核查"
+            },
+            {
+              "text": "问题1（4）：前募节余资金永久补流与非资本性支出比例（保荐机构、申报会计师核查）",
+              "link": "/refi2026/688530-欧莱新材#问题1-4-前募节余资金永久补流与非资本性支出比例-保荐机构、申报会计师核查"
+            },
+            {
+              "text": "问题1（5）：募投支出构成、实施场地及土地权属（保荐机构、申报会计师核查）",
+              "link": "/refi2026/688530-欧莱新材#问题1-5-募投支出构成、实施场地及土地权属-保荐机构、申报会计师核查"
+            },
+            {
+              "text": "问题2（6）：期货套期保值的财务性投资认定及六个月核查期间（保荐机构、申报会计师核查）",
+              "link": "/refi2026/688530-欧莱新材#问题2-6-期货套期保值的财务性投资认定及六个月核查期间-保荐机构、申报会计师核查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/688530-欧莱新材#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/688530-欧莱新材#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/688577-浙海德曼": [
     {
       "text": "返回栏目列表",
@@ -118562,6 +125443,59 @@ export const generatedSidebar = {
         {
           "text": "五、待核验/待补事项",
           "link": "/refi2026/688577-浙海德曼#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/688584-上海合晶": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "上海合晶硅材料股份有限公司（688584·科创板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/688584-上海合晶"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/688584-上海合晶#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/688584-上海合晶#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/688584-上海合晶#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题 3(1)：募投新增抛光片产能与控股股东的同业竞争认定——\"中间产品自用\"论证路径（律师核查）",
+              "link": "/refi2026/688584-上海合晶#问题-3-1-募投新增抛光片产能与控股股东的同业竞争认定——-中间产品自用-论证路径-律师核查"
+            },
+            {
+              "text": "问题 3(2)：与间接控股股东持续关联交易的公允性核查——比价+毛利率区间+回款三维验证（律师核查）",
+              "link": "/refi2026/688584-上海合晶#问题-3-2-与间接控股股东持续关联交易的公允性核查——比价-毛利率区间-回款三维验证-律师核查"
+            },
+            {
+              "text": "问题 2(5)：财务性投资认定——产业投资与财务性投资的边界（保荐机构/会计师核查）",
+              "link": "/refi2026/688584-上海合晶#问题-2-5-财务性投资认定——产业投资与财务性投资的边界-保荐机构-会计师核查"
+            },
+            {
+              "text": "问题 1(2)：募集资金投向主业与方案调整",
+              "link": "/refi2026/688584-上海合晶#问题-1-2-募集资金投向主业与方案调整"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/688584-上海合晶#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/688584-上海合晶#五、待核验事项"
         }
       ]
     }
@@ -118858,6 +125792,55 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/688683-莱尔科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "广东莱尔新材料科技股份有限公司（688683·科创板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/688683-莱尔科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/688683-莱尔科技#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/688683-莱尔科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/688683-莱尔科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(2)：前募变更未达产背景下的\"重复建设\"切割论证",
+              "link": "/refi2026/688683-莱尔科技#问题-2-前募变更未达产背景下的-重复建设-切割论证"
+            },
+            {
+              "text": "问题(5)：募投实施主体少数股东安排（同中科电气题型）",
+              "link": "/refi2026/688683-莱尔科技#问题-5-募投实施主体少数股东安排-同中科电气题型"
+            },
+            {
+              "text": "问题(1)(3)：投向主业与投向科技创新领域的双重论证",
+              "link": "/refi2026/688683-莱尔科技#问题-1-3-投向主业与投向科技创新领域的双重论证"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/688683-莱尔科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/688683-莱尔科技#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/688686-奥普特": [
     {
       "text": "返回栏目列表",
@@ -118899,6 +125882,55 @@ export const generatedSidebar = {
         {
           "text": "五、待核验/待补事项",
           "link": "/refi2026/688686-奥普特#五、待核验-待补事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/688702-盛科通信": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "苏州盛科通信股份有限公司（688702·科创板）再融资审核问询法律问题回溯",
+      "link": "/refi2026/688702-盛科通信"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/688702-盛科通信#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/688702-盛科通信#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/688702-盛科通信#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(1)：前募延期、投向主业与新增显失公平关联交易（律师核查）",
+              "link": "/refi2026/688702-盛科通信#问题-1-前募延期、投向主业与新增显失公平关联交易-律师核查"
+            },
+            {
+              "text": "问题(4)：亏损企业融资的\"理性融资\"论证",
+              "link": "/refi2026/688702-盛科通信#问题-4-亏损企业融资的-理性融资-论证"
+            },
+            {
+              "text": "问题(7)：财务性投资排查",
+              "link": "/refi2026/688702-盛科通信#问题-7-财务性投资排查"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/688702-盛科通信#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/688702-盛科通信#五、待核验事项"
         }
       ]
     }
@@ -119119,6 +126151,63 @@ export const generatedSidebar = {
       ]
     }
   ],
+  "/refi2026/920174-五新智能": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "湖南五新智能装备集团股份有限公司（920174·北交所）再融资法律问题回溯",
+      "link": "/refi2026/920174-五新智能"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/920174-五新智能#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/920174-五新智能#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/920174-五新智能#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "配套资金发行与用途",
+              "link": "/refi2026/920174-五新智能#配套资金发行与用途"
+            },
+            {
+              "text": "交叉持股消除",
+              "link": "/refi2026/920174-五新智能#交叉持股消除"
+            },
+            {
+              "text": "关联交易、回避与控制权",
+              "link": "/refi2026/920174-五新智能#关联交易、回避与控制权"
+            },
+            {
+              "text": "业绩承诺与决议有效期",
+              "link": "/refi2026/920174-五新智能#业绩承诺与决议有效期"
+            },
+            {
+              "text": "发行节奏与资金差额",
+              "link": "/refi2026/920174-五新智能#发行节奏与资金差额"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/920174-五新智能#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/920174-五新智能#五、待核验事项"
+        }
+      ]
+    }
+  ],
   "/refi2026/920438-戈碧迦": [
     {
       "text": "返回栏目列表",
@@ -119156,6 +126245,88 @@ export const generatedSidebar = {
         {
           "text": "五、待核验事项",
           "link": "/refi2026/920438-戈碧迦#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/920493-并行科技": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "北京并行科技股份有限公司（920493·北交所）再融资审核问询法律问题回溯",
+      "link": "/refi2026/920493-并行科技"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/920493-并行科技#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/920493-并行科技#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/920493-并行科技#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "问题(1)(2)：技术范式迁移背景下的前募变更程序完备性（要点）",
+              "link": "/refi2026/920493-并行科技#问题-1-2-技术范式迁移背景下的前募变更程序完备性-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/920493-并行科技#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/920493-并行科技#五、待核验事项"
+        }
+      ]
+    }
+  ],
+  "/refi2026/920571-国航远洋": [
+    {
+      "text": "返回栏目列表",
+      "link": "/refi2026/"
+    },
+    {
+      "text": "福建国航远洋运输（集团）股份有限公司（920571·北交所）再融资审核问询法律问题回溯",
+      "link": "/refi2026/920571-国航远洋"
+    },
+    {
+      "text": "本页目录",
+      "items": [
+        {
+          "text": "一、发行方案与审核概况",
+          "link": "/refi2026/920571-国航远洋#一、发行方案与审核概况"
+        },
+        {
+          "text": "二、法律问题总览",
+          "link": "/refi2026/920571-国航远洋#二、法律问题总览"
+        },
+        {
+          "text": "三、重点法律问题详述",
+          "link": "/refi2026/920571-国航远洋#三、重点法律问题详述",
+          "items": [
+            {
+              "text": "前募延期归因与\"不再延期\"措施承诺（要点）",
+              "link": "/refi2026/920571-国航远洋#前募延期归因与-不再延期-措施承诺-要点"
+            }
+          ]
+        },
+        {
+          "text": "四、未纳入详述事项",
+          "link": "/refi2026/920571-国航远洋#四、未纳入详述事项"
+        },
+        {
+          "text": "五、待核验事项",
+          "link": "/refi2026/920571-国航远洋#五、待核验事项"
         }
       ]
     }

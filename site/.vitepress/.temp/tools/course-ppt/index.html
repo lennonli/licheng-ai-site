@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:title" content="搭建法律业务的AI基础设施和工作体系 · 课程PPT">
+  <meta name="twitter:title" content="搭建法律业务的AI基础设施和工作体系 · 课程PPT">
+  <meta property="og:description" content="法律业务 AI 培训演示文稿：搭建 AI 基础设施和工作体系">
+  <title>搭建法律业务的AI基础设施和工作体系 · 课程PPT</title>
+  <link rel="canonical" href="https://ai.licheng.uk/tools/course-ppt/">
+  <meta property="og:url" content="https://ai.licheng.uk/tools/course-ppt/">
+  <style>
+    :root {
+      --paper: #F6FBEF;
+      --ink: #163A24;
+      --green: #2F7D4F;
+      --gold: #C9A227;
+      --sage: #DCEBD8;
+      --mint: #E9F3E5;
+      --line: #BCD3BA;
+      --muted: #66806B;
+      --deep: #0D2918;
+      --white: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body {
+      background: var(--deep);
+      color: var(--ink);
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      overflow: hidden;
+    }
+    button { font: inherit; }
+    #viewport {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: var(--deep);
+    }
+    #stage {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 1280px;
+      height: 720px;
+      flex: 0 0 auto;
+      transform: translate(-50%, -50%) scale(1);
+      overflow: hidden;
+      transform-origin: center center;
+      background: var(--paper);
+    }
+    .slide {
+      position: absolute;
+      inset: 0;
+      width: 1280px;
+      height: 720px;
+      padding: 54px 60px 88px;
+      overflow: hidden;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .35s ease;
+      background: var(--paper);
+    }
+    .slide.active { opacity: 1; pointer-events: auto; }
+    .slide::after {
+      position: absolute;
+      right: 60px;
+      bottom: 40px;
+      width: 84px;
+      height: 2px;
+      content: "";
+      background: var(--gold);
+      opacity: .8;
+    }
+    .kicker {
+      margin: 0;
+      color: var(--green);
+      font-size: 16px;
+      font-weight: 760;
+      letter-spacing: .18em;
+    }
+    .kicker.english { font-family: Arial, sans-serif; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 15px;
+      letter-spacing: .12em;
+    }
+    .eyebrow::before {
+      width: 30px;
+      height: 1px;
+      content: "";
+      background: var(--gold);
+    }
+    .page-title {
+      margin: 18px 0 0;
+      color: var(--ink);
+      font-size: 48px;
+      font-weight: 740;
+      letter-spacing: -.055em;
+      line-height: 1.08;
+    }
+    .page-title a {
+      color: inherit;
+      text-decoration: none;
+      background-image: linear-gradient(currentColor, currentColor);
+      background-size: 100% 2px;
+      background-position: 0 100%;
+      background-repeat: no-repeat;
+      transition: color .18s ease;
+    }
+    .page-title a:hover {
+      color: #2F7D4F;
+    }
+    .page-intro {
+      margin: 16px 0 0;
+      max-width: 820px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.55;
+      letter-spacing: .02em;
+    }
+    .cover { padding: 62px 60px 80px; }
+    .cover::before,
+    .cover::after {
+      position: absolute;
+      content: "";
+      pointer-events: none;
+    }
+    .cover::before {
+      right: -130px;
+      top: -210px;
+      width: 680px;
+      height: 680px;
+      border: 1px solid rgba(201,162,39,.38);
+      border-radius: 50%;
+      box-shadow: 0 0 0 58px rgba(201,162,39,.08), 0 0 0 116px rgba(47,125,79,.07);
+    }
+    .cover::after {
+      right: 58px;
+      bottom: 52px;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: var(--sage);
+      opacity: .76;
+      mix-blend-mode: multiply;
+    }
+    .cover-content { position: relative; z-index: 1; max-width: 920px; }
+    .cover-title {
+      margin: 82px 0 0;
+      font-size: 88px;
+      font-weight: 800;
+      letter-spacing: -.09em;
+      line-height: 1.02;
+    }
+    .cover-title em { color: var(--green); font-style: normal; }
+    .cover-rule { width: 180px; height: 6px; margin: 34px 0 36px; background: var(--gold); }
+    .cover-meta {
+      display: flex;
+      gap: 64px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.65;
+    }
+    .cover-meta strong {
+      display: block;
+      color: var(--ink);
+      font-size: 24px;
+      font-weight: 700;
+    }
+    .cover-mark {
+      position: absolute;
+      z-index: 1;
+      right: 60px;
+      bottom: 62px;
+      width: 270px;
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 720;
+      letter-spacing: .17em;
+      line-height: 1.7;
+      text-align: right;
+    }
+    .cover-mark span { display: block; color: var(--gold); font-family: Arial, sans-serif; }
+
+    .diagram-wrap {
+      position: absolute;
+      left: 60px;
+      right: 60px;
+      top: 222px;
+      height: 320px;
+    }
+    .diagram-wrap svg { width: 100%; height: 100%; overflow: visible; }
+    .diagram-wrap text {
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      fill: var(--ink);
+    }
+    .diagram-wrap .small { fill: var(--muted); font-size: 14px; }
+    .diagram-wrap .node-label { font-size: 21px; font-weight: 720; }
+    .diagram-wrap .node-note { fill: var(--muted); font-size: 13.5px; }
+    .diagram-wrap .arrow-label { fill: var(--green); font-size: 14px; font-weight: 720; }
+    .node {
+      fill: var(--white);
+      stroke: var(--line);
+      stroke-width: 2;
+    }
+    .node-accent { fill: var(--mint); stroke: var(--green); stroke-width: 2.5; }
+    .connector { fill: none; stroke: var(--green); stroke-width: 3; }
+    .connector-soft { fill: none; stroke: var(--gold); stroke-width: 2.5; stroke-dasharray: 7 7; }
+    .caption {
+      position: absolute;
+      left: 60px;
+      right: 60px;
+      bottom: 67px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+      letter-spacing: .04em;
+    }
+    .caption b { color: var(--ink); font-weight: 720; }
+
+    .agent-diagram { top: 214px; height: 360px; }
+    .agent-diagram .zone { fill: rgba(255,255,255,.58); stroke: var(--line); stroke-width: 2; }
+    .agent-diagram .zone-brain { fill: var(--mint); stroke: var(--green); stroke-width: 2.5; }
+    .agent-diagram .zone-title { fill: var(--muted); font-size: 14px; font-weight: 720; letter-spacing: .08em; }
+    .agent-diagram .label { font-size: 18px; font-weight: 710; }
+    .agent-diagram .sub { fill: var(--muted); font-size: 13px; }
+    .agent-diagram .flow { fill: none; stroke: var(--green); stroke-width: 3; }
+    .agent-diagram .flow-gold { fill: none; stroke: var(--gold); stroke-width: 3; }
+    .agent-diagram .tag { fill: var(--white); stroke: var(--line); stroke-width: 1.5; }
+    .agent-diagram .tag-label { font-size: 16px; font-weight: 680; }
+    .brain-ring { fill: none; stroke: rgba(47,125,79,.32); stroke-width: 2; stroke-dasharray: 6 9; }
+    .brain-node { fill: var(--gold); }
+
+    .app-diagram { top: 224px; height: 370px; left: 60px; right: 60px; }
+    .app-diagram .shell { fill: var(--white); stroke: var(--line); stroke-width: 2; }
+    .app-diagram .topbar { fill: var(--deep); }
+    .app-diagram .panel { fill: #F8FCF4; stroke: var(--line); stroke-width: 1.5; }
+    .app-diagram .focus-panel { fill: var(--mint); stroke: var(--green); stroke-width: 3; }
+    .app-diagram .panel-title { fill: var(--ink); font-size: 16px; font-weight: 740; }
+    .app-diagram .panel-note { fill: var(--muted); font-size: 12px; }
+    .app-diagram .ui-label { fill: var(--muted); font-size: 12px; font-weight: 700; }
+    .app-diagram .ui-text { fill: var(--ink); font-size: 15px; }
+    .app-diagram .line { stroke: var(--line); stroke-width: 1.5; }
+    .app-diagram .accent-line { stroke: var(--green); stroke-width: 3; }
+    .app-diagram .gold-line { stroke: var(--gold); stroke-width: 3; }
+    .app-diagram .file { fill: var(--sage); }
+    .app-diagram .file-label { fill: var(--ink); font-size: 14px; font-weight: 650; }
+    .app-diagram .status { fill: var(--green); }
+    .app-diagram .status-text { fill: var(--green); font-size: 14px; font-weight: 720; }
+    .app-diagram .topbar-label,
+    .app-diagram .button-label { fill: var(--paper); }
+
+    .big-quote-page { display: grid; place-items: center; padding: 56px 60px 70px; }
+    .big-quote-page::before {
+      position: absolute;
+      left: 90px;
+      top: 104px;
+      width: 100px;
+      height: 100px;
+      content: "“";
+      color: var(--gold);
+      font-family: Georgia, serif;
+      font-size: 160px;
+      line-height: .7;
+      opacity: .72;
+    }
+    .big-quote-page::after {
+      right: 60px;
+      bottom: 62px;
+      width: 260px;
+      height: 260px;
+      border: 1px solid rgba(47,125,79,.22);
+      border-radius: 50%;
+      background: transparent;
+      opacity: .8;
+    }
+    .quote-kicker {
+      position: absolute;
+      top: 96px;
+      right: 90px;
+      color: var(--green);
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .18em;
+    }
+    .big-quote {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 1280px;
+      padding: 0 90px;
+      color: var(--ink);
+      font-size: 60px;
+      font-weight: 800;
+      letter-spacing: -.075em;
+      line-height: 1.24;
+      text-align: center;
+      text-wrap: balance;
+    }
+    .quote-5 .big-quote,
+    .quote-6 .big-quote { font-size: 64px; }
+    .quote-7 .big-quote { font-size: 58px; }
+    .quote-8 .big-quote { font-size: 56px; line-height: 1.3; }
+    .quote-accent { color: var(--green); }
+    .quote-foot {
+      position: absolute;
+      left: 90px;
+      bottom: 70px;
+      color: var(--muted);
+      font-size: 15px;
+      letter-spacing: .08em;
+    }
+
+    .nav {
+      position: absolute;
+      z-index: 20;
+      right: 60px;
+      bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .nav-btn {
+      min-width: 72px;
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--ink);
+      background: rgba(255,255,255,.72);
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 700;
+      transition: background .2s ease, border-color .2s ease, color .2s ease;
+    }
+    .nav-btn:hover:not(:disabled) { border-color: var(--green); background: var(--green); color: var(--white); }
+    .nav-btn:disabled { cursor: default; opacity: .38; }
+    #page {
+      min-width: 48px;
+      color: var(--muted);
+      font-family: "Times New Roman", serif;
+      font-size: 15px;
+      text-align: center;
+    }
+    .hint {
+      position: absolute;
+      left: 60px;
+      bottom: 22px;
+      color: rgba(22,58,36,.54);
+      font-size: 13px;
+      letter-spacing: .03em;
+    }
+    .num { font-family: "Times New Roman", serif; }
+  
+</style>
+</head>
+<body>
+  <main id="viewport" aria-label="课程演示文稿">
+    <section id="stage">
+      <article class="slide cover active" aria-hidden="false">
+        <div class="cover-content">
+          <p class="kicker english">LEGAL AI TRAINING PROGRAM</p>
+          <h1 class="cover-title">搭建法律业务的<em>AI</em>基础设施和工作体系</h1>
+          <div class="cover-rule"></div>
+          <p style="font-size: 20px; color: var(--muted); margin: 0 0 30px;">从业务执行者变为审核者和流程设计者</p>
+          <div class="cover-meta">
+            <div>讲课人<strong>李成律师</strong></div>
+          </div>
+        </div>
+        <div class="cover-mark"><span>LEGAL / INFRASTRUCTURE</span></div>
+      </article>
+
+                        <article class="slide big-quote-page quote-5" aria-hidden="true">
+        <p class="quote-kicker">START WITH THE TASK</p>
+        <div class="big-quote">做任何任务之前，想一下，AI能不能做，怎么做</div>
+        <p class="quote-foot">先问一遍，工作方式就会多一个选项</p>
+      </article>
+
+      <article class="slide big-quote-page quote-6" aria-hidden="true">
+        <p class="quote-kicker">THE HUMAN SETS THE CEILING</p>
+        <div class="big-quote">使用AI的律师决定了AI输出成果的上限</div>
+        <p class="quote-foot">工具的上限，往往取决于使用工具的人</p>
+      </article>
+
+      <article class="slide big-quote-page quote-7" aria-hidden="true">
+        <p class="quote-kicker">BUILD THE SYSTEM</p>
+        <div class="big-quote">本课程不是教大家做业务，而是教大家搞技术，搭建AI工作系统</div>
+        <p class="quote-foot">把一次性的尝试，变成可复用的工作流</p>
+      </article>
+
+      <article class="slide big-quote-page quote-8" aria-hidden="true">
+        <p class="quote-kicker">A PRACTICAL RHYTHM</p>
+        <div class="big-quote">课程收获：5%的时间在构思任务系统和指令，90%时间等AI干活，5%的时间复核</div>
+        <p class="quote-foot">构思 · 等待 · 复核</p>
+      </article>
+
+      <div class="hint">← → / 空格 翻页 · Home / End 跳转 · F 全屏</div>
+      <nav class="nav" aria-label="翻页控制">
+        <button class="nav-btn" data-action="prev" type="button" aria-label="上一页">上一页</button>
+        <span id="page" aria-live="polite"><span class="num">1</span> / <span class="num">5</span></span>
+        <button class="nav-btn" data-action="next" type="button" aria-label="下一页">下一页</button>
+      </nav>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const stage = document.querySelector('#stage');
+      const slides = [...document.querySelectorAll('.slide')];
+      const prev = document.querySelector('[data-action="prev"]');
+      const next = document.querySelector('[data-action="next"]');
+      const page = document.querySelector('#page');
+      let index = 0;
+      const scaleStage = () => {
+        const scale = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+        stage.style.transform = `translate(-50%, -50%) scale(${scale})`;
+      };
+      const render = () => {
+        slides.forEach((slide, i) => { slide.classList.toggle('active', i === index); slide.setAttribute('aria-hidden', i === index ? 'false' : 'true'); });
+        page.innerHTML = `<span class="num">${index + 1}</span> / <span class="num">${slides.length}</span>`;
+        prev.disabled = index === 0; next.disabled = index === slides.length - 1;
+      };
+      const go = delta => { index = Math.max(0, Math.min(slides.length - 1, index + delta)); render(); };
+      window.addEventListener('resize', scaleStage);
+      document.addEventListener('keydown', event => {
+        if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(event.key)) { event.preventDefault(); go(1); }
+        if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(event.key)) { event.preventDefault(); go(-1); }
+        if (event.key === 'Home') { index = 0; render(); }
+        if (event.key === 'End') { index = slides.length - 1; render(); }
+        if (event.key.toLowerCase() === 'f') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.();
+      });
+      prev.addEventListener('click', () => go(-1));
+      next.addEventListener('click', () => go(1));
+      scaleStage(); render();
+    })();
+  </script>
+
+</body>
+</html>

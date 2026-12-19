@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="李成律师法律AI工作站">
+  <defs>
+    <linearGradient id="applePlate" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2c2c2e"/>
+      <stop offset="100%" stop-color="#141416"/>
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+        font-weight: 600;
+        letter-spacing: -6px;
+      }
+    </style>
+  </defs>
+  <rect x="36" y="36" width="440" height="440" rx="108" fill="url(#applePlate)"/>
+  <rect x="37" y="37" width="438" height="438" rx="107" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2"/>
+  <text class="mono" x="256" y="294" text-anchor="middle" font-size="184" fill="#f5f5f7">LC</text>
+  <circle cx="384" cy="134" r="22" fill="#0071e3"/>
+</svg>
