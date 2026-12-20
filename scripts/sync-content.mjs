@@ -1296,6 +1296,27 @@ if (redirectLines.length) {
 
 latestArticles.sort((a, b) => new Date(b.updatedAt).getTime() - new Date(a.updatedAt).getTime())
 
+// 首页「最新文章与动态」：取全站最近更新的 10 篇，含日期、标题与内容摘要，
+// 每次同步自动刷新，避免首页长期不变。插入位置在搜索框之后、案例库展示之前。
+{
+  const homeIndexPath = path.join(siteDir, 'index.md')
+  const homeIndex = readFileSync(homeIndexPath, 'utf8')
+  const homeLatestSection = `<section class="home-latest-band" aria-labelledby="home-latest-title">
+  <div class="home-band-inner">
+    <div class="home-band-head">
+      <p class="home-section-kicker">Latest Updates</p>
+      <h2 id="home-latest-title">最新文章与动态</h2>
+      <p class="home-band-sub">按更新日期从新到旧，实务文章、技能与教程的最近更新都在这里。最近更新：${formatDate(latestArticles[0]?.updatedAt || new Date().toISOString())}。</p>
+    </div>
+${latestArticleList(latestArticles.slice(0, 10))}
+    <p class="home-latest-more"><a class="home-apple-link" href="/latest/">查看全部最新文章 ›</a></p>
+  </div>
+</section>
+
+`
+  writeFileSync(homeIndexPath, homeIndex.replace('<HomeSearchBox />\n', `<HomeSearchBox />\n\n${homeLatestSection}`))
+}
+
 writeFileSync(
   path.join(siteDir, 'public', 'content-index.json'),
   JSON.stringify(latestArticles.map(({ href, title, summary, section }) => ({ href, title, summary, section })), null, 2)

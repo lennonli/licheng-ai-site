@@ -802,6 +802,22 @@ body {
   text-wrap: balance;
 }
 
+.vp-doc .home-latest-band {
+  width: 100%;
+  padding: 72px 24px 80px;
+  background: var(--vp-c-bg);
+}
+
+.vp-doc .home-latest-band .latest-article-list {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.vp-doc .home-latest-more {
+  margin: 28px 0 0;
+  text-align: center;
+}
+
 .vp-doc .home-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
