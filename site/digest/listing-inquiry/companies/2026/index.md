@@ -4,7 +4,7 @@
 
 <p class="section-lead">2026 年内完成 A 股上市及新三板挂牌的公司，逐家回溯其审核期间全部问询与回复，提炼需律师发表意见的法律问题：问询要点、回复与核查要点、中介核查程序与执业提示。覆盖上市/挂牌日 2026-01-01 起。</p>
 
-<p class="source-link">共 305 家 ｜ 数据来源：上交所、深交所、北交所、全国股转系统公开披露的问询回复与法律意见书</p>
+<p class="source-link">共 313 家 ｜ 数据来源：上交所、深交所、北交所、全国股转系统公开披露的问询回复与法律意见书</p>
 
 ## 科创板（20 家）
 
@@ -788,7 +788,7 @@
   </a>
 </div>
 
-## 新三板基础层（54 家）
+## 新三板基础层（62 家）
 
 <div class="index-card-list">
   <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E5%85%B5%E8%AE%BE%E9%9B%86%E5%9B%A2">
@@ -1006,6 +1006,38 @@
   <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E5%A4%A7%E6%88%90%E7%B2%BE%E5%AF%86">
     <span class="index-card-title">深圳市大成精密设备股份有限公司（875052·新三板基础层）挂牌审核问询法律问题回溯</span>
     <span class="index-card-desc">新三板基础层 · 2026-12-07 上市/挂牌 · 详述法律问题 5 项</span>
+  </a>
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E4%BA%AC%E6%B5%B7%E8%82%A1%E4%BB%BD">
+    <span class="index-card-title">江苏京海农牧股份有限公司（875321·新三板基础层）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板基础层 · 2026-12-22 上市/挂牌 · 详述法律问题 4 项</span>
+  </a>
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E5%87%AF%E7%BE%8E%E7%91%9E%E5%BE%B7">
+    <span class="index-card-title">凯美瑞德（苏州）信息科技股份有限公司（874945·新三板基础层）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板基础层 · 2026-12-23 上市/挂牌 · 详述法律问题 5 项</span>
+  </a>
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E7%94%B5%E7%AE%A1%E5%AE%B6">
+    <span class="index-card-title">电管家集团股份有限公司（875031·新三板基础层）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板基础层 · 2026-12-24 上市/挂牌 · 详述法律问题 4 项</span>
+  </a>
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E4%B8%9C%E7%A7%91%E8%82%A1%E4%BB%BD">
+    <span class="index-card-title">东科半导体（安徽）股份有限公司（875063·新三板基础层）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板基础层 · 2026-12-28 上市/挂牌 · 详述法律问题 5 项</span>
+  </a>
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E5%AE%97%E7%9B%8A%E7%A7%91%E6%8A%80">
+    <span class="index-card-title">大连宗益科技股份有限公司（875051·新三板基础层）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板基础层 · 2026-12-28 上市/挂牌 · 详述法律问题 4 项</span>
+  </a>
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E6%98%8A%E8%BE%89%E6%96%B0%E6%9D%90">
+    <span class="index-card-title">广东昊辉新材料股份有限公司（875065·新三板基础层）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板基础层 · 2026-12-28 上市/挂牌 · 详述法律问题 4 项</span>
+  </a>
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E6%B3%9B%E6%B4%B2%E5%90%88%E9%87%91">
+    <span class="index-card-title">武汉泛洲中越合金材料股份有限公司（875191·新三板基础层）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板基础层 · 2026-12-28 上市/挂牌 · 详述法律问题 6 项</span>
+  </a>
+  <a class="index-card" href="/digest/listing-inquiry/companies/2026/%E6%B5%B7%E5%8A%9B%E5%A8%81">
+    <span class="index-card-title">青岛海力威新材料科技股份有限公司（875319·新三板基础层）审核问询法律问题回溯</span>
+    <span class="index-card-desc">新三板基础层 · 2026-12-28 上市/挂牌 · 详述法律问题 9 项</span>
   </a>
 </div>
 
